@@ -5,8 +5,8 @@ import type { V3 } from "./base";
 
 /** instante: índice da fala (começo dela) ou [fala, segundos depois do começo] */
 export type At = number | [number, number] | [number, number, 1]; // [fala, fração da fala, 1]
-export type Who = "mae" | "maeMeme" | "davi" | "daviAdulto" | "pai" | "paiSunga" | "vo" | "kid" | "apresentador" | "cientista" | "enfermeira" | "amigo" | "medico" | "bombeiro" | "maeGreve" | "paiToalha" | "paiGreve" | "daviFuligem" | "bombeiroSem" | "voPraia" | "cliente";
-type HP = "chinelo" | "megafone" | "celular" | "macos" | "caneta";
+export type Who = "mae" | "maeMeme" | "davi" | "daviAdulto" | "pai" | "paiSunga" | "vo" | "kid" | "apresentador" | "cientista" | "enfermeira" | "amigo" | "medico" | "bombeiro" | "maeGreve" | "paiToalha" | "paiGreve" | "daviFuligem" | "bombeiroSem" | "voPraia" | "cliente" | "juiza" | "juizaVo" | "daviTerno";
+type HP = "chinelo" | "megafone" | "celular" | "macos" | "caneta" | "martelo" | "martelo2";
 export type ActSpec = {
   who: Who; x: number; z: number; y?: number; v?: number;           // v = variação de roupa (kid/amigo)
   s?: number | [At, number][];                                       // escala (mãe gigante) com chaves

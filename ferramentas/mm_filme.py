@@ -54,8 +54,9 @@ for f in PL['falas']:
         else: a = reverb(a, cena_de(f['a']))
     n = len(a); env = np.ones(n)
     if f.get('beep'):   # PIIII por cima do final da fala
-        i0 = int(f['beep'] * (f['b'] - f['a']) * SR); env[i0:] = 0.0
-        tb = np.arange(n - i0) / SR; bp = (np.sin(2 * np.pi * 1000 * tb) * 0.8 + 0.2 * signal.square(2 * np.pi * 1000 * tb)) * 0.33
+        i0 = int(f['beep'] * (f['b'] - f['a']) * SR); i1 = int(f.get('beep_fim', 1.0) * (f['b'] - f['a']) * SR) if f.get('beep_fim') else n
+        i1 = min(i1, n); env[i0:i1] = 0.0
+        tb = np.arange(i1 - i0) / SR; bp = (np.sin(2 * np.pi * 1000 * tb) * 0.8 + 0.2 * signal.square(2 * np.pi * 1000 * tb)) * 0.33
         bp *= np.minimum(1, tb * 200) * np.minimum(1, (tb[-1] - tb + 1e-3) * 60); poe(VOZ, bp, f['a'] + i0 / SR, 1.0)
     if f.get('sob'):    # abaixa e abafa quando o narrador entra; some quando ele termina
         cob = next(x for x in PL['falas'] if x.get('sobre') == f['i'])

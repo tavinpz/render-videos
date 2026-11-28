@@ -35,9 +35,12 @@ export const OUTFITS: Record<string, (v: number) => Outfit> = {
   bombeiroSem: (v) => ({ jacket: "#c8352d", pants: "#2b2d36", boots: "#1d1a2a", hat: "hair", hair: "#2a201a", skin: SK[(v + 1) % 5], belt: "#f3d35a", moustache: "#2a1d16" }),
   voPraia: () => ({ jacket: "#f08a2c", dress: "#f08a2c", pants: "#3b3f52", boots: "#4a3426", hat: "bun", hair: "#dcd8d0", skin: SK[3], build: "stout", shades: true }),
   cliente: (v) => ({ jacket: ["#3f6fb5", "#7b5ac9", "#3fa45a", "#f08a2c", "#2b3a5e", "#c8643f"][v % 6], pants: ["#5a5f6b", "#3b5b9a", "#3b3f52"][v % 3], boots: "#4a3426", hat: v % 3 === 2 ? "cap" : "hair", cap: "#e2453c", hair: ["#2a201a", "#5a3b2a", "#9a9a9a", "#1a1414"][v % 4], skin: SK[(v + 1) % 5], moustache: v % 2 ? "#2a1d16" : undefined, build: v % 2 ? "stout" : undefined }),
+  juiza: () => ({ jacket: "#1d1a2a", dress: "#1d1a2a", pants: "#1d1a2a", boots: "#1d1a2a", hat: "bun", hair: "#dcd8d0", skin: SK[3], build: "stout", shades: true, buttons: "#f4f1ea" }),
+  juizaVo: () => ({ jacket: "#1d1a2a", dress: "#1d1a2a", pants: "#1d1a2a", boots: "#1d1a2a", hat: "bun", hair: "#dcd8d0", skin: SK[3], build: "stout", glasses: true, buttons: "#f4f1ea" }),
+  daviTerno: () => ({ jacket: "#2b3a5e", pants: "#2b3a5e", boots: "#1d1a2a", hat: "hair", hair: "#2a201a", skin: SK[1], build: "kid", buttons: "#e2453c" }),
   enfermeira: () => ({ jacket: "#7fd1c2", dress: "#7fd1c2", pants: "#ffffff", boots: "#ffffff", hat: "bun", hair: "#2a201a", skin: SK[2], build: "adult" }),
 };
-const KID_WHO: Record<string, boolean> = { davi: true, kid: true, amigo: true, daviFuligem: true };
+const KID_WHO: Record<string, boolean> = { davi: true, kid: true, amigo: true, daviFuligem: true, daviTerno: true };
 
 import { timeOf, shotFrames } from "./tempo";
 export { timeOf, shotFrames };
@@ -175,7 +178,7 @@ export class World {
         htilt += Math.sin((t - F.a) * 4.2 + i) * 4; bob = talk * 0.012;
       }
       const fo: FrontOpts = { phase: ph, expr, talk, headTilt: htilt, mode: moving ? "stroll" : (a.mode ?? "stand"), blink, look: a.look ?? 0, facing: a.facing ?? 0,
-        ...(a.wave ? { wave: Math.round(Math.sin(t * 9 + i) * 15) / 15 } : {}), ...(armK !== "none" ? { arms: armK as FrontOpts["arms"] } : {}), ...(propK !== "none" ? { prop: propK as FrontOpts["prop"] } : {}) };
+        ...(a.wave ? { wave: Math.round(Math.sin(t * 9 + i) * 15) / 15 } : {}), ...(armK !== "none" ? { arms: armK as FrontOpts["arms"] } : {}), ...(propK !== "none" ? { prop: (propK === "martelo" ? ["hammer", 0] : propK === "martelo2" ? ["hammer", 1] : propK) as FrontOpts["prop"] } : {}) };
       const so: SideOpts = { phase: ph, expr, mode: moving ? "stroll" : "stand", blink, stride: view.fs } as SideOpts;
       const pl = person(cam, who, x + shake, y + bob, z, view, fo, so, sc);
       const ln = keyedNum(ep, a.lean, t, 0, 0.25); if (ln) pl.roll = ln;

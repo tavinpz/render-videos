@@ -5,7 +5,7 @@ import { Batch, boxGeo, V, lam, house } from "./build";
 import { ctex, rep, grassHD, roofHD } from "./paint";
 import { D0, V3, hh } from "./base";
 
-export type SetName = "cozinha" | "sala" | "quarto" | "mercado" | "escola" | "estudio" | "rua" | "quintal" | "posto" | "maternidade" | "raiox" | "bercario" | "frente";
+export type SetName = "cozinha" | "sala" | "quarto" | "mercado" | "escola" | "estudio" | "rua" | "quintal" | "posto" | "maternidade" | "raiox" | "bercario" | "frente" | "tribunal";
 export const SETS: Record<SetName, { o: V3; ext: boolean }> = {
   cozinha: { o: [0, 0, 0], ext: false },
   sala: { o: [200, 0, 0], ext: false },
@@ -20,6 +20,7 @@ export const SETS: Record<SetName, { o: V3; ext: boolean }> = {
   rua: { o: [0, 0, -700], ext: true },
   quintal: { o: [700, 0, -700], ext: true },
   frente: { o: [1400, 0, -700], ext: true },
+  tribunal: { o: [2200, 0, 0], ext: false },
 };
 
 const at = (x: number, y: number, z: number) => new THREE.Matrix4().makeTranslation(x, y, z);
@@ -316,6 +317,40 @@ const xrayTex = () => ctex("raiox", 512, 640, (g) => {
 export const buildSetsV2 = (root: THREE.Object3D) => {
   const m = mats(), b = new Batch();
   const L = (c: string) => lam("v2" + c, () => ({ color: c }));
+  // TRIBUNAL: madeira escura até 1,4 m, creme em cima, tribuna elevada da juíza, brasão com balança, duas mesas, bancos da plateia nas laterais
+  {
+    const o = V(...SETS.tribunal.o);
+    const brasao = () => ctex("brasaoBal", 512, 512, (g) => {
+      g.fillStyle = "#c9a24a"; g.beginPath(); g.arc(256, 256, 250, 0, 7); g.fill(); g.fillStyle = "#7a2a2a"; g.beginPath(); g.arc(256, 256, 215, 0, 7); g.fill();
+      g.strokeStyle = "#f3d35a"; g.lineWidth = 14; g.lineCap = "round"; g.beginPath(); g.moveTo(256, 120); g.lineTo(256, 400); g.moveTo(140, 170); g.lineTo(372, 170); g.moveTo(180, 400); g.lineTo(332, 400); g.stroke();
+      for (const x of [150, 362]) { g.beginPath(); g.moveTo(x, 170); g.lineTo(x - 50, 290); g.moveTo(x, 170); g.lineTo(x + 50, 290); g.stroke(); g.beginPath(); g.arc(x, 290, 55, 0, Math.PI); g.stroke(); }
+    });
+    room(b, m, o, 12, 10, 4.6, lam("v2_pisoTrib", () => ({ map: rep(planks("#8a5a3a"), 5, 5) })), lam("v2_paredeTrib", () => ({ map: rep(wallTex("#efe3c8"), 3, 2) })), false);
+    const zb = o.z + 5, x0 = o.x - 6, x1 = o.x + 6, mad = lam("v2_madeiraTrib", () => ({ map: rep(planks("#6a3f28"), 4, 1) })), madC = L("#8a5434");
+    b.add(boxGeo(V(x0, 0, zb - 0.05), V(x1, 1.4, zb)), mad);
+    b.add(boxGeo(V(x0, 0, o.z - 7), V(x0 + 0.05, 1.4, zb)), mad);
+    b.add(boxGeo(V(x1 - 0.05, 0, o.z - 7), V(x1, 1.4, zb)), mad);
+    b.add(boxGeo(V(x0, 1.4, zb - 0.09), V(x1, 1.48, zb - 0.02)), madC);
+    // tribuna
+    b.add(boxGeo(V(o.x - 2.2, 0, o.z + 3.3), V(o.x + 2.2, 0.5, zb - 0.05)), madC);
+    b.add(boxGeo(V(o.x - 1.9, 0, o.z + 3.3), V(o.x + 1.9, 1.55, o.z + 3.45)), mad);
+    b.add(boxGeo(V(o.x - 2.0, 1.55, o.z + 3.25), V(o.x + 2.0, 1.62, o.z + 3.9)), L("#4a2a1c"));
+    b.add(boxGeo(V(o.x - 0.6, 3.0, zb - 0.06), V(o.x + 0.6, 4.2, zb - 0.03)), lam("v2_brasao", () => ({ map: brasao() })));
+    b.add(boxGeo(V(o.x - 2.0, 4.25, zb - 0.06), V(o.x + 2.0, 4.55, zb - 0.03)), lam("v2_placaTrib", () => ({ map: textTex("tribunal", 1024, 80, "#4a2a1c", "#f3d35a", "TRIBUNAL DA FAMÍLIA", 58) })));
+    for (const sx of [-1, 1]) { b.add(cyl(0.04, 0.04, 2.6, 8), m.metal, at(o.x + sx * 2.8, 0, zb - 0.4)); b.add(new THREE.SphereGeometry(0.07, 10, 8), L("#c9a24a"), at(o.x + sx * 2.8, 2.65, zb - 0.4)); }
+    // mesas das partes e cadeiras
+    table(b, m, o.x - 1.7, o.z + 0.9, 1.4, 0.7); table(b, m, o.x + 1.7, o.z + 0.9, 1.4, 0.7);
+    chair(b, m, o.x - 1.7, o.z + 1.5, 1); chair(b, m, o.x + 1.7, o.z + 1.5, 1);
+    // bancos da plateia nas laterais (assento a 0,45 m)
+    for (const sx of [-1, 1]) for (const dx of [0, 0.85]) {
+      const xb = o.x + sx * (3.9 + dx);
+      b.add(boxGeo(V(xb - 0.25, 0.4, o.z - 1.5), V(xb + 0.25, 0.47, o.z + 3.0)), madC);
+      b.add(boxGeo(V(xb + sx * 0.22 - 0.03, 0.47, o.z - 1.5), V(xb + sx * 0.22 + 0.03, 1.0, o.z + 3.0)), madC);
+      for (const z of [-1.3, 0.7, 2.8]) b.add(boxGeo(V(xb - 0.22, 0, o.z + z - 0.04), V(xb + 0.22, 0.4, o.z + z + 0.04)), L("#4a2a1c"));
+    }
+    // luminárias pendentes
+    for (const [x, z] of [[-2.5, 1], [2.5, 1], [0, 2.5]]) { b.add(cyl(0.01, 0.01, 1.2, 4), m.dark, at(o.x + x, 3.4, o.z + z)); b.add(new THREE.ConeGeometry(0.3, 0.25, 16, 1, true).translate(0, 3.35, 0), L("#2f6a4a"), at(o.x + x, 0, o.z + z)); b.add(new THREE.SphereGeometry(0.1, 10, 8), new THREE.MeshBasicMaterial({ color: "#fff3c4" }), at(o.x + x, 3.28, o.z + z)); }
+  }
   // FRENTE DA CASA: casa térrea salmão com área de piso vermelho, muro baixo chapiscado, calçada, rua, vizinhos, poste
   {
     const o = V(...SETS.frente.o);

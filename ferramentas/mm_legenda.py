@@ -8,6 +8,7 @@ PASTA = sys.argv[4] if len(sys.argv) > 4 else f'public/mm/{ep}'
 T = json.load(open(f'mae/src/eps/{ep}_tempos.json')); E = json.load(open(f'{PASTA}/eventos.json'))
 import os
 SEMLEG = {f['i'] for f in json.load(open(f'{PASTA}/plano_audio.json'))['falas'] if f.get('leg') is False} if os.path.exists(f'{PASTA}/plano_audio.json') else set()
+BEEPF = {f['i']: f['beep_fim'] for f in json.load(open(f'{PASTA}/plano_audio.json'))['falas'] if f.get('beep_fim')} if os.path.exists(f'{PASTA}/plano_audio.json') else {}
 BEEP = {f['i']: f['beep'] for f in json.load(open(f'{PASTA}/plano_audio.json'))['falas'] if f.get('beep')} if os.path.exists(f'{PASTA}/plano_audio.json') else {}
 COR = {'n': '&H00FFFFFF', 'd': '&H00E6A0C8', 'm': '&H00B07FFF', 'M': '&H00B07FFF', 'v': '&H0077E86A', 'c': '&H0077E86A', 'g': '&H00FFE0A0', 'e': '&H004FA0FF', 'l': '&H0060D0FF'}  # ASS = &HAABBGGRR
 AMARELO = '&H0036D8FF'
@@ -37,7 +38,8 @@ for fi, f in enumerate(falas):
     if fi in SEMLEG: continue
     pal = f['pal']; i = 0; grupos = []
     if fi in BEEP:  # a parte bipada vira PIIII na legenda
-        corte = f['a'] + BEEP[fi] * (f['b'] - f['a']); pal = [w for w in pal if w[1] < corte] + [['PIIII', corte, f['b']]]
+        corte = f['a'] + BEEP[fi] * (f['b'] - f['a']); fim = f['a'] + BEEPF[fi] * (f['b'] - f['a']) if fi in BEEPF else f['b']
+        pal = [w for w in pal if w[1] < corte] + [['PIIII', corte, fim]] + [w for w in pal if w[1] >= fim - 0.02 and fim < f['b']]
     while i < len(pal):
         g = [pal[i]]
         # palavra curta (até 3 letras) vai junto com a seguinte, no máximo 2 por vez
