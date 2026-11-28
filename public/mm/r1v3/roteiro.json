@@ -1,0 +1,144 @@
+{
+ "falas": [
+  {
+   "c": "v3_00",
+   "q": "n",
+   "txt": "Nessa cidade, toda mãe nasce com quarenta e sete anos e um chinelo na mão.",
+   "ex": 0.5,
+   "cfg": 0.5
+  },
+  {
+   "c": "v3_01",
+   "q": "d",
+   "txt": "Ai, doutor! Tira logo isso de mim!",
+   "ex": 0.9,
+   "cfg": 0.3
+  },
+  {
+   "c": "v3_02",
+   "q": "g",
+   "txt": "Força, dona! Força!",
+   "ex": 0.85,
+   "cfg": 0.3
+  },
+  {
+   "c": "v3_03",
+   "q": "g",
+   "txt": "É uma menina!",
+   "ex": 0.75,
+   "cfg": 0.4
+  },
+  {
+   "c": "v3_04",
+   "q": "M",
+   "txt": "Quem deixou essa porta aberta?! Tá achando que eu sou porteira?!",
+   "ex": 0.9,
+   "cfg": 0.3
+  },
+  {
+   "c": "v3_05",
+   "q": "n",
+   "txt": "Primeira palavra: fecha a porta. Segunda...",
+   "ex": 0.5,
+   "cfg": 0.5
+  },
+  {
+   "c": "v3_06",
+   "q": "M",
+   "txt": "Tá frio, menino! Vai pegar um casaco!",
+   "ex": 0.8,
+   "cfg": 0.35
+  },
+  {
+   "c": "v3_07",
+   "q": "n",
+   "txt": "Com cinco minutos de vida, ela já tinha desligado o ar e escondido o controle da TV.",
+   "ex": 0.55,
+   "cfg": 0.5
+  },
+  {
+   "c": "v3_08",
+   "q": "M",
+   "txt": "Quem comeu o último iogurte?!",
+   "ex": 0.9,
+   "cfg": 0.3
+  },
+  {
+   "c": "v3_09",
+   "q": "M",
+   "txt": "Engole o choro, que eu te dou motivo!",
+   "ex": 0.95,
+   "cfg": 0.3
+  },
+  {
+   "c": "v3_10",
+   "q": "g",
+   "txt": "Puta que pa...",
+   "ex": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "c": "v3_11",
+   "q": "M",
+   "txt": "Puta que o quê?",
+   "ex": 0.65,
+   "cfg": 0.4
+  },
+  {
+   "c": "v3_12",
+   "q": "g",
+   "txt": "Que paz, né. Que paz.",
+   "ex": 0.6,
+   "cfg": 0.45
+  },
+  {
+   "c": "v3_13",
+   "q": "n",
+   "txt": "Tentaram tirar o chinelo dela. Chamaram três bombeiros. Ela acertou os três.",
+   "ex": 0.6,
+   "cfg": 0.5
+  },
+  {
+   "c": "v3_14",
+   "q": "e",
+   "txt": "Ô desgraça, acertou de longe!",
+   "ex": 0.9,
+   "cfg": 0.3
+  },
+  {
+   "c": "v3_15",
+   "q": "n",
+   "txt": "Mas ninguém tinha percebido uma coisa...",
+   "ex": 0.45,
+   "cfg": 0.5
+  },
+  {
+   "c": "v3_16",
+   "q": "d",
+   "txt": "Menina. Abaixa esse chinelo.",
+   "ex": 0.55,
+   "cfg": 0.45
+  },
+  {
+   "c": "v3_17",
+   "q": "M",
+   "txt": "Sim, senhora.",
+   "ex": 0.35,
+   "cfg": 0.5
+  },
+  {
+   "c": "v3_18",
+   "q": "n",
+   "txt": "Toda mãe nasce com quarenta e sete anos... mas toda vó já nasce com noventa.",
+   "ex": 0.5,
+   "cfg": 0.5
+  },
+  {
+   "c": "v3_19",
+   "q": "n",
+   "txt": "Comenta chinelo se a sua também nasceu assim.",
+   "ex": 0.55,
+   "cfg": 0.5
+  }
+ ]
+}
