@@ -1,0 +1,177 @@
+{
+ "info": {
+  "pt_br_arquivos": [
+   ".gitattributes",
+   "README.md",
+   "grapheme_mtl_merged_expanded_v1.json",
+   "s3gen_v3.pt",
+   "s3gen_v3.safetensors",
+   "t3_pt_br.safetensors"
+  ],
+  "modelo": "pt-br:t3_pt_br.safetensors",
+  "s3gen": "pack v3 (faltando 2, sobrando 0)"
+ },
+ "sr": 24000,
+ "falas": [
+  {
+   "i": 0,
+   "c": "p_00",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.984,
+   "dur": 5.44,
+   "nota": 0.984,
+   "ouvido": "Nessa cidade, a criança pode processar a mão e o Davi processou."
+  },
+  {
+   "i": 1,
+   "c": "p_01",
+   "q": "d",
+   "tomada": 0,
+   "sim": 0.695,
+   "dur": 4.8,
+   "nota": 0.695,
+   "ouvido": "Processo número 4.025, Davi Contra Mãe."
+  },
+  {
+   "i": 2,
+   "c": "p_02",
+   "q": "c",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 7.0,
+   "nota": 1.0,
+   "ouvido": "Excelência! A Ré disse na volta a gente compra. Nunca voltou, nunca comprou!"
+  },
+  {
+   "i": 3,
+   "c": "p_03",
+   "q": "c",
+   "tomada": 5,
+   "sim": 0.954,
+   "dur": 8.08,
+   "nota": 0.954,
+   "ouvido": "Hum, prova-per! Ela disse, vou contar até três e parou no dois e meio. Isso é golpe, excelência!"
+  },
+  {
+   "i": 4,
+   "c": "p_04",
+   "q": "c",
+   "tomada": 1,
+   "sim": 0.8,
+   "dur": 1.28,
+   "nota": 0.611,
+   "ouvido": "Prova-se!"
+  },
+  {
+   "i": 5,
+   "c": "p_05",
+   "q": "M",
+   "tomada": 3,
+   "sim": 0.971,
+   "dur": 3.04,
+   "nota": 0.971,
+   "ouvido": "Se eu for aí e eu achar, você vai ver."
+  },
+  {
+   "i": 6,
+   "c": "p_06",
+   "q": "l",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 1.88,
+   "nota": 0.604,
+   "ouvido": "O desgraça!"
+  },
+  {
+   "i": 7,
+   "c": "p_07",
+   "q": "d",
+   "tomada": 2,
+   "sim": 0.977,
+   "dur": 2.04,
+   "nota": 0.977,
+   "ouvido": "A REC quer se defender?"
+  },
+  {
+   "i": 8,
+   "c": "p_08",
+   "q": "M",
+   "tomada": 2,
+   "sim": 0.976,
+   "dur": 2.56,
+   "nota": 0.874,
+   "ouvido": "avi, Lucas dos Santos."
+  },
+  {
+   "i": 9,
+   "c": "p_09",
+   "q": "c",
+   "tomada": 0,
+   "sim": 0.964,
+   "dur": 2.68,
+   "nota": 0.964,
+   "ouvido": "Retira o processo. Excelência!"
+  },
+  {
+   "i": 10,
+   "c": "p_10",
+   "q": "d",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 1.24,
+   "nota": 0.839,
+   "ouvido": "arquivado."
+  },
+  {
+   "i": 11,
+   "c": "p_11",
+   "q": "n",
+   "tomada": 1,
+   "sim": 1.0,
+   "dur": 3.28,
+   "nota": 1.0,
+   "ouvido": "mas ninguém tinha reparado na juíza."
+  },
+  {
+   "i": 12,
+   "c": "p_12",
+   "q": "d",
+   "tomada": 0,
+   "sim": 0.706,
+   "dur": 6.16,
+   "nota": 0.706,
+   "ouvido": "E você, mocinha, ainda me deve uma louça de 1998."
+  },
+  {
+   "i": 13,
+   "c": "p_13",
+   "q": "M",
+   "tomada": 4,
+   "sim": 0.8,
+   "dur": 1.32,
+   "nota": 0.582,
+   "ouvido": "Mais Mõe."
+  },
+  {
+   "i": 14,
+   "c": "p_14",
+   "q": "d",
+   "tomada": 1,
+   "sim": 0.947,
+   "dur": 2.76,
+   "nota": 0.947,
+   "ouvido": "Mas mãe ao caralho, vai lavar!"
+  },
+  {
+   "i": 15,
+   "c": "p_15",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.76,
+   "nota": 1.0,
+   "ouvido": "Comenta o processo que você abriria contra a sua mãe."
+  }
+ ]
+}
