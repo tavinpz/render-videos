@@ -1,0 +1,27 @@
+{
+ "info": {
+  "pt_br_arquivos": [
+   ".gitattributes",
+   "README.md",
+   "grapheme_mtl_merged_expanded_v1.json",
+   "s3gen_v3.pt",
+   "s3gen_v3.safetensors",
+   "t3_pt_br.safetensors"
+  ],
+  "modelo": "pt-br:t3_pt_br.safetensors",
+  "s3gen": "pack v3 (faltando 2, sobrando 0)"
+ },
+ "sr": 24000,
+ "falas": [
+  {
+   "i": 0,
+   "c": "p_03",
+   "q": "c",
+   "tomada": 9,
+   "sim": 0.948,
+   "dur": 6.72,
+   "nota": 0.948,
+   "ouvido": "A Vapi, ela disse que ia contar até três e parou no dois e meio.  Isso é golpe excelência."
+  }
+ ]
+}
