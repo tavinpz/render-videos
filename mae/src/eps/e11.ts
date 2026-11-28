@@ -78,10 +78,10 @@ export const E11: Ep = {
       fx: [{ k: "burst", x: 2.65, y: 1.2, z: 3.4, w: 2.2, at: [6, 1, 1], dur: 0.35 }, { k: "puff", x: 2.4, y: 1.3, z: 3.2, w: 2.6, at: [6, 1, 1], dur: 1.0 }] },
     // 11 · o bombeiro arromba a porta: "Cadê a mãe de vocês?!"
     { at: [7, -0.3], set: "cozinha", light: "day", kick: [[7, -0.2]],
-      cam: { p: [-1.2, 1.35, -2.4], l: [-3.7, 1.2, 0.5], fov: 46, p2: [-1.4, 1.3, -2.0], dur: 1.4 },
-      props: [portaCoz([[7, -0.25], Math.PI / 2, Math.PI / 2 - 1.6, 0.14])],
-      acts: [{ who: "bombeiro", x: -4.0, z: 0.7, ex: "yell", walk: [0.75, -0.65, 0.9], arms: "point", fala: BOMB, from: [7, -0.2] }],
-      fx: [{ k: "puff", x: -3.6, y: 1.0, z: 0.6, w: 1.4, at: [7, -0.2], dur: 0.7 }] },
+      cam: { p: [-0.6, 1.5, -3.9], l: [-4.2, 1.15, -0.3], fov: 46, p2: [-0.8, 1.45, -3.5], dur: 1.6 },
+      props: [{ k: "vao", x: -4.48, z: -0.375 }, portaCoz([[7, -0.25], Math.PI / 2, Math.PI / 2 - 1.6, 0.14])],
+      acts: [{ who: "bombeiro", x: -4.25, z: -0.8, ex: "yell", walk: [1, -0.15, 1.1], fala: BOMB, from: [7, -0.16] }],
+      fx: [{ k: "puff", x: -4.2, y: 1.0, z: -0.8, w: 1.4, at: [7, -0.2], dur: 0.6 }] },
     // 12 · "Em greve." (preto de fuligem, tossindo fumaça)
     { at: 8, set: "cozinha", light: "day",
       cam: { ...face(2.3, 2.7, 0.88, { az: 8, hf: 0.42, d: 2.0 }), p2: [2.3 + 0.25, 0.92, 2.7 - 1.75], dur: 1.2 },

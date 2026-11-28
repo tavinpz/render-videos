@@ -168,6 +168,8 @@ export const PROPS: Record<string, Maker> = {
   carimbo: () => grp((b) => { b.add(boxGeo(V(-0.06, 0, -0.04), V(0.06, 0.03, 0.04)), L("#c0302c")); b.add(cyl(0.02, 0.02, 0.08, 10), L("#7a4f33"), at(0, 0.03, 0)); b.add(new THREE.SphereGeometry(0.035, 10, 8), L("#7a4f33"), at(0, 0.12, 0)); }),
   marcaCarimbo: () => grp((b) => { b.add(boxGeo(V(-0.1, 0, -0.06), V(0.1, 0.002, 0.06)), lam("ppAprov", () => ({ map: textTex("aprovado", 256, 150, "#ffffff", "#d22d2d", "ACEITO", 70) }))); }),
   miojo: () => grp((b) => { b.add(boxGeo(V(-0.07, 0, -0.05), V(0.07, 0.03, 0.05)), L("#f3c34b")); b.add(boxGeo(V(-0.07, 0.03, -0.05), V(0.07, 0.035, 0.05)), L("#e2453c")); }),
+  // vão escuro atrás de uma porta (a parede não tem furo): aparece quando a porta abre
+  vao: () => grp((b) => { b.add(boxGeo(V(-0.01, 0, -0.5), V(0.01, 2.18, 0.5)), new THREE.MeshBasicMaterial({ color: "#2a2230" })); }),
   lupa: () => grp((b) => { b.add(new THREE.TorusGeometry(0.12, 0.02, 8, 24), L("#2b2d36"), at(0, 0.3, 0)); b.add(cyl(0.02, 0.02, 0.2, 8), L("#7a4f33")); }),
 };
 
