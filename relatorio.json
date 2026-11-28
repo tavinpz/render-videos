@@ -1,0 +1,217 @@
+{
+ "info": {
+  "pt_br_arquivos": [
+   ".gitattributes",
+   "README.md",
+   "grapheme_mtl_merged_expanded_v1.json",
+   "s3gen_v3.pt",
+   "s3gen_v3.safetensors",
+   "t3_pt_br.safetensors"
+  ],
+  "modelo": "pt-br:t3_pt_br.safetensors",
+  "s3gen": "pack v3 (faltando 2, sobrando 0)"
+ },
+ "sr": 24000,
+ "falas": [
+  {
+   "i": 0,
+   "c": "v3_00",
+   "q": "n",
+   "tomada": 5,
+   "sim": 0.87,
+   "dur": 6.48,
+   "nota": 0.87,
+   "ouvido": "Nessa cidade, toda mãe nasce com 47 anos e um chinelo na mão."
+  },
+  {
+   "i": 1,
+   "c": "v3_01",
+   "q": "d",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 2.64,
+   "nota": 1.0,
+   "ouvido": "Ai Doutor, tira logo isso de mim."
+  },
+  {
+   "i": 2,
+   "c": "v3_02",
+   "q": "g",
+   "tomada": 1,
+   "sim": 1.0,
+   "dur": 1.92,
+   "nota": 0.942,
+   "ouvido": "Força, dona! Força!"
+  },
+  {
+   "i": 3,
+   "c": "v3_03",
+   "q": "g",
+   "tomada": 4,
+   "sim": 1.0,
+   "dur": 1.52,
+   "nota": 0.819,
+   "ouvido": "É uma menina."
+  },
+  {
+   "i": 4,
+   "c": "v3_04",
+   "q": "M",
+   "tomada": 0,
+   "sim": 0.984,
+   "dur": 4.56,
+   "nota": 0.984,
+   "ouvido": "Quem deixou essa porta aberta está achando que eu sou porteira."
+  },
+  {
+   "i": 5,
+   "c": "v3_05",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.64,
+   "nota": 1.0,
+   "ouvido": "Primeira palavra. Fecha a porta. Segunda."
+  },
+  {
+   "i": 6,
+   "c": "v3_06",
+   "q": "M",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 2.48,
+   "nota": 1.0,
+   "ouvido": "Tá frio, menino. Vai pegar um casaco."
+  },
+  {
+   "i": 7,
+   "c": "v3_07",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 7.0,
+   "nota": 1.0,
+   "ouvido": "Com cinco minutos de vida, ela já tinha desligado o ar e escondido o controle da TV."
+  },
+  {
+   "i": 8,
+   "c": "v3_08",
+   "q": "M",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 2.52,
+   "nota": 1.0,
+   "ouvido": "Quem comeu o último iogurte?"
+  },
+  {
+   "i": 9,
+   "c": "v3_09",
+   "q": "M",
+   "tomada": 0,
+   "sim": 0.986,
+   "dur": 3.24,
+   "nota": 0.986,
+   "ouvido": "Engolhe o choro, que eu te dou motivo."
+  },
+  {
+   "i": 10,
+   "c": "v3_10",
+   "q": "g",
+   "tomada": 2,
+   "sim": 1.0,
+   "dur": 1.28,
+   "nota": 1.0,
+   "ouvido": "Puta que pá!"
+  },
+  {
+   "i": 11,
+   "c": "v3_11",
+   "q": "M",
+   "tomada": 0,
+   "sim": 0.897,
+   "dur": 1.56,
+   "nota": 0.816,
+   "ouvido": "Pô, tá que o que?"
+  },
+  {
+   "i": 12,
+   "c": "v3_12",
+   "q": "g",
+   "tomada": 1,
+   "sim": 1.0,
+   "dur": 2.16,
+   "nota": 0.928,
+   "ouvido": "Que paz, né? Que paz!"
+  },
+  {
+   "i": 13,
+   "c": "v3_13",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 5.84,
+   "nota": 1.0,
+   "ouvido": "tentaram tirar o chinelo dela. Chamaram três bombeiros. Ela acertou os três."
+  },
+  {
+   "i": 14,
+   "c": "v3_14",
+   "q": "e",
+   "tomada": 1,
+   "sim": 0.982,
+   "dur": 3.2,
+   "nota": 0.852,
+   "ouvido": "ou desgraça, acertou de longe."
+  },
+  {
+   "i": 15,
+   "c": "v3_15",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.0,
+   "nota": 1.0,
+   "ouvido": "mas ninguém tinha percebido uma coisa."
+  },
+  {
+   "i": 16,
+   "c": "v3_16",
+   "q": "d",
+   "tomada": 2,
+   "sim": 0.962,
+   "dur": 2.48,
+   "nota": 0.962,
+   "ouvido": "Menina, abaixe esse chinelo."
+  },
+  {
+   "i": 17,
+   "c": "v3_17",
+   "q": "M",
+   "tomada": 2,
+   "sim": 1.0,
+   "dur": 1.52,
+   "nota": 0.819,
+   "ouvido": "Sim, senhora."
+  },
+  {
+   "i": 18,
+   "c": "v3_18",
+   "q": "n",
+   "tomada": 4,
+   "sim": 0.787,
+   "dur": 6.08,
+   "nota": 0.787,
+   "ouvido": "Toda mãe nasce com 47 anos, mas toda avó já nasce com 90."
+  },
+  {
+   "i": 19,
+   "c": "v3_19",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.52,
+   "nota": 1.0,
+   "ouvido": "Comenta chinelo se a sua também nasceu assim."
+  }
+ ]
+}
