@@ -117,6 +117,19 @@ export const PROPS: Record<string, Maker> = {
   }),
   banquinho: () => grp((b) => { b.add(cyl(0.2, 0.2, 0.05, 20), L("#b07a4c"), at(0, 0.3, 0)); for (let i = 0; i < 3; i++) { const a = (i / 3) * Math.PI * 2; b.add(cyl(0.025, 0.025, 0.3, 8), L("#7a4f33"), at(Math.cos(a) * 0.14, 0, Math.sin(a) * 0.14)); } }),
   montanha: () => grp((b) => { b.add(new THREE.SphereGeometry(1, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), L("#5f9a4a"), new THREE.Matrix4().makeScale(90, 40, 40)); b.add(new THREE.SphereGeometry(1, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), L("#6aa24e"), new THREE.Matrix4().makeTranslation(-70, 0, -10).multiply(new THREE.Matrix4().makeScale(60, 32, 30))); }),
+  chinelo3d: () => grp((b) => {
+    const sole = new THREE.Shape(); sole.moveTo(0, -0.13); sole.bezierCurveTo(0.07, -0.13, 0.065, 0.02, 0.055, 0.06); sole.bezierCurveTo(0.05, 0.13, -0.05, 0.13, -0.055, 0.06); sole.bezierCurveTo(-0.065, 0.02, -0.07, -0.13, 0, -0.13);
+    const g1 = new THREE.ExtrudeGeometry(sole, { depth: 0.012, bevelEnabled: false }).rotateX(-Math.PI / 2);
+    const g2 = new THREE.ExtrudeGeometry(sole, { depth: 0.008, bevelEnabled: false }).rotateX(-Math.PI / 2).translate(0, 0.012, 0);
+    b.add(g1, L("#f4f1ea")); b.add(g2, L("#2f6fd0"));
+    for (const sx of [-1, 1]) b.add(new THREE.CylinderGeometry(0.006, 0.006, 0.075, 6).rotateZ(sx * 0.9).rotateY(0.3 * sx), L("#f4f1ea"), at(sx * 0.028, 0.035, -0.045));
+  }),
+  frigobar: () => grp((b) => { b.add(boxGeo(V(-0.3, 0, -0.28), V(0.3, 0.85, 0.28)), L("#f4f6f8")); b.add(boxGeo(V(-0.28, 0.05, -0.27), V(0.28, 0.8, 0.27)), new THREE.MeshBasicMaterial({ color: "#fffbe8" })); for (let i = 0; i < 3; i++) b.add(boxGeo(V(-0.27, 0.2 + i * 0.2, -0.26), V(0.27, 0.21 + i * 0.2, 0.26)), L("#c9ccd2")); b.add(cyl(0.035, 0.035, 0.07, 12), L("#f3d35a"), at(-0.1, 0.42, -0.12)); b.add(cyl(0.035, 0.035, 0.07, 12), L("#e8889f"), at(0.08, 0.42, -0.05)); }),
+  frigobarPorta: () => grp((b) => { b.add(boxGeo(V(0, 0, -0.03), V(0.6, 0.85, 0)), L("#e9ecef")); b.add(boxGeo(V(0.5, 0.4, -0.06), V(0.54, 0.65, -0.03)), L("#9aa3b5")); }),
+  berco: () => grp((b) => { b.add(boxGeo(V(-0.35, 0, -0.22), V(0.35, 0.55, 0.22)), L("#dfe3e8")); b.add(boxGeo(V(-0.37, 0.55, -0.24), V(0.37, 0.85, 0.24)), new THREE.MeshLambertMaterial({ color: "#d8f0ff", transparent: true, opacity: 0.45 })); b.add(boxGeo(V(-0.3, 0.55, -0.18), V(0.3, 0.62, 0.18)), L("#bfe6f5")); }),
+  cobertor: () => grp((b) => { b.add(new THREE.CapsuleGeometry(0.22, 0.6, 6, 16).rotateZ(Math.PI / 2).scale(1, 0.75, 1.6), L("#7ec9b0")); }),
+  porta: () => grp((b) => { b.add(boxGeo(V(0, 0, -0.03), V(0.95, 2.15, 0.03)), L("#c9a27a")); b.add(boxGeo(V(0.2, 1.3, -0.04), V(0.75, 1.9, -0.03)), L("#bfe0f2")); b.add(new THREE.SphereGeometry(0.04, 10, 8), L("#c9ccd2"), at(0.82, 1.05, -0.06)); }),
+  prancheta: () => grp((b) => { b.add(boxGeo(V(-0.12, -0.16, 0), V(0.12, 0.16, 0.01)), L("#a8743f")); b.add(boxGeo(V(-0.1, -0.13, -0.002), V(0.1, 0.13, 0)), L("#ffffff")); }),
   maca: () => grp((b) => { b.add(boxGeo(V(-1, 0, -0.35), V(1, 0.75, 0.35)), L("#f4f1ea")); }),
   placaVacina: () => grp((b) => { b.add(boxGeo(V(-0.8, 0, -0.03), V(0.8, 0.45, 0.03)), lam("ppVac", () => ({ map: textTex("vacina", 512, 144, "#2f8a4f", "#ffffff", "VACINAÇÃO", 84) }))); }),
   microfone: () => grp((b) => { b.add(cyl(0.02, 0.02, 0.3, 8), L("#2b2d36")); b.add(new THREE.SphereGeometry(0.05, 12, 8), L("#3a3440"), at(0, 0.32, 0)); }),

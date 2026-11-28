@@ -29,6 +29,9 @@ def reverb(x, cena):
     h, m = SALA.get(cena, SALA['quarto']); w = signal.fftconvolve(x, h)[:len(x) + int(0.4 * SR)]
     return np.pad(x, (0, len(w) - len(x))) * (1 - m * 0.4) + w * m
 def cena_de(t):
+    if TL.get('cenas_por_plano'):
+        for p in EV['planos']:
+            if p['a'] - 0.05 <= t < p['b']: return p['set']
     falas = PL['falas']
     for nome, a, b in TL['cena']:
         ta = falas[int(a)]['a'] if a < len(falas) else TOT; tb = falas[int(b)]['a'] if b < len(falas) else TOT + 1
@@ -59,6 +62,14 @@ for f in PL['falas']:
         if i1 < n: env[i1:] = 0; env[max(0, i1 - int(0.3 * SR)):i1] = np.linspace(1, 0, min(int(0.3 * SR), i1))
     a = a[:n] * env[:n] if len(env) >= len(a[:n]) else a
     poe(VOZ, a * g, f['a'], 1.0, 0.0 if f['q'] == 'n' else rng.uniform(-0.12, 0.12))
+
+for c in PL.get('camadas', []):  # resmungo por baixo do narrador: abaixa 12 dB, abafa e some quando ele termina
+    a, _ = sf.read(c['arq'], dtype='float32'); a = a.astype(np.float64)
+    if c.get('drive'): k = 1 + 3 * c['drive']; a = np.tanh(a * k) / np.tanh(k) * 0.9
+    a = reverb(a, 'maternidade'); n = len(a); t = np.arange(n) / SR + c['a']
+    k = np.clip((t - c['cobre_a'] - 0.05) / 0.45, 0, 1); lp = filt(a, 'lowpass', 1300)
+    a = a * (1 - k) + lp * k * 10 ** (-12 / 20); a *= np.clip((c['cobre_b'] - t) / 0.3, 0, 1)
+    poe(VOZ, a, c['a'], 1.0, 0.15)
 
 # ---------------- ambiente por cena (nunca some) ----------------
 def bip(f=1000, d=0.07): t = np.arange(int(d * SR)) / SR; return np.sin(2 * np.pi * f * t) * np.minimum(1, t * 400) * np.minimum(1, (d - t) * 400)
@@ -125,6 +136,9 @@ for p in EV['planos']:
     if p['shake']: poe(FOL, tecido(), a + 0.15, 0.25)
 for e in MAPA.get('extras', []):
     t = PL['falas'][e['fala']]['a'] + e.get('off', 0.0)
+    if e['k'] == 'bebes':
+        for j in range(e.get('n', 6)): poe(FOL, reverb(choro_bebe(e.get('d', 2.0)), 'quarto'), t + j * 0.13, e.get('g', 0.5) * (0.7 + 0.3 * rng.random()), rng.uniform(-0.8, 0.8))
+        continue
     som = {'coral': lambda: coral(e.get('d', 2.0)), 'riser': lambda: riser(e.get('d', 1.2)), 'chinelada': chinelada, 'impacto': impacto, 'brilho': brilho}[e['k']]()
     poe(FOL, som, t, e.get('g', 0.5))
 
@@ -155,7 +169,7 @@ def db(x): return 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
 ativo = fala > 0.5
 ref = db(VOZ[ativo]) if ativo.any() else -20
 MUSI *= 10 ** ((ref - 11 - db(MUSI[ativo])) / 20) if ativo.any() else 1
-AMB *= 10 ** ((ref - 22 - db(AMB)) / 20)
+AMB *= 10 ** ((ref - 18 - db(AMB)) / 20)
 FOL *= 10 ** ((ref - 6 - db(FOL[np.abs(FOL).sum(1) > 1e-4])) / 20)
 mix = VOZ + MUSI + AMB + FOL
 mix = mix[:int(TOT * SR)]

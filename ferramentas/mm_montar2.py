@@ -23,7 +23,10 @@ def palavras(txt, a, b):
     return out
 falas, t_fim, plano = [], 0.0, []
 for i, f in enumerate(rot):
-    spec = tl['falas'][i]; a = carrega(arq[f['c']], VEL.get(f['q'], 1.0)); d = len(a) / SR
+    spec = tl['falas'][i]; a = carrega(arq[f['c']], VEL.get(f['q'], 1.0))
+    if spec.get('tom'):  # voz fininha (sobe o tom sem mudar o tempo)
+        sf.write('/tmp/_t.wav', a, SR); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', '/tmp/_t.wav', '-af', f"rubberband=pitch={spec['tom']}", '/tmp/_t2.wav'], check=True); a, _ = sf.read('/tmp/_t2.wav', dtype='float32')
+    d = len(a) / SR
     sf.write(f'{pasta}/falas/{i:02d}.wav', a, SR)
     if 'sobre' in spec: ini = falas[spec['sobre']]['a'] + spec.get('delay', 0.4)
     else:
@@ -33,15 +36,26 @@ for i, f in enumerate(rot):
         ini = (ref['b'] if ref else 0.0) + spec.get('gap', 0.0)
         if 'sobre' in tl['falas'][i - 1] if i else False: ini = max(ini, falas[-1]['b'] + spec.get('gap', 0.0))
     ini = max(0.0, ini)
-    fala = {'i': i, 'q': f['q'], 'a': round(ini, 3), 'b': round(ini + d, 3), 'txt': f['txt'], 'pal': palavras(f['txt'], ini, ini + d)}
+    w = SR // 30; nfr = len(a) // w
+    r = np.sqrt((a[:nfr * w].reshape(nfr, w) ** 2).mean(1)) if nfr else np.zeros(1); r = r / (r.max() + 1e-9)
+    boca = ''.join('2' if v > 0.45 else '1' if v > 0.14 else '0' for v in r)
+    fala = {'i': i, 'q': f['q'], 'a': round(ini, 3), 'b': round(ini + d, 3), 'txt': f['txt'], 'pal': palavras(f['txt'], ini, ini + d), 'boca': boca}
     falas.append(fala); plano.append({**fala, **spec}); t_fim = max(t_fim, ini + d)
+# camada: resmungo de outra gravação que segue por baixo da PRÓXIMA fala (sem legenda)
+camadas = []
+for i, s in enumerate(plano):
+    c = s.get('camada')
+    if not c or i + 1 >= len(plano): continue
+    rel = json.load(open(f"{c['pasta']}/relatorio.json"))['falas']; fi = next(x for x in rel if x['c'] == c['c'])
+    a = carrega(f"{c['pasta']}/f{fi['i']:02d}.wav", 1.0); fn = f'{pasta}/falas/camada{i:02d}.wav'; sf.write(fn, a, SR)
+    camadas.append({'arq': fn, 'a': round(s['b'] + c.get('delay', 0.1), 3), 'cobre_a': plano[i + 1]['a'], 'cobre_b': plano[i + 1]['b'], 'q': s['q'], 'drive': s.get('drive', 0)})
 # fala "sob": termina (fade) quando a fala que a cobre acaba
 for i, s in enumerate(plano):
     if s.get('sob'):
         cob = next(j for j, x in enumerate(plano) if x.get('sobre') == i)
         s['corta'] = plano[cob]['b']
 total = round(t_fim + 0.5, 3)
-json.dump({'total': total, 'falas': plano}, open(f'{pasta}/plano_audio.json', 'w'), ensure_ascii=False, indent=1)
+json.dump({'total': total, 'falas': plano, 'camadas': camadas}, open(f'{pasta}/plano_audio.json', 'w'), ensure_ascii=False, indent=1)
 leg = [f for f, s in zip(falas, plano) if s.get('leg', True)]
 json.dump({'total': total, 'falas': falas}, open(f'mae/src/eps/{ep}_tempos.json', 'w'), ensure_ascii=False, indent=1)
 print(ep, 'total', total, 's')

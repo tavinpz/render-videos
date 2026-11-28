@@ -19,11 +19,15 @@ export type ActSpec = {
   from?: At; to?: At;                                                // só aparece nesse intervalo
   side?: boolean;                                                    // força vista de lado
   rise?: [At, number, number];
-  prop?: "chinelo" | [At, "chinelo" | "none"][];                      // objeto na mão                                       // sobe de y0 até y1 a partir de um instante
+  prop?: "chinelo" | [At, "chinelo" | "none"][];
+  fala?: number[];                                                   // falas desse personagem: boca mexe com a voz
+  lean?: number | [At, number][];                                    // inclinação do corpo (rad), com chaves
+  tilt?: number;                                                     // inclinação da cabeça (graus)                      // objeto na mão                                       // sobe de y0 até y1 a partir de um instante
 };
 export type PropSpec = { k: string; x: number; y?: number; z: number; s?: number; yaw?: number; roll?: number; pitch?: number;
+  yawTo?: [At, number, number, number?]; voo?: { at: At; dur: number; para: [number, number, number]; alt: number; giro?: number };
   from?: At; to?: At; rise?: [At, number, number]; spin?: number; drift?: [number, number, number] };
-export type CamSpec = { p: V3; l: V3; fov?: number; p2?: V3; l2?: V3; fov2?: number; roll?: number; dur?: number; creep?: number };
+export type CamSpec = { p: V3; l: V3; fov?: number; p2?: V3; l2?: V3; fov2?: number; roll?: number; dur?: number; creep?: number; mao?: number };
 export type FxSpec = { k: "burst" | "stars" | "puff" | "ring" | "note" | "cloud"; x: number; y: number; z: number; w: number; at: At; dur?: number };
 export type Light = "day" | "golden" | "storm" | "night" | "warm";
 export type ShotSpec = {
@@ -33,5 +37,5 @@ export type ShotSpec = {
   leg?: number; // centro da legenda em y (px de 1920); padrão 480
   tint?: string; // cor de sobreposição suave (ex.: "#1b2a4a" para clima de tempestade)
 };
-export type Tempos = { total: number; falas: { i: number; q: string; a: number; b: number; txt: string }[] };
+export type Tempos = { total: number; falas: { i: number; q: string; a: number; b: number; txt: string; boca?: string }[] };
 export type Ep = { id: string; tempos: Tempos; shots: ShotSpec[] };

@@ -5,7 +5,7 @@ import { Batch, boxGeo, V, lam, house } from "./build";
 import { ctex, rep, grassHD, roofHD } from "./paint";
 import { D0, V3, hh } from "./base";
 
-export type SetName = "cozinha" | "sala" | "quarto" | "mercado" | "escola" | "estudio" | "rua" | "quintal" | "posto" | "maternidade" | "raiox";
+export type SetName = "cozinha" | "sala" | "quarto" | "mercado" | "escola" | "estudio" | "rua" | "quintal" | "posto" | "maternidade" | "raiox" | "bercario";
 export const SETS: Record<SetName, { o: V3; ext: boolean }> = {
   cozinha: { o: [0, 0, 0], ext: false },
   sala: { o: [200, 0, 0], ext: false },
@@ -16,6 +16,7 @@ export const SETS: Record<SetName, { o: V3; ext: boolean }> = {
   posto: { o: [1200, 0, 0], ext: false },
   maternidade: { o: [1400, 0, 0], ext: false },
   raiox: { o: [1600, 0, 0], ext: false },
+  bercario: { o: [1800, 0, 0], ext: false },
   rua: { o: [0, 0, -700], ext: true },
   quintal: { o: [700, 0, -700], ext: true },
 };
@@ -275,6 +276,15 @@ export const buildSets = (root: THREE.Object3D) => {
     tree(b, m, o.x + 6, o.z + 4.5, 1.0, 7);
     for (let i = 0; i < 12; i++) tree(b, m, o.x - 30 + i * 6, o.z + 22 + hh(i) * 8, 1.1 + hh(i, 2) * 0.3, i);
   }
+  // BERÇÁRIO: parede rosa e azul com nuvens, placa, piso de borracha
+  {
+    const o = V(...SETS.bercario.o); const L = (c: string) => lam("v2" + c, () => ({ color: c }));
+    const nuvens = () => ctex("parNuvens", 512, 512, (g, r) => { g.fillStyle = "#cfe8f7"; g.fillRect(0, 0, 512, 512); g.fillStyle = "#ffffff"; for (let i = 0; i < 9; i++) { const x = r() * 512, y = r() * 300 + 40; for (let k = 0; k < 4; k++) { g.beginPath(); g.arc(x + k * 26, y + (k % 2) * 8, 26, 0, 7); g.fill(); } } g.fillStyle = "#f7d6e0"; g.fillRect(0, 380, 512, 132); });
+    room(b, m, o, 10, 8, 3.8, lam("v2_pisoBer", () => ({ map: rep(tiles("#f3e9d8", "#ece0cc", 4), 10, 8) })), lam("v2_paredeBer", () => ({ map: rep(nuvens(), 3, 1) })), false);
+    const zb = o.z + 4;
+    b.add(boxGeo(V(o.x - 1.2, 2.9, zb - 0.05), V(o.x + 1.2, 3.4, zb - 0.02)), lam("v2_placaBer", () => ({ map: textTex("bercario", 512, 110, "#e8889f", "#ffffff", "BERÇÁRIO", 76) })));
+    for (const [x, c] of [[-3.5, "#f3d35a"], [3.5, "#9fd3e8"]] as const) { b.add(new THREE.SphereGeometry(0.3, 16, 12), L(c), at(o.x + x, 2.8, zb - 0.3)); b.add(cyl(0.005, 0.005, 0.9, 4), m.dark, at(o.x + x, 1.9, zb - 0.3)); }
+  }
   b.build(root);
 };
 
@@ -365,6 +375,15 @@ export const buildSetsV2 = (root: THREE.Object3D) => {
     b.add(boxGeo(V(o.x + 1.8, 0, zb - 1.6), V(o.x + 3.2, 1.0, zb - 0.6)), L("#dfe3e8"));
     b.add(cyl(0.1, 0.1, 2.6, 12), m.metal, at(o.x + 2.5, 0, zb - 0.5));
     b.add(boxGeo(V(o.x + 2.1, 2.3, zb - 1.4), V(o.x + 2.9, 2.7, zb - 0.6)), L("#e8b923"));
+  }
+  // BERÇÁRIO: parede rosa e azul com nuvens, placa, piso de borracha
+  {
+    const o = V(...SETS.bercario.o); const L = (c: string) => lam("v2" + c, () => ({ color: c }));
+    const nuvens = () => ctex("parNuvens", 512, 512, (g, r) => { g.fillStyle = "#cfe8f7"; g.fillRect(0, 0, 512, 512); g.fillStyle = "#ffffff"; for (let i = 0; i < 9; i++) { const x = r() * 512, y = r() * 300 + 40; for (let k = 0; k < 4; k++) { g.beginPath(); g.arc(x + k * 26, y + (k % 2) * 8, 26, 0, 7); g.fill(); } } g.fillStyle = "#f7d6e0"; g.fillRect(0, 380, 512, 132); });
+    room(b, m, o, 10, 8, 3.8, lam("v2_pisoBer", () => ({ map: rep(tiles("#f3e9d8", "#ece0cc", 4), 10, 8) })), lam("v2_paredeBer", () => ({ map: rep(nuvens(), 3, 1) })), false);
+    const zb = o.z + 4;
+    b.add(boxGeo(V(o.x - 1.2, 2.9, zb - 0.05), V(o.x + 1.2, 3.4, zb - 0.02)), lam("v2_placaBer", () => ({ map: textTex("bercario", 512, 110, "#e8889f", "#ffffff", "BERÇÁRIO", 76) })));
+    for (const [x, c] of [[-3.5, "#f3d35a"], [3.5, "#9fd3e8"]] as const) { b.add(new THREE.SphereGeometry(0.3, 16, 12), L(c), at(o.x + x, 2.8, zb - 0.3)); b.add(cyl(0.005, 0.005, 0.9, 4), m.dark, at(o.x + x, 1.9, zb - 0.3)); }
   }
   b.build(root);
 };

@@ -311,7 +311,7 @@ const mouth = (p: Pen, kind: MouthK, mx: number, my: number, u: number, k = 1) =
 /** face v2 (front / 3-4). u = 1 % of the head path width W. Eyes 26u apart on the centre line, brows 20u up, mouth 20u
  *  down, everything slid toward the facing side. No blush, no catchlights. */
 const faceFront = (p: Pen, cx: number, cy: number, W: number, expr: Expr, facing: number, look: number, lid: number, brim: boolean,
-  skin: string, moustache?: string, stout = false) => {
+  skin: string, moustache?: string, stout = false, talk = 0) => {
   const u = W / 100, F = FACE[expr], fx = cx + 7 * u * facing;
   const ex = (F.eye[0] === "shock" ? 12 : 13) * u, ey = cy;
   for (const side of [-1, 1]) {
@@ -323,7 +323,8 @@ const faceFront = (p: Pen, cx: number, cy: number, W: number, expr: Expr, facing
     else taper(p, [x - side * 8.5 * u, by + dI * u], [x + side * 8.5 * u, by + dO * u], 5 * u, 2.5 * u);
   }
   const mx = cx + 8 * u * facing, my = cy + 20 * u;
-  mouth(p, F.mouth, mx, my, u);
+  // fala: boca abre conforme o volume da voz (0 fechada, 1 meio, 2 aberta)
+  mouth(p, talk >= 2 ? "O" : talk === 1 ? (F.mouth === "O" ? "teeth" : F.mouth === "frown" ? "teeth" : "teeth") : F.mouth, mx, my, u);
   if (moustache) for (const s of [-1, 1])
     taper(p, [mx + s * 1.5 * u, cy + 12.5 * u], [mx + s * (stout ? 19 : 15) * u, cy + (stout ? 10.5 : 15) * u], stout ? 5.5 * u : 4.5 * u, 1.6 * u, moustache);
   if (expr === "nervous") p.ell(cx + 40 * u * (facing || 1), cy - 22 * u, 3 * u, 5 * u, "#9fd4ff", 2 * u);
@@ -440,7 +441,7 @@ const BUILD: Record<Build, { a: number; torso: number; legs: number; tw: number 
 
 export type FrontOpts = {
   phase?: number; expr?: Expr; mode?: "march" | "stroll" | "stand" | "sit" | "fall"; look?: number; blink?: boolean | number; lift?: number;
-  prop?: Prop; tilt?: number; headTilt?: number; wave?: number; arms?: "up" | "hips" | "point" | "hug" | "cover";
+  prop?: Prop; tilt?: number; headTilt?: number; wave?: number; talk?: number; arms?: "up" | "hips" | "point" | "hug" | "cover";
   /** canvas angle the key light comes FROM (painted crescent + thick outline side) */
   light?: number; facing?: -1 | 0 | 1; seed?: number;
 };
@@ -641,7 +642,7 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
   p.inkRing(hp, ow, thick);
   hatOn(p, o, hp, H, 300, hc, light, seed, facing, false);
   const brim = !!o.hat && o.hat !== "hair" && o.hat !== "bun" && o.hat !== "bonnet" && o.hat !== "cap";
-  faceFront(p, 300, hc, W, expr, facing, look, lid, brim, skin, o.moustache, o.build === "stout");
+  faceFront(p, 300, hc, W, expr, facing, look, lid, brim, skin, o.moustache, o.build === "stout", opts.talk ?? 0);
   if (o.bobes) { const cols = ["#f08ab0", "#7cc6ff", "#f3d35a", "#f08ab0", "#9be07a"]; for (let k = 0; k < 5; k++) { const bx = 300 + (k - 2) * 0.3 * H.a, by = hc - 0.43 * HH + Math.abs(k - 2) * 0.06 * HH; p.ell(bx, by, 0.11 * H.a, 0.075 * HH, cols[k], 2 * u); p.stroke([[bx - 0.12 * H.a, by], [bx + 0.12 * H.a, by]], 1.4 * u, mul(cols[k], [0.7, 0.7, 0.75])); } }
   if (o.helmet) { const hb = hc - 0.38 * HH; const hp2: P2[] = []; for (let i = 0; i <= 20; i++) { const a = Math.PI + (i / 20) * Math.PI; hp2.push([300 + Math.cos(a) * 1.08 * H.a, hb + Math.sin(a) * 0.55 * HH]); } p.poly(hp2, o.helmet, ow * 0.8); p.ell(300, hb + 2 * u, 1.3 * H.a, 0.07 * HH, o.helmet, ow * 0.7); p.ell(300, hb - 0.3 * HH, 0.14 * H.a, 0.12 * HH, "#f3d35a", 2 * u); }
   if (o.glasses) { for (const s2 of [-1, 1]) p.ell(300 + s2 * 0.26 * H.a + 3 * u * facing, hc - 0.02 * HH, 11 * u, 9 * u, null, 2.6 * u); p.stroke([[300 - 0.26 * H.a + 11 * u, hc - 0.02 * HH], [300 + 0.26 * H.a - 11 * u, hc - 0.02 * HH]], 2.2 * u); }

@@ -71,7 +71,9 @@ export const camAt = (ep: Ep, si: number, f: number, fr: { a: number; b: number 
   const o = SETS[s.set].o;
   const pos = mix3(c.p, c.p2).map((x, i) => x + o[i]) as V3, look = mix3(c.l, c.l2).map((x, i) => x + o[i]) as V3;
   let fov = (c.fov ?? 40) + ((c.fov2 ?? c.fov ?? 40) - (c.fov ?? 40)) * k;
-  fov = (360 / Math.PI) * Math.atan(Math.tan((fov * Math.PI) / 360) * Math.exp(-(c.creep ?? 0.0025) * n)); // toda espera avança devagar
+  fov = (360 / Math.PI) * Math.atan(Math.tan((fov * Math.PI) / 360) * Math.exp(-(c.creep ?? 0) * n));
+  const mao = c.mao ?? 0.012, tt = f / FPS; // câmera na mão
+  look[0] += Math.sin(tt * 1.3 + si) * mao + Math.sin(tt * 3.1) * mao * 0.3; look[1] += Math.sin(tt * 1.7 + 2 * si) * mao * 0.7;
   let roll = c.roll ?? 0;
   // tremida de impacto: troca de lado a cada quadro, some em 7 quadros
   const kicks: number[] = s.kick === true ? [fr.a / FPS] : Array.isArray(s.kick) ? s.kick.map((a) => timeOf(ep, a)) : [];
@@ -158,11 +160,20 @@ export class World {
       const ph = moving ? ((dt * 1.6) % 1 + 1) % 1 : 0;
       const view = a.walk ? viewOf(cam, x, z, a.walk[0], a.walk[1]) : { side: !!a.side, mirror: false, fs: 1 };
       const blink = lidAt(t, who.i, a.ex && Array.isArray(a.ex) ? (a.ex as [At, Expr][]).map(([k]) => timeOf(ep, k)) : []);
-      const fo: FrontOpts = { phase: ph, expr, mode: moving ? "stroll" : (a.mode ?? "stand"), blink, look: a.look ?? 0, facing: a.facing ?? 0,
+      // boca e cabeça acompanham a voz quando é a fala dele
+      let talk = 0, htilt = a.tilt ?? 0, bob = 0;
+      for (const li of a.fala ?? []) {
+        const F = ep.tempos.falas[li]; if (!F || t < F.a || t >= F.b) continue;
+        const k = Math.floor((t - F.a) * FPS); talk = F.boca ? Number(F.boca[Math.min(k, F.boca.length - 1)] ?? 0) : (Math.floor(t * 8) % 2) + 1;
+        htilt += Math.sin((t - F.a) * 4.2 + i) * 4; bob = talk * 0.012;
+      }
+      const fo: FrontOpts = { phase: ph, expr, talk, headTilt: htilt, mode: moving ? "stroll" : (a.mode ?? "stand"), blink, look: a.look ?? 0, facing: a.facing ?? 0,
         ...(a.wave ? { wave: Math.round(Math.sin(t * 9 + i) * 15) / 15 } : {}), ...(armK !== "none" ? { arms: armK as FrontOpts["arms"] } : {}), ...(propK !== "none" ? { prop: propK as FrontOpts["prop"] } : {}) };
       const so: SideOpts = { phase: ph, expr, mode: moving ? "stroll" : "stand", blink, stride: view.fs } as SideOpts;
-      out.places.push(person(cam, who, x + shake, y, z, view, fo, so, sc));
-      if ((a.y ?? 0) < 0.3) blob(out, x, o[1] + 0.005, z, sc);
+      const pl = person(cam, who, x + shake, y + bob, z, view, fo, so, sc);
+      const ln = keyedNum(ep, a.lean, t, 0, 0.25); if (ln) pl.roll = ln;
+      out.places.push(pl);
+      blob(out, x, o[1] + (a.y ?? 0) + 0.006, z, sc);
     });
     for (const e of s.fx ?? []) {
       const ta = timeOf(ep, e.at), d = e.dur ?? 0.45;
@@ -216,8 +227,17 @@ export class World {
       let y = p.y ?? 0;
       if (p.rise) { const ta = timeOf(this.ep, p.rise[0]); y += p.rise[1] + (p.rise[2] - p.rise[1]) * glide((t - ta) / 0.6); }
       const dt = t - t0, dr = p.drift ?? [0, 0, 0];
+      let yaw2 = p.yaw ?? 0;
+      if (p.yawTo) { const ta = timeOf(this.ep, p.yawTo[0]); yaw2 = p.yawTo[1] + (p.yawTo[2] - p.yawTo[1]) * glide((t - ta) / (p.yawTo[3] ?? 0.35)); }
+      if (p.voo) { // arremesso: parábola com giro, do ponto do objeto até "para"
+        const ta = timeOf(this.ep, p.voo.at), u = clamp01((t - ta) / p.voo.dur);
+        if (t < ta) continue;
+        const [px, py, pz] = p.voo.para, x0 = p.x, y0 = p.y ?? 0, z0 = p.z;
+        this.rack.place(p.k, o[0] + x0 + (px - x0) * u, o[1] + y0 + (py - y0) * u + p.voo.alt * 4 * u * (1 - u), o[2] + z0 + (pz - z0) * u, p.s ?? 1, yaw2 + (p.voo.giro ?? 14) * u, (p.voo.giro ?? 14) * 0.6 * u, 0.4);
+        continue;
+      }
       const bob = s.flood !== undefined && p.k === "carro" ? Math.sin(t * 2 + p.x) * 0.15 : 0;
-      this.rack.place(p.k, o[0] + p.x + dr[0] * dt, o[1] + y + dr[1] * dt + bob, o[2] + p.z + dr[2] * dt, p.s ?? 1, (p.yaw ?? 0) + (p.spin ?? 0) * dt, (p.roll ?? 0) + bob * 0.2, p.pitch ?? 0);
+      this.rack.place(p.k, o[0] + p.x + dr[0] * dt, o[1] + y + dr[1] * dt + bob, o[2] + p.z + dr[2] * dt, p.s ?? 1, yaw2 + (p.spin ?? 0) * dt, (p.roll ?? 0) + bob * 0.2, p.pitch ?? 0);
     }
     // elenco + efeitos
     const right = V(0, 0, 0).setFromMatrixColumn(cam.matrixWorld, 0);

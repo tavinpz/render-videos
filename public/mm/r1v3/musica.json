@@ -1,0 +1,118 @@
+{
+ "trechos": [
+  {
+   "de": 0,
+   "nome": "cotidiano"
+  },
+  {
+   "de": 1,
+   "nome": "tensao",
+   "fade_in": 0.05
+  },
+  {
+   "de": 3,
+   "off": -0.2,
+   "nome": "silencio"
+  },
+  {
+   "de": 4,
+   "nome": "cotidiano",
+   "fade_in": 0.02
+  },
+  {
+   "de": 9,
+   "off": -1.0,
+   "nome": "tensao",
+   "fade_in": 0.02
+  },
+  {
+   "de": 9,
+   "off": 3.3,
+   "nome": "silencio"
+  },
+  {
+   "de": 10,
+   "off": 1.0,
+   "nome": "silencio"
+  },
+  {
+   "de": 11,
+   "nome": "tensao",
+   "g": 0.9,
+   "fade_in": 0.02
+  },
+  {
+   "de": 12,
+   "nome": "cotidiano",
+   "fade_in": 0.2
+  },
+  {
+   "de": 13,
+   "nome": "tensao",
+   "fade_in": 0.05
+  },
+  {
+   "de": 15,
+   "nome": "sonho",
+   "fade_in": 0.4
+  },
+  {
+   "de": 17,
+   "nome": "reflexao",
+   "fade_in": 0.1
+  },
+  {
+   "de": 18,
+   "off": 2.2,
+   "nome": "tensao",
+   "fade_in": 0.02
+  },
+  {
+   "de": 19,
+   "nome": "cotidiano",
+   "fade_in": 0.1
+  }
+ ],
+ "extras": [
+  {
+   "k": "impacto",
+   "fala": 3,
+   "off": -0.15,
+   "g": 0.6
+  },
+  {
+   "k": "brilho",
+   "fala": 3,
+   "off": -0.1,
+   "g": 0.4
+  },
+  {
+   "k": "riser",
+   "fala": 11,
+   "off": -0.75,
+   "d": 0.7,
+   "g": 0.25
+  },
+  {
+   "k": "impacto",
+   "fala": 18,
+   "off": 2.3,
+   "g": 0.6
+  },
+  {
+   "k": "coral",
+   "fala": 18,
+   "off": 2.2,
+   "d": 1.8,
+   "g": 0.6
+  },
+  {
+   "k": "bebes",
+   "fala": 8,
+   "off": 1.886,
+   "d": 1.2,
+   "n": 6,
+   "g": 0.6
+  }
+ ]
+}

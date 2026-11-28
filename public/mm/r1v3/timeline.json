@@ -1,0 +1,26 @@
+{
+ "cena": [["maternidade", 0, 99]],
+ "cenas_por_plano": true,
+ "falas": [
+  {"gap": 0.0},
+  {"gap": 0.2, "drive": 0.5},
+  {"gap": -0.1, "drive": 0.3},
+  {"gap": 0.45},
+  {"gap": 0.2, "drive": 0.6, "camada": {"c": "r1_03", "pasta": "/home/claude/vr1", "delay": 0.1}},
+  {"gap": 0.05},
+  {"gap": 0.1, "drive": 0.4},
+  {"gap": 0.1},
+  {"gap": 0.15, "drive": 0.6},
+  {"gap": 1.1, "drive": 0.8},
+  {"gap": 0.95, "voz": 0.55, "beep": 0.55},
+  {"gap": 0.75},
+  {"gap": 0.35},
+  {"gap": 0.3},
+  {"gap": 0.35, "drive": 0.4},
+  {"gap": 0.4},
+  {"gap": 0.4},
+  {"gap": 0.3, "tom": 1.28, "voz": 0.8},
+  {"gap": 0.45},
+  {"gap": 0.3}
+ ]
+}
