@@ -1,0 +1,207 @@
+{
+ "info": {
+  "pt_br_arquivos": [
+   ".gitattributes",
+   "README.md",
+   "grapheme_mtl_merged_expanded_v1.json",
+   "s3gen_v3.pt",
+   "s3gen_v3.safetensors",
+   "t3_pt_br.safetensors"
+  ],
+  "modelo": "pt-br:t3_pt_br.safetensors",
+  "s3gen": "pack v3 (faltando 2, sobrando 0)"
+ },
+ "sr": 24000,
+ "falas": [
+  {
+   "i": 0,
+   "c": "g_00",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.56,
+   "nota": 1.0,
+   "ouvido": "Nessa cidade, a mãe pode entrar em greve."
+  },
+  {
+   "i": 1,
+   "c": "g_01",
+   "q": "M",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.44,
+   "nota": 1.0,
+   "ouvido": "A partir de hoje nessa casa, ninguém tem mãe."
+  },
+  {
+   "i": 2,
+   "c": "g_02",
+   "q": "n",
+   "tomada": 1,
+   "sim": 0.923,
+   "dur": 1.2,
+   "nota": 0.791,
+   "ouvido": "Ora um!"
+  },
+  {
+   "i": 3,
+   "c": "g_03",
+   "q": "v",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 2.56,
+   "nota": 0.862,
+   "ouvido": "Amor, cadê minha cueca?"
+  },
+  {
+   "i": 4,
+   "c": "g_04",
+   "q": "M",
+   "tomada": 2,
+   "sim": 0.976,
+   "dur": 1.96,
+   "nota": 0.976,
+   "ouvido": "Pergunta para tua mãe."
+  },
+  {
+   "i": 5,
+   "c": "g_05",
+   "q": "d",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 2.72,
+   "nota": 1.0,
+   "ouvido": "Também tô em greve, meu filho."
+  },
+  {
+   "i": 6,
+   "c": "g_06",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.93,
+   "dur": 5.04,
+   "nota": 0.93,
+   "ouvido": "Hora 3. O Davi fez miojo no microondas com garfo dentro."
+  },
+  {
+   "i": 7,
+   "c": "g_07",
+   "q": "e",
+   "tomada": 3,
+   "sim": 1.0,
+   "dur": 2.04,
+   "nota": 0.972,
+   "ouvido": "Cadê a mãe de vocês?"
+  },
+  {
+   "i": 8,
+   "c": "g_08",
+   "q": "c",
+   "tomada": 2,
+   "sim": 0.75,
+   "dur": 1.32,
+   "nota": 0.532,
+   "ouvido": "em Grezi."
+  },
+  {
+   "i": 9,
+   "c": "g_09",
+   "q": "e",
+   "tomada": 2,
+   "sim": 1.0,
+   "dur": 2.64,
+   "nota": 1.0,
+   "ouvido": "Puta merda, a minha também."
+  },
+  {
+   "i": 10,
+   "c": "g_10",
+   "q": "n",
+   "tomada": 4,
+   "sim": 1.0,
+   "dur": 2.92,
+   "nota": 0.995,
+   "ouvido": "No segundo dia, a cidade parou."
+  },
+  {
+   "i": 11,
+   "c": "g_11",
+   "q": "l",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.08,
+   "nota": 1.0,
+   "ouvido": "Qual desses é a salsinha desgraça?"
+  },
+  {
+   "i": 12,
+   "c": "g_12",
+   "q": "M",
+   "tomada": 3,
+   "sim": 0.95,
+   "dur": 4.64,
+   "nota": 0.95,
+   "ouvido": "Bom, domingo de folga, ninguém grita a mãe, cadê?  E quem sujar lava?"
+  },
+  {
+   "i": 13,
+   "c": "g_13",
+   "q": "v",
+   "tomada": 1,
+   "sim": 1.0,
+   "dur": 1.88,
+   "nota": 0.916,
+   "ouvido": "isso é um absurdo"
+  },
+  {
+   "i": 14,
+   "c": "g_14",
+   "q": "v",
+   "tomada": 1,
+   "sim": 1.0,
+   "dur": 2.0,
+   "nota": 1.0,
+   "ouvido": "Tá bom, caralho, tá bom."
+  },
+  {
+   "i": 15,
+   "c": "g_15",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.52,
+   "nota": 1.0,
+   "ouvido": "Uma semana depois, o pai entrou em greve."
+  },
+  {
+   "i": 16,
+   "c": "g_16",
+   "q": "n",
+   "tomada": 4,
+   "sim": 1.0,
+   "dur": 1.68,
+   "nota": 0.959,
+   "ouvido": "Ninguém percebeu."
+  },
+  {
+   "i": 17,
+   "c": "g_17",
+   "q": "M",
+   "tomada": 1,
+   "sim": 1.0,
+   "dur": 1.92,
+   "nota": 0.981,
+   "ouvido": "Ué, ele mora aqui?"
+  },
+  {
+   "i": 18,
+   "c": "g_18",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.971,
+   "dur": 3.24,
+   "nota": 0.971,
+   "ouvido": "comenta a greve se a sua mãe merecia."
+  }
+ ]
+}
