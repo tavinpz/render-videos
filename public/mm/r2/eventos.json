@@ -262,7 +262,7 @@
    "rise": [],
    "leg": 480,
    "hop": false,
-   "shake": false
+   "shake": true
   },
   {
    "i": 11,
@@ -551,7 +551,7 @@
    "rise": [
     35.780249999999995
    ],
-   "leg": 480,
+   "leg": 660,
    "hop": false,
    "shake": false
   },
@@ -573,7 +573,7 @@
    ],
    "grow": [],
    "rise": [],
-   "leg": 480,
+   "leg": 660,
    "hop": false,
    "shake": false
   },

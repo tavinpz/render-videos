@@ -74,7 +74,7 @@ export const E11: Ep = {
     { at: [6, 1, 1], set: "cozinha", light: "day", flash: true, kick: [[6, 1, 1]],
       cam: wide(2.3, 0.9, 3.0, { d: 4.2, fov: 46, h: 1.5, az: -6 }),
       props: [microondas(true), portaCoz()],
-      acts: [{ who: "daviFuligem", x: 2.1, z: 2.7, ex: "dazed", mode: "fall" }],
+      acts: [{ who: "daviFuligem", x: 2.1, z: 2.7, ex: [[[6, 1, 1], "shock"], [[6, 1.1, 1], "dazed"]], shake: 0.7, lean: [[[6, 1, 1], 0], [[6, 1.03, 1], -0.22]] }],
       fx: [{ k: "burst", x: 2.65, y: 1.2, z: 3.4, w: 2.2, at: [6, 1, 1], dur: 0.35 }, { k: "puff", x: 2.4, y: 1.3, z: 3.2, w: 2.6, at: [6, 1, 1], dur: 1.0 }] },
     // 11 · o bombeiro arromba a porta: "Cadê a mãe de vocês?!"
     { at: [7, -0.3], set: "cozinha", light: "day", kick: [[7, -0.2]],
@@ -135,12 +135,12 @@ export const E11: Ep = {
         { k: "marcaCarimbo", x: 0.75, y: 0.825, z: 0.62, from: [14, 1, 1] }],
       fx: [{ k: "burst", x: 0.75, y: 0.9, z: 0.62, w: 0.5, at: [14, 1, 1], dur: 0.3 }] },
     // 23 · "Uma semana depois, o pai entrou em greve." (a faixa dele desce; óculos escuro, cadeira de praia)
-    { at: 15, set: "frente", light: "day",
+    { at: 15, set: "frente", light: "day", leg: 660,
       cam: { p: [CH.x, 1.3, -6.6], l: [CH.x, 1.25, 1.0], fov: 46, p2: [CH.x, 1.15, -5.6], dur: 2.4 },
       props: [cadeira, isopor, { k: "faixaPai", x: CH.x, y: 1.5, z: 3.08, rise: [[15, 0.45, 1], 1.6, 0] }],
       acts: [{ who: "paiGreve", x: CH.x, z: CH.z, mode: "sit", ex: "sly" }] },
     // 24 · "Ninguém percebeu." (silêncio; a mãe passa com a cesta, o Davi passa com o miojo, ninguém olha)
-    { at: 16, set: "frente", light: "day", dof: 10,
+    { at: 16, set: "frente", light: "day", dof: 10, leg: 660,
       cam: { p: [CH.x, 1.3, -7.4], l: [CH.x, 1.0, -1.0], fov: 46, p2: [CH.x, 1.25, -7.0], dur: 3.0 },
       props: [cadeira, isopor, { k: "faixaPai", x: CH.x, y: 1.5, z: 3.08 }, { k: "cesta", x: CH.x - 1.6, y: 0.72, z: -2.95, s: 0.8, drift: [1.0, 0, 0] }],
       acts: [{ who: "paiGreve", x: CH.x, z: CH.z, mode: "sit", ex: [[16, "sly"], [[16, 0.6, 1], "sad"]] },
