@@ -1,0 +1,18 @@
+{
+ "falas": [
+  {
+   "c": "g_08",
+   "q": "c",
+   "txt": "Tá em greve.",
+   "ex": 0.55,
+   "cfg": 0.4
+  },
+  {
+   "c": "g_12",
+   "q": "M",
+   "txt": "Domingo de folga! Ninguém grita mãe, cadê! E quem sujar, lava!",
+   "ex": 0.75,
+   "cfg": 0.35
+  }
+ ]
+}
