@@ -81,7 +81,7 @@ export const E12: Ep = {
       acts: [mae("sly", { arms: "hips", tilt: 8 })] },
     // 12 · "Ô desgraça…" (homem da plateia)
     { at: 6, set: "tribunal", light: "warm",
-      cam: { ...face(3.9, 0.8, 1.06, { az: 30, hf: 0.38, d: 2.2 }), p2: [3.9 - 1.1 * 0.5, 1.1, 0.8 - 1.9], dur: 1.2 },
+      cam: { ...face(3.9, 0.8, 1.06, { az: -12, hf: 0.38, d: 2.2, dy: 0.2 }), p2: [3.9 - 0.3, 1.3, 0.8 - 1.9], dur: 1.2 },
       acts: [{ who: "cliente", v: 2, x: 3.9, z: 0.8, y: 0.11, mode: "sit", ex: "shock", fala: [6] }] },
     // 13 · "A ré quer se defender?"
     { at: 7, set: "tribunal", light: "warm",
@@ -119,7 +119,7 @@ export const E12: Ep = {
       cam: { ...face(MA.x, MA.z, 1.42, { az: 8, hf: 0.42 }), p2: [MA.x + 0.25, 1.47, MA.z - 2.4], dur: 2.2 },
       acts: [mae([[[12, 0.55, 1], "shock"], [[12, 0.85, 1], "nervous"]], { prop: "chinelo" })] },
     // 21 · "Mas mãe…" (encolhe, voz fininha)
-    { at: 13, set: "tribunal", light: "warm",
+    { at: 13, set: "tribunal", light: "warm", leg: 320,
       cam: { p: [MA.x, 1.4, MA.z - 2.6], l: [MA.x, 1.05, MA.z], fov: 34 },
       acts: [mae("sad", { arms: "cover", s: [[13, 1], [[13, 0.3, 1], 0.72]] })] },
     // 22 · "Mas mãe é o PIIII!" (martelo, tremida)
