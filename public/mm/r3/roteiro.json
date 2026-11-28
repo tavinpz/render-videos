@@ -1,0 +1,20 @@
+{
+ "falas": [
+  {"c":"p_00","q":"n","txt":"Nessa cidade, a criança pode processar a mãe. E o Davi processou.","ex":0.6,"cfg":0.45},
+  {"c":"p_01","q":"d","txt":"Processo número quatro mil e vinte e cinco. Davi contra Mãe.","ex":0.55,"cfg":0.45},
+  {"c":"p_02","q":"c","txt":"Excelência! A ré disse: na volta a gente compra. Nunca voltou. Nunca comprou!","ex":0.8,"cfg":0.35},
+  {"c":"p_03","q":"c","txt":"Prova B! Ela disse: vou contar até três. E parou no dois e meio. Isso é golpe, excelência!","ex":0.85,"cfg":0.35},
+  {"c":"p_04","q":"c","txt":"Prova C.","ex":0.6,"cfg":0.4},
+  {"c":"p_05","q":"M","txt":"Se eu for aí e eu achar, cê vai ver!","ex":0.9,"cfg":0.3},
+  {"c":"p_06","q":"l","txt":"Ô desgraça...","ex":0.7,"cfg":0.35},
+  {"c":"p_07","q":"d","txt":"A ré quer se defender?","ex":0.55,"cfg":0.45},
+  {"c":"p_08","q":"M","txt":"Davi. Lucas. Dos Santos.","ex":0.75,"cfg":0.35},
+  {"c":"p_09","q":"c","txt":"Retiro o processo, excelência!","ex":0.85,"cfg":0.3},
+  {"c":"p_10","q":"d","txt":"Arquivado!","ex":0.8,"cfg":0.35},
+  {"c":"p_11","q":"n","txt":"Mas ninguém tinha reparado na juíza.","ex":0.45,"cfg":0.5},
+  {"c":"p_12","q":"d","txt":"E você, mocinha... ainda me deve uma louça de mil novecentos e noventa e oito.","ex":0.65,"cfg":0.4},
+  {"c":"p_13","q":"M","txt":"Mas mãe...","ex":0.6,"cfg":0.4},
+  {"c":"p_14","q":"d","txt":"Mas mãe é o caralho! Vai lavar!","ex":0.95,"cfg":0.3},
+  {"c":"p_15","q":"n","txt":"Comenta o processo que você abriria contra a sua mãe.","ex":0.55,"cfg":0.45}
+ ]
+}
