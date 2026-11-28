@@ -1,0 +1,98 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Baloo 2 ExtraBold,150,&H00FFFFFF,&H00FFFFFF,&H00141018,&H64000000,0,0,0,0,100,100,0,0,1,12,4,5,110,110,0,1
+Style: C,Baloo 2 ExtraBold,124,&H00141018,&H00141018,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,3,18,0,5,110,110,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.38,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}NESSA
+Dialogue: 0,0:00:00.38,0:00:00.86,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}CIDADE
+Dialogue: 0,0:00:00.86,0:00:01.56,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}A {\c&H00FFFFFF}CRIANÇA
+Dialogue: 0,0:00:01.56,0:00:01.91,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}PODE
+Dialogue: 0,0:00:01.91,0:00:02.57,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}PROCESSAR
+Dialogue: 0,0:00:02.57,0:00:03.02,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}A {\c&H0036D8FF}MÃE
+Dialogue: 0,0:00:03.02,0:00:03.34,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}E {\c&H00FFFFFF}O
+Dialogue: 0,0:00:03.34,0:00:03.69,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}DAVI
+Dialogue: 0,0:00:03.69,0:00:04.50,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}PROCESSOU
+Dialogue: 0,0:00:04.55,0:00:05.13,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}PROCESSO
+Dialogue: 0,0:00:05.13,0:00:05.59,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}NÚMERO
+Dialogue: 0,0:00:05.59,0:00:06.05,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}QUATRO
+Dialogue: 0,0:00:06.05,0:00:06.48,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}MIL {\c&H00E6A0C8}E
+Dialogue: 0,0:00:06.48,0:00:06.88,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}VINTE
+Dialogue: 0,0:00:06.88,0:00:07.43,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}E {\c&H00E6A0C8}CINCO
+Dialogue: 0,0:00:07.43,0:00:07.77,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}DAVI
+Dialogue: 0,0:00:07.77,0:00:08.23,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}CONTRA
+Dialogue: 0,0:00:08.23,0:00:08.61,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}MÃE
+Dialogue: 0,0:00:08.61,0:00:09.38,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}EXCELÊNCIA!
+Dialogue: 0,0:00:09.38,0:00:09.78,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}A {\c&H0077E86A}RÉ
+Dialogue: 0,0:00:09.78,0:00:10.22,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}DISSE
+Dialogue: 0,0:00:10.22,0:00:10.89,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}NA {\c&H0077E86A}VOLTA
+Dialogue: 0,0:00:10.89,0:00:11.50,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}A {\c&H0077E86A}GENTE
+Dialogue: 0,0:00:11.50,0:00:12.00,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}COMPRA
+Dialogue: 0,0:00:12.00,0:00:12.44,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}NUNCA
+Dialogue: 0,0:00:12.44,0:00:12.95,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}VOLTOU
+Dialogue: 0,0:00:12.95,0:00:13.38,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}NUNCA
+Dialogue: 0,0:00:13.38,0:00:14.10,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}COMPROU!
+Dialogue: 0,0:00:14.30,0:00:14.69,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}PROVA
+Dialogue: 0,0:00:14.69,0:00:15.10,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}B! {\c&H0077E86A}ELA
+Dialogue: 0,0:00:15.10,0:00:15.48,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}DISSE
+Dialogue: 0,0:00:15.48,0:00:15.96,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}QUE {\c&H0077E86A}IA
+Dialogue: 0,0:00:15.96,0:00:16.40,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}CONTAR
+Dialogue: 0,0:00:16.40,0:00:16.99,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}ATÉ {\c&H0077E86A}TRÊS
+Dialogue: 0,0:00:16.99,0:00:17.52,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}E {\c&H0077E86A}PAROU
+Dialogue: 0,0:00:17.52,0:00:18.05,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}NO {\c&H0077E86A}DOIS
+Dialogue: 0,0:00:18.05,0:00:18.52,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}E {\c&H0077E86A}MEIO!
+Dialogue: 0,0:00:18.52,0:00:18.84,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}ISSO
+Dialogue: 0,0:00:18.84,0:00:19.38,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}É {\c&H0036D8FF}GOLPE
+Dialogue: 0,0:00:19.38,0:00:20.20,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}EXCELÊNCIA!
+Dialogue: 0,0:00:21.05,0:00:21.59,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}PROVA
+Dialogue: 0,0:00:21.59,0:00:21.95,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}C
+Dialogue: 0,0:00:22.25,0:00:22.65,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00B07FFF}SE {\c&H00B07FFF}EU
+Dialogue: 0,0:00:22.65,0:00:23.10,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00B07FFF}FOR {\c&H00B07FFF}AÍ
+Dialogue: 0,0:00:23.10,0:00:23.44,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00B07FFF}E {\c&H00B07FFF}EU
+Dialogue: 0,0:00:23.44,0:00:23.81,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00B07FFF}ACHAR
+Dialogue: 0,0:00:23.81,0:00:24.26,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00B07FFF}CÊ {\c&H00B07FFF}VAI
+Dialogue: 0,0:00:24.26,0:00:24.61,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00B07FFF}VER!
+Dialogue: 0,0:00:24.61,0:00:25.97,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0060D0FF}Ô {\c&H0036D8FF}DESGRAÇA
+Dialogue: 0,0:00:26.12,0:00:26.45,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}A {\c&H00E6A0C8}RÉ
+Dialogue: 0,0:00:26.45,0:00:26.75,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}QUER
+Dialogue: 0,0:00:26.75,0:00:27.61,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}SE {\c&H00E6A0C8}DEFENDER?
+Dialogue: 0,0:00:28.05,0:00:28.57,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}DAVI
+Dialogue: 0,0:00:28.57,0:00:29.17,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00B07FFF}LUCAS
+Dialogue: 0,0:00:29.17,0:00:30.34,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00B07FFF}DOS {\c&H0036D8FF}SANTOS
+Dialogue: 0,0:00:30.34,0:00:30.78,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}RETIRO
+Dialogue: 0,0:00:30.78,0:00:31.49,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}O {\c&H0077E86A}PROCESSO
+Dialogue: 0,0:00:31.49,0:00:32.27,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0077E86A}EXCELÊNCIA!
+Dialogue: 0,0:00:32.27,0:00:33.23,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}ARQUIVADO!
+Dialogue: 0,0:00:33.59,0:00:34.37,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}MAS {\c&H00FFFFFF}NINGUÉM
+Dialogue: 0,0:00:34.37,0:00:34.77,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}TINHA
+Dialogue: 0,0:00:34.77,0:00:35.35,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}REPARADO
+Dialogue: 0,0:00:35.35,0:00:36.10,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}NA {\c&H0036D8FF}JUÍZA
+Dialogue: 0,0:00:36.45,0:00:36.96,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}E {\c&H00E6A0C8}VOCÊ
+Dialogue: 0,0:00:36.96,0:00:37.49,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}MOCINHA
+Dialogue: 0,0:00:37.49,0:00:37.90,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}AINDA
+Dialogue: 0,0:00:37.90,0:00:38.47,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}ME {\c&H00E6A0C8}DEVE
+Dialogue: 0,0:00:38.47,0:00:39.16,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}UMA {\c&H0036D8FF}LOUÇA
+Dialogue: 0,0:00:39.16,0:00:39.66,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}DE {\c&H00E6A0C8}MIL
+Dialogue: 0,0:00:39.66,0:00:40.38,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}NOVECENTOS
+Dialogue: 0,0:00:40.38,0:00:41.08,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}E {\c&H00E6A0C8}NOVENTA
+Dialogue: 0,0:00:41.08,0:00:41.68,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}E {\c&H00E6A0C8}OITO
+Dialogue: 0,0:00:41.68,0:00:42.42,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00B07FFF}MAS {\c&H0036D8FF}MÃE
+Dialogue: 0,0:00:42.42,0:00:42.97,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}MAS {\c&H0036D8FF}MÃE
+Dialogue: 0,0:00:42.97,0:00:43.24,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}É {\c&H00E6A0C8}O
+Dialogue: 0,0:00:43.24,0:00:43.80,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}PIIII
+Dialogue: 0,0:00:43.80,0:00:44.63,L,,0,0,0,,{\an5\pos(540,480)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00E6A0C8}VAI {\c&H0036D8FF}LAVAR!
+Dialogue: 0,0:00:44.88,0:00:45.25,L,,0,0,0,,{\an5\pos(540,420)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}COMENTA
+Dialogue: 0,0:00:45.25,0:00:45.77,L,,0,0,0,,{\an5\pos(540,420)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}O {\c&H00FFFFFF}PROCESSO
+Dialogue: 0,0:00:45.77,0:00:46.21,L,,0,0,0,,{\an5\pos(540,420)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}QUE {\c&H00FFFFFF}VOCÊ
+Dialogue: 0,0:00:46.21,0:00:46.59,L,,0,0,0,,{\an5\pos(540,420)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}ABRIRIA
+Dialogue: 0,0:00:46.59,0:00:46.91,L,,0,0,0,,{\an5\pos(540,420)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}CONTRA
+Dialogue: 0,0:00:46.91,0:00:47.22,L,,0,0,0,,{\an5\pos(540,420)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H00FFFFFF}A {\c&H00FFFFFF}SUA
+Dialogue: 0,0:00:47.22,0:00:47.57,L,,0,0,0,,{\an5\pos(540,420)\fscx112\fscy112\t(0,70,\fscx100\fscy100)}{\c&H0036D8FF}MÃE
+Dialogue: 1,0:00:45.11,0:00:47.95,C,,0,0,0,,{\an5\pos(540,740)\fscx80\fscy80\t(0,120,\fscx100\fscy100)}COMENTA: SEU PROCESSO

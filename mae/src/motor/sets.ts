@@ -321,11 +321,11 @@ export const buildSetsV2 = (root: THREE.Object3D) => {
   {
     const o = V(...SETS.tribunal.o);
     const brasao = () => ctex("brasaoBal", 512, 512, (g) => {
-      g.fillStyle = "#c9a24a"; g.beginPath(); g.arc(256, 256, 250, 0, 7); g.fill(); g.fillStyle = "#7a2a2a"; g.beginPath(); g.arc(256, 256, 215, 0, 7); g.fill();
+      g.fillStyle = "#efe3c8"; g.fillRect(0, 0, 512, 512); g.fillStyle = "#c9a24a"; g.beginPath(); g.arc(256, 256, 250, 0, 7); g.fill(); g.fillStyle = "#7a2a2a"; g.beginPath(); g.arc(256, 256, 215, 0, 7); g.fill();
       g.strokeStyle = "#f3d35a"; g.lineWidth = 14; g.lineCap = "round"; g.beginPath(); g.moveTo(256, 120); g.lineTo(256, 400); g.moveTo(140, 170); g.lineTo(372, 170); g.moveTo(180, 400); g.lineTo(332, 400); g.stroke();
       for (const x of [150, 362]) { g.beginPath(); g.moveTo(x, 170); g.lineTo(x - 50, 290); g.moveTo(x, 170); g.lineTo(x + 50, 290); g.stroke(); g.beginPath(); g.arc(x, 290, 55, 0, Math.PI); g.stroke(); }
     });
-    room(b, m, o, 12, 10, 4.6, lam("v2_pisoTrib", () => ({ map: rep(planks("#8a5a3a"), 5, 5) })), lam("v2_paredeTrib", () => ({ map: rep(wallTex("#efe3c8"), 3, 2) })), false);
+    room(b, m, o, 12, 10, 9.0, lam("v2_pisoTrib", () => ({ map: rep(planks("#8a5a3a"), 5, 5) })), lam("v2_paredeTrib", () => ({ map: rep(wallTex("#efe3c8"), 3, 2) })), false);
     const zb = o.z + 5, x0 = o.x - 6, x1 = o.x + 6, mad = lam("v2_madeiraTrib", () => ({ map: rep(planks("#6a3f28"), 4, 1) })), madC = L("#8a5434");
     b.add(boxGeo(V(x0, 0, zb - 0.05), V(x1, 1.4, zb)), mad);
     b.add(boxGeo(V(x0, 0, o.z - 7), V(x0 + 0.05, 1.4, zb)), mad);

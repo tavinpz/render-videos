@@ -1,0 +1,145 @@
+{
+ "burst_mudo": true,
+ "trechos": [
+  {
+   "de": 0,
+   "nome": "tensao",
+   "fade_in": 0.02
+  },
+  {
+   "de": 2,
+   "nome": "cotidiano",
+   "fade_in": 0.1
+  },
+  {
+   "de": 4,
+   "off": -0.3,
+   "nome": "tensao",
+   "fade_in": 0.05
+  },
+  {
+   "de": 7,
+   "off": 1.39,
+   "nome": "silencio"
+  },
+  {
+   "de": 8,
+   "off": 0.0,
+   "nome": "tensao",
+   "g": 0.9,
+   "fade_in": 0.02
+  },
+  {
+   "de": 9,
+   "nome": "cotidiano",
+   "fade_in": 0.05
+  },
+  {
+   "de": 11,
+   "nome": "sonho",
+   "fade_in": 0.3
+  },
+  {
+   "de": 12,
+   "off": 0.3,
+   "nome": "reflexao",
+   "fade_in": 0.2
+  },
+  {
+   "de": 14,
+   "nome": "tensao",
+   "fade_in": 0.02
+  },
+  {
+   "de": 15,
+   "nome": "cotidiano",
+   "fade_in": 0.1
+  }
+ ],
+ "extras": [
+  {
+   "k": "martelo",
+   "fala": 1,
+   "off": 3.56,
+   "g": 1.0
+  },
+  {
+   "k": "uuh",
+   "fala": 3,
+   "off": 5.85,
+   "d": 1.3,
+   "g": 0.6
+  },
+  {
+   "k": "uuh",
+   "fala": 3,
+   "off": 3.33,
+   "d": 0.8,
+   "g": 0.3
+  },
+  {
+   "k": "drone",
+   "fala": 7,
+   "off": 1.39,
+   "d": 0.7,
+   "g": 0.4
+  },
+  {
+   "k": "riser",
+   "fala": 8,
+   "off": -0.6,
+   "d": 0.6,
+   "g": 0.25
+  },
+  {
+   "k": "impacto",
+   "fala": 8,
+   "off": 0.74,
+   "g": 0.4
+  },
+  {
+   "k": "impacto",
+   "fala": 8,
+   "off": 1.47,
+   "g": 0.5
+  },
+  {
+   "k": "martelo",
+   "fala": 10,
+   "off": 0.16,
+   "g": 1.0
+  },
+  {
+   "k": "drone",
+   "fala": 11,
+   "off": 0.0,
+   "d": 2.3,
+   "g": 0.3
+  },
+  {
+   "k": "coral",
+   "fala": 11,
+   "off": 1.7,
+   "d": 1.6,
+   "g": 0.55
+  },
+  {
+   "k": "impacto",
+   "fala": 11,
+   "off": 1.7,
+   "g": 0.5
+  },
+  {
+   "k": "martelo",
+   "fala": 14,
+   "off": 0.58,
+   "g": 1.0
+  },
+  {
+   "k": "martelo",
+   "fala": 14,
+   "off": 0.62,
+   "g": 0.7
+  }
+ ]
+}

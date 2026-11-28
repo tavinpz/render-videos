@@ -109,7 +109,7 @@ export const PROPS: Record<string, Maker> = {
     b.add(boxGeo(V(-0.25, 0.95, 0.45), V(0.25, 0.99, 0.5)), L("#2b2d36"));
     b.add(boxGeo(V(-0.03, 0.4, 0.45), V(0.03, 0.97, 0.5)), L("#e2453c"));
   }),
-  celular: () => grp((b) => { b.add(boxGeo(V(-0.04, 0, -0.08), V(0.04, 0.012, 0.08)), L("#1d1a2a")); }),
+  celular: () => grp((b) => { b.add(boxGeo(V(-0.04, 0, -0.08), V(0.04, 0.012, 0.08)), L("#1d1a2a")); b.add(boxGeo(V(-0.034, 0.012, -0.072), V(0.034, 0.014, 0.072)), new THREE.MeshBasicMaterial({ color: "#7fd0ff" })); b.add(boxGeo(V(-0.02, 0.0145, -0.03), V(0.02, 0.016, 0.01)), new THREE.MeshBasicMaterial({ color: "#e2453c" })); }),
   mesaJanta: () => grp((b) => {
     b.add(boxGeo(V(-0.9, 0.74, -0.55), V(0.9, 0.82, 0.55)), L("#b07a4c"));
     for (const [x, z] of [[-0.8, -0.45], [0.8, -0.45], [-0.8, 0.45], [0.8, 0.45]]) b.add(boxGeo(V(x - 0.04, 0, z - 0.04), V(x + 0.04, 0.74, z + 0.04)), L("#7a4f33"));

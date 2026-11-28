@@ -103,6 +103,10 @@ for p in EV['planos']:
         while t < b:   # passarinho
             dd = 0.09; tt = np.arange(int(dd * SR)) / SR; f0 = rng.uniform(3200, 4600)
             poe(AMB, np.sin(2 * np.pi * (f0 + 900 * np.sin(tt * 70)) * tt) * np.hanning(len(tt)), t, 0.012, rng.uniform(-0.7, 0.7)); t += rng.uniform(0.5, 1.4)
+    elif cena == 'tribunal':
+        poe(AMB, reverb(filt(ruido(d), 'bandpass', [200, 1200]), 'tribunal')[:int(d * SR)] * 0.7, a, 0.06)
+        if rng.random() < 0.35:
+            tt = np.arange(int(0.25 * SR)) / SR; poe(AMB, reverb(filt(ruido(0.25), 'bandpass', [300, 2500]) * np.exp(-tt * 18), 'tribunal'), a + rng.uniform(0.2, max(0.3, d - 0.3)), 0.05, rng.uniform(-0.7, 0.7))
     elif cena == 'cozinha':
         poe(AMB, filt(ruido(d), 'bandpass', [2000, 7000]) * 0.25, a, 0.04)   # chiado de panela
         poe(AMB, filt(ruido(d), 'bandpass', [200, 2500]) * 0.5, a, 0.03, 0.6)  # TV na sala
@@ -179,6 +183,17 @@ for e in MAPA.get('extras', []):
             tt = np.arange(int(0.18 * SR)) / SR
             for k2, f0 in enumerate((1320, 1760)): poe(FOL, np.sin(2 * np.pi * f0 * tt) * np.hanning(len(tt)), t + j * 0.42 + k2 * 0.19, e.get('g', 0.25), 0.4)
         continue
+    if e['k'] == 'martelo':
+        tt = np.arange(int(0.35 * SR)) / SR
+        x = filt(ruido(0.35), 'bandpass', [400, 2500]) * np.exp(-tt * 45) + np.sin(2 * np.pi * 320 * tt) * np.exp(-tt * 30) * 0.8
+        poe(FOL, reverb(x, 'tribunal'), t, e.get('g', 1.0)); continue
+    if e['k'] == 'uuh':   # plateia: "uuuuh" de várias vozes (vogal u com formantes), sobe e desce
+        dd = e.get('d', 1.3); tt = np.arange(int(dd * SR)) / SR; y = np.zeros(len(tt))
+        for v in range(10):
+            f0 = rng.uniform(110, 240) * (1 + 0.25 * np.sin(np.pi * tt / dd)); y += signal.sawtooth(2 * np.pi * np.cumsum(f0) / SR) * rng.uniform(0.5, 1)
+        y = filt(y, 'bandpass', [250, 420]) + filt(y, 'bandpass', [750, 950]) * 0.4
+        y *= np.minimum(1, tt * 5) * np.minimum(1, (dd - tt) * 3)
+        poe(FOL, reverb(y / np.abs(y).max(), 'tribunal'), t, e.get('g', 0.5)); continue
     if e['k'] == 'grilo':
         poe(FOL, grilos(e.get('d', 2.0)), t, e.get('g', 0.5), 0.3); continue
     if e['k'] == 'porta':
