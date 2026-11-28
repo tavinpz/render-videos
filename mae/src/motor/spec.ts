@@ -5,12 +5,13 @@ import type { V3 } from "./base";
 
 /** instante: índice da fala (começo dela) ou [fala, segundos depois do começo] */
 export type At = number | [number, number] | [number, number, 1]; // [fala, fração da fala, 1]
-export type Who = "mae" | "maeMeme" | "davi" | "daviAdulto" | "pai" | "paiSunga" | "vo" | "kid" | "apresentador" | "cientista" | "enfermeira" | "amigo" | "medico" | "bombeiro";
+export type Who = "mae" | "maeMeme" | "davi" | "daviAdulto" | "pai" | "paiSunga" | "vo" | "kid" | "apresentador" | "cientista" | "enfermeira" | "amigo" | "medico" | "bombeiro" | "maeGreve" | "paiToalha" | "paiGreve" | "daviFuligem" | "bombeiroSem" | "voPraia" | "cliente";
+type HP = "chinelo" | "megafone" | "celular" | "macos" | "caneta";
 export type ActSpec = {
   who: Who; x: number; z: number; y?: number; v?: number;           // v = variação de roupa (kid/amigo)
   s?: number | [At, number][];                                       // escala (mãe gigante) com chaves
   ex?: Expr | [At, Expr][];                                          // expressão com chaves (cai 2 quadros antes)
-  mode?: "stand" | "sit" | "stroll" | "march";
+  mode?: "stand" | "sit" | "stroll" | "march" | "fall";
   arms?: "up" | "hips" | "point" | "hug" | "cover" | [At, "up" | "hips" | "point" | "hug" | "cover" | "none"][];
   wave?: boolean; look?: number; facing?: -1 | 0 | 1;
   walk?: [number, number, number];                                   // direção x, z e velocidade (m/s) desde o começo do plano
@@ -19,7 +20,7 @@ export type ActSpec = {
   from?: At; to?: At;                                                // só aparece nesse intervalo
   side?: boolean;                                                    // força vista de lado
   rise?: [At, number, number];
-  prop?: "chinelo" | [At, "chinelo" | "none"][];
+  prop?: HP | [At, HP | "none"][];
   fala?: number[];                                                   // falas desse personagem: boca mexe com a voz
   lean?: number | [At, number][];                                    // inclinação do corpo (rad), com chaves
   tilt?: number;                                                     // inclinação da cabeça (graus)                      // objeto na mão                                       // sobe de y0 até y1 a partir de um instante

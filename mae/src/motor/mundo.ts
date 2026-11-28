@@ -28,9 +28,16 @@ export const OUTFITS: Record<string, (v: number) => Outfit> = {
   medico: () => ({ jacket: "#f4f6f8", pants: "#6fb7a8", boots: "#f4f1ea", hat: "cap", cap: "#6fb7a8", skin: SK[2], glasses: true, buttons: "#c9ccd2", moustache: "#3a2a20" }),
   bombeiro: (v) => ({ jacket: "#c8352d", pants: "#2b2d36", boots: "#1d1a2a", hat: "hair", hair: "#2a201a", skin: SK[(v + 1) % 5], helmet: "#e8b923", belt: "#f3d35a", moustache: v % 2 ? "#2a1d16" : undefined }),
   daviAdulto: () => ({ jacket: "#3fa45a", pants: "#3b5b9a", boots: "#4a3426", hat: "hair", hair: "#2a201a", skin: SK[1], build: "stout", moustache: "#2a1d16" }),
+  maeGreve: () => ({ jacket: "#e04a5a", dress: "#e04a5a", pants: "#3b3f52", boots: "#2f6fd0", hat: "bun", hair: "#3b2418", skin: SK[0], build: "stout", bobes: true, shades: true }),
+  paiToalha: () => ({ jacket: SK[2], pants: "#f4f1ea", boots: SK[2], hat: "hair", hair: "#2a201a", skin: SK[2], moustache: "#2a1d16", build: "stout" }),
+  paiGreve: () => ({ jacket: "#f3d35a", pants: "#3b5b9a", boots: "#4a3426", hat: "hair", hair: "#2a201a", skin: SK[2], moustache: "#2a1d16", build: "stout", shades: true }),
+  daviFuligem: () => ({ jacket: "#3a3a3a", pants: "#2e3a55", boots: "#6a6a6a", hat: "hair", hair: "#1a1414", skin: "#a07a62", build: "kid", soot: true }),
+  bombeiroSem: (v) => ({ jacket: "#c8352d", pants: "#2b2d36", boots: "#1d1a2a", hat: "hair", hair: "#2a201a", skin: SK[(v + 1) % 5], belt: "#f3d35a", moustache: "#2a1d16" }),
+  voPraia: () => ({ jacket: "#f08a2c", dress: "#f08a2c", pants: "#3b3f52", boots: "#4a3426", hat: "bun", hair: "#dcd8d0", skin: SK[3], build: "stout", shades: true }),
+  cliente: (v) => ({ jacket: ["#3f6fb5", "#7b5ac9", "#3fa45a", "#f08a2c", "#2b3a5e", "#c8643f"][v % 6], pants: ["#5a5f6b", "#3b5b9a", "#3b3f52"][v % 3], boots: "#4a3426", hat: v % 3 === 2 ? "cap" : "hair", cap: "#e2453c", hair: ["#2a201a", "#5a3b2a", "#9a9a9a", "#1a1414"][v % 4], skin: SK[(v + 1) % 5], moustache: v % 2 ? "#2a1d16" : undefined, build: v % 2 ? "stout" : undefined }),
   enfermeira: () => ({ jacket: "#7fd1c2", dress: "#7fd1c2", pants: "#ffffff", boots: "#ffffff", hat: "bun", hair: "#2a201a", skin: SK[2], build: "adult" }),
 };
-const KID_WHO: Record<string, boolean> = { davi: true, kid: true, amigo: true };
+const KID_WHO: Record<string, boolean> = { davi: true, kid: true, amigo: true, daviFuligem: true };
 
 import { timeOf, shotFrames } from "./tempo";
 export { timeOf, shotFrames };

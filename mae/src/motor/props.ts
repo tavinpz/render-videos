@@ -133,6 +133,41 @@ export const PROPS: Record<string, Maker> = {
   maca: () => grp((b) => { b.add(boxGeo(V(-1, 0, -0.35), V(1, 0.75, 0.35)), L("#f4f1ea")); }),
   placaVacina: () => grp((b) => { b.add(boxGeo(V(-0.8, 0, -0.03), V(0.8, 0.45, 0.03)), lam("ppVac", () => ({ map: textTex("vacina", 512, 144, "#2f8a4f", "#ffffff", "VACINAÇÃO", 84) }))); }),
   microfone: () => grp((b) => { b.add(cyl(0.02, 0.02, 0.3, 8), L("#2b2d36")); b.add(new THREE.SphereGeometry(0.05, 12, 8), L("#3a3440"), at(0, 0.32, 0)); }),
+  // faixa de pano pendurada por duas cordas (MÃE EM GREVE / PAI EM GREVE)
+  faixaMae: () => grp((b) => { b.add(boxGeo(V(-1.7, 0, -0.02), V(1.7, 0.72, 0.01)), lam("ppFaixaM", () => ({ map: textTex("faixaMae", 1024, 216, "#fbf7ee", "#d22d2d", "MÃE EM GREVE", 150) }))); for (const sx of [-1.65, 1.65]) b.add(cyl(0.012, 0.012, 0.6, 6), L("#8a6a44"), at(sx, 0.7, 0)); }),
+  faixaPai: () => grp((b) => { b.add(boxGeo(V(-1.5, 0, -0.02), V(1.5, 0.6, 0.01)), lam("ppFaixaP", () => ({ map: textTex("faixaPai", 1024, 205, "#fbf7ee", "#2f5fb0", "PAI EM GREVE", 140) }))); for (const sx of [-1.45, 1.45]) b.add(cyl(0.012, 0.012, 0.6, 6), L("#8a6a44"), at(sx, 0.58, 0)); }),
+  // cadeira de praia listrada (assento a 0,33 m)
+  cadeiraPraia: () => grp((b) => {
+    const lista = lam("ppListra", () => ({ map: ctex("listraPraia", 256, 256, (g) => { for (let i = 0; i < 8; i++) { g.fillStyle = i % 2 ? "#f4f1ea" : ["#e2453c", "#2f8fd0", "#f3b81f", "#3fa45a"][(i / 2) | 0]; g.fillRect(i * 32, 0, 32, 256); } }) }));
+    b.add(boxGeo(V(-0.3, 0.28, -0.22), V(0.3, 0.33, 0.22)), lista);
+    b.add(boxGeo(V(-0.3, 0.33, 0.2), V(0.3, 0.95, 0.26)).rotateX(0.35).translate(0, 0.0, 0.1), lista);
+    for (const sx of [-0.31, 0.31]) { b.add(boxGeo(V(sx - 0.015, 0, -0.25), V(sx + 0.015, 0.03, 0.3)), L("#c9ccd2")); b.add(boxGeo(V(sx - 0.015, 0, 0.22), V(sx + 0.015, 0.95, 0.26)).rotateX(0.35).translate(0, 0, 0.1), L("#c9ccd2")); b.add(boxGeo(V(sx - 0.015, 0, -0.24), V(sx + 0.015, 0.3, -0.2)), L("#c9ccd2")); b.add(boxGeo(V(sx - 0.02, 0.45, -0.2), V(sx + 0.02, 0.48, 0.2)), L("#c9ccd2")); }
+  }),
+  isopor: () => grp((b) => { b.add(boxGeo(V(-0.25, 0, -0.18), V(0.25, 0.32, 0.18)), L("#f7f7f4")); b.add(boxGeo(V(-0.26, 0.32, -0.19), V(0.26, 0.36, 0.19)), L("#e9e9e4")); }),
+  microondas: () => grp((b) => {
+    b.add(boxGeo(V(-0.32, 0, -0.22), V(0.32, 0.36, 0.22)), L("#f4f6f8"));
+    b.add(boxGeo(V(-0.29, 0.04, -0.225), V(0.12, 0.32, -0.22)), new THREE.MeshBasicMaterial({ color: "#ffd98a" }));
+    b.add(boxGeo(V(0.15, 0.06, -0.226), V(0.29, 0.3, -0.22)), L("#2b2d36"));
+    for (let i = 0; i < 4; i++) b.add(boxGeo(V(0.18, 0.1 + i * 0.05, -0.23), V(0.26, 0.13 + i * 0.05, -0.226)), L("#9aa3b5"));
+  }),
+  microondasQueimado: () => grp((b) => {
+    b.add(boxGeo(V(-0.32, 0, -0.22), V(0.32, 0.36, 0.22)), L("#3a3436"));
+    b.add(boxGeo(V(-0.29, 0.04, -0.225), V(0.12, 0.32, -0.22)), L("#1d1a1a"));
+    b.add(boxGeo(V(-0.34, 0.25, -0.3), V(0.1, 0.27, -0.24)).rotateZ(0.4), L("#5a5355"));
+  }),
+  avental: () => grp((b) => {
+    const sh = new THREE.Shape(); sh.moveTo(-0.16, 0.45); sh.lineTo(0.16, 0.45); sh.lineTo(0.2, 0.2); sh.bezierCurveTo(0.3, 0.1, 0.28, -0.3, 0.26, -0.42); sh.lineTo(-0.26, -0.42); sh.bezierCurveTo(-0.28, -0.3, -0.3, 0.1, -0.2, 0.2); sh.lineTo(-0.16, 0.45);
+    b.add(new THREE.ExtrudeGeometry(sh, { depth: 0.01, bevelEnabled: false }), L("#f6f1e4"));
+    b.add(boxGeo(V(-0.14, -0.2, 0.011), V(0.14, 0.0, 0.016)), L("#e8889f"));
+  }),
+  cesta: () => grp((b) => {
+    b.add(new THREE.CylinderGeometry(0.3, 0.25, 0.34, 24, 1, true).translate(0, 0.17, 0), L("#e9e2d3")); b.add(cyl(0.25, 0.25, 0.01, 24), L("#d9d2c3"));
+    ([["#e2453c", 0.1, 0.0], ["#3f6fb5", -0.1, 0.08], ["#f3d35a", 0.02, -0.1], ["#3fa45a", -0.05, -0.02]] as const).forEach(([c, x, z], i) => b.add(new THREE.SphereGeometry(0.15, 12, 8), L(c), new THREE.Matrix4().compose(V(x, 0.32 + i * 0.03, z), new THREE.Quaternion(), V(1, 0.5, 1))));
+  }),
+  contrato: () => grp((b) => { b.add(boxGeo(V(-0.21, 0, -0.28), V(0.21, 0.004, 0.28)), lam("ppContrato", () => ({ map: ctex("contrato", 384, 512, (g) => { g.fillStyle = "#ffffff"; g.fillRect(0, 0, 384, 512); g.font = "900 38px sans-serif"; g.fillStyle = "#1d1a2a"; g.textAlign = "center"; g.fillText("ACORDO DA GREVE", 192, 60); g.fillStyle = "#9aa3b5"; for (let y = 110; y < 420; y += 34) g.fillRect(30, y, 324, 6); g.fillStyle = "#1d1a2a"; g.fillRect(40, 470, 140, 3); g.fillRect(210, 470, 140, 3); }) }))); }),
+  carimbo: () => grp((b) => { b.add(boxGeo(V(-0.06, 0, -0.04), V(0.06, 0.03, 0.04)), L("#c0302c")); b.add(cyl(0.02, 0.02, 0.08, 10), L("#7a4f33"), at(0, 0.03, 0)); b.add(new THREE.SphereGeometry(0.035, 10, 8), L("#7a4f33"), at(0, 0.12, 0)); }),
+  marcaCarimbo: () => grp((b) => { b.add(boxGeo(V(-0.1, 0, -0.06), V(0.1, 0.002, 0.06)), lam("ppAprov", () => ({ map: textTex("aprovado", 256, 150, "#ffffff", "#d22d2d", "ACEITO", 70) }))); }),
+  miojo: () => grp((b) => { b.add(boxGeo(V(-0.07, 0, -0.05), V(0.07, 0.03, 0.05)), L("#f3c34b")); b.add(boxGeo(V(-0.07, 0.03, -0.05), V(0.07, 0.035, 0.05)), L("#e2453c")); }),
   lupa: () => grp((b) => { b.add(new THREE.TorusGeometry(0.12, 0.02, 8, 24), L("#2b2d36"), at(0, 0.3, 0)); b.add(cyl(0.02, 0.02, 0.2, 8), L("#7a4f33")); }),
 };
 

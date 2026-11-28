@@ -16,7 +16,7 @@ const SH_FELT: C3 = [0.62, 0.62, 0.7];
 export type Build = "adult" | "stout" | "kid";
 export type Outfit = {
   jacket: string; pants: string; boots: string; hat?: string | null; belt?: string | null; buttons?: string; rifle?: boolean;
-  sash?: string; sword?: boolean; glasses?: boolean; bobes?: boolean; apron?: string; rag?: boolean; coat?: string; helmet?: string; moustache?: string; skin?: string; head?: number; cap?: string; hair?: string; dress?: string;
+  sash?: string; sword?: boolean; glasses?: boolean; shades?: boolean; soot?: boolean; bobes?: boolean; apron?: string; rag?: boolean; coat?: string; helmet?: string; moustache?: string; skin?: string; head?: number; cap?: string; hair?: string; dress?: string;
   build?: Build;
 };
 type P2 = [number, number];
@@ -431,7 +431,7 @@ const hatOn = (p: Pen, o: Outfit, hp: P2[], H: Blob, cx: number, hc: number, lig
 // ---------------- bodies ----------------
 export type Arms = [P2[], P2[]];
 /** held prop; for the hammer the number is the strike 0 (raised) .. 1 (struck) */
-export type Prop = null | "icecream" | "shako" | "chinelo" | ["hammer", number];
+export type Prop = null | "icecream" | "shako" | "chinelo" | "megafone" | "celular" | "macos" | "caneta" | ["hammer", number];
 
 const BUILD: Record<Build, { a: number; torso: number; legs: number; tw: number }> = {
   adult: { a: 118, torso: 1.1, legs: 1.4, tw: 0.8 },
@@ -540,6 +540,15 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
     } else if (prop === "chinelo") {
       const S = sh(1);
       arms.push({ pts: [S, [tcx + 1.15 * T.a + 12 * u, S[1] - 0.2 * HH], [tcx + 1.2 * T.a + 18 * u, S[1] - 0.62 * HH]], front: true });
+    } else if (prop === "megafone") {
+      const S = sh(1);
+      arms.push({ pts: [S, [tcx + 1.05 * T.a + 6 * u, S[1] + 0.18 * HH], [300 + 0.62 * H.a, hc + 0.42 * H.b]], front: true });
+    } else if (prop === "celular") {
+      const S = sh(1);
+      arms.push({ pts: [S, [tcx + 1.2 * T.a + 10 * u, S[1] + 0.12 * HH], [300 + 0.98 * H.a, hc + 0.12 * H.b]], front: true });
+    } else if (prop === "caneta") {
+      const S = sh(1);
+      arms.push({ pts: [S, [tcx + 1.0 * T.a + 6 * u, S[1] + 0.4 * HH], [tcx + 0.55 * T.a, S[1] + 0.55 * HH]], front: true });
     } else if (prop === "icecream") {
       const S = sh(1);
       arms.push({ pts: [S, [tcx + 1.05 * T.a + 4 * u, S[1] + 0.45 * HH], [tcx + 0.5 * T.a, S[1] + 0.4 * HH]], front: true });
@@ -615,6 +624,9 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
       p.poly(inner, "#2f6fd0", 0);
       p.stroke([[hx - 6 * u, hy - 30 * u], [hx + 4 * u, hy - 58 * u], [hx + 14 * u, hy - 30 * u]], 4.5 * u, "#f4f1ea");
       p.dot(hx, hy, 5.5 * u);
+    } else if (prop === "caneta") {
+      p.band([[hx - 4 * u, hy + 4 * u], [hx + 14 * u, hy + 22 * u]], "#3f6fb5", 3.2 * u, 1.2 * u, "round");
+      p.dot(hx, hy, 5.5 * u);
     } else if (prop === "icecream") {
       p.poly([[hx - 8 * u, hy - 12 * u], [hx + 8 * u, hy - 12 * u], [hx, hy + 7 * u]], "#e0a35a", 1.8 * u);
       p.ell(hx, hy - 19 * u, 11 * u, 10 * u, "#f7c6d9", 2.2 * u);
@@ -640,11 +652,27 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
   const hp = blobPts(300, hc, H);
   p.shadedFill(hp, skin, mul(skin, SH_SKIN), light, H.a);
   p.inkRing(hp, ow, thick);
+  if (o.soot) { for (let k = 0; k < 7; k++) p.ell(300 + (rnd(seed, k) - 0.5) * 1.3 * H.a, hc + (rnd(seed, k + 9) - 0.4) * 0.8 * HH, (6 + 7 * rnd(seed, k + 3)) * u, (5 + 5 * rnd(seed, k + 5)) * u, "#3a3436", 0); }
   hatOn(p, o, hp, H, 300, hc, light, seed, facing, false);
   const brim = !!o.hat && o.hat !== "hair" && o.hat !== "bun" && o.hat !== "bonnet" && o.hat !== "cap";
   faceFront(p, 300, hc, W, expr, facing, look, lid, brim, skin, o.moustache, o.build === "stout", opts.talk ?? 0);
   if (o.bobes) { const cols = ["#f08ab0", "#7cc6ff", "#f3d35a", "#f08ab0", "#9be07a"]; for (let k = 0; k < 5; k++) { const bx = 300 + (k - 2) * 0.3 * H.a, by = hc - 0.43 * HH + Math.abs(k - 2) * 0.06 * HH; p.ell(bx, by, 0.11 * H.a, 0.075 * HH, cols[k], 2 * u); p.stroke([[bx - 0.12 * H.a, by], [bx + 0.12 * H.a, by]], 1.4 * u, mul(cols[k], [0.7, 0.7, 0.75])); } }
   if (o.helmet) { const hb = hc - 0.38 * HH; const hp2: P2[] = []; for (let i = 0; i <= 20; i++) { const a = Math.PI + (i / 20) * Math.PI; hp2.push([300 + Math.cos(a) * 1.08 * H.a, hb + Math.sin(a) * 0.55 * HH]); } p.poly(hp2, o.helmet, ow * 0.8); p.ell(300, hb + 2 * u, 1.3 * H.a, 0.07 * HH, o.helmet, ow * 0.7); p.ell(300, hb - 0.3 * HH, 0.14 * H.a, 0.12 * HH, "#f3d35a", 2 * u); }
+  if (prop === "macos") for (const [k, a] of arms.entries()) { const [hx, hy] = a.pts[2]; const c = k ? "#4f9e3a" : "#2f7a2c";
+    for (let j = 0; j < 5; j++) { const ang = -0.9 + j * 0.45; p.ell(hx + Math.sin(ang) * 16 * u, hy - 20 * u - Math.cos(ang) * 10 * u, 9 * u, 8 * u, c, 1.8 * u); }
+    p.band([[hx, hy + 6 * u], [hx, hy - 14 * u]], "#6fae4a", 3 * u, 1 * u, "round"); p.dot(hx, hy, 5.5 * u); }
+  if (o.shades) { for (const s2 of [-1, 1]) p.ell(300 + s2 * 0.27 * H.a + 3 * u * facing, hc - 0.03 * HH, 14 * u, 10 * u, "#1d1a2a", 2.4 * u); p.stroke([[300 - 0.27 * H.a + 13 * u, hc - 0.05 * HH], [300 + 0.27 * H.a - 13 * u, hc - 0.05 * HH]], 3 * u); }
+  if (prop === "megafone") { // por cima da cabeça: sai do canto da boca para fora
+    const ax = 300 + 0.42 * H.a, ay = hc + 0.34 * H.b, bx2 = 300 + 1.45 * H.a, by2 = hc + 0.12 * H.b;
+    p.poly([[ax, ay - 7 * u], [bx2, by2 - 26 * u], [bx2, by2 + 26 * u], [ax, ay + 7 * u]], "#f4f1ea", 2.6 * u);
+    p.ell(bx2, by2, 7 * u, 26 * u, "#e2453c", 2.4 * u);
+    p.band([[300 + 0.8 * H.a, hc + 0.3 * H.b], [300 + 0.8 * H.a, hc + 0.55 * H.b]], "#2b2d36", 5 * u, 1.4 * u, "round");
+    p.dot(300 + 0.8 * H.a, hc + 0.58 * H.b, 5.5 * u);
+  } else if (prop === "celular") {
+    const cx3 = 300 + 0.98 * H.a, cy3 = hc + 0.02 * H.b;
+    p.poly([[cx3 - 8 * u, cy3 - 24 * u], [cx3 + 8 * u, cy3 - 24 * u], [cx3 + 8 * u, cy3 + 14 * u], [cx3 - 8 * u, cy3 + 14 * u]], "#2b2d36", 2.2 * u);
+    p.dot(cx3 + 4 * u, cy3 + 18 * u, 5.5 * u);
+  }
   if (o.glasses) { for (const s2 of [-1, 1]) p.ell(300 + s2 * 0.26 * H.a + 3 * u * facing, hc - 0.02 * HH, 11 * u, 9 * u, null, 2.6 * u); p.stroke([[300 - 0.26 * H.a + 11 * u, hc - 0.02 * HH], [300 + 0.26 * H.a - 11 * u, hc - 0.02 * HH]], 2.2 * u); }
   if (expr === "cry") for (const s2 of [-1, 1]) { const tx = 300 + s2 * 0.3 * H.a; p.ell(tx, hc + 0.1 * HH, 4 * u, 7 * u, "#7cc6ff", 1.6 * u); p.ell(tx + s2 * 2 * u, hc + 0.22 * HH, 3.5 * u, 6 * u, "#7cc6ff", 1.6 * u); }
   if (opts.arms === "cover") for (const a of arms) if (a.front) drawArm(a);

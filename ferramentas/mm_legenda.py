@@ -9,7 +9,7 @@ T = json.load(open(f'mae/src/eps/{ep}_tempos.json')); E = json.load(open(f'{PAST
 import os
 SEMLEG = {f['i'] for f in json.load(open(f'{PASTA}/plano_audio.json'))['falas'] if f.get('leg') is False} if os.path.exists(f'{PASTA}/plano_audio.json') else set()
 BEEP = {f['i']: f['beep'] for f in json.load(open(f'{PASTA}/plano_audio.json'))['falas'] if f.get('beep')} if os.path.exists(f'{PASTA}/plano_audio.json') else {}
-COR = {'n': '&H00FFFFFF', 'd': '&H00E6A0C8', 'm': '&H00B07FFF', 'M': '&H00B07FFF', 'v': '&H0077E86A', 'c': '&H0077E86A', 'g': '&H00FFE0A0', 'e': '&H004FA0FF'}  # ASS = &HAABBGGRR
+COR = {'n': '&H00FFFFFF', 'd': '&H00E6A0C8', 'm': '&H00B07FFF', 'M': '&H00B07FFF', 'v': '&H0077E86A', 'c': '&H0077E86A', 'g': '&H00FFE0A0', 'e': '&H004FA0FF', 'l': '&H0060D0FF'}  # ASS = &HAABBGGRR
 AMARELO = '&H0036D8FF'
 def ts(t): t = max(0, t); h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60; return f'{h}:{m:02d}:{s:05.2f}'
 def ylegenda(t):

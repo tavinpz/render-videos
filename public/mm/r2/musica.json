@@ -1,0 +1,159 @@
+{
+ "burst_mudo": true,
+ "trechos": [
+  {
+   "de": 0,
+   "nome": "tensao",
+   "fade_in": 0.02
+  },
+  {
+   "de": 2,
+   "off": -0.3,
+   "nome": "cotidiano",
+   "fade_in": 0.05
+  },
+  {
+   "de": 6,
+   "nome": "tensao",
+   "fade_in": 0.1
+  },
+  {
+   "de": 6,
+   "off": 4.16,
+   "nome": "silencio"
+  },
+  {
+   "de": 7,
+   "off": 0.1,
+   "nome": "cotidiano",
+   "fade_in": 0.3
+  },
+  {
+   "de": 10,
+   "nome": "sonho",
+   "fade_in": 0.2
+  },
+  {
+   "de": 12,
+   "off": -0.4,
+   "nome": "tensao",
+   "fade_in": 0.1
+  },
+  {
+   "de": 14,
+   "off": 1.65,
+   "nome": "cotidiano",
+   "fade_in": 0.05
+  },
+  {
+   "de": 16,
+   "off": -0.6,
+   "nome": "silencio"
+  },
+  {
+   "de": 17,
+   "off": 0.1,
+   "nome": "cotidiano",
+   "fade_in": 0.15
+  }
+ ],
+ "extras": [
+  {
+   "k": "microfonia",
+   "fala": 1,
+   "off": -0.35,
+   "d": 0.5,
+   "g": 0.18
+  },
+  {
+   "k": "impacto",
+   "fala": 1,
+   "off": 1.83,
+   "g": 0.5
+  },
+  {
+   "k": "toalha",
+   "fala": 2,
+   "off": 0.2,
+   "g": 0.4
+  },
+  {
+   "k": "ring",
+   "fala": 5,
+   "off": -0.75,
+   "n": 2,
+   "g": 0.3
+  },
+  {
+   "k": "faisca",
+   "fala": 6,
+   "off": 2.96,
+   "g": 0.5
+  },
+  {
+   "k": "riser",
+   "fala": 6,
+   "off": 2.26,
+   "d": 1.85,
+   "g": 0.25
+  },
+  {
+   "k": "explosao",
+   "fala": 6,
+   "off": 4.19,
+   "g": 1.0
+  },
+  {
+   "k": "zumbido",
+   "fala": 6,
+   "off": 4.36,
+   "d": 1.6,
+   "g": 0.1
+  },
+  {
+   "k": "porta",
+   "fala": 7,
+   "off": -0.25,
+   "g": 1.0
+  },
+  {
+   "k": "impacto",
+   "fala": 10,
+   "off": -0.1,
+   "g": 0.5
+  },
+  {
+   "k": "carimbo",
+   "fala": 14,
+   "off": 1.52,
+   "g": 1.0
+  },
+  {
+   "k": "drone",
+   "fala": 15,
+   "off": -0.3,
+   "d": 0.6,
+   "g": 0.25
+  },
+  {
+   "k": "impacto",
+   "fala": 15,
+   "off": 1.21,
+   "g": 0.45
+  },
+  {
+   "k": "grilo",
+   "fala": 16,
+   "off": -0.7,
+   "d": 2.4,
+   "g": 0.6
+  },
+  {
+   "k": "drone",
+   "fala": 16,
+   "off": -0.7,
+   "d": 1.6,
+   "g": 0.25
+  }
+ ]
+}

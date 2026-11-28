@@ -24,7 +24,7 @@ def ir(dur, k, brilho):
     early = np.zeros_like(x)
     for d, g in [(0.011, 0.5), (0.017, 0.4), (0.023, 0.33), (0.031, 0.25)]: early[int(d * SR)] += g
     x = x + early * 3; return x / np.sqrt(np.sum(x ** 2))
-SALA = {'maternidade': (ir(0.7, 7, 6500), 0.22), 'raiox': (ir(0.45, 11, 4000), 0.18), 'quarto': (ir(0.4, 12, 4500), 0.15), 'tribunal': (ir(1.6, 3.5, 5000), 0.3)}
+SALA = {'frente': (ir(0.25, 22, 5000), 0.08), 'rua': (ir(0.3, 20, 5000), 0.08), 'cozinha': (ir(0.55, 9, 6000), 0.2), 'mercado': (ir(1.1, 5, 5000), 0.26), 'sala': (ir(0.4, 12, 4500), 0.14), 'maternidade': (ir(0.7, 7, 6500), 0.22), 'raiox': (ir(0.45, 11, 4000), 0.18), 'quarto': (ir(0.4, 12, 4500), 0.15), 'tribunal': (ir(1.6, 3.5, 5000), 0.3)}
 def reverb(x, cena):
     h, m = SALA.get(cena, SALA['quarto']); w = signal.fftconvolve(x, h)[:len(x) + int(0.4 * SR)]
     return np.pad(x, (0, len(w) - len(x))) * (1 - m * 0.4) + w * m
@@ -47,7 +47,11 @@ for f in PL['falas']:
     else:
         if f.get('drive'): k = 1 + 3 * f['drive']; a = np.tanh(a * k) / np.tanh(k) * 0.9
         a = a + filt(a, 'bandpass', [1800, 4200]) * 0.2
-        a = reverb(a, cena_de(f['a']))
+        if f.get('fxv') == 'megafone':   # passa-banda + saturação + eco de rua
+            a = filt(a, 'bandpass', [500, 3400], 4); a = np.tanh(a * 6) / 1.6; a = reverb(a, 'mercado')
+        elif f.get('fxv') == 'telefone':
+            a = filt(a, 'bandpass', [350, 3200], 4); a = np.tanh(a * 2.5) / 1.4 + filt(ruido(len(a) / SR), 'highpass', 4000)[:len(a)] * 0.004
+        else: a = reverb(a, cena_de(f['a']))
     n = len(a); env = np.ones(n)
     if f.get('beep'):   # PIIII por cima do final da fala
         i0 = int(f['beep'] * (f['b'] - f['a']) * SR); env[i0:] = 0.0
@@ -92,6 +96,21 @@ for p in EV['planos']:
         if rng.random() < 0.6: poe(AMB, reverb(choro_bebe(min(1.6, d)), 'maternidade'), a + 0.3, 0.018, -0.6)
     elif cena == 'raiox':
         tt = np.arange(int(d * SR)) / SR; poe(AMB, (np.sin(2 * np.pi * 100 * tt) + 0.3 * signal.sawtooth(2 * np.pi * 120 * tt)) * 0.5, a, 0.03)
+    elif cena in ('frente', 'rua'):
+        poe(AMB, filt(ruido(d), 'bandpass', [80, 900]) * 0.6, a, 0.06)   # rua ao longe
+        t = a + rng.uniform(0.2, 0.8)
+        while t < b:   # passarinho
+            dd = 0.09; tt = np.arange(int(dd * SR)) / SR; f0 = rng.uniform(3200, 4600)
+            poe(AMB, np.sin(2 * np.pi * (f0 + 900 * np.sin(tt * 70)) * tt) * np.hanning(len(tt)), t, 0.012, rng.uniform(-0.7, 0.7)); t += rng.uniform(0.5, 1.4)
+    elif cena == 'cozinha':
+        poe(AMB, filt(ruido(d), 'bandpass', [2000, 7000]) * 0.25, a, 0.04)   # chiado de panela
+        poe(AMB, filt(ruido(d), 'bandpass', [200, 2500]) * 0.5, a, 0.03, 0.6)  # TV na sala
+    elif cena == 'mercado':
+        poe(AMB, reverb(filt(ruido(d), 'bandpass', [250, 1500]), 'mercado')[:int(d * SR)] * 0.8, a, 0.08)
+        t = a + 0.4
+        while t < b: poe(AMB, bip(2400, 0.09), t, 0.03, -0.5); t += 1.3
+    elif cena == 'sala':
+        poe(AMB, filt(ruido(d), 'bandpass', [300, 3000]) * 0.4, a, 0.04, -0.5)
     elif cena == 'quarto':
         poe(AMB, grilos(d), a, 0.05, 0.5)
         t = a
@@ -130,7 +149,8 @@ for p in EV['planos']:
     if p['flash']: poe(FOL, brilho(), a, 0.35)
     for k in p['kicks']: poe(FOL, impacto(), k, 0.45)
     for f in p['fx']:
-        if f['k'] == 'burst': poe(FOL, chinelada(), f['t'], 0.8, rng.uniform(-0.3, 0.3))
+        if f['k'] == 'burst' and MAPA.get('burst_mudo'): pass
+        elif f['k'] == 'burst': poe(FOL, chinelada(), f['t'], 0.8, rng.uniform(-0.3, 0.3))
         elif f['k'] == 'stars': poe(FOL, brilho(0.7), f['t'], 0.3)
         elif f['k'] == 'puff': poe(FOL, filt(ruido(0.4), 'bandpass', [300, 1800]) * np.hanning(int(0.4 * SR)), f['t'], 0.3)
     if p['shake']: poe(FOL, tecido(), a + 0.15, 0.25)
@@ -143,6 +163,35 @@ for e in MAPA.get('extras', []):
         dd = e.get('d', 1.0); tt = np.arange(int(dd * SR)) / SR
         x = (np.sin(2 * np.pi * 55 * tt) + 0.5 * np.sin(2 * np.pi * 82.5 * tt) + 0.3 * filt(ruido(dd), 'lowpass', 400)) * np.minimum(1, tt * 8) * np.minimum(1, (dd - tt) * 8)
         poe(FOL, x, t, e.get('g', 0.4)); continue
+    if e['k'] == 'explosao':
+        tt = np.arange(int(1.6 * SR)) / SR
+        x = np.sin(2 * np.pi * (38 + 60 * np.exp(-tt * 9)) * tt) * np.exp(-tt * 3) + filt(ruido(1.6), 'lowpass', 2500) * np.exp(-tt * 5) * 0.9
+        poe(FOL, np.tanh(x * 2), t, e.get('g', 1.0)); continue
+    if e['k'] == 'zumbido':
+        dd = e.get('d', 1.5); tt = np.arange(int(dd * SR)) / SR
+        poe(FOL, np.sin(2 * np.pi * 3900 * tt) * np.minimum(1, tt * 20) * np.exp(-tt * 1.2), t, e.get('g', 0.12)); continue
+    if e['k'] == 'microfonia':
+        dd = e.get('d', 0.6); tt = np.arange(int(dd * SR)) / SR
+        poe(FOL, np.sin(2 * np.pi * (2600 + 400 * tt / dd) * tt) * np.minimum(1, tt * 6) * np.minimum(1, (dd - tt) * 10), t, e.get('g', 0.2)); continue
+    if e['k'] == 'ring':   # celular tocando (duas notas)
+        for j in range(e.get('n', 2)):
+            tt = np.arange(int(0.18 * SR)) / SR
+            for k2, f0 in enumerate((1320, 1760)): poe(FOL, np.sin(2 * np.pi * f0 * tt) * np.hanning(len(tt)), t + j * 0.42 + k2 * 0.19, e.get('g', 0.25), 0.4)
+        continue
+    if e['k'] == 'grilo':
+        poe(FOL, grilos(e.get('d', 2.0)), t, e.get('g', 0.5), 0.3); continue
+    if e['k'] == 'porta':
+        tt = np.arange(int(0.5 * SR)) / SR
+        x = filt(ruido(0.5), 'lowpass', 1200) * np.exp(-tt * 14) + np.sin(2 * np.pi * 70 * tt) * np.exp(-tt * 10)
+        poe(FOL, reverb(x, 'cozinha'), t, e.get('g', 0.9)); continue
+    if e['k'] == 'faisca':
+        for j in range(8): poe(FOL, filt(ruido(0.03), 'highpass', 3000) * np.hanning(int(0.03 * SR)), t + j * rng.uniform(0.04, 0.1), e.get('g', 0.5) * rng.uniform(0.5, 1)); continue
+        continue
+    if e['k'] == 'carimbo':
+        tt = np.arange(int(0.3 * SR)) / SR
+        poe(FOL, reverb(filt(ruido(0.3), 'lowpass', 900) * np.exp(-tt * 30) + np.sin(2 * np.pi * 90 * tt) * np.exp(-tt * 25), 'cozinha'), t, e.get('g', 0.9)); continue
+    if e['k'] == 'toalha':
+        poe(FOL, tecido(), t, e.get('g', 0.4)); continue
     som = {'coral': lambda: coral(e.get('d', 2.0)), 'riser': lambda: riser(e.get('d', 1.2)), 'chinelada': chinelada, 'impacto': impacto, 'brilho': brilho}[e['k']]()
     poe(FOL, som, t, e.get('g', 0.5))
 

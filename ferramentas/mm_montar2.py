@@ -23,7 +23,7 @@ def palavras(txt, a, b):
     return out
 falas, t_fim, plano = [], 0.0, []
 for i, f in enumerate(rot):
-    spec = tl['falas'][i]; a = carrega(arq[f['c']], VEL.get(f['q'], 1.0))
+    spec = tl['falas'][i]; a = carrega(arq[f['c']], spec.get('vel', VEL.get(f['q'], 1.0)))
     if spec.get('tom'):  # voz fininha (sobe o tom sem mudar o tempo)
         sf.write('/tmp/_t.wav', a, SR); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', '/tmp/_t.wav', '-af', f"rubberband=pitch={spec['tom']}", '/tmp/_t2.wav'], check=True); a, _ = sf.read('/tmp/_t2.wav', dtype='float32')
     d = len(a) / SR

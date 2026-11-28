@@ -5,7 +5,7 @@ import { Batch, boxGeo, V, lam, house } from "./build";
 import { ctex, rep, grassHD, roofHD } from "./paint";
 import { D0, V3, hh } from "./base";
 
-export type SetName = "cozinha" | "sala" | "quarto" | "mercado" | "escola" | "estudio" | "rua" | "quintal" | "posto" | "maternidade" | "raiox" | "bercario";
+export type SetName = "cozinha" | "sala" | "quarto" | "mercado" | "escola" | "estudio" | "rua" | "quintal" | "posto" | "maternidade" | "raiox" | "bercario" | "frente";
 export const SETS: Record<SetName, { o: V3; ext: boolean }> = {
   cozinha: { o: [0, 0, 0], ext: false },
   sala: { o: [200, 0, 0], ext: false },
@@ -19,6 +19,7 @@ export const SETS: Record<SetName, { o: V3; ext: boolean }> = {
   bercario: { o: [1800, 0, 0], ext: false },
   rua: { o: [0, 0, -700], ext: true },
   quintal: { o: [700, 0, -700], ext: true },
+  frente: { o: [1400, 0, -700], ext: true },
 };
 
 const at = (x: number, y: number, z: number) => new THREE.Matrix4().makeTranslation(x, y, z);
@@ -315,6 +316,49 @@ const xrayTex = () => ctex("raiox", 512, 640, (g) => {
 export const buildSetsV2 = (root: THREE.Object3D) => {
   const m = mats(), b = new Batch();
   const L = (c: string) => lam("v2" + c, () => ({ color: c }));
+  // FRENTE DA CASA: casa térrea salmão com área de piso vermelho, muro baixo chapiscado, calçada, rua, vizinhos, poste
+  {
+    const o = V(...SETS.frente.o);
+    b.add(quadUp(o.x - 300, o.x + 300, o.z - 300, o.z + 400, 150, 175, -0.02), lam("grassHD", () => ({ map: grassHD() })));
+    b.add(quadUp(o.x - 60, o.x + 60, o.z - 9, o.z - 2.9, 30, 3, 0.0), lam("mm_asfalto", () => ({ map: rep(asphalt(), 30, 2) })));
+    b.add(quadUp(o.x - 60, o.x + 60, o.z - 2.9, o.z - 0.05, 40, 1, 0.004), lam("v2_calcada", () => ({ map: rep(tiles("#d6d0c4", "#cbc4b6", 4), 40, 1) })));
+    b.add(boxGeo(V(o.x - 60, 0, o.z - 2.95), V(o.x + 60, 0.08, o.z - 2.85)), L("#bdb5a6"));
+    b.add(quadUp(o.x - 4.2, o.x + 4.2, o.z - 0.05, o.z + 3.2, 8, 3, 0.006), lam("v2_pisoVerm", () => ({ map: rep(tiles("#b8453a", "#a83d33", 4), 8, 3) })));
+    const par = lam("v2_salmao", () => ({ map: rep(wallTex("#f2b49a"), 3, 1) }));
+    const zf = o.z + 3.2;
+    b.add(boxGeo(V(o.x - 4.4, 0, zf), V(o.x - 1.0, 3.3, zf + 0.25)), par);
+    b.add(boxGeo(V(o.x + 0.0, 0, zf), V(o.x + 4.4, 3.3, zf + 0.25)), par);
+    b.add(boxGeo(V(o.x - 1.0, 2.2, zf), V(o.x + 0.0, 3.3, zf + 0.25)), par);
+    b.add(boxGeo(V(o.x - 1.0, 0, zf + 0.12), V(o.x + 0.0, 2.2, zf + 0.18)), L("#8a5a34"));
+    b.add(new THREE.SphereGeometry(0.04, 10, 8), m.metal, at(o.x - 0.15, 1.05, zf + 0.1));
+    b.add(boxGeo(V(o.x - 4.5, 3.3, zf - 0.1), V(o.x + 4.5, 3.75, zf + 0.35)), L("#efe3c8")); // platibanda
+    b.add(boxGeo(V(o.x - 4.4, 0, zf + 0.25), V(o.x + 4.4, 3.75, zf + 6)), par);
+    // janela basculante com grade
+    b.add(boxGeo(V(o.x + 1.0, 1.1, zf - 0.02), V(o.x + 3.0, 2.3, zf + 0.01)), m.glass);
+    for (let i = 0; i <= 8; i++) b.add(boxGeo(V(o.x + 1.0 + i * 0.25 - 0.012, 1.05, zf - 0.07), V(o.x + 1.0 + i * 0.25 + 0.012, 2.35, zf - 0.04)), L("#2b2d36"));
+    b.add(boxGeo(V(o.x + 0.95, 1.0, zf - 0.1), V(o.x + 3.05, 1.08, zf)), m.white);
+    // número, interfone, vaso, mangueira enrolada
+    b.add(boxGeo(V(o.x - 2.4, 2.4, zf - 0.03), V(o.x - 1.8, 2.8, zf - 0.01)), lam("v2_num", () => ({ map: textTex("num47", 128, 96, "#2f5fb0", "#ffffff", "47", 70) })));
+    for (const [x, c] of [[-3.6, "#c8643f"], [3.7, "#b8553a"]] as const) { b.add(cyl(0.22, 0.17, 0.4, 16), L(c), at(o.x + x, 0, zf - 0.4)); b.add(new THREE.IcosahedronGeometry(0.38, 1), m.leafA, at(o.x + x, 0.7, zf - 0.4)); }
+    // muro baixo chapiscado com portão aberto
+    const muro = lam("v2_muro", () => ({ map: rep(wallTex("#e9e1cf"), 4, 1) }));
+    b.add(boxGeo(V(o.x - 4.4, 0, o.z - 0.25), V(o.x - 0.8, 1.05, o.z - 0.05)), muro);
+    b.add(boxGeo(V(o.x + 0.8, 0, o.z - 0.25), V(o.x + 4.4, 1.05, o.z - 0.05)), muro);
+    b.add(boxGeo(V(o.x - 4.4, 0, o.z - 0.25), V(o.x - 4.2, 1.05, zf)), muro);
+    b.add(boxGeo(V(o.x + 4.2, 0, o.z - 0.25), V(o.x + 4.4, 1.05, zf)), muro);
+    for (let i = 0; i < 7; i++) b.add(boxGeo(V(o.x + 0.8 + i * 0.12, 0.05, o.z + 0.0 + i * 0.1), V(o.x + 0.82 + i * 0.12, 1.0, o.z + 0.02 + i * 0.1)), L("#2b2d36"));
+    // poste com fios e orelhão de árvore
+    b.add(cyl(0.12, 0.09, 7.5, 10), L("#bdb5a6"), at(o.x - 5.6, 0, o.z - 2.4));
+    b.add(boxGeo(V(o.x - 6.4, 6.8, o.z - 2.45), V(o.x - 4.8, 6.9, o.z - 2.35)), L("#9a948a"));
+    for (const dz of [-0.06, 0.06]) b.add(boxGeo(V(o.x - 60, 6.95, o.z - 2.4 + dz), V(o.x + 60, 6.97, o.z - 2.39 + dz)), m.dark);
+    tree(b, m, o.x + 6.2, o.z - 1.6, 0.8, 4);
+    // vizinhos
+    let si = 2;
+    for (const x of [-10.5, 10.5, -19.5, 19.5]) { house(b, o.x + x, o.z + 6.5, 0, 8, 8, [3.4, 4.2][si % 2], si); si++; }
+    for (const x of [-12, -4, 4, 12]) house(b, o.x + x, o.z - 17, Math.PI, 8, 8, 3.6, si++);
+    const hm = [lam("hillA", () => ({ color: "#78b257" })), lam("hillB", () => ({ color: "#6aa24e" }))];
+    ([[-90, 200, 120, 40, 60], [80, 230, 140, 46, 70]] as const).forEach(([x, z, sx, sy, sz], i) => b.add(new THREE.SphereGeometry(1, 28, 14, 0, Math.PI * 2, 0, Math.PI / 2), hm[i % 2], new THREE.Matrix4().compose(V(o.x + x, -1, o.z + z), new THREE.Quaternion(), V(sx, sy, sz))));
+  }
   // MATERNIDADE: azulejo verde-água até 1,4 m, tinta creme em cima, piso de granilite, cama, berço, monitor, soro, cortina, ar-condicionado, TV de tubo
   {
     const o = V(...SETS.maternidade.o);
