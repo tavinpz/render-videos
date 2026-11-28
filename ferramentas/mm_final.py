@@ -30,7 +30,7 @@ for t, k in marcas:
         if z: blocos.append((t0, t)); z = False
         else: t0, z = t, True
 if z: blocos.append((t0, TOT - LOOP))
-expr = '1+0.12*(' + '+'.join(f'between(it,{a:.3f},{b - 0.001:.3f})' for a, b in blocos) + ')' if blocos else '1'
+expr = '1' if os.environ.get('NOZOOM') else '1+0.12*(' + '+'.join(f'between(it,{a:.3f},{b - 0.001:.3f})' for a, b in blocos) + ')' if blocos else '1'
 vf = ((f"[0:v]split[a][b];[a]trim=0:{TOT - LOOP:.3f},setpts=PTS-STARTPTS[m];[b]trim=0:{LOOP},setpts=PTS-STARTPTS[h];[m][h]concat=n=2:v=1[c];") if LOOP else f"[0:v]trim=0:{TOT:.3f},setpts=PTS-STARTPTS[c];")+(
       f"[c]zoompan=z='{expr}':x='iw/2-iw/zoom/2':y='ih*0.62-ih*0.62/zoom':d=1:s=1080x1920:fps=30,"
       f"ass={PASTA}/leg.ass:fontsdir=mae/fontes[v]")

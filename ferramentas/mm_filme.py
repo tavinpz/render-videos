@@ -139,6 +139,10 @@ for e in MAPA.get('extras', []):
     if e['k'] == 'bebes':
         for j in range(e.get('n', 6)): poe(FOL, reverb(choro_bebe(e.get('d', 2.0)), 'quarto'), t + j * 0.13, e.get('g', 0.5) * (0.7 + 0.3 * rng.random()), rng.uniform(-0.8, 0.8))
         continue
+    if e['k'] == 'drone':
+        dd = e.get('d', 1.0); tt = np.arange(int(dd * SR)) / SR
+        x = (np.sin(2 * np.pi * 55 * tt) + 0.5 * np.sin(2 * np.pi * 82.5 * tt) + 0.3 * filt(ruido(dd), 'lowpass', 400)) * np.minimum(1, tt * 8) * np.minimum(1, (dd - tt) * 8)
+        poe(FOL, x, t, e.get('g', 0.4)); continue
     som = {'coral': lambda: coral(e.get('d', 2.0)), 'riser': lambda: riser(e.get('d', 1.2)), 'chinelada': chinelada, 'impacto': impacto, 'brilho': brilho}[e['k']]()
     poe(FOL, som, t, e.get('g', 0.5))
 
