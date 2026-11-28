@@ -1,0 +1,23 @@
+{
+ "falas": [
+  {"c":"g_00","q":"n","txt":"Nessa cidade, a mãe pode entrar em greve.","ex":0.55,"cfg":0.45},
+  {"c":"g_01","q":"M","txt":"A partir de hoje, nessa casa, ninguém tem mãe!","ex":0.95,"cfg":0.3},
+  {"c":"g_02","q":"n","txt":"Hora um.","ex":0.5,"cfg":0.5},
+  {"c":"g_03","q":"v","txt":"Amor, cadê minha cueca?","ex":0.7,"cfg":0.35},
+  {"c":"g_04","q":"M","txt":"Pergunta pra tua mãe.","ex":0.6,"cfg":0.4},
+  {"c":"g_05","q":"d","txt":"Também tô em greve, meu filho.","ex":0.5,"cfg":0.45},
+  {"c":"g_06","q":"n","txt":"Hora três. O Davi fez miojo no micro-ondas... com o garfo dentro.","ex":0.6,"cfg":0.45},
+  {"c":"g_07","q":"e","txt":"Cadê a mãe de vocês?!","ex":0.95,"cfg":0.3},
+  {"c":"g_08","q":"c","txt":"Em greve.","ex":0.6,"cfg":0.4},
+  {"c":"g_09","q":"e","txt":"Puta merda... a minha também.","ex":0.7,"cfg":0.35},
+  {"c":"g_10","q":"n","txt":"No segundo dia, a cidade parou.","ex":0.75,"cfg":0.4},
+  {"c":"g_11","q":"l","txt":"Qual desses é a salsinha, desgraça?!","ex":0.95,"cfg":0.3},
+  {"c":"g_12","q":"M","txt":"Domingo de folga. Ninguém grita mãe, cadê. E quem sujar, lava.","ex":0.75,"cfg":0.35},
+  {"c":"g_13","q":"v","txt":"Isso é um absurdo!","ex":0.85,"cfg":0.3},
+  {"c":"g_14","q":"v","txt":"Tá bom, caralho, tá bom!","ex":0.95,"cfg":0.3},
+  {"c":"g_15","q":"n","txt":"Uma semana depois, o pai entrou em greve.","ex":0.5,"cfg":0.5},
+  {"c":"g_16","q":"n","txt":"Ninguém percebeu.","ex":0.4,"cfg":0.55},
+  {"c":"g_17","q":"M","txt":"Ué... ele mora aqui?","ex":0.6,"cfg":0.4},
+  {"c":"g_18","q":"n","txt":"Comenta greve se a sua mãe merecia.","ex":0.55,"cfg":0.45}
+ ]
+}
