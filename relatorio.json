@@ -1,0 +1,37 @@
+{
+ "info": {
+  "pt_br_arquivos": [
+   ".gitattributes",
+   "README.md",
+   "grapheme_mtl_merged_expanded_v1.json",
+   "s3gen_v3.pt",
+   "s3gen_v3.safetensors",
+   "t3_pt_br.safetensors"
+  ],
+  "modelo": "pt-br:t3_pt_br.safetensors",
+  "s3gen": "pack v3 (faltando 2, sobrando 0)"
+ },
+ "sr": 24000,
+ "falas": [
+  {
+   "i": 0,
+   "c": "g_08",
+   "q": "c",
+   "tomada": 3,
+   "sim": 1.0,
+   "dur": 1.36,
+   "nota": 0.847,
+   "ouvido": "Tá em greve!"
+  },
+  {
+   "i": 1,
+   "c": "g_12",
+   "q": "M",
+   "tomada": 1,
+   "sim": 0.966,
+   "dur": 5.4,
+   "nota": 0.966,
+   "ouvido": "Vou domingo de folga, ninguém grita mãe, cadê e quem sujar lava."
+  }
+ ]
+}
