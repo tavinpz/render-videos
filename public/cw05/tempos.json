@@ -1,0 +1,460 @@
+{
+ "total": 489.456,
+ "blocos": [
+  {
+   "cena": "gancho",
+   "ini": 0.6,
+   "fim": 34.533,
+   "falas": [
+    {
+     "t": 0.6,
+     "d": 7.327,
+     "txt": "This is the SR-71 Blackbird. The fastest jet ever built. More than three times the speed of sound."
+    },
+    {
+     "t": 8.347,
+     "d": 7.709,
+     "txt": "And before every single flight, a cart rolls underneath it... carrying two Buick V8s from a nineteen sixties muscle car."
+    },
+    {
+     "t": 16.476,
+     "d": 4.975,
+     "txt": "No mufflers. Flames shooting out the side. The whole ramp sounds like a drag strip."
+    },
+    {
+     "t": 21.87,
+     "d": 3.735,
+     "txt": "Those two car engines are the only way this airplane can start."
+    },
+    {
+     "t": 26.025,
+     "d": 7.188,
+     "txt": "A jet that could outrun missiles couldn't turn its own engines over. And the reason says everything about how it was built."
+    }
+   ]
+  },
+  {
+   "cena": "titulo",
+   "ini": 34.533,
+   "fim": 39.539,
+   "falas": [
+    {
+     "t": 34.533,
+     "d": 4.236,
+     "txt": "So let's open it up. Because the problem starts with the engine itself."
+    }
+   ]
+  },
+  {
+   "cena": "normal",
+   "ini": 39.539,
+   "fim": 76.247,
+   "falas": [
+    {
+     "t": 39.539,
+     "d": 2.008,
+     "txt": "First, how does any jet engine start?"
+    },
+    {
+     "t": 41.967,
+     "d": 7.641,
+     "txt": "A jet can't just spark and go. The compressor up front has to already be spinning, fast, to squeeze enough air into the engine."
+    },
+    {
+     "t": 50.028,
+     "d": 7.16,
+     "txt": "Only then can you add fuel, light it, and let the hot gas spin the turbine, which keeps the compressor turning on its own."
+    },
+    {
+     "t": 57.607,
+     "d": 9.484,
+     "txt": "So every jet needs a push to get going. An airliner gets it from a small extra engine in the tail, the A P U, that blows air into a starter."
+    },
+    {
+     "t": 67.511,
+     "d": 4.308,
+     "txt": "Lots of fighters carry their own starter too. Press a button, and you're running."
+    },
+    {
+     "t": 72.239,
+     "d": 3.238,
+     "txt": "The Blackbird had nothing like that. And that was a decision."
+    }
+   ]
+  },
+  {
+   "cena": "j58",
+   "ini": 76.247,
+   "fim": 123.89,
+   "falas": [
+    {
+     "t": 76.247,
+     "d": 9.139,
+     "txt": "Each SR-71 is pushed by a Pratt and Whitney J fifty eight. Thirty two thousand five hundred pounds of thrust, with the afterburner."
+    },
+    {
+     "t": 85.806,
+     "d": 8.626,
+     "txt": "And it's a strange engine. At Mach three, tubes route air around the core, straight to the afterburner. Some people call it a turbo ramjet."
+    },
+    {
+     "t": 94.852,
+     "d": 8.844,
+     "txt": "It was built to run for hours at temperatures that would wreck an ordinary jet. So everything inside is heavy, thick, and hard to turn."
+    },
+    {
+     "t": 104.116,
+     "d": 7.972,
+     "txt": "For comparison, a car engine idles at around seven hundred. This engine needs more than four times that, just to light."
+    },
+    {
+     "t": 112.508,
+     "d": 5.845,
+     "txt": "To start, it has to be spun up to three thousand two hundred R P M before it can keep itself going."
+    },
+    {
+     "t": 118.774,
+     "d": 4.346,
+     "txt": "Getting that much metal to that speed takes more than six hundred horsepower."
+    }
+   ]
+  },
+  {
+   "cena": "peso",
+   "ini": 123.89,
+   "fim": 162.694,
+   "falas": [
+    {
+     "t": 123.89,
+     "d": 4.256,
+     "txt": "Now, Lockheed's Kelly Johnson could have put a starter on board. He didn't."
+    },
+    {
+     "t": 128.565,
+     "d": 8.386,
+     "txt": "On a plane like this, every pound is a problem. Weight needs fuel. More fuel is more weight. And weight costs speed and altitude."
+    },
+    {
+     "t": 137.371,
+     "d": 11.341,
+     "txt": "And it wouldn't be a small starter. The starter in your car makes a couple of horsepower. This job needs six hundred. Build that into the airplane, and you carry it to Mach three on every mission."
+    },
+    {
+     "t": 149.132,
+     "d": 6.672,
+     "txt": "And a starter only does its job once per flight, on the ground, at a base the crew already controls."
+    },
+    {
+     "t": 156.224,
+     "d": 5.7,
+     "txt": "So the starter stayed on the ground. The airplane would bring the engines. The base would bring the muscle."
+    }
+   ]
+  },
+  {
+   "cena": "ar",
+   "ini": 162.694,
+   "fim": 187.743,
+   "falas": [
+    {
+     "t": 162.694,
+     "d": 6.675,
+     "txt": "The normal way to do that is an air cart. A ground unit that blows compressed air into the engine's starter."
+    },
+    {
+     "t": 169.789,
+     "d": 5.866,
+     "txt": "But the J fifty eight was so big and so stubborn that a standard cart couldn't spin it fast enough."
+    },
+    {
+     "t": 176.075,
+     "d": 6.312,
+     "txt": "Years later, away from home base, crews would hook four of those carts together, just to start one engine."
+    },
+    {
+     "t": 182.807,
+     "d": 4.165,
+     "txt": "In the early nineteen sixties, they needed something that worked right now."
+    }
+   ]
+  },
+  {
+   "cena": "hotrod",
+   "ini": 187.743,
+   "fim": 237.13,
+   "falas": [
+    {
+     "t": 187.743,
+     "d": 1.964,
+     "txt": "So the answer came from the drag strip."
+    },
+    {
+     "t": 190.127,
+     "d": 6.43,
+     "txt": "Kurtis, a California shop famous for building race cars, built a start cart with a hot rod heart."
+    },
+    {
+     "t": 196.977,
+     "d": 8.636,
+     "txt": "Inside, two Buick nailhead V8s. Four hundred and one cubic inches each. About three hundred twenty five horsepower apiece."
+    },
+    {
+     "t": 206.033,
+     "d": 8.759,
+     "txt": "The same engine you'd find in a Buick Wildcat or a Riviera. Two of them, side by side. More than six hundred horsepower together."
+    },
+    {
+     "t": 215.211,
+     "d": 12.338,
+     "txt": "And Buick wasn't a random pick. The nailhead was famous for torque. Around four hundred forty five pound feet from the four oh one. Exactly what you need to turn something heavy from a dead stop."
+    },
+    {
+     "t": 227.969,
+     "d": 8.391,
+     "txt": "If you like machines that make no sense until you see why, this channel is built for you. Hit subscribe, because it gets louder from here."
+    }
+   ]
+  },
+  {
+   "cena": "caminho",
+   "ini": 237.13,
+   "fim": 275.893,
+   "falas": [
+    {
+     "t": 237.13,
+     "d": 2.984,
+     "txt": "Here's how the power gets from a car engine into a jet."
+    },
+    {
+     "t": 240.534,
+     "d": 7.449,
+     "txt": "Each V8 drives its own automatic transmission. A thick toothed belt ties the two together, so they pull as one."
+    },
+    {
+     "t": 248.403,
+     "d": 3.827,
+     "txt": "Then a gearbox turns all that power ninety degrees. Straight up."
+    },
+    {
+     "t": 252.65,
+     "d": 8.548,
+     "txt": "Up comes a steel shaft, through a small panel in the belly of the engine, and it locks into a drive gear only about three inches across."
+    },
+    {
+     "t": 261.618,
+     "d": 8.159,
+     "txt": "Three steel pegs line it up. Three little switches have to close before a light on the cart says: probe engaged. Starter ready."
+    },
+    {
+     "t": 270.197,
+     "d": 4.926,
+     "txt": "Six hundred horsepower, going into the airplane through a gear the size of a coaster."
+    }
+   ]
+  },
+  {
+   "cena": "partida",
+   "ini": 275.893,
+   "fim": 306.735,
+   "falas": [
+    {
+     "t": 275.893,
+     "d": 4.174,
+     "txt": "Now, the start. The pilot calls on the intercom: Engage Buicks."
+    },
+    {
+     "t": 280.486,
+     "d": 7.366,
+     "txt": "The operator drops the cart into gear and brings both engines up, holding the torque at around seven hundred pound feet."
+    },
+    {
+     "t": 288.272,
+     "d": 5.944,
+     "txt": "Too much, and the shaft can kick out of the socket. Too little, and the engine heats up while it barely turns."
+    },
+    {
+     "t": 294.636,
+     "d": 7.532,
+     "txt": "The Buicks scream up to around four thousand eight hundred R P M. Their redline. Open headers, flames out the side."
+    },
+    {
+     "t": 302.588,
+     "d": 3.377,
+     "txt": "And slowly, the giant J fifty eight starts to wind up."
+    }
+   ]
+  },
+  {
+   "cena": "fogo",
+   "ini": 306.735,
+   "fim": 337.652,
+   "falas": [
+    {
+     "t": 306.735,
+     "d": 3.733,
+     "txt": "But here's the catch. Spinning the engine is only half the problem."
+    },
+    {
+     "t": 310.889,
+     "d": 8.52,
+     "txt": "The SR-71 burns a special fuel called J P seven. It was made for an airplane whose skin gets hotter than an oven."
+    },
+    {
+     "t": 319.829,
+     "d": 8.127,
+     "txt": "So it's designed to be very hard to light. Fuel specialists even tested it with a burner, to make sure it was hard enough to ignite."
+    },
+    {
+     "t": 328.375,
+     "d": 8.507,
+     "txt": "That's perfect when the airplane is cooking at Mach three. It's a nightmare when you need a flame on the ground. A normal igniter barely touches it."
+    }
+   ]
+  },
+  {
+   "cena": "teb",
+   "ini": 337.652,
+   "fim": 373.79,
+   "falas": [
+    {
+     "t": 337.652,
+     "d": 5.327,
+     "txt": "So the Blackbird carried its own match. A chemical called T E B. Triethylborane."
+    },
+    {
+     "t": 343.399,
+     "d": 4.656,
+     "txt": "T E B bursts into flame the moment it touches air. No spark needed."
+    },
+    {
+     "t": 348.475,
+     "d": 7.14,
+     "txt": "At the right moment, the engine squirts about thirty C C into the burners. And you get this. A bright green flash."
+    },
+    {
+     "t": 356.035,
+     "d": 5.766,
+     "txt": "Each engine carried enough for the start, plus about sixteen more shots for the afterburner in flight."
+    },
+    {
+     "t": 362.221,
+     "d": 5.907,
+     "txt": "There was a counter in the cockpit. Every shot ticked it down. When it hit zero, no more relights."
+    },
+    {
+     "t": 368.548,
+     "d": 4.472,
+     "txt": "The stuff was so dangerous that crews refilled it wearing silver fire suits."
+    }
+   ]
+  },
+  {
+   "cena": "solta",
+   "ini": 373.79,
+   "fim": 411.179,
+   "falas": [
+    {
+     "t": 373.79,
+     "d": 5.552,
+     "txt": "Once the J fifty eight hits three thousand two hundred R P M, it can run on its own."
+    },
+    {
+     "t": 379.763,
+     "d": 5.854,
+     "txt": "The pilot calls: Buicks out. The cart shuts down, and the shaft is supposed to simply fall free."
+    },
+    {
+     "t": 386.037,
+     "d": 7.058,
+     "txt": "Supposed to. Nothing in that line could freewheel. If the shaft hung up, the jet would start driving the car engines."
+    },
+    {
+     "t": 393.515,
+     "d": 9.978,
+     "txt": "At idle, the J fifty eight could push those Buicks past six thousand R P M. Crews would grab the handles and shake the shaft loose as fast as they could."
+    },
+    {
+     "t": 403.913,
+     "d": 3.729,
+     "txt": "When they didn't make it in time, a Buick could throw a connecting rod."
+    },
+    {
+     "t": 408.062,
+     "d": 2.348,
+     "txt": "Then, they did it all again for the second engine."
+    }
+   ]
+  },
+  {
+   "cena": "depois",
+   "ini": 411.179,
+   "fim": 447.152,
+   "falas": [
+    {
+     "t": 411.179,
+     "d": 6.323,
+     "txt": "The Buicks didn't last forever. Nailheads went out of production in the mid sixties, and spare parts got scarce."
+    },
+    {
+     "t": 417.922,
+     "d": 7.648,
+     "txt": "Later carts switched to big block Chevy four fifty fours. And eventually, at home base, to a quieter compressed air system."
+    },
+    {
+     "t": 425.991,
+     "d": 13.517,
+     "txt": "That one blew air at sixty P S I through two huge hoses into a turbine bolted to the same socket. And after the start, the turbine kept spinning so hard it could twist itself right out of the crew's hands."
+    },
+    {
+     "t": 439.928,
+     "d": 6.454,
+     "txt": "But for years, the most advanced airplane in the world started every mission with a sound straight off a drag strip."
+    }
+   ]
+  },
+  {
+   "cena": "vazamento",
+   "ini": 447.152,
+   "fim": 465.984,
+   "falas": [
+    {
+     "t": 447.152,
+     "d": 2.173,
+     "txt": "And here's the part that ties it all together."
+    },
+    {
+     "t": 449.745,
+     "d": 7.971,
+     "txt": "That same fuel, the one that's so hard to light, is why a Blackbird could sit on the ramp leaking from its seams, and nobody panicked."
+    },
+    {
+     "t": 458.136,
+     "d": 7.078,
+     "txt": "Hard to start was the price of being safe to leak. And safe at Mach three. We broke down that leak in another video."
+    }
+   ]
+  },
+  {
+   "cena": "final",
+   "ini": 465.984,
+   "fim": 485.456,
+   "falas": [
+    {
+     "t": 465.984,
+     "d": 5.924,
+     "txt": "So when you hear that the fastest jet ever built was started by two car engines, it's not a joke."
+    },
+    {
+     "t": 472.327,
+     "d": 6.796,
+     "txt": "It's what happens when you build an airplane with no extra pound anywhere. Even the starter gets left on the ground."
+    },
+    {
+     "t": 479.544,
+     "d": 5.142,
+     "txt": "Next time, an airplane built around a gun. Why the A ten was designed backwards."
+    }
+   ]
+  }
+ ]
+}
