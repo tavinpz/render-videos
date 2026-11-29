@@ -39,6 +39,9 @@ const IM: Record<string, { w: number; h: number; fonte: string }> = {
   nasa_decolagem: { w: 1920, h: 1545, fonte: 'ARCHIVE · NASA' }, nasa_pos_combustor: { w: 1920, h: 1536, fonte: 'ARCHIVE · NASA' }, nasa_rampa_vapor: { w: 1920, h: 1536, fonte: 'ARCHIVE · NASA' },
   nasa_tanker: { w: 1920, h: 1540, fonte: 'ARCHIVE · NASA' }, nasa_topo: { w: 1920, h: 1546, fonte: 'ARCHIVE · NASA' }, nasa_voo_lado: { w: 1920, h: 1536, fonte: 'ARCHIVE · NASA' },
   usaf_carrinho: { w: 1920, h: 1230, fonte: 'ARCHIVE · U.S. AIR FORCE · AG330 START CART' },
+  ia_j58: { w: 1920, h: 1080, fonte: 'RECONSTRUCTION' }, ia_oficina: { w: 1920, h: 1080, fonte: 'ILLUSTRATION' }, ia_carrinho_ar: { w: 1920, h: 1080, fonte: 'RECONSTRUCTION' },
+  ia_hotrod: { w: 1920, h: 1080, fonte: 'ILLUSTRATION' }, ia_cart_dentro: { w: 1920, h: 1080, fonte: 'RECONSTRUCTION · INSIDE THE CART' }, ia_engrenagem: { w: 1920, h: 1080, fonte: 'RECONSTRUCTION' },
+  ia_intercom: { w: 1920, h: 1080, fonte: 'RECONSTRUCTION' }, ia_lab: { w: 1920, h: 1080, fonte: 'ILLUSTRATION' }, ia_trajes: { w: 1920, h: 1080, fonte: 'ILLUSTRATION' },
 };
 
 // plano: imagem + câmera (zoom e ponto de foco, do início ao fim do plano) + efeitos em coordenadas da imagem (0..1)
@@ -300,11 +303,328 @@ const Normal: React.FC<{ f: number }> = ({ f }) => {
   return <Planos f={f} planos={planos} fimCena={z} />;
 };
 
-const CENAS: Record<string, React.FC<{ f: number }>> = { gancho: Gancho, titulo: Titulo, normal: Normal };
+
+// helpers de cena
+const cam = (z: number, x: number, y: number): Cam => ({ z, x, y });
+const Barra: React.FC<{ x: number; y: number; rot: string; v: number; max: number; cor: string; op: number; txt: string; larg?: number }> = ({ x, y, rot, v, max, cor, op, txt, larg = 900 }) => op <= 0 ? null : (
+  <div style={{ position: 'absolute', left: x, top: y, opacity: op }}>
+    <div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 4, color: K.cinza, marginBottom: 8 }}>{rot}</div>
+    <div style={{ display: 'flex', alignItems: 'center' }}>
+      <div style={{ height: 46, width: Math.max(10, (v / max) * larg * op), background: cor, borderRadius: 4, boxShadow: `0 0 24px ${cor}66` }} />
+      <div style={{ marginLeft: 18, fontFamily: SANS, fontWeight: 900, fontSize: 42, color: K.branco, textShadow: '0 4px 20px #000' }}>{txt}</div>
+    </div>
+  </div>
+);
+const Fundo: React.FC<{ op?: number }> = ({ op = 0.55 }) => <AbsoluteFill style={{ background: `linear-gradient(90deg, rgba(0,0,0,${op}) 0%, rgba(0,0,0,${op * 0.5}) 45%, rgba(0,0,0,0) 70%)` }} />;
+const Radio: React.FC<{ txt: string; op: number; cor?: string }> = ({ txt, op, cor = K.laranja }) => op <= 0 ? null : (
+  <div style={{ position: 'absolute', left: 96, top: 140, opacity: op, transform: `translateX(${(1 - op) * -30}px)`, display: 'flex', alignItems: 'center', background: K.painel, backdropFilter: 'blur(12px)', padding: '16px 28px', borderRadius: 6, borderLeft: `6px solid ${cor}` }}>
+    <div style={{ display: 'flex', alignItems: 'flex-end', gap: 5, marginRight: 22 }}>{[18, 30, 22, 38, 26].map((h, i) => <div key={i} style={{ width: 6, height: h * (0.6 + 0.4 * Math.abs(Math.sin(op * 9 + i))), background: cor, borderRadius: 2 }} />)}</div>
+    <div><div style={{ fontFamily: MONO, fontSize: 18, letterSpacing: 4, color: K.cinza }}>PILOT · INTERCOM</div><div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 54, color: K.branco }}>"{txt}"</div></div>
+  </div>
+);
+const Contador: React.FC<{ v: number; op: number; x?: number; y?: number }> = ({ v, op, x = 1460, y = 200 }) => op <= 0 ? null : (
+  <div style={{ position: 'absolute', left: x, top: y, opacity: op, background: '#0b0d0f', border: '4px solid #59626c', borderRadius: 14, padding: '18px 34px', textAlign: 'center', boxShadow: '0 18px 50px rgba(0,0,0,.6)' }}>
+    <div style={{ fontFamily: MONO, fontSize: 18, letterSpacing: 4, color: K.cinza }}>TEB SHOTS LEFT</div>
+    <div style={{ fontFamily: MONO, fontWeight: 800, fontSize: 170, color: v > 0 ? K.verde : K.vermelho, lineHeight: 1.1, textShadow: `0 0 24px ${v > 0 ? K.verde : K.vermelho}` }}>{String(v).padStart(2, '0')}</div>
+  </div>
+);
+
+// 4. J58
+const J58: React.FC<{ f: number }> = ({ f }) => {
+  const c = 'j58', a = ini(c), z = fim(c);
+  const t1 = q(c, 1), t2 = q(c, 2), t3 = q(c, 3), t4 = q(c, 4), t5 = q(c, 5), tTh = q(c, 0, 'Thirty');
+  return <Planos f={f} fimCena={z} planos={[
+    { de: a, img: 'ia_j58', c0: cam(1.0, 0.5, 0.5), c1: cam(1.15, 0.45, 0.5),
+      gr: (g) => <><Rotulo x={96} y={110} titulo="PRATT & WHITNEY J58" sub="ONE IN EACH NACELLE" op={jan(g, 8, t1 - a)} />
+        <Numero x={1840} y={760} v={Math.round(L(g, [tTh - a, tTh - a + 40], [0, 32500])).toLocaleString('en-US')} un="LB THRUST" op={jan(g, tTh - a, t1 - a)} a="right" tam={110} cor={K.laranja} /></> },
+    { de: t1, img: 'ia_corte', c0: cam(1.1, 0.5, 0.5), c1: cam(1.25, 0.55, 0.45),
+      fx: (g, P) => <><Ar g={g} x0={P(0.05, 0)[0]} x1={P(0.95, 0)[0]} y0={P(0, 0.12)[1]} y1={P(0, 0.22)[1]} vel={1.3} /><Ar g={g + 300} x0={P(0.05, 0)[0]} x1={P(0.45, 0)[0]} y0={P(0, 0.35)[1]} y1={P(0, 0.6)[1]} /></>,
+      gr: (g) => <Rotulo x={96} y={110} titulo="AT MACH 3: AIR GOES AROUND THE CORE" sub={'SOME CALL IT A "TURBO-RAMJET"'} op={jan(g, 10)} acento={K.azul} /> },
+    { de: t2, img: 'nasa_pos_combustor', c0: cam(1.3, 0.6, 0.5), c1: cam(1.5, 0.66, 0.5),
+      fx: (g, P) => <Brilho x={P(0.62, 0.5)[0]} y={P(0.62, 0.5)[1]} r={300} cor="#ff6a1a" op={0.3 + 0.1 * Math.sin(g / 5)} />,
+      gr: (g) => <Painel x={96} y={140} w={600} op={L(g, [6, 18], [0, 1])} slide={-40}>
+        <div style={{ fontFamily: MONO, fontSize: 22, letterSpacing: 4, color: K.cinza }}>BUILT FOR HOURS OF EXTREME HEAT</div>
+        {['HEAVY', 'THICK', 'HARD TO TURN'].map((tx, i) => <Linha key={tx} ok={null} t={tx} o={L(g, [40 + i * 35, 50 + i * 35], [0, 1])} />)}
+      </Painel> },
+    { de: t3, img: 'ia_j58', c0: cam(1.2, 0.35, 0.5), c1: cam(1.3, 0.3, 0.5),
+      gr: (g) => <><Fundo />
+        <Barra x={96} y={360} rot="CAR ENGINE AT IDLE" v={700} max={3200} cor={K.azul} txt="700 RPM" op={L(g, [8, 30], [0, 1])} />
+        <Barra x={96} y={500} rot="J58 · JUST TO LIGHT" v={3200} max={3200} cor={K.laranja} txt="3,200 RPM" op={L(g, [q(c, 3, 'more than') - t3, q(c, 3, 'more than') - t3 + 30], [0, 1])} /></> },
+    { de: t4, img: 'ia_j58', c0: cam(1.05, 0.5, 0.5), c1: cam(1.2, 0.55, 0.5),
+      gr: (g) => <><Mostrador x={1640} y={330} v={L(g, [10, 120], [0, 3200], (t) => t)} max={4000} un="RPM" titulo="J58" alvo={3200} op={jan(g, 6)} />
+        <Rotulo x={1640} y={540} titulo="SELF-SUSTAINING" op={L(g, [125, 140], [0, 1])} acento={K.verde} lado="d" />
+        <Numero x={96} y={180} v="600+ HP" un="JUST TO SPIN IT" op={L(g, [t5 - t4, t5 - t4 + 12], [0, 1])} tam={140} cor={K.laranja} /></> },
+  ]} />;
+};
+
+// 5. peso
+const Peso: React.FC<{ f: number }> = ({ f }) => {
+  const c = 'peso', a = ini(c), z = fim(c);
+  const t1 = q(c, 1), t2 = q(c, 2), t3 = q(c, 3), t4 = q(c, 4), tN = q(c, 0, "He didn't");
+  const ciclo = [['WEIGHT', q(c, 1, 'Weight needs')], ['MORE FUEL', q(c, 1, 'More fuel')], ['MORE WEIGHT', q(c, 1, 'more weight')], ['LESS SPEED', q(c, 1, 'costs speed')]] as [string, number][];
+  return <Planos f={f} fimCena={z} planos={[
+    { de: a, img: 'ia_oficina', c0: cam(1.0, 0.5, 0.5), c1: cam(1.15, 0.55, 0.4),
+      gr: (g) => <><Rotulo x={96} y={110} titulo="KELLY JOHNSON · LOCKHEED" sub="SKUNK WORKS" op={jan(g, 8, tN - a + 20)} />
+        <Manchete txt={<>NO STARTER <span style={{ color: K.vermelho }}>ON BOARD</span></>} op={L(g, [tN - a, tN - a + 10], [0, 1])} y={800} tam={80} /></> },
+    { de: t1, img: 'nasa_voo_lado', c0: cam(1.05, 0.5, 0.5), c1: cam(1.2, 0.5, 0.5),
+      gr: (g) => <div style={{ position: 'absolute', left: 0, top: 120, width: 1920, display: 'flex', justifyContent: 'center', gap: 18 }}>
+        {ciclo.map(([tx, t], i) => { const o = L(f, [t, t + 10], [0, 1]); return <React.Fragment key={tx}>
+          {i > 0 && <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 48, color: K.laranja, opacity: o, alignSelf: 'center' }}>→</div>}
+          <div style={{ opacity: o, transform: `translateY(${(1 - o) * 16}px)`, background: K.painel, backdropFilter: 'blur(12px)', padding: '14px 24px', borderRadius: 6, borderBottom: `4px solid ${i === 3 ? K.vermelho : K.laranja}`, fontFamily: SANS, fontWeight: 900, fontSize: 40, color: i === 3 ? K.vermelho : K.branco }}>{tx}</div>
+        </React.Fragment>; })}
+      </div> },
+    { de: t2, img: 'nasa_decolagem', c0: cam(1.1, 0.5, 0.55), c1: cam(1.25, 0.5, 0.55),
+      gr: (g) => <><Fundo />
+        <Barra x={96} y={330} rot="YOUR CAR'S STARTER" v={2} max={600} cor={K.azul} txt="~2 HP" op={L(g, [q(c, 2, 'your car') - t2, q(c, 2, 'your car') - t2 + 20], [0, 1])} />
+        <Barra x={96} y={470} rot="THIS JOB" v={600} max={600} cor={K.laranja} txt="600 HP" op={L(g, [q(c, 2, 'needs six') - t2, q(c, 2, 'needs six') - t2 + 20], [0, 1])} />
+        <Rotulo x={96} y={640} titulo="…CARRIED TO MACH 3, EVERY FLIGHT" op={L(g, [q(c, 2, 'Build that') - t2, q(c, 2, 'Build that') - t2 + 12], [0, 1])} acento={K.vermelho} /></> },
+    { de: t3, img: 'nasa_rampa_vapor', c0: cam(1.0, 0.5, 0.5), c1: cam(1.15, 0.45, 0.5),
+      gr: (g) => <Painel x={96} y={160} w={620} op={L(g, [4, 16], [0, 1])} slide={-40}>
+        <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 44, color: K.branco }}>USED <span style={{ color: K.laranja }}>ONCE</span> PER FLIGHT</div>
+        <Linha ok={true} t="ON THE GROUND" o={L(g, [q(c, 3, 'on the ground') - t3, q(c, 3, 'on the ground') - t3 + 10], [0, 1])} />
+        <Linha ok={true} t="AT ITS OWN BASE" o={L(g, [q(c, 3, 'at a base') - t3, q(c, 3, 'at a base') - t3 + 10], [0, 1])} />
+      </Painel> },
+    { de: t4, img: 'nasa_topo', c0: cam(1.1, 0.5, 0.45), c1: cam(1.0, 0.5, 0.5),
+      gr: (g) => <><Manchete txt={<>AIRPLANE → <span style={{ color: K.azul }}>ENGINES</span></>} op={L(g, [q(c, 4, 'The airplane') - t4, q(c, 4, 'The airplane') - t4 + 10], [0, 1])} y={120} tam={80} />
+        <Manchete txt={<>BASE → <span style={{ color: K.laranja }}>THE MUSCLE</span></>} op={L(g, [q(c, 4, 'The base') - t4, q(c, 4, 'The base') - t4 + 10], [0, 1])} y={230} tam={80} /></> },
+  ]} />;
+};
+
+// 6. carrinho de ar
+const Ar6: React.FC<{ f: number }> = ({ f }) => {
+  const c = 'ar', a = ini(c), z = fim(c), t1 = q(c, 1), t2 = q(c, 2), t3 = q(c, 3);
+  return <Planos f={f} fimCena={z} planos={[
+    { de: a, img: 'ia_carrinho_ar', c0: cam(1.0, 0.5, 0.5), c1: cam(1.15, 0.55, 0.55),
+      gr: (g, P) => <Chamada p={P(0.2, 0.55)} para={[620, 200]} titulo="STANDARD AIR CART" sub="COMPRESSED AIR INTO THE STARTER" op={L(g, [14, 34], [0, 1])} acento={K.azul} /> },
+    { de: t1, img: 'ia_carrinho_ar', c0: cam(1.3, 0.7, 0.4), c1: cam(1.45, 0.72, 0.38),
+      gr: (g) => <><Mostrador x={1640} y={330} v={L(g, [6, 80], [0, 1900]) + 50 * Math.sin(g / 4)} max={4000} un="J58 RPM" titulo="NOT ENOUGH" alvo={3200} op={jan(g, 4)} />
+        <Rotulo x={96} y={760} titulo="TOO BIG. TOO STUBBORN." op={L(g, [q(c, 1, "couldn't") - t1, q(c, 1, "couldn't") - t1 + 10], [0, 1])} acento={K.vermelho} /></> },
+    { de: t2, img: 'nasa_rampa_vapor', c0: cam(1.1, 0.4, 0.5), c1: cam(1.25, 0.45, 0.5),
+      gr: (g) => <Manchete txt={<><span style={{ color: K.laranja }}>4 CARTS</span> → 1 ENGINE</>} op={jan(g, 10, t3 - t2 + 6)} y={120} tam={96} /> },
+    { de: t3, img: 'ia_oficina', c0: cam(1.2, 0.5, 0.45), c1: cam(1.3, 0.5, 0.42),
+      gr: (g) => <Manchete txt={<>EARLY 1960s: <span style={{ color: K.vermelho }}>NO TIME</span></>} op={jan(g, 8)} y={120} tam={90} /> },
+  ]} />;
+};
+
+// 7. hot rod
+const HotRod: React.FC<{ f: number }> = ({ f }) => {
+  const c = 'hotrod', a = ini(c), z = fim(c), t1 = q(c, 1), t2 = q(c, 2), t3 = q(c, 3), t4 = q(c, 4), t5 = q(c, 5), tSub = q(c, 5, 'Hit subscribe');
+  return <Planos f={f} fimCena={z} planos={[
+    { de: a, img: 'ia_hotrod', c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5),
+      gr: (g) => <Manchete txt={<>FROM THE <span style={{ color: K.laranja }}>DRAG STRIP</span></>} op={jan(g, 4, t1 - a + 6)} y={110} tam={96} /> },
+    { de: t1, img: 'ia_hotrod', c0: cam(1.1, 0.4, 0.5), c1: cam(1.25, 0.32, 0.45),
+      gr: (g) => <Rotulo x={96} y={110} titulo="KURTIS · RACE CAR BUILDERS" sub="CALIFORNIA · A START CART WITH A HOT ROD HEART" op={jan(g, 8)} /> },
+    { de: t2, img: 'usaf_carrinho', c0: cam(1.2, 0.55, 0.52), c1: cam(1.45, 0.58, 0.53), flash: true,
+      gr: (g, P) => <><Chamada p={P(0.57, 0.53)} para={[1260, 220]} titulo="BUICK NAILHEAD V8" sub="THE REAL CART · U.S. AIR FORCE MUSEUM" op={L(g, [6, 26], [0, 1])} />
+        <Painel x={96} y={700} w={560} op={L(g, [q(c, 2, 'Four hundred') - t2, q(c, 2, 'Four hundred') - t2 + 12], [0, 1])} slide={-40}>
+          <Linha ok={null} t="401 CUBIC INCHES" o={1} /><Linha ok={null} t="~325 HP EACH" o={L(g, [q(c, 2, 'three hundred') - t2, q(c, 2, 'three hundred') - t2 + 10], [0, 1])} />
+        </Painel></> },
+    { de: t3, img: 'ia_cart_dentro', c0: cam(1.0, 0.5, 0.5), c1: cam(1.12, 0.5, 0.45),
+      gr: (g, P) => <><Chamada p={P(0.33, 0.38)} para={[200, 160]} titulo="V8 #1" op={L(g, [q(c, 3, 'Two of them') - t3, q(c, 3, 'Two of them') - t3 + 20], [0, 1])} />
+        <Chamada p={P(0.66, 0.38)} para={[1720, 160]} titulo="V8 #2" op={L(g, [q(c, 3, 'side by side') - t3, q(c, 3, 'side by side') - t3 + 20], [0, 1])} />
+        <Numero x={960} y={760} v="600+ HP" op={L(g, [q(c, 3, 'More than') - t3, q(c, 3, 'More than') - t3 + 12], [0, 1])} a="center" tam={130} cor={K.laranja} /></> },
+    { de: t4, img: 'ia_hotrod', c0: cam(1.35, 0.5, 0.55), c1: cam(1.55, 0.5, 0.55),
+      gr: (g) => <><Fundo /><Rotulo x={96} y={160} titulo="WHY BUICK? TORQUE." op={jan(g, 6)} />
+        <Numero x={96} y={330} v="~445" un="LB-FT" op={L(g, [q(c, 4, 'Around four') - t4, q(c, 4, 'Around four') - t4 + 12], [0, 1])} tam={170} cor={K.laranja} />
+        <Rotulo x={96} y={560} titulo="TURNS HEAVY THINGS FROM A DEAD STOP" op={L(g, [q(c, 4, 'Exactly') - t4, q(c, 4, 'Exactly') - t4 + 12], [0, 1])} /></> },
+    { de: t5, img: 'gA_c', c0: cam(1.1, 0.6, 0.55), c1: cam(1.2, 0.62, 0.55),
+      fx: (g, P) => <Fogo g={g} x={P(0.84, 0.58)[0]} y={P(0.84, 0.58)[1]} r={80} dir={0} forca={0.8} semente="hs" />,
+      gr: (g) => { const on = f >= tSub + 8; return (
+        <div style={{ position: 'absolute', left: 960 - 470, top: 150, width: 940, opacity: L(g, [6, 18], [0, 1]), transform: `scale(${0.92 + 0.08 * pop(g, 6)})`, display: 'flex', alignItems: 'center', background: K.painel, backdropFilter: 'blur(14px)', borderRadius: 14, padding: '22px 30px', borderBottom: `5px solid ${K.laranja}` }}>
+          <div style={{ background: on ? '#3a3f45' : '#e62117', color: '#fff', fontFamily: SANS, fontWeight: 900, fontSize: 30, padding: '18px 28px', borderRadius: 10, transform: `scale(${f >= tSub && f < tSub + 8 ? 0.92 : 1})` }}>{on ? 'SUBSCRIBED ✓' : 'SUBSCRIBE'}</div>
+          <div style={{ marginLeft: 28 }}><div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 40, color: K.branco }}>IT GETS LOUDER FROM HERE</div><div style={{ fontFamily: MONO, fontSize: 20, letterSpacing: 3, color: K.cinza, marginTop: 6 }}>MACHINES THAT MAKE SENSE ONCE YOU SEE WHY</div></div>
+        </div>); } },
+  ]} />;
+};
+
+// 8. o caminho da força
+const Caminho: React.FC<{ f: number }> = ({ f }) => {
+  const c = 'caminho', a = ini(c), z = fim(c), t1 = q(c, 1), t2 = q(c, 2), t3 = q(c, 3), t4 = q(c, 4), t5 = q(c, 5);
+  const tg = q(c, 3, 'drive gear'), tb = q(c, 1, 'belt');
+  return <Planos f={f} fimCena={z} planos={[
+    { de: a, img: 'ia_cart_dentro', c0: cam(1.0, 0.5, 0.5), c1: cam(1.05, 0.5, 0.5),
+      gr: (g) => <Manchete txt={<>CAR ENGINE → <span style={{ color: K.laranja }}>JET ENGINE</span></>} op={jan(g, 4, t1 - a + 6)} y={90} tam={84} /> },
+    { de: t1, img: 'ia_cart_dentro', c0: cam(1.15, 0.5, 0.65), c1: cam(1.3, 0.5, 0.75),
+      gr: (g, P) => <><Chamada p={P(0.33, 0.62)} para={[180, 230]} titulo="AUTOMATIC TRANSMISSION" sub="ONE PER ENGINE" op={L(g, [q(c, 1, 'transmission') - t1, q(c, 1, 'transmission') - t1 + 20], [0, 1])} />
+        <Chamada p={P(0.5, 0.8)} para={[1380, 230]} titulo="TOOTHED BELT" sub="BOTH PULL AS ONE" op={L(g, [tb - t1, tb - t1 + 20], [0, 1])} /></> },
+    { de: t2, img: 'ia_cart_dentro', c0: cam(1.3, 0.5, 0.55), c1: cam(1.5, 0.5, 0.35),
+      gr: (g, P) => <><Chamada p={P(0.5, 0.68)} para={[1400, 700]} titulo="GEARBOX · 90°" op={L(g, [4, 24], [0, 1])} />
+        <Chamada p={P(0.5, 0.2)} para={[1400, 220]} titulo="STRAIGHT UP" sub="THE DRIVE SHAFT" op={L(g, [q(c, 2, 'Straight up') - t2, q(c, 2, 'Straight up') - t2 + 20], [0, 1])} /></> },
+    { de: t3, img: 'nasa_rampa_vapor', c0: cam(1.2, 0.55, 0.65), c1: cam(1.4, 0.55, 0.7),
+      gr: (g) => <Rotulo x={96} y={110} titulo="UP THROUGH A PANEL IN THE BELLY" sub="ABOUT 15 × 30 INCHES" op={jan(g, 6, tg - t3 + 6)} /> },
+    { de: tg, img: 'ia_engrenagem', c0: cam(1.0, 0.5, 0.5), c1: cam(1.2, 0.48, 0.45), flash: true,
+      gr: (g, P) => <Chamada p={P(0.52, 0.42)} para={[1340, 840]} titulo="DRIVE GEAR · ~3 IN" op={L(g, [6, 26], [0, 1])} /> },
+    { de: t4, img: 'ia_engrenagem', c0: cam(1.3, 0.38, 0.55), c1: cam(1.4, 0.4, 0.6),
+      gr: (g, P) => <><Chamada p={P(0.35, 0.36)} para={[900, 160]} titulo="3 STEEL PEGS" sub="LINE IT UP" op={L(g, [4, 24], [0, 1])} />
+        {['PROBE ENGAGED', 'STARTER READY'].map((tx, i) => { const on = f >= q(c, 4, i ? 'Starter ready' : 'probe engaged'); return (
+          <div key={tx} style={{ position: 'absolute', left: 1300, top: 640 + i * 100, width: 520, padding: '16px 0', textAlign: 'center', borderRadius: 8, background: on ? 'rgba(74,222,128,.22)' : K.painel, border: `3px solid ${on ? K.verde : '#3a434d'}`, fontFamily: MONO, fontWeight: 800, fontSize: 34, letterSpacing: 3, color: on ? K.verde : '#5f6a75', boxShadow: on ? `0 0 30px ${K.verde}55` : 'none', opacity: L(g, [10, 20], [0, 1]) }}>{tx}</div>); })}</> },
+    { de: t5, img: 'ia_engrenagem', c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5),
+      gr: (g) => <Manchete txt={<><span style={{ color: K.laranja }}>600 HP</span> THROUGH A GEAR<br />THE SIZE OF A COASTER</>} op={jan(g, 6)} y={110} tam={80} /> },
+  ]} />;
+};
+
+// 9. a partida
+const Partida: React.FC<{ f: number }> = ({ f }) => {
+  const c = 'partida', a = ini(c), z = fim(c), t1 = q(c, 1), t2 = q(c, 2), t3 = q(c, 3), t4 = q(c, 4);
+  const rpmB = L(f, [t1 + 20, t3 + 50], [900, 4850]) + 30 * Math.sin(f / 2);
+  return <Planos f={f} fimCena={z} planos={[
+    { de: a, img: 'ia_intercom', c0: cam(1.1, 0.35, 0.45), c1: cam(1.3, 0.32, 0.4),
+      fx: (g, P) => <><Fogo g={g} x={P(0.665, 0.53)[0]} y={P(0.665, 0.53)[1]} r={30} dir={-Math.PI / 2} forca={0.5} semente="i1" /><Fogo g={g + 7} x={P(0.735, 0.51)[0]} y={P(0.735, 0.51)[1]} r={30} dir={-Math.PI / 2} forca={0.5} semente="i2" /></>,
+      gr: (g) => <Radio txt="ENGAGE BUICKS" op={L(f, [q(c, 0, 'Engage') - 4, q(c, 0, 'Engage') + 6], [0, 1]) * L(g, [t1 - a + 10, t1 - a + 20], [1, 0])} /> },
+    { de: t1, img: 'usaf_carrinho', c0: cam(1.25, 0.56, 0.5), c1: cam(1.4, 0.56, 0.5),
+      gr: () => <Mostrador x={1640} y={330} v={715 + 8 * Math.sin(f / 3)} max={1000} red={725} un="LB-FT" titulo="HOLD THE TORQUE" op={jan(f, t1 + 20, t3)} /> },
+    { de: t2, img: 'ia_engrenagem', c0: cam(1.2, 0.5, 0.5), c1: cam(1.35, 0.5, 0.45),
+      gr: (g) => <Painel x={96} y={160} w={720} op={L(g, [4, 14], [0, 1])} slide={-40}>
+        <Linha ok={false} t="TOO MUCH · SHAFT KICKS OUT" o={1} />
+        <Linha ok={false} t="TOO LITTLE · ENGINE OVERHEATS" o={L(g, [q(c, 2, 'Too little') - t2, q(c, 2, 'Too little') - t2 + 10], [0, 1])} />
+      </Painel> },
+    { de: t3, img: 'gC_c', c0: cam(1.1, 0.45, 0.6), c1: cam(1.35, 0.48, 0.64), flash: true,
+      fx: (g, P) => <><Fogo g={g} x={P(0.47, 0.63)[0]} y={P(0.47, 0.63)[1]} r={110} dir={Math.PI} forca={1} semente="p1" /><Fogo g={g + 9} x={P(0.5, 0.69)[0]} y={P(0.5, 0.69)[1]} r={80} dir={Math.PI * 0.95} forca={0.9} semente="p2" /></>,
+      gr: (g) => <><Mostrador x={1640} y={330} v={rpmB} max={6000} red={4900} un="RPM" titulo="BUICKS" op={1} />
+        <Rotulo x={96} y={110} titulo="REDLINE · ~4,800 RPM" op={L(g, [q(c, 3, 'redline') - t3, q(c, 3, 'redline') - t3 + 10], [0, 1])} acento={K.vermelho} /></> },
+    { de: t4, img: 'nasa_pos_combustor', c0: cam(1.1, 0.55, 0.5), c1: cam(1.3, 0.6, 0.5),
+      gr: (g) => <Mostrador x={1640} y={330} v={L(g, [0, 120], [300, 1900], (t) => t)} max={4000} un="RPM" titulo="J58 WINDING UP" alvo={3200} op={jan(g, 4)} /> },
+  ]} />;
+};
+
+// 10. o combustível que não pega fogo
+const Fogo10: React.FC<{ f: number }> = ({ f }) => {
+  const c = 'fogo', a = ini(c), z = fim(c), t1 = q(c, 1), t2 = q(c, 2), t3 = q(c, 3), tb = q(c, 2, 'Fuel specialists');
+  return <Planos f={f} fimCena={z} planos={[
+    { de: a, img: 'nasa_decolagem', c0: cam(1.0, 0.5, 0.5), c1: cam(1.15, 0.5, 0.5), flash: true,
+      gr: (g) => <Manchete txt={<>SPINNING IS ONLY <span style={{ color: K.vermelho }}>HALF</span></>} op={jan(g, 4)} y={110} tam={92} /> },
+    { de: t1, img: 'nasa_tanker', c0: cam(1.05, 0.5, 0.5), c1: cam(1.2, 0.5, 0.5),
+      gr: (g) => <><Rotulo x={96} y={110} titulo="JP-7 · A SPECIAL FUEL" sub="MADE FOR MACH 3" op={jan(g, 8)} />
+        <Rotulo x={1824} y={790} titulo="SKIN HOTTER THAN AN OVEN" op={L(g, [q(c, 1, 'skin') - t1, q(c, 1, 'skin') - t1 + 12], [0, 1])} lado="d" acento={K.vermelho} /></> },
+    { de: tb, img: 'ia_lab', c0: cam(1.1, 0.62, 0.55), c1: cam(1.35, 0.62, 0.52),
+      gr: (g, P) => <><Chamada p={P(0.64, 0.66)} para={[1560, 200]} titulo="BUILT TO BE HARD TO LIGHT" op={L(g, [8, 28], [0, 1])} />
+        <Rotulo x={96} y={760} titulo="TESTED WITH A BURNER" sub="TO MAKE SURE IT WOULDN'T CATCH" op={L(g, [30, 42], [0, 1])} acento={K.verde} /></> },
+    { de: t3, img: 'nasa_rampa_vapor', c0: cam(1.1, 0.5, 0.5), c1: cam(1.2, 0.5, 0.5),
+      gr: (g) => <><Fundo op={0.65} /><Painel x={96} y={300} w={780} op={L(g, [4, 14], [0, 1])} slide={-40}>
+        <Linha ok={true} t="AT MACH 3 · SAFE, STABLE" o={1} />
+        <Linha ok={false} t="ON THE GROUND · WON'T LIGHT" o={L(g, [q(c, 3, 'nightmare') - t3, q(c, 3, 'nightmare') - t3 + 10], [0, 1])} />
+        <div style={{ fontFamily: MONO, fontSize: 22, letterSpacing: 3, color: K.cinza, marginTop: 14, opacity: L(g, [q(c, 3, 'igniter') - t3, q(c, 3, 'igniter') - t3 + 10], [0, 1]) }}>A NORMAL IGNITER BARELY TOUCHES IT</div>
+      </Painel></> },
+  ]} />;
+};
+
+// 11. TEB e o flash verde
+const Teb: React.FC<{ f: number }> = ({ f }) => {
+  const c = 'teb', a = ini(c), z = fim(c), t1 = q(c, 1), t2 = q(c, 2), t3 = q(c, 3), t4 = q(c, 4), t5 = q(c, 5), tF = q(c, 2, 'And you get');
+  const shots = Math.max(0, 16 - Math.floor(L(f, [q(c, 4, 'ticked'), q(c, 4, 'zero')], [0, 16], (t) => t)));
+  return <Planos f={f} fimCena={z} planos={[
+    { de: a, img: 'ia_corte', c0: cam(1.3, 0.55, 0.48), c1: cam(1.4, 0.56, 0.47),
+      fx: (g, P) => <Brilho x={P(0.55, 0.45)[0]} y={P(0.55, 0.45)[1]} r={160} cor="#3dff7a" op={L(g, [t1 - a, t1 - a + 15], [0, 0.8]) * (0.8 + 0.2 * Math.sin(g / 2))} />,
+      gr: (g) => <><Rotulo x={96} y={110} titulo="TEB · TRIETHYLBORANE" sub="THE BLACKBIRD'S OWN MATCH" op={jan(g, 8)} acento={K.verde} />
+        <Painel x={96} y={700} w={600} op={L(g, [t1 - a, t1 - a + 12], [0, 1])} acento={K.verde}>
+          <Linha ok={true} t="IGNITES ON CONTACT WITH AIR" o={1} /><Linha ok={true} t="NO SPARK NEEDED" o={L(g, [q(c, 1, 'No spark') - a, q(c, 1, 'No spark') - a + 10], [0, 1])} />
+        </Painel></> },
+    { de: t2, img: 'ia_corte', c0: cam(1.45, 0.56, 0.47), c1: cam(1.6, 0.56, 0.46),
+      fx: (g, P) => <Brilho x={P(0.55, 0.45)[0]} y={P(0.55, 0.45)[1]} r={200} cor="#3dff7a" op={L(g, [20, 50], [0.3, 1])} />,
+      gr: (g) => <Numero x={1840} y={110} v="~30 cc" un="OF TEB" op={jan(g, 6)} a="right" tam={120} cor={K.verde} /> },
+    { de: tF, img: 'gB_c', c0: cam(1.25, 0.6, 0.55), c1: cam(1.05, 0.55, 0.5), flash: true,
+      gr: (g) => <Manchete txt={<span style={{ color: K.verde }}>GREEN FLASH</span>} op={jan(g, 10, t3 - tF + 4)} y={110} tam={120} /> },
+    { de: t3, img: 'nasa_tanker', c0: cam(1.1, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5),
+      gr: (g) => <Painel x={96} y={200} w={640} op={L(g, [4, 14], [0, 1])} acento={K.verde}>
+        <div style={{ fontFamily: MONO, fontSize: 22, letterSpacing: 4, color: K.cinza }}>TEB PER ENGINE</div>
+        <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 54, color: K.branco, marginTop: 8 }}>1 GROUND START</div>
+        <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 54, color: K.verde }}>+ ~16 SHOTS</div>
+        <div style={{ fontFamily: MONO, fontSize: 20, letterSpacing: 3, color: K.cinza, marginTop: 6 }}>AFTERBURNER RELIGHTS IN FLIGHT</div>
+      </Painel> },
+    { de: t4, img: 'nasa_voo_lado', c0: cam(1.1, 0.5, 0.5), c1: cam(1.2, 0.5, 0.5),
+      gr: () => <><Fundo op={0.35} /><Contador v={shots} op={1} x={760} y={260} /></> },
+    { de: t5, img: 'ia_trajes', c0: cam(1.0, 0.5, 0.45), c1: cam(1.2, 0.5, 0.4),
+      gr: (g) => <Rotulo x={96} y={110} titulo="SILVER FIRE SUITS" sub="JUST TO REFILL IT" op={L(g, [10, 22], [0, 1])} acento={K.vermelho} /> },
+  ]} />;
+};
+
+// 12. Buicks out
+const Solta: React.FC<{ f: number }> = ({ f }) => {
+  const c = 'solta', a = ini(c), z = fim(c), t1 = q(c, 1), t2 = q(c, 2), t3 = q(c, 3), t4 = q(c, 4), t5 = q(c, 5), tR = q(c, 4, 'connecting');
+  const rpmB = L(f, [t3 + 10, t3 + 90], [1200, 6300]) + 70 * Math.sin(f);
+  return <Planos f={f} fimCena={z} planos={[
+    { de: a, img: 'nasa_decolagem', c0: cam(1.15, 0.4, 0.55), c1: cam(1.3, 0.35, 0.55),
+      gr: (g) => <><Mostrador x={1640} y={330} v={L(g, [0, 80], [2800, 3200])} max={4000} un="RPM" titulo="J58" alvo={3200} op={jan(g, 4)} />
+        <Rotulo x={96} y={110} titulo="SELF-SUSTAINING" op={L(g, [60, 72], [0, 1])} acento={K.verde} /></> },
+    { de: t1, img: 'ia_intercom', c0: cam(1.2, 0.3, 0.42), c1: cam(1.3, 0.32, 0.4),
+      gr: (g) => <><Radio txt="BUICKS OUT" op={L(f, [q(c, 1, 'Buicks out') - 4, q(c, 1, 'Buicks out') + 6], [0, 1])} cor={K.verde} />
+        <Rotulo x={96} y={780} titulo="THE SHAFT DROPS FREE" op={L(g, [q(c, 1, 'fall free') - t1, q(c, 1, 'fall free') - t1 + 10], [0, 1])} /></> },
+    { de: t2, img: 'ia_engrenagem', c0: cam(1.1, 0.5, 0.5), c1: cam(1.3, 0.55, 0.45), flash: true,
+      gr: (g) => <><Manchete txt={<>SUPPOSED TO.</>} op={jan(g, 4, 50)} y={110} tam={100} />
+        <Rotulo x={96} y={110} titulo="NOTHING IN THE LINE COULD FREEWHEEL" sub="NOW THE JET DRIVES THE CAR ENGINES" op={L(g, [50, 62], [0, 1])} acento={K.vermelho} /></> },
+    { de: t3, img: 'gC_c', c0: cam(1.2, 0.47, 0.6), c1: cam(1.5, 0.48, 0.63),
+      fx: (g, P) => <><Fogo g={g} x={P(0.47, 0.63)[0]} y={P(0.47, 0.63)[1]} r={120} dir={Math.PI} forca={1} semente="s1" /><Fogo g={g + 9} x={P(0.5, 0.69)[0]} y={P(0.5, 0.69)[1]} r={90} dir={Math.PI * 0.95} forca={1} semente="s2" /></>,
+      gr: (g) => <><Mostrador x={1640} y={330} v={rpmB} max={6500} red={4900} un="RPM" titulo="BUICKS" op={1} />
+        <Rotulo x={96} y={110} titulo="J58 IDLE → BUICKS 6,000+ RPM" op={L(g, [q(c, 3, 'past six') - t3, q(c, 3, 'past six') - t3 + 10], [0, 1])} acento={K.vermelho} />
+        <Rotulo x={96} y={760} titulo="SHAKE IT LOOSE. FAST." op={L(g, [q(c, 3, 'Crews would') - t3, q(c, 3, 'Crews would') - t3 + 10], [0, 1])} /></> },
+    { de: tR, img: 'gC_c', c0: cam(1.6, 0.47, 0.6), c1: cam(1.7, 0.47, 0.6), flash: true,
+      fx: (g, P) => <Fogo g={g} x={P(0.47, 0.6)[0]} y={P(0.47, 0.6)[1]} r={200} dir={-Math.PI / 2} forca={L(g, [0, 30], [1, 0.4])} semente="boom" />,
+      gr: (g) => <><AbsoluteFill style={{ background: '#ff2a1a', mixBlendMode: 'multiply', opacity: L(g, [0, 4, 30], [0, 0.45, 0]) }} />
+        <Manchete txt={<span style={{ color: K.vermelho }}>THROWN ROD</span>} op={pop(g, 4)} y={380} tam={150} /></> },
+    { de: t5, img: 'ia_intercom', c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.55, 0.5),
+      gr: (g) => <Manchete txt={<>NOW: <span style={{ color: K.laranja }}>ENGINE #2</span></>} op={jan(g, 6)} y={110} tam={96} /> },
+  ]} />;
+};
+
+// 13. depois dos Buick
+const Depois: React.FC<{ f: number }> = ({ f }) => {
+  const c = 'depois', a = ini(c), z = fim(c), t1 = q(c, 1), t2 = q(c, 2), t3 = q(c, 3);
+  return <Planos f={f} fimCena={z} planos={[
+    { de: a, img: 'ia_hotrod', c0: cam(1.2, 0.5, 0.55), c1: cam(1.1, 0.5, 0.5),
+      gr: (g) => <Rotulo x={96} y={110} titulo="NAILHEADS: OUT OF PRODUCTION" sub="MID-1960s · SPARE PARTS GOT SCARCE" op={jan(g, 8)} acento={K.vermelho} /> },
+    { de: t1, img: 'ia_cart_dentro', c0: cam(1.1, 0.5, 0.45), c1: cam(1.2, 0.5, 0.45),
+      gr: (g) => <><Rotulo x={96} y={110} titulo="BIG-BLOCK CHEVY 454s" op={jan(g, 8)} />
+        <Rotulo x={96} y={240} titulo="…THEN COMPRESSED AIR" sub="AT HOME BASE" op={L(g, [q(c, 1, 'compressed air') - t1, q(c, 1, 'compressed air') - t1 + 10], [0, 1])} acento={K.azul} /></> },
+    { de: t2, img: 'ia_carrinho_ar', c0: cam(1.2, 0.7, 0.45), c1: cam(1.4, 0.72, 0.42),
+      gr: (g) => <><Rotulo x={96} y={110} titulo="AIR TURBINE STARTER" sub="60 PSI · TWO HUGE HOSES" op={jan(g, 8)} acento={K.azul} />
+        <Rotulo x={96} y={760} titulo="IT COULD TWIST OUT OF THEIR HANDS" op={L(g, [q(c, 2, 'twist') - t2, q(c, 2, 'twist') - t2 + 10], [0, 1])} acento={K.vermelho} /></> },
+    { de: t3, img: 'gA_c', c0: cam(1.0, 0.5, 0.5), c1: cam(1.15, 0.55, 0.5),
+      fx: (g, P) => <Fogo g={g} x={P(0.84, 0.58)[0]} y={P(0.84, 0.58)[1]} r={80} dir={0} forca={0.8} semente="dp" />,
+      gr: (g) => <><Manchete txt="MOST ADVANCED JET ON EARTH" op={jan(g, 6)} y={100} tam={76} />
+        <Manchete txt={<>STARTED LIKE A <span style={{ color: K.laranja }}>DRAG RACE</span></>} op={L(g, [q(c, 3, 'sound') - t3, q(c, 3, 'sound') - t3 + 10], [0, 1])} y={200} tam={76} /></> },
+  ]} />;
+};
+
+// 14. vazamento
+const Vaz: React.FC<{ f: number }> = ({ f }) => {
+  const c = 'vazamento', a = ini(c), z = fim(c), t1 = q(c, 1), t2 = q(c, 2);
+  return <Planos f={f} fimCena={z} planos={[
+    { de: a, img: 'nasa_topo', c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5),
+      gr: (g) => <Manchete txt={<>THE PART THAT <span style={{ color: K.laranja }}>TIES IT TOGETHER</span></>} op={jan(g, 4)} y={110} tam={80} /> },
+    { de: t1, img: 'nasa_rampa_vapor', c0: cam(1.1, 0.5, 0.6), c1: cam(1.3, 0.5, 0.65),
+      gr: (g) => <Rotulo x={96} y={110} titulo="SAME FUEL: JP-7" sub="LEAKING ON THE RAMP · NOBODY PANICS" op={jan(g, 8)} /> },
+    { de: t2, img: 'nasa_tanker', c0: cam(1.1, 0.5, 0.5), c1: cam(1.2, 0.5, 0.5),
+      gr: (g) => <><Fundo op={0.5} /><Painel x={96} y={250} w={760} op={L(g, [4, 14], [0, 1])}>
+        <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 62, color: K.branco }}>HARD TO START</div>
+        <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 62, color: K.verde, opacity: L(g, [q(c, 2, 'safe to leak') - t2, q(c, 2, 'safe to leak') - t2 + 10], [0, 1]) }}>= SAFE TO LEAK</div>
+        <div style={{ fontFamily: MONO, fontSize: 22, letterSpacing: 3, color: K.cinza, marginTop: 14, opacity: L(g, [q(c, 2, 'We broke') - t2, q(c, 2, 'We broke') - t2 + 10], [0, 1]) }}>▶ WHY THE SR-71 LEAKED FUEL ON THE GROUND</div>
+      </Painel></> },
+  ]} />;
+};
+
+// 15. final
+const Final: React.FC<{ f: number }> = ({ f }) => {
+  const c = 'final', a = ini(c), z = fim(c), t1 = q(c, 1), t2 = q(c, 2);
+  return <Planos f={f} fimCena={z} planos={[
+    { de: a, img: 'gA_c', c0: cam(1.15, 0.6, 0.55), c1: cam(1.0, 0.5, 0.5),
+      fx: (g, P) => <Fogo g={g} x={P(0.84, 0.58)[0]} y={P(0.84, 0.58)[1]} r={70} dir={0} forca={0.6} semente="fn" />,
+      gr: (g) => <Manchete txt={<>2 CAR ENGINES. <span style={{ color: K.laranja }}>NOT A JOKE.</span></>} op={jan(g, 6)} y={110} tam={84} /> },
+    { de: t1, img: 'nasa_voo_lado', c0: cam(1.0, 0.5, 0.5), c1: cam(1.15, 0.5, 0.5),
+      gr: (g) => <Manchete txt={<>NO EXTRA POUND. <span style={{ color: K.laranja }}>ANYWHERE.</span></>} op={jan(g, 6)} y={110} tam={84} /> },
+    { de: t2, img: 'nasa_decolagem', c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5),
+      gr: (g) => <><AbsoluteFill style={{ background: 'rgba(5,7,10,.6)', opacity: L(g, [0, 15], [0, 1]) }} />
+        <div style={{ position: 'absolute', top: 330, width: 1920, textAlign: 'center', opacity: pop(g, 8) }}>
+          <div style={{ fontFamily: MONO, fontSize: 30, letterSpacing: 10, color: K.laranja }}>NEXT ON CROSSWIND</div>
+          <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 96, color: K.branco, letterSpacing: -3, lineHeight: 1.05, marginTop: 18 }}>WHY THE A-10 WAS<br /><span style={{ color: K.laranja }}>DESIGNED BACKWARDS</span></div>
+        </div></> },
+  ]} />;
+};
+
+const CENAS: Record<string, React.FC<{ f: number }>> = { gancho: Gancho, titulo: Titulo, normal: Normal, j58: J58, peso: Peso, ar: Ar6, hotrod: HotRod, caminho: Caminho, partida: Partida, fogo: Fogo10, teb: Teb, solta: Solta, depois: Depois, vazamento: Vaz, final: Final };
 
 // ---------- legenda (mesma do canal, acabamento mais limpo) ----------
-const DEST = ['SR-71', 'Blackbird', 'Buick', 'Buicks', 'V8s', 'V8', 'mufflers', 'Flames', 'start', 'starter', 'compressor', 'turbine', 'APU', 'push', 'decision', 'Mach'];
-const ESCRITA: [RegExp, string][] = [[/nineteen sixties/g, '1960s'], [/A P U/g, 'APU']];
+const DEST = ['J58', 'JP-7', 'TEB', 'Triethylborane', 'torque', 'nailhead', 'Kurtis', 'gear', 'gearbox', 'belt', 'shaft', 'redline', 'green', 'flash', 'rod', 'Chevy', 'leak', 'subscribe', 'A-10', 'weight', 'horsepower', 'Kelly', 'Johnson', 'SR-71', 'Blackbird', 'Buick', 'Buicks', 'V8s', 'V8', 'mufflers', 'Flames', 'start', 'starter', 'compressor', 'turbine', 'APU', 'push', 'decision', 'Mach'];
+const ESCRITA: [RegExp, string][] = [[/early nineteen sixties/g, 'early 1960s'], [/nineteen sixties/g, '1960s'], [/A P U/g, 'APU'], [/J fifty eight/g, 'J58'], [/J P seven/g, 'JP-7'], [/T E B/g, 'TEB'], [/R P M/g, 'RPM'], [/P S I/g, 'PSI'], [/thirty C C/g, '30 cc'], [/three thousand two hundred/g, '3,200'], [/four thousand eight hundred/g, '4,800'], [/Thirty two thousand five hundred/g, '32,500'], [/six thousand/g, '6,000'], [/six hundred/g, '600'], [/seven hundred/g, '700'], [/four fifty fours/g, '454s'], [/Four hundred and one/g, '401'], [/four hundred forty five/g, '445'], [/three hundred twenty five/g, '325'], [/sixty PSI/g, '60 PSI'], [/A ten/g, 'A-10'], [/Mach three/g, 'Mach 3']];
 const Legenda: React.FC<{ f: number }> = ({ f }) => {
   const t = f / 30; const falas = BL.flatMap((b) => b.falas);
   const mm = falas.find((x) => t >= x.t - 0.05 && t < x.t + x.d + 0.25);
