@@ -1,4 +1,4 @@
 20
 CW04Video u2
 hq 6000
-# Crosswind #04 U-2 chase car, 3D (2026-11-29)
+# Crosswind #04 U-2 3D, nova tentativa com timeout maior (2026-11-29)
