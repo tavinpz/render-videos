@@ -74,9 +74,9 @@ const Casa: React.FC<{ l: Lado; idade: number; v: V; g: number; desde: (k: strin
     const gy = samGrande ? pulo : 0, py = samGrande ? 0 : pulo;
     const bl = v['b' + l], falaP = bl && bl.q === 'p';
     el.push(<Tapete key="tp" x={510} larg={470} lado={l} />); el.push(<Planta key="pl" x={905} g={g} />);
-    el.push(<g key="g" transform={`translate(0 ${bob * 0.6 + gy})`}><Peao x={610} h={samGrande ? hS : 350} tipo={samGrande ? 'sam' : 'pai'} coque={!samGrande && a} cor={samGrande ? P.coral : t.roupaPai} humor={falaP ? 'feliz' : 'neutro'} olhar={[-0.9, 0.5]} incl={-3} pisca={pisca} /></g>);
+    el.push(<g key="g" transform={`translate(0 ${bob * 0.6 + gy})`}><Peao x={610} h={samGrande ? hS : 350} tipo={samGrande ? 'sam' : 'pai'} coque={!samGrande && a} cor={samGrande ? P.coral : t.roupaPai} humor={v['p' + l] === 'raiva' && !samGrande ? 'raiva' : falaP ? 'feliz' : 'neutro'} bracos={v['p' + l] && !samGrande ? 'aponta-e' : 'baixo'} g={g} olhar={[-0.9, 0.5]} incl={v['p' + l] === 'raiva' ? -7 : -3} pisca={pisca} /></g>);
     el.push(<g key="k" transform={`translate(0 ${-bob + py})`}>
-      <Peao x={410} h={hK} tipo={samGrande ? 'filho' : 'sam'} cor={samGrande ? P.verde : P.coral} humor={f.triste && !samGrande ? 'triste' : f.pula || falaP || tem('nota') ? 'feliz' : 'neutro'} olhar={f.triste && !samGrande ? [0.2, 0.9] : [0.8, -0.7]} incl={a ? 0 : 2} pisca={(g + 50) % 120 < 5 ? 1 : 0} />
+      <Peao x={410} h={hK} tipo={samGrande ? 'filho' : 'sam'} cor={samGrande ? P.verde : P.coral} humor={f.medo && !samGrande ? 'choque' : f.triste && !samGrande ? 'triste' : f.pula || falaP || tem('nota') ? 'feliz' : 'neutro'} bracos={f.medo && !samGrande ? 'medo' : f.pula ? 'festa' : 'baixo'} g={g} lagrima={!!f.chora} olhao={!!f.medo} olhar={f.triste && !samGrande ? [0.2, 0.9] : [0.8, -0.7]} incl={a ? 0 : 2} pisca={(g + 50) % 120 < 5 ? 1 : 0} />
       {tem('nota') && <Pop g={g} t0={desde('o' + l)} cx={500} cy={CHAO - 186}><Braco de={[430, CHAO - 108]} ate={[478, CHAO - 150]} cor={samGrande ? P.verde : P.coral} /><Papel x={500} y={CHAO - 186} nota={val('nota')} rot={8 + Math.sin(g / 9) * 3} larg={84} /></Pop>}
     </g>);
     if (f.brilho) el.push(<Brilho key="br" x={samGrande ? 610 : 410} y={CHAO - (samGrande ? hS : 190) + 38 + py} r={samGrande ? 86 : 54} cor="#FFFFFF" g={g} />);
@@ -103,7 +103,7 @@ const Casa: React.FC<{ l: Lado; idade: number; v: V; g: number; desde: (k: strin
         {its.map((s, i) => g >= t0 + dur * (0.5 + i * 0.16) && <text key={i} x={632} y={646 + i * 40} fontFamily={SANS} fontWeight={800} fontSize={28} fill={P.mar}>{'☐ ' + s}</text>)}
       </g></Pop>);
     }
-    el.push(<g key="s" transform={`translate(0 ${bob + pulo})`}><Peao x={230} h={h} tipo="sam" cor={P.coral} velho={idade >= 60} humor={f.triste || val('carimbo') ? 'triste' : val('carimbo2') || tem('violao') ? 'feliz' : 'neutro'} olhar={olharFoco} incl={f.triste ? -5 : a ? -1 : 3} oculos={idade >= 60} pisca={pisca} /></g>);
+    el.push(<g key="s" transform={`translate(0 ${bob + pulo})`}><Peao x={230} h={h} tipo="sam" cor={P.coral} velho={idade >= 60} humor={f.medo ? 'choque' : f.triste || val('carimbo') ? 'triste' : val('carimbo2') || tem('violao') ? 'feliz' : 'neutro'} bracos={f.medo ? 'medo' : f.pula ? 'festa' : 'baixo'} g={g} lagrima={!!f.chora} olhar={olharFoco} incl={f.triste ? -5 : a ? -1 : 3} oculos={idade >= 60} pisca={pisca} /></g>);
     const c1 = val('carimbo'), c2 = val('carimbo2');
     if (c1) el.push(<Pop key={'c' + c1} g={g} t0={desde('o' + l)} cx={515} cy={735} d={7}><Carimbo x={515} y={735} txt={c1} tam={30} /></Pop>);
     if (c2) el.push(<Pop key={'d' + c2} g={g} t0={desde('o' + l)} cx={515} cy={735} d={7}><Carimbo x={515} y={735} txt={c2} cor={P.mar} tam={30} rot={7} /></Pop>);

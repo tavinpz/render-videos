@@ -1,0 +1,1611 @@
+{
+ "total": 407.627,
+ "cfg": {
+  "id": "tc008",
+  "titA": "\u201cI don't apologize.\u201d",
+  "titB": "\u201cI was wrong. I'm sorry.\u201d",
+  "conta": "SAID SORRY",
+  "idades": [
+   6,
+   10,
+   16,
+   22,
+   30,
+   45,
+   60
+  ],
+  "vida": [
+   [
+    6,
+    "\u201cI don't apologize.\u201d",
+    "\u201cI was wrong. I'm sorry.\u201d"
+   ],
+   [
+    16,
+    "Never admits it.",
+    "Owns it."
+   ],
+   [
+    30,
+    "Can't say sorry.",
+    "Says it first."
+   ],
+   [
+    60,
+    "Waiting for an apology.",
+    "A family that repairs."
+   ]
+  ],
+  "honesto": [
+   "Yelling is not",
+   "the end of the world."
+  ],
+  "cards": [
+   {
+    "ano": "1989",
+    "quem": "Edward Tronick",
+    "onde": "American Psychologist",
+    "n": "parent\u2013baby pairs",
+    "t": [
+     "Even healthy pairs",
+     "are in sync only",
+     "about 30% of the time.",
+     "Repair is the norm."
+    ],
+    "chip": "SUPPORTS IT",
+    "cor": "mar"
+   },
+   {
+    "ano": "2020",
+    "quem": "Karl Pillemer",
+    "onde": "Cornell University",
+    "n": "1,340 adults",
+    "t": [
+     "Harsh parenting is a",
+     "common root of",
+     "family rifts."
+    ],
+    "chip": "SUPPORTS IT",
+    "cor": "mar"
+   },
+   {
+    "ano": "BUT",
+    "quem": "The honest limit",
+    "onde": "What these studies cannot do",
+    "n": "",
+    "t": [
+     "Babies are not teenagers.",
+     "This research shows how",
+     "repair works early.",
+     "Not a formula for later."
+    ],
+    "chip": "THE LIMIT",
+    "cor": "ouro"
+   }
+  ],
+  "trocas": [
+   [
+    "\u201cI'm the parent.\u201d",
+    "\u201cI was wrong.\u201d"
+   ],
+   [
+    "\u201cYou made me yell.\u201d",
+    "\u201cI yelled. That's on me.\u201d"
+   ],
+   [
+    "Silence the next morning.",
+    "\u201cCan we start over?\u201d"
+   ]
+  ],
+  "yet": {
+   "e": "REPAIR",
+   "d": "BEATS PERFECT.",
+   "tam": 120
+  },
+  "lista": {
+   "tit": "STILL WAITING FOR",
+   "it": [
+    "The yelling",
+    "The missed game",
+    "The divorce"
+   ]
+  },
+  "prox": {
+   "e1": "TWO",
+   "e2": "CHILDHOODS",
+   "d1": "NEW",
+   "d2": "STORY",
+   "tam2": 140
+  }
+ },
+ "blocos": [
+  {
+   "id": "gancho1",
+   "cena": "duo",
+   "idade": 6,
+   "gap": 0.05,
+   "ini": 0.5,
+   "fim": 14.194,
+   "falas": [
+    {
+     "t": 0.5,
+     "d": 2.392,
+     "txt": "\"I'm the parent. I don't apologize to you.\"",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "I'M THE PARENT.",
+        "I DON'T APOLOGIZE."
+       ],
+       "q": "p",
+       "d": [
+        "DON'T"
+       ]
+      },
+      "pa": "raiva",
+      "fa": {
+       "medo": 1
+      }
+     },
+     "dest": [
+      "apologize"
+     ]
+    },
+    {
+     "t": 3.392,
+     "d": 4.421,
+     "txt": "Same kid. Different house. \"I yelled at you. That was wrong. I'm sorry.\"",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "I WAS WRONG.",
+        "I'M SORRY."
+       ],
+       "q": "p",
+       "d": [
+        "SORRY"
+       ]
+      },
+      "pb": "calma"
+     },
+     "dest": [
+      "sorry"
+     ]
+    },
+    {
+     "t": 8.312,
+     "d": 5.331,
+     "txt": "Forty years from now, one of these kids will still be waiting for an apology that never comes.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "waiting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gancho2",
+   "cena": "texto",
+   "ini": 14.194,
+   "fim": 26.116,
+   "falas": [
+    {
+     "t": 14.194,
+     "d": 4.422,
+     "txt": "This is the whole life, side by side. And what three words do to a kid.",
+     "v": {
+      "big": {
+       "e": "I'M SORRY.",
+       "d": "THREE WORDS",
+       "tam": 110
+      }
+     },
+     "dest": [
+      "three",
+      "words"
+     ]
+    },
+    {
+     "t": 19.115,
+     "d": 6.051,
+     "txt": "Plus the research that surprised even the scientists. Healthy families get it wrong most of the time.",
+     "v": {
+      "sub": "THE RESEARCH"
+     },
+     "dest": [
+      "wrong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "cena": "duo",
+   "idade": 6,
+   "et": "Age 6: The yell",
+   "cap": {
+    "n": "ONE",
+    "tit": "THE YELL"
+   },
+   "pre": 2.0,
+   "ini": 26.116,
+   "fim": 67.936,
+   "falas": [
+    {
+     "t": 28.116,
+     "d": 5.921,
+     "txt": "Meet Sam. Sam is six, it's seven in the morning, everyone is late, and Sam can't find a shoe.",
+     "v": {
+      "fa": {
+       "medo": 1
+      },
+      "fb": {
+       "medo": 1
+      }
+     },
+     "dest": [
+      "shoe"
+     ]
+    },
+    {
+     "t": 34.536,
+     "d": 4.138,
+     "txt": "In both homes, the parent snaps. Really snaps. Both of them yell.",
+     "v": {
+      "foco": null,
+      "ba": {
+       "t": [
+        "WE ARE",
+        "SO LATE!"
+       ],
+       "q": "p",
+       "d": [
+        "LATE"
+       ]
+      },
+      "bb": {
+       "t": [
+        "WE ARE",
+        "SO LATE!"
+       ],
+       "q": "p",
+       "d": [
+        "LATE"
+       ]
+      },
+      "pa": "raiva",
+      "pb": "raiva",
+      "fa": {
+       "medo": 1,
+       "chora": 1
+      },
+      "fb": {
+       "medo": 1,
+       "chora": 1
+      }
+     },
+     "dest": [
+      "yell"
+     ]
+    },
+    {
+     "t": 39.175,
+     "d": 5.119,
+     "txt": "This isn't a story about a perfect parent. There isn't one here. Both of them lost it.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null
+     },
+     "dest": [
+      "perfect"
+     ]
+    },
+    {
+     "t": 44.794,
+     "d": 6.2,
+     "txt": "In the first home, the day just keeps going. Nobody mentions it. That night, Sam says sorry for the shoe.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "SORRY ABOUT",
+        "THE SHOE."
+       ],
+       "q": "k",
+       "d": [
+        "SORRY"
+       ]
+      },
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "shoe"
+     ]
+    },
+    {
+     "t": 51.494,
+     "d": 4.401,
+     "txt": "Sam learns: when something goes wrong between us, it's my job to fix it.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "IT'S",
+        "MY FAULT."
+       ],
+       "q": "k",
+       "d": [
+        "FAULT"
+       ],
+       "pensa": 1
+      }
+     },
+     "dest": [
+      "my",
+      "job"
+     ]
+    },
+    {
+     "t": 56.395,
+     "d": 6.913,
+     "txt": "In the second home, the parent kneels down at the school gate. \"I yelled this morning. That wasn't okay. I'm sorry.\"",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "I WAS WRONG.",
+        "I'M SORRY."
+       ],
+       "q": "p",
+       "d": [
+        "SORRY"
+       ]
+      },
+      "pb": "calma",
+      "ob": [
+       "carimbo2:REPAIRED"
+      ],
+      "cb": 1
+     },
+     "dest": [
+      "kneels"
+     ]
+    },
+    {
+     "t": 63.808,
+     "d": 3.178,
+     "txt": "Same yell. Only one of them was followed by a repair.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "big": {
+       "e": "SAME YELL.",
+       "d": "ONE REPAIR.",
+       "tam": 110
+      }
+     },
+     "dest": [
+      "repair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1b",
+   "cena": "estudo",
+   "idade": 6,
+   "est": {
+    "tag": "THE RESEARCH",
+    "titulo": [
+     "Emotions and Emotional",
+     "Communication in Infants"
+    ],
+    "meta": [
+     "Edward Tronick \u00b7 1989",
+     "American Psychologist",
+     "Years of filming parents and babies, face to face"
+    ]
+   },
+   "ini": 67.936,
+   "fim": 98.404,
+   "falas": [
+    {
+     "t": 67.936,
+     "d": 6.235,
+     "txt": "This part is not a story. Edward Tronick spent years filming parents and babies, face to face.",
+     "v": {
+      "dir": {
+       "k": "nomes",
+       "t": [
+        "Edward Tronick"
+       ],
+       "s": "PARENTS AND BABIES \u00b7 FACE TO FACE"
+      }
+     },
+     "dest": [
+      "filming"
+     ]
+    },
+    {
+     "t": 74.671,
+     "d": 4.157,
+     "txt": "He expected good parents to be in sync with their babies most of the time.",
+     "v": {
+      "dir": {
+       "k": "selo",
+       "t": [
+        "GOOD PARENTS:",
+        "ALWAYS IN SYNC?"
+       ]
+      }
+     },
+     "dest": [
+      "sync"
+     ]
+    },
+    {
+     "t": 79.328,
+     "d": 5.036,
+     "txt": "They weren't. Even healthy pairs were in sync only about thirty percent of the time.",
+     "v": {
+      "dir": {
+       "k": "rows",
+       "cab": [
+        "Time spent in sync:"
+       ],
+       "n": 1,
+       "rows": [
+        [
+         "HEALTHY PARENT\u2013BABY PAIRS",
+         30,
+         100,
+         "ABOUT 30%",
+         "coral"
+        ]
+       ]
+      }
+     },
+     "dest": [
+      "thirty"
+     ]
+    },
+    {
+     "t": 84.864,
+     "d": 6.519,
+     "txt": "The rest was mismatch. Missed cues. Getting it wrong. And then, over and over, finding each other again.",
+     "v": {
+      "dir": {
+       "k": "itens",
+       "cab": [
+        "What fills the rest:"
+       ],
+       "n": 3,
+       "auto": 1,
+       "marca": "\u2022",
+       "it": [
+        "Mismatch",
+        "Missed cues",
+        "Repair"
+       ]
+      }
+     },
+     "dest": [
+      "again"
+     ]
+    },
+    {
+     "t": 91.883,
+     "d": 5.571,
+     "txt": "The lesson babies take away isn't that nothing goes wrong. It's that what goes wrong gets fixed.",
+     "v": {
+      "rod": "NOT \u201cNOTHING GOES WRONG.\u201d \u201cIT GETS FIXED.\u201d"
+     },
+     "dest": [
+      "fixed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "cena": "duo",
+   "idade": 10,
+   "et": "Age 10: The accusation",
+   "cap": {
+    "n": "TWO",
+    "tit": "THE ACCUSATION"
+   },
+   "pre": 2.0,
+   "ini": 98.404,
+   "fim": 123.123,
+   "falas": [
+    {
+     "t": 100.404,
+     "d": 3.71,
+     "txt": "Ten. Money goes missing from a wallet. And Sam gets blamed.",
+     "v": {
+      "ca": 0,
+      "cb": 1,
+      "fa": {
+       "triste": 1
+      },
+      "fb": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "blamed"
+     ]
+    },
+    {
+     "t": 104.614,
+     "d": 7.139,
+     "txt": "Two days later the money turns up in a coat pocket. In the first home, it's just put back in the wallet. No words.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "FOUND IT."
+       ],
+       "q": "p",
+       "d": [
+        "FOUND"
+       ]
+      },
+      "oa": [
+       "carimbo:NO APOLOGY"
+      ]
+     },
+     "dest": [
+      "no",
+      "words"
+     ]
+    },
+    {
+     "t": 112.253,
+     "d": 3.022,
+     "txt": "Sam was called a thief, and nobody ever took it back.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "THEY STILL",
+        "THINK I DID IT."
+       ],
+       "q": "k",
+       "d": [
+        "STILL"
+       ],
+       "pensa": 1
+      },
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "thief"
+     ]
+    },
+    {
+     "t": 115.775,
+     "d": 6.398,
+     "txt": "In the second home, the parent comes to Sam's room. \"I accused you, and I was wrong. You didn't deserve that.\"",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "I WAS WRONG",
+        "ABOUT YOU."
+       ],
+       "q": "p",
+       "d": [
+        "WRONG"
+       ]
+      },
+      "ob": [
+       "carimbo2:CLEARED"
+      ],
+      "cb": 2
+     },
+     "dest": [
+      "wrong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "cena": "duo",
+   "idade": 16,
+   "et": "Age 16: The dent",
+   "cap": {
+    "n": "THREE",
+    "tit": "THE DENT"
+   },
+   "pre": 2.0,
+   "ini": 123.123,
+   "fim": 153.98,
+   "falas": [
+    {
+     "t": 125.123,
+     "d": 5.189,
+     "txt": "Sixteen. Both Sams back the family car into a pole. A dent. A real one.",
+     "v": {
+      "ca": 0,
+      "cb": 2
+     },
+     "dest": [
+      "dent"
+     ]
+    },
+    {
+     "t": 130.812,
+     "d": 6.298,
+     "txt": "The first Sam has never once seen a parent admit a mistake. So Sam does what the house taught. Deny it.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "IT WAS LIKE",
+        "THAT ALREADY."
+       ],
+       "q": "k",
+       "d": [
+        "ALREADY"
+       ]
+      },
+      "oa": [
+       "carimbo:DENIED IT"
+      ]
+     },
+     "dest": [
+      "deny"
+     ]
+    },
+    {
+     "t": 137.61,
+     "d": 4.769,
+     "txt": "Kids don't learn honesty from rules. They learn it from watching the adults get caught.",
+     "v": {
+      "foco": "a",
+      "bb": null
+     },
+     "dest": [
+      "watching"
+     ]
+    },
+    {
+     "t": 142.878,
+     "d": 5.248,
+     "txt": "The second Sam walks in with the keys. \"I hit the pole. I'm sorry. I'll pay for it.\"",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "I'M SORRY.",
+        "I'LL PAY FOR IT."
+       ],
+       "q": "p",
+       "d": [
+        "SORRY"
+       ]
+      },
+      "ob": [
+       "carimbo2:OWNED IT"
+      ],
+      "cb": 3
+     },
+     "dest": [
+      "pay"
+     ]
+    },
+    {
+     "t": 148.626,
+     "d": 4.404,
+     "txt": "Sam didn't learn that from a lecture. Sam learned it at a school gate, at six.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "big": {
+       "e": "TAUGHT",
+       "d": "SHOWN",
+       "tam": 140
+      }
+     },
+     "dest": [
+      "six"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta1",
+   "cena": "texto",
+   "ini": 153.98,
+   "fim": 164.019,
+   "falas": [
+    {
+     "t": 153.98,
+     "d": 3.93,
+     "txt": "Quick question. Did a parent ever say sorry to you? Even once?",
+     "v": {
+      "big": {
+       "e": "EVEN",
+       "d": "ONCE?",
+       "tam": 170
+      }
+     },
+     "dest": [
+      "once"
+     ]
+    },
+    {
+     "t": 158.41,
+     "d": 4.659,
+     "txt": "Comment \"yes\", \"never\", or \"still waiting\". I have a feeling which one wins.",
+     "v": {
+      "chips": [
+       "\u201cyes\u201d",
+       "\u201cnever\u201d",
+       "\u201cstill waiting\u201d"
+      ],
+      "sub": "COMMENT BELOW"
+     },
+     "dest": [
+      "waiting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "cena": "duo",
+   "idade": 22,
+   "et": "Age 22: The relationship",
+   "cap": {
+    "n": "FOUR",
+    "tit": "THE RELATIONSHIP"
+   },
+   "pre": 2.0,
+   "ini": 164.019,
+   "fim": 191.22,
+   "falas": [
+    {
+     "t": 166.019,
+     "d": 6.387,
+     "txt": "Twenty-two. Both Sams are in their first serious relationship. And both have their first real fight.",
+     "v": {
+      "ca": 0,
+      "cb": 3
+     },
+     "dest": [
+      "fight"
+     ]
+    },
+    {
+     "t": 172.906,
+     "d": 7.922,
+     "txt": "The first Sam can't say the words. Literally can't. Sam buys flowers, cooks dinner, does anything except say I was wrong.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "JUST SAY IT."
+       ],
+       "q": "k",
+       "d": [
+        "SAY"
+       ],
+       "pensa": 1
+      },
+      "oa": [
+       "carimbo:FLOWERS. NO WORDS."
+      ],
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "anything"
+     ]
+    },
+    {
+     "t": 181.328,
+     "d": 2.945,
+     "txt": "Because in Sam's house, saying sorry meant you lost.",
+     "v": {
+      "foco": "a",
+      "bb": null
+     },
+     "dest": [
+      "lost"
+     ]
+    },
+    {
+     "t": 184.773,
+     "d": 5.497,
+     "txt": "The second Sam says it in the first ten minutes. And then the actual conversation can start.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "I WAS WRONG.",
+        "I'M SORRY."
+       ],
+       "q": "p",
+       "d": [
+        "SORRY"
+       ]
+      },
+      "ob": [
+       "carimbo2:SAID IT"
+      ],
+      "cb": 4
+     },
+     "dest": [
+      "ten",
+      "minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "cena": "duo",
+   "idade": 30,
+   "et": "Age 30: The letter",
+   "cap": {
+    "n": "FIVE",
+    "tit": "THE LETTER"
+   },
+   "pre": 2.0,
+   "ini": 191.22,
+   "fim": 221.684,
+   "falas": [
+    {
+     "t": 193.22,
+     "d": 4.678,
+     "txt": "Thirty. Both Sams decide to talk to their parent about the past. The hard stuff.",
+     "v": {
+      "ca": 0,
+      "cb": 4,
+      "oa": [
+       "email"
+      ],
+      "ob": [
+       "email"
+      ]
+     },
+     "dest": [
+      "past"
+     ]
+    },
+    {
+     "t": 198.399,
+     "d": 4.953,
+     "txt": "The first Sam writes it all down. The yelling. The wallet. And gets back one line.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "I DID MY BEST.",
+        "MOVE ON."
+       ],
+       "q": "p",
+       "d": [
+        "MOVE"
+       ]
+      },
+      "oa": [
+       "email",
+       "carimbo:SHUT DOWN"
+      ]
+     },
+     "dest": [
+      "one",
+      "line"
+     ]
+    },
+    {
+     "t": 203.852,
+     "d": 4.368,
+     "txt": "Sam didn't want a trial. Sam wanted one sentence. It never comes.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "sentence"
+     ]
+    },
+    {
+     "t": 208.72,
+     "d": 7.992,
+     "txt": "The second Sam brings up the morning of the shoe, half laughing. And the parent says, I still think about that. I'm sorry. You were six.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "YOU WERE SIX.",
+        "I'M SORRY."
+       ],
+       "q": "p",
+       "d": [
+        "SORRY"
+       ]
+      },
+      "cb": 5
+     },
+     "dest": [
+      "six"
+     ]
+    },
+    {
+     "t": 217.212,
+     "d": 3.523,
+     "txt": "Look at the count at the top. Times each Sam heard I'm sorry.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null
+     },
+     "dest": [
+      "sorry"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5b",
+   "cena": "estudo",
+   "idade": 30,
+   "est": {
+    "tag": "THE SURVEY",
+    "titulo": [
+     "Fault Lines"
+    ],
+    "meta": [
+     "Karl Pillemer \u00b7 Cornell University \u00b7 2020",
+     "Interviews with people who repaired a rift",
+     "National survey of 1,340 adults"
+    ]
+   },
+   "ini": 221.684,
+   "fim": 247.535,
+   "falas": [
+    {
+     "t": 221.684,
+     "d": 6.069,
+     "txt": "Karl Pillemer, at Cornell, studied families that broke apart. And families that came back together.",
+     "v": {
+      "dir": {
+       "k": "nomes",
+       "t": [
+        "Karl Pillemer"
+       ],
+       "s": "CORNELL \u00b7 FAMILY RIFTS"
+      }
+     },
+     "dest": [
+      "came",
+      "back"
+     ]
+    },
+    {
+     "t": 228.253,
+     "d": 5.368,
+     "txt": "In his national survey, more than one in four American adults were cut off from a relative.",
+     "v": {
+      "dir": {
+       "k": "rows",
+       "cab": [
+        "Cut off from a relative:"
+       ],
+       "n": 1,
+       "rows": [
+        [
+         "ADULTS SURVEYED",
+         27,
+         100,
+         "27%",
+         "coral"
+        ]
+       ]
+      }
+     },
+     "dest": [
+      "one",
+      "in",
+      "four"
+     ]
+    },
+    {
+     "t": 234.122,
+     "d": 6.285,
+     "txt": "Harsh parenting was one of the most common roots. Not one bad morning. A pattern, with no repair.",
+     "v": {
+      "dir": {
+       "k": "selo",
+       "t": [
+        "A PATTERN.",
+        "NO REPAIR."
+       ]
+      }
+     },
+     "dest": [
+      "pattern"
+     ]
+    },
+    {
+     "t": 240.907,
+     "d": 5.679,
+     "txt": "And many of the people who did reconcile stopped arguing about the past, and started with the present.",
+     "v": {
+      "rod": "THEY STARTED WITH THE PRESENT."
+     },
+     "dest": [
+      "present"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "cena": "duo",
+   "idade": 45,
+   "et": "Age 45: The mirror",
+   "cap": {
+    "n": "SIX",
+    "tit": "THE MIRROR"
+   },
+   "pre": 2.0,
+   "ini": 247.535,
+   "fim": 283.511,
+   "falas": [
+    {
+     "t": 249.535,
+     "d": 5.609,
+     "txt": "Forty-five. Both Sams are parents. And one morning, they're late, and a kid can't find a shoe.",
+     "v": {
+      "ca": 0,
+      "cb": 5
+     },
+     "dest": [
+      "shoe"
+     ]
+    },
+    {
+     "t": 255.644,
+     "d": 3.309,
+     "txt": "And both Sams yell. Of course they do. They're human.",
+     "v": {
+      "foco": null,
+      "ba": {
+       "t": [
+        "WE ARE",
+        "SO LATE!"
+       ],
+       "q": "p",
+       "d": [
+        "LATE"
+       ]
+      },
+      "bb": {
+       "t": [
+        "WE ARE",
+        "SO LATE!"
+       ],
+       "q": "p",
+       "d": [
+        "LATE"
+       ]
+      },
+      "pa": "raiva",
+      "pb": "raiva"
+     },
+     "dest": [
+      "human"
+     ]
+    },
+    {
+     "t": 259.454,
+     "d": 7.106,
+     "txt": "The first Sam feels the old rule kick in. Parents don't apologize. And for a second, Sam almost obeys it.",
+     "v": {
+      "foco": "a",
+      "bb": null
+     },
+     "dest": [
+      "almost"
+     ]
+    },
+    {
+     "t": 267.06,
+     "d": 5.784,
+     "txt": "Then Sam does the hardest thing in the whole story. Breaks the rule. Kneels down. I'm sorry.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "I WAS WRONG.",
+        "I'M SORRY."
+       ],
+       "q": "p",
+       "d": [
+        "SORRY"
+       ]
+      },
+      "pa": "calma",
+      "ob": null,
+      "oa": [
+       "carimbo2:BROKE THE RULE"
+      ]
+     },
+     "dest": [
+      "breaks"
+     ]
+    },
+    {
+     "t": 273.344,
+     "d": 4.069,
+     "txt": "The second Sam doesn't have to break anything. The words are already there.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "I WAS WRONG.",
+        "I'M SORRY."
+       ],
+       "q": "p",
+       "d": [
+        "SORRY"
+       ]
+      },
+      "pb": "calma"
+     },
+     "dest": [
+      "already"
+     ]
+    },
+    {
+     "t": 277.914,
+     "d": 4.647,
+     "txt": "That's the good news. The script can be broken. By the person who needed it most.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "big": {
+       "e": "IT CAN",
+       "d": "BE BROKEN",
+       "tam": 120
+      }
+     },
+     "dest": [
+      "broken"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta2",
+   "cena": "texto",
+   "ini": 283.511,
+   "fim": 292.666,
+   "falas": [
+    {
+     "t": 283.511,
+     "d": 8.205,
+     "txt": "If you're a parent who yelled this morning, you're not a bad parent. You're a parent with a repair to make. Send this to one who needs to hear that.",
+     "v": {
+      "big": {
+       "e": "NOT A BAD PARENT.",
+       "d": "A REPAIR TO MAKE.",
+       "tam": 70
+      },
+      "icone": "share"
+     },
+     "dest": [
+      "repair"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "cena": "duo",
+   "idade": 60,
+   "et": "Age 60: The visit",
+   "cap": {
+    "n": "SEVEN",
+    "tit": "THE VISIT"
+   },
+   "pre": 2.0,
+   "ini": 292.666,
+   "fim": 314.833,
+   "falas": [
+    {
+     "t": 294.666,
+     "d": 7.949,
+     "txt": "Sixty. The first parent is old now, and still has never said it. And Sam still visits. And still waits, a little, every time.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "oa": [
+       "lista"
+      ],
+      "ca": 0,
+      "cb": 6,
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "waits"
+     ]
+    },
+    {
+     "t": 303.115,
+     "d": 7.232,
+     "txt": "The second family fights sometimes. Of course it does. And then somebody always comes back. Usually within the hour.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "SORRY,",
+        "I SNAPPED."
+       ],
+       "q": "p",
+       "d": [
+        "SORRY"
+       ]
+      }
+     },
+     "dest": [
+      "hour"
+     ]
+    },
+    {
+     "t": 310.847,
+     "d": 3.035,
+     "txt": "Perfect parents don't exist. Repairing ones do.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "big": {
+       "e": "NOT PERFECT.",
+       "d": "REPAIRING.",
+       "tam": 110
+      }
+     },
+     "dest": [
+      "repairing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vida",
+   "cena": "vida",
+   "et": "The whole life, side by side",
+   "ini": 314.833,
+   "fim": 331.171,
+   "falas": [
+    {
+     "t": 314.833,
+     "d": 2.161,
+     "txt": "Here's the whole life, side by side.",
+     "v": {
+      "n": 0
+     },
+     "dest": [
+      "side"
+     ]
+    },
+    {
+     "t": 317.494,
+     "d": 3.375,
+     "txt": "Six. \"I don't apologize.\" \"I was wrong. I'm sorry.\"",
+     "v": {
+      "n": 1
+     },
+     "dest": []
+    },
+    {
+     "t": 321.369,
+     "d": 2.376,
+     "txt": "Sixteen. Never admits it. Owns it.",
+     "v": {
+      "n": 2
+     },
+     "dest": []
+    },
+    {
+     "t": 324.245,
+     "d": 2.478,
+     "txt": "Thirty. Can't say sorry. Says it first.",
+     "v": {
+      "n": 3
+     },
+     "dest": []
+    },
+    {
+     "t": 327.223,
+     "d": 2.997,
+     "txt": "Sixty. Still waiting. A family that repairs.",
+     "v": {
+      "n": 4
+     },
+     "dest": [
+      "repairs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "honesto",
+   "cena": "honesto",
+   "et": "The honest part",
+   "ini": 331.171,
+   "fim": 365.932,
+   "falas": [
+    {
+     "t": 331.171,
+     "d": 3.665,
+     "txt": "Now, the honest part. Yelling once is not the end of the world.",
+     "v": {
+      "n": 0
+     },
+     "dest": [
+      "once"
+     ]
+    },
+    {
+     "t": 335.335,
+     "d": 6.228,
+     "txt": "The research on babies says even good parents are out of sync most of the time. Mismatch is normal.",
+     "v": {
+      "n": 1
+     },
+     "dest": [
+      "normal"
+     ]
+    },
+    {
+     "t": 342.063,
+     "d": 3.891,
+     "txt": "What protects kids is the repair that comes after. Over and over.",
+     "v": {
+      "n": 1,
+      "x": 1
+     },
+     "dest": [
+      "repair"
+     ]
+    },
+    {
+     "t": 346.454,
+     "d": 6.884,
+     "txt": "Family rifts usually grow from a pattern. Harsh, repeated, and never repaired. Not from one bad morning.",
+     "v": {
+      "n": 2,
+      "x": 1
+     },
+     "dest": [
+      "pattern"
+     ]
+    },
+    {
+     "t": 353.837,
+     "d": 7.472,
+     "txt": "Babies are not teenagers. This research shows how repair works early in life. It's not a formula for every age.",
+     "v": {
+      "n": 3,
+      "x": 1
+     },
+     "dest": [
+      "formula"
+     ]
+    },
+    {
+     "t": 361.809,
+     "d": 3.172,
+     "txt": "And Sam's life here is one story. Not a prophecy.",
+     "v": {
+      "rod": "A STORY. NOT A PROPHECY."
+     },
+     "dest": [
+      "story"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trocas",
+   "cena": "trocas",
+   "et": "It's never too late",
+   "ini": 365.932,
+   "fim": 390.25,
+   "falas": [
+    {
+     "t": 365.932,
+     "d": 3.243,
+     "txt": "And a repair can happen at any age. Even at sixty.",
+     "v": {
+      "n": 0,
+      "tit": 1
+     },
+     "dest": [
+      "sixty"
+     ]
+    },
+    {
+     "t": 369.674,
+     "d": 2.267,
+     "txt": "Three swaps, for the next time you lose it.",
+     "v": {
+      "n": 0,
+      "tit": null
+     },
+     "dest": [
+      "three",
+      "swaps"
+     ]
+    },
+    {
+     "t": 372.441,
+     "d": 2.383,
+     "txt": "Instead of \"I'm the parent,\" try \"I was wrong.\"",
+     "v": {
+      "n": 1
+     },
+     "dest": [
+      "wrong"
+     ]
+    },
+    {
+     "t": 375.324,
+     "d": 3.388,
+     "txt": "Instead of \"you made me yell,\" try \"I yelled. That's on me.\"",
+     "v": {
+      "n": 2
+     },
+     "dest": [
+      "me"
+     ]
+    },
+    {
+     "t": 379.212,
+     "d": 3.689,
+     "txt": "And instead of silence the next morning, try \"can we start over?\"",
+     "v": {
+      "n": 3
+     },
+     "dest": [
+      "over"
+     ]
+    },
+    {
+     "t": 383.401,
+     "d": 5.899,
+     "txt": "And if you're still waiting for an apology that isn't coming, you can give your own kids the one you never got.",
+     "v": {
+      "n": 3,
+      "yet": 1
+     },
+     "dest": [
+      "never",
+      "got"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fim1",
+   "cena": "duo",
+   "idade": 6,
+   "gap": 0.2,
+   "ini": 390.25,
+   "fim": 394.084,
+   "falas": [
+    {
+     "t": 390.25,
+     "d": 3.134,
+     "txt": "Same kid. Same lost shoe. Two different homes.",
+     "v": {
+      "ba": {
+       "t": [
+        "I'M THE PARENT.",
+        "I DON'T APOLOGIZE."
+       ],
+       "q": "p",
+       "d": [
+        "DON'T"
+       ]
+      },
+      "bb": {
+       "t": [
+        "I WAS WRONG.",
+        "I'M SORRY."
+       ],
+       "q": "p",
+       "d": [
+        "SORRY"
+       ]
+      },
+      "pa": "raiva",
+      "pb": "calma"
+     },
+     "dest": [
+      "homes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fim2",
+   "cena": "fim",
+   "ini": 394.084,
+   "fim": 402.627,
+   "falas": [
+    {
+     "t": 394.084,
+     "d": 5.442,
+     "txt": "There's a new childhood every few days on this channel. Subscribe so you don't miss the next one.",
+     "v": {
+      "n": 1
+     },
+     "dest": [
+      "subscribe"
+     ]
+    },
+    {
+     "t": 400.026,
+     "d": 1.651,
+     "txt": "I'll see you in the next childhood.",
+     "v": {
+      "n": 2
+     },
+     "dest": [
+      "childhood"
+     ]
+    }
+   ]
+  }
+ ]
+}

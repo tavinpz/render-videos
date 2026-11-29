@@ -1,0 +1,1584 @@
+{
+ "total": 423.154,
+ "cfg": {
+  "id": "tc007",
+  "titA": "\u201cAfter all I've done for you.\u201d",
+  "titB": "\u201cTell me what it was like.\u201d",
+  "conta": "CALLS HOME",
+  "idades": [
+   6,
+   10,
+   16,
+   22,
+   30,
+   45,
+   60
+  ],
+  "vida": [
+   [
+    6,
+    "\u201cAfter all I've done.\u201d",
+    "\u201cTell me what it was like.\u201d"
+   ],
+   [
+    22,
+    "Says nothing.",
+    "Says it out loud."
+   ],
+   [
+    30,
+    "Calls on holidays.",
+    "Calls on Sundays."
+   ],
+   [
+    60,
+    "Phone never rings.",
+    "Phone always rings."
+   ]
+  ],
+  "honesto": [
+   "Distance is not",
+   "always a failure."
+  ],
+  "cards": [
+   {
+    "ano": "2023",
+    "quem": "Reczek, Stacey & Thomeer",
+    "onde": "Journal of Marriage and Family",
+    "n": "about 8,000 pairs",
+    "t": [
+     "26% went through a",
+     "period of estrangement",
+     "from their father.",
+     "6% from their mother."
+    ],
+    "x": [
+     "Most estrangements ended."
+    ],
+    "chip": "THE NUMBERS",
+    "cor": "mar"
+   },
+   {
+    "ano": "2020",
+    "quem": "Karl Pillemer",
+    "onde": "Cornell University",
+    "n": "1,340 adults",
+    "t": [
+     "27% were cut off",
+     "from a relative.",
+     "Harsh parenting and",
+     "favoritism: common roots."
+    ],
+    "chip": "SUPPORTS IT",
+    "cor": "mar"
+   },
+   {
+    "ano": "BUT",
+    "quem": "The honest limit",
+    "onde": "What these studies cannot do",
+    "n": "",
+    "t": [
+     "Surveys show WHO.",
+     "Not always WHY.",
+     "Some distance protects",
+     "people. Some heals."
+    ],
+    "chip": "THE LIMIT",
+    "cor": "ouro"
+   }
+  ],
+  "trocas": [
+   [
+    "\u201cAfter all I've done.\u201d",
+    "\u201cTell me what it was like.\u201d"
+   ],
+   [
+    "\u201cThat never happened.\u201d",
+    "\u201cI don't remember it that way. Tell me.\u201d"
+   ],
+   [
+    "\u201cYou're too sensitive.\u201d",
+    "\u201cThat hurt you. I'm sorry.\u201d"
+   ]
+  ],
+  "yet": {
+   "e": "ASK.",
+   "d": "LISTEN.",
+   "tam": 190
+  },
+  "lista": {
+   "tit": "MISSED CALLS",
+   "it": [
+    "Christmas",
+    "The birthday",
+    "The surgery"
+   ]
+  },
+  "prox": {
+   "e1": "NEVER",
+   "e2": "SAYS SORRY",
+   "d1": "SAYS",
+   "d2": "I'M SORRY",
+   "tam2": 120
+  }
+ },
+ "blocos": [
+  {
+   "id": "gancho1",
+   "cena": "duo",
+   "idade": 6,
+   "gap": 0.05,
+   "ini": 0.5,
+   "fim": 13.91,
+   "falas": [
+    {
+     "t": 0.5,
+     "d": 2.791,
+     "txt": "\"After all I've done for you, this is how you treat me?\"",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "AFTER ALL I'VE",
+        "DONE FOR YOU!"
+       ],
+       "q": "p",
+       "d": [
+        "DONE"
+       ]
+      },
+      "pa": "raiva",
+      "fa": {
+       "medo": 1
+      }
+     },
+     "dest": [
+      "done"
+     ]
+    },
+    {
+     "t": 3.791,
+     "d": 3.391,
+     "txt": "Same kid. Different house. \"Tell me what it was like for you.\"",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "TELL ME WHAT",
+        "IT WAS LIKE."
+       ],
+       "q": "p",
+       "d": [
+        "TELL"
+       ]
+      },
+      "pb": "calma"
+     },
+     "dest": [
+      "tell"
+     ]
+    },
+    {
+     "t": 7.681,
+     "d": 5.679,
+     "txt": "One of these kids will stop calling home at twenty-three. And the parent will never understand why.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "stop",
+      "calling"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gancho2",
+   "cena": "texto",
+   "ini": 13.91,
+   "fim": 26.44,
+   "falas": [
+    {
+     "t": 13.91,
+     "d": 4.936,
+     "txt": "This is the whole life, side by side. And by the end, you'll know exactly why.",
+     "v": {
+      "big": {
+       "e": "WHY THEY",
+       "d": "STOP CALLING",
+       "tam": 96
+      }
+     },
+     "dest": [
+      "why"
+     ]
+    },
+    {
+     "t": 19.346,
+     "d": 6.144,
+     "txt": "Along the way, two real studies. One followed about eight thousand families for twenty-four years.",
+     "v": {
+      "sub": "TWO REAL STUDIES"
+     },
+     "dest": [
+      "eight",
+      "thousand"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "cena": "duo",
+   "idade": 6,
+   "et": "Age 6: The broken glass",
+   "cap": {
+    "n": "ONE",
+    "tit": "THE BROKEN GLASS"
+   },
+   "pre": 2.0,
+   "ini": 26.44,
+   "fim": 62.701,
+   "falas": [
+    {
+     "t": 28.44,
+     "d": 4.81,
+     "txt": "Meet Sam. Sam is six, and Sam just knocked a glass off the kitchen counter.",
+     "v": {
+      "fa": {
+       "medo": 1
+      },
+      "fb": {
+       "medo": 1
+      }
+     },
+     "dest": [
+      "glass"
+     ]
+    },
+    {
+     "t": 33.751,
+     "d": 5.319,
+     "txt": "In the first home, the parent is tired. Worked all day. And the glass is the last straw.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "DO YOU KNOW",
+        "HOW HARD I WORK?"
+       ],
+       "q": "p",
+       "d": [
+        "WORK"
+       ]
+      },
+      "pa": "raiva",
+      "fa": {
+       "medo": 1,
+       "chora": 1
+      }
+     },
+     "dest": [
+      "straw"
+     ]
+    },
+    {
+     "t": 39.57,
+     "d": 5.839,
+     "txt": "Sam learns something that day. My feelings make my parent's life harder. Better to keep them small.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "KEEP IT",
+        "SMALL."
+       ],
+       "q": "k",
+       "d": [
+        "SMALL"
+       ],
+       "pensa": 1
+      },
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "small"
+     ]
+    },
+    {
+     "t": 45.909,
+     "d": 5.26,
+     "txt": "In the second home, the parent is just as tired. And the glass is just as broken.",
+     "v": {
+      "foco": "b",
+      "ba": null
+     },
+     "dest": [
+      "tired"
+     ]
+    },
+    {
+     "t": 51.669,
+     "d": 3.818,
+     "txt": "\"Whoa. Are you okay? Don't move, there's glass. Okay. What happened?\"",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "ARE YOU",
+        "OKAY?"
+       ],
+       "q": "p",
+       "d": [
+        "OKAY"
+       ]
+      },
+      "pb": "calma"
+     },
+     "dest": [
+      "okay"
+     ]
+    },
+    {
+     "t": 55.987,
+     "d": 5.765,
+     "txt": "Same glass. One kid learned feelings are a burden. The other learned feelings are information.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "big": {
+       "e": "A BURDEN",
+       "d": "INFORMATION",
+       "tam": 110
+      }
+     },
+     "dest": [
+      "burden",
+      "information"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "cena": "duo",
+   "idade": 10,
+   "et": "Age 10: The bully",
+   "cap": {
+    "n": "TWO",
+    "tit": "THE BULLY"
+   },
+   "pre": 2.0,
+   "ini": 62.701,
+   "fim": 87.765,
+   "falas": [
+    {
+     "t": 64.701,
+     "d": 4.469,
+     "txt": "Ten. Both Sams are being picked on at school. Every day, by the same kid.",
+     "v": {
+      "ca": 0,
+      "cb": 0,
+      "fa": {
+       "triste": 1
+      },
+      "fb": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "picked"
+     ]
+    },
+    {
+     "t": 69.671,
+     "d": 5.769,
+     "txt": "The first Sam tries to bring it up once. At dinner. And the answer lands like a door closing.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "YOU THINK YOU",
+        "HAVE PROBLEMS?"
+       ],
+       "q": "p",
+       "d": [
+        "PROBLEMS"
+       ]
+      },
+      "pa": "raiva"
+     },
+     "dest": [
+      "once"
+     ]
+    },
+    {
+     "t": 75.939,
+     "d": 4.102,
+     "txt": "Sam never brings it up again. Sam handles it alone, for two years.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "NEVER",
+        "AGAIN."
+       ],
+       "q": "k",
+       "d": [
+        "NEVER"
+       ],
+       "pensa": 1
+      },
+      "oa": [
+       "carimbo:KEPT IT IN"
+      ]
+     },
+     "dest": [
+      "alone"
+     ]
+    },
+    {
+     "t": 80.542,
+     "d": 6.273,
+     "txt": "The second Sam brings it up at dinner. And the fork goes down. And the parent says, start from the beginning.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "THERE'S THIS KID",
+        "AT SCHOOL\u2026"
+       ],
+       "q": "k",
+       "d": []
+      },
+      "ob": [
+       "carimbo2:SAID IT"
+      ],
+      "cb": 1
+     },
+     "dest": [
+      "beginning"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "cena": "duo",
+   "idade": 16,
+   "et": "Age 16: The fight",
+   "cap": {
+    "n": "THREE",
+    "tit": "THE FIGHT"
+   },
+   "pre": 2.0,
+   "ini": 87.765,
+   "fim": 118.804,
+   "falas": [
+    {
+     "t": 89.765,
+     "d": 4.844,
+     "txt": "Sixteen. Both Sams have a huge fight with their parent. Both say things they shouldn't.",
+     "v": {
+      "ca": 0,
+      "cb": 1
+     },
+     "dest": [
+      "fight"
+     ]
+    },
+    {
+     "t": 95.108,
+     "d": 7.541,
+     "txt": "In the first home, the fight ends the way they always end. The parent wins. And reminds Sam of the price of everything.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "AFTER ALL I'VE",
+        "DONE FOR YOU!"
+       ],
+       "q": "p",
+       "d": [
+        "DONE"
+       ]
+      }
+     },
+     "dest": [
+      "price"
+     ]
+    },
+    {
+     "t": 103.149,
+     "d": 4.146,
+     "txt": "Nobody ever comes back to talk about it. It just goes into the pile.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "INTO",
+        "THE PILE."
+       ],
+       "q": "k",
+       "d": [
+        "PILE"
+       ],
+       "pensa": 1
+      },
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "pile"
+     ]
+    },
+    {
+     "t": 107.795,
+     "d": 5.56,
+     "txt": "In the second home, the parent knocks on the door an hour later. Not to win. To understand.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "CAN WE",
+        "TRY AGAIN?"
+       ],
+       "q": "p",
+       "d": [
+        "AGAIN"
+       ]
+      },
+      "cb": 2
+     },
+     "dest": [
+      "understand"
+     ]
+    },
+    {
+     "t": 113.855,
+     "d": 3.999,
+     "txt": "Every family fights. What matters is whether anybody comes back.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "big": {
+       "e": "NOBODY CAME",
+       "d": "SOMEBODY CAME",
+       "tam": 92
+      }
+     },
+     "dest": [
+      "comes",
+      "back"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta1",
+   "cena": "texto",
+   "ini": 118.804,
+   "fim": 130.955,
+   "falas": [
+    {
+     "t": 118.804,
+     "d": 4.815,
+     "txt": "Quick question. In your house growing up, did anybody ever come back after a fight?",
+     "v": {
+      "big": {
+       "e": "DID ANYBODY",
+       "d": "COME BACK?",
+       "tam": 100
+      }
+     },
+     "dest": [
+      "back"
+     ]
+    },
+    {
+     "t": 124.119,
+     "d": 5.886,
+     "txt": "Comment yes or never. I'm genuinely curious how many people never got that knock on the door.",
+     "v": {
+      "chips": [
+       "\u201cyes\u201d",
+       "\u201cnever\u201d"
+      ],
+      "sub": "COMMENT BELOW"
+     },
+     "dest": [
+      "never"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "cena": "duo",
+   "idade": 22,
+   "et": "Age 22: The silence",
+   "cap": {
+    "n": "FOUR",
+    "tit": "THE SILENCE"
+   },
+   "pre": 2.0,
+   "ini": 130.955,
+   "fim": 159.604,
+   "falas": [
+    {
+     "t": 132.955,
+     "d": 5.01,
+     "txt": "Twenty-two. Both Sams have moved out. And this is where the story splits for real.",
+     "v": {
+      "ca": 0,
+      "cb": 2
+     },
+     "dest": [
+      "splits"
+     ]
+    },
+    {
+     "t": 138.465,
+     "d": 7.232,
+     "txt": "The first Sam calls home less. Then less. Each call is the same. How busy the parent is. How little Sam helps.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "YOU NEVER",
+        "CALL ANYMORE."
+       ],
+       "q": "p",
+       "d": [
+        "NEVER"
+       ]
+      },
+      "oa": [
+       "email"
+      ],
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "less"
+     ]
+    },
+    {
+     "t": 146.198,
+     "d": 4.912,
+     "txt": "So one month, Sam just doesn't call. And nothing happens. And it feels like breathing.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "THAT WAS",
+        "EASIER."
+       ],
+       "q": "k",
+       "d": [
+        "EASIER"
+       ],
+       "pensa": 1
+      },
+      "oa": [
+       "carimbo:STOPPED CALLING"
+      ]
+     },
+     "dest": [
+      "breathing"
+     ]
+    },
+    {
+     "t": 151.609,
+     "d": 7.045,
+     "txt": "The second Sam calls home every Sunday. Not out of duty. Because it's the one place Sam doesn't have to perform.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "HI! GUESS",
+        "WHAT HAPPENED."
+       ],
+       "q": "k",
+       "d": []
+      },
+      "ob": [
+       "carimbo2:CALLED HOME"
+      ],
+      "cb": 3
+     },
+     "dest": [
+      "sunday"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4b",
+   "cena": "estudo",
+   "idade": 22,
+   "est": {
+    "tag": "THE STUDY",
+    "titulo": [
+     "Parent\u2013Adult Child",
+     "Estrangement in the",
+     "United States"
+    ],
+    "meta": [
+     "Reczek, Stacey & Thomeer \u00b7 2023",
+     "Journal of Marriage and Family",
+     "About 8,000 parent\u2013child pairs, 1994 to 2018"
+    ]
+   },
+   "ini": 159.604,
+   "fim": 192.232,
+   "falas": [
+    {
+     "t": 159.604,
+     "d": 9.406,
+     "txt": "This is not just a story. Rin Reczek and her team tracked about eight thousand families in the United States, from nineteen ninety-four to twenty eighteen.",
+     "v": {
+      "dir": {
+       "k": "nomes",
+       "t": [
+        "Rin Reczek",
+        "Mieke Beth Thomeer"
+       ],
+       "s": "U.S. FAMILIES \u00b7 1994 TO 2018"
+      }
+     },
+     "dest": [
+      "eight",
+      "thousand"
+     ]
+    },
+    {
+     "t": 169.51,
+     "d": 5.128,
+     "txt": "They counted grown children who had no contact, or almost none, and said they weren't close.",
+     "v": {
+      "dir": {
+       "k": "selo",
+       "t": [
+        "NO CONTACT.",
+        "NOT CLOSE."
+       ]
+      }
+     },
+     "dest": [
+      "contact"
+     ]
+    },
+    {
+     "t": 175.137,
+     "d": 6.186,
+     "txt": "Twenty-six percent went through a period of estrangement from their father. Six percent from their mother.",
+     "v": {
+      "dir": {
+       "k": "rows",
+       "cab": [
+        "Went through an estrangement:"
+       ],
+       "n": 2,
+       "rows": [
+        [
+         "FROM THEIR FATHER",
+         26,
+         100,
+         "26%",
+         "coral"
+        ],
+        [
+         "FROM THEIR MOTHER",
+         6,
+         100,
+         "6%",
+         "mar"
+        ]
+       ]
+      }
+     },
+     "dest": [
+      "twenty",
+      "six"
+     ]
+    },
+    {
+     "t": 181.823,
+     "d": 5.929,
+     "txt": "And look at the age it usually started. Around twenty-three for fathers. Twenty-six for mothers.",
+     "v": {
+      "dir": {
+       "k": "itens",
+       "cab": [
+        "Average age it started:"
+       ],
+       "n": 2,
+       "auto": 1,
+       "it": [
+        "Fathers: about 23",
+        "Mothers: about 26"
+       ],
+       "marca": "\u2022"
+      }
+     },
+     "dest": [
+      "twenty",
+      "three"
+     ]
+    },
+    {
+     "t": 188.252,
+     "d": 3.03,
+     "txt": "Right when kids leave home, and finally get to choose.",
+     "v": {
+      "rod": "RIGHT WHEN THEY GET TO CHOOSE."
+     },
+     "dest": [
+      "choose"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "cena": "duo",
+   "idade": 30,
+   "et": "Age 30: The holidays",
+   "cap": {
+    "n": "FIVE",
+    "tit": "THE HOLIDAYS"
+   },
+   "pre": 2.0,
+   "ini": 192.232,
+   "fim": 224.643,
+   "falas": [
+    {
+     "t": 194.232,
+     "d": 5.717,
+     "txt": "Thirty. December. Both Sams have a partner now, and a decision to make about the holidays.",
+     "v": {
+      "ca": 0,
+      "cb": 3
+     },
+     "dest": [
+      "holidays"
+     ]
+    },
+    {
+     "t": 200.449,
+     "d": 7.607,
+     "txt": "The first Sam goes home for one night. Spends the drive bracing for it. And the first comment lands before the coat is off.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "OH, SO NOW",
+        "YOU SHOW UP."
+       ],
+       "q": "p",
+       "d": [
+        "NOW"
+       ]
+      },
+      "pa": "raiva",
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "bracing"
+     ]
+    },
+    {
+     "t": 208.556,
+     "d": 3.301,
+     "txt": "Sam leaves early. Next year, Sam doesn't go at all.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "oa": [
+       "carimbo:LEFT EARLY"
+      ]
+     },
+     "dest": [
+      "next",
+      "year"
+     ]
+    },
+    {
+     "t": 212.357,
+     "d": 7.628,
+     "txt": "The second Sam's house is the place everyone wants to be. The partner asks to go. Even the partner's family asks to come.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "CAN WE",
+        "STAY LONGER?"
+       ],
+       "q": "k",
+       "d": []
+      },
+      "ob": [
+       "carimbo2:STAYED LATE"
+      ],
+      "cb": 4
+     },
+     "dest": [
+      "everyone"
+     ]
+    },
+    {
+     "t": 220.485,
+     "d": 3.208,
+     "txt": "Look at the count at the top. Times each Sam called home.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null
+     },
+     "dest": [
+      "called"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5b",
+   "cena": "estudo",
+   "idade": 30,
+   "est": {
+    "tag": "THE SURVEY",
+    "titulo": [
+     "Fault Lines"
+    ],
+    "meta": [
+     "Karl Pillemer \u00b7 Cornell University \u00b7 2020",
+     "National survey of 1,340 adults",
+     "First large survey of family estrangement"
+    ]
+   },
+   "ini": 224.643,
+   "fim": 253.092,
+   "falas": [
+    {
+     "t": 224.643,
+     "d": 9.04,
+     "txt": "A second study asked the question nobody liked asking. Karl Pillemer, at Cornell, surveyed thirteen hundred and forty American adults.",
+     "v": {
+      "dir": {
+       "k": "nomes",
+       "t": [
+        "Karl Pillemer"
+       ],
+       "s": "CORNELL \u00b7 NATIONAL SURVEY"
+      }
+     },
+     "dest": [
+      "surveyed"
+     ]
+    },
+    {
+     "t": 234.182,
+     "d": 4.959,
+     "txt": "Twenty-seven percent were cut off from at least one relative. More than one in four.",
+     "v": {
+      "dir": {
+       "k": "rows",
+       "cab": [
+        "Cut off from a relative:"
+       ],
+       "n": 1,
+       "rows": [
+        [
+         "ADULTS IN THE SURVEY",
+         27,
+         100,
+         "27%",
+         "coral"
+        ]
+       ]
+      }
+     },
+     "dest": [
+      "twenty",
+      "seven"
+     ]
+    },
+    {
+     "t": 239.641,
+     "d": 6.834,
+     "txt": "And when he looked at how it began, the same roots kept showing up. Harsh parenting. Favoritism. Divorce.",
+     "v": {
+      "dir": {
+       "k": "itens",
+       "cab": [
+        "Common roots:"
+       ],
+       "n": 3,
+       "auto": 1,
+       "marca": "\u2022",
+       "it": [
+        "Harsh parenting",
+        "Favoritism",
+        "Divorce"
+       ]
+      }
+     },
+     "dest": [
+      "harsh"
+     ]
+    },
+    {
+     "t": 246.975,
+     "d": 5.167,
+     "txt": "And he heard one sentence from estranged parents over and over. I have no idea why.",
+     "v": {
+      "rod": "\u201cI HAVE NO IDEA WHY.\u201d"
+     },
+     "dest": [
+      "no",
+      "idea"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "cena": "duo",
+   "idade": 45,
+   "et": "Age 45: The other side",
+   "cap": {
+    "n": "SIX",
+    "tit": "THE OTHER SIDE"
+   },
+   "pre": 2.0,
+   "ini": 253.092,
+   "fim": 283.918,
+   "falas": [
+    {
+     "t": 255.092,
+     "d": 5.526,
+     "txt": "Forty-five. Both Sams are parents now. And one evening, their own kid breaks a glass.",
+     "v": {
+      "ca": 0,
+      "cb": 5
+     },
+     "dest": [
+      "glass"
+     ]
+    },
+    {
+     "t": 261.118,
+     "d": 4.704,
+     "txt": "The first Sam feels the old words climb up the throat. Do you know how hard I work?",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "DO YOU KNOW",
+        "HOW HARD I WORK?"
+       ],
+       "q": "p",
+       "d": [
+        "WORK"
+       ]
+      },
+      "pa": "raiva"
+     },
+     "dest": [
+      "hard"
+     ]
+    },
+    {
+     "t": 266.322,
+     "d": 5.962,
+     "txt": "And stops. Because Sam remembers exactly how that sentence felt from the other side of the glass.",
+     "v": {
+      "foco": "a",
+      "bb": null
+     },
+     "dest": [
+      "remembers"
+     ]
+    },
+    {
+     "t": 272.784,
+     "d": 5.678,
+     "txt": "The second Sam doesn't even have to think. The words are already there. Are you okay? What happened?",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "ARE YOU",
+        "OKAY?"
+       ],
+       "q": "p",
+       "d": [
+        "OKAY"
+       ]
+      },
+      "pb": "calma"
+     },
+     "dest": [
+      "okay"
+     ]
+    },
+    {
+     "t": 278.963,
+     "d": 4.006,
+     "txt": "One Sam has to fight the script. The other one was handed a better one.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "big": {
+       "e": "FIGHTS IT",
+       "d": "WAS HANDED IT",
+       "tam": 96
+      }
+     },
+     "dest": [
+      "script"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta2",
+   "cena": "texto",
+   "ini": 283.918,
+   "fim": 292.431,
+   "falas": [
+    {
+     "t": 283.918,
+     "d": 7.562,
+     "txt": "If there's someone you stopped calling, or someone who stopped calling you, this one might be worth sending. Not to win. To start.",
+     "v": {
+      "big": {
+       "e": "NOT TO WIN.",
+       "d": "TO START.",
+       "tam": 110
+      },
+      "icone": "share"
+     },
+     "dest": [
+      "sending"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "cena": "duo",
+   "idade": 60,
+   "et": "Age 60: The phone",
+   "cap": {
+    "n": "SEVEN",
+    "tit": "THE PHONE"
+   },
+   "pre": 2.0,
+   "ini": 292.431,
+   "fim": 320.791,
+   "falas": [
+    {
+     "t": 294.431,
+     "d": 6.802,
+     "txt": "Sixty. The first parent sits by a phone that rarely rings. And tells the neighbors Sam is just very busy.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "oa": [
+       "lista"
+      ],
+      "ca": 0,
+      "cb": 6,
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "busy"
+     ]
+    },
+    {
+     "t": 301.733,
+     "d": 5.911,
+     "txt": "Ask that parent why, and you get the answer from the study. I have no idea. After all I did.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "AFTER ALL I'VE",
+        "DONE FOR YOU!"
+       ],
+       "q": "p",
+       "d": [
+        "DONE"
+       ]
+      }
+     },
+     "dest": [
+      "no",
+      "idea"
+     ]
+    },
+    {
+     "t": 308.144,
+     "d": 5.895,
+     "txt": "The second parent's phone rings on Sunday, like it has for forty years. \"Hi. Guess what happened.\"",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "HI, GUESS",
+        "WHAT HAPPENED."
+       ],
+       "q": "k",
+       "d": []
+      }
+     },
+     "dest": [
+      "sunday"
+     ]
+    },
+    {
+     "t": 314.539,
+     "d": 5.303,
+     "txt": "Kids don't stop calling over one fight. They stop calling when calling always costs something.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "big": {
+       "e": "IT ALWAYS",
+       "d": "COST SOMETHING",
+       "tam": 92
+      }
+     },
+     "dest": [
+      "costs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vida",
+   "cena": "vida",
+   "et": "The whole life, side by side",
+   "ini": 320.791,
+   "fim": 337.927,
+   "falas": [
+    {
+     "t": 320.791,
+     "d": 2.161,
+     "txt": "Here's the whole life, side by side.",
+     "v": {
+      "n": 0
+     },
+     "dest": [
+      "side"
+     ]
+    },
+    {
+     "t": 323.453,
+     "d": 3.0,
+     "txt": "Six. \"After all I've done.\" \"Tell me what it was like.\"",
+     "v": {
+      "n": 1
+     },
+     "dest": []
+    },
+    {
+     "t": 326.953,
+     "d": 2.646,
+     "txt": "Twenty-two. Says nothing. Says it out loud.",
+     "v": {
+      "n": 2
+     },
+     "dest": []
+    },
+    {
+     "t": 330.099,
+     "d": 3.026,
+     "txt": "Thirty. Calls on holidays. Calls every Sunday.",
+     "v": {
+      "n": 3
+     },
+     "dest": []
+    },
+    {
+     "t": 333.625,
+     "d": 3.352,
+     "txt": "Sixty. A quiet phone. A phone that always rings.",
+     "v": {
+      "n": 4
+     },
+     "dest": [
+      "rings"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "honesto",
+   "cena": "honesto",
+   "et": "The honest part",
+   "ini": 337.927,
+   "fim": 375.927,
+   "falas": [
+    {
+     "t": 337.927,
+     "d": 3.505,
+     "txt": "Now, the honest part. Distance is not always a failure.",
+     "v": {
+      "n": 0
+     },
+     "dest": [
+      "failure"
+     ]
+    },
+    {
+     "t": 341.933,
+     "d": 8.606,
+     "txt": "In that study of eight thousand families, most estrangements ended. About eight in ten with mothers. About seven in ten with fathers.",
+     "v": {
+      "n": 1
+     },
+     "dest": [
+      "ended"
+     ]
+    },
+    {
+     "t": 351.038,
+     "d": 6.294,
+     "txt": "And sometimes, the distance protects someone from real harm. That's a different story, and it's a valid one.",
+     "v": {
+      "n": 2,
+      "x": 1
+     },
+     "dest": [
+      "protects"
+     ]
+    },
+    {
+     "t": 357.832,
+     "d": 6.207,
+     "txt": "Surveys tell us who drifts away, and the common roots. They can't tell us what happened in any one kitchen.",
+     "v": {
+      "n": 3,
+      "x": 1
+     },
+     "dest": [
+      "kitchen"
+     ]
+    },
+    {
+     "t": 364.539,
+     "d": 6.765,
+     "txt": "What they keep pointing to is simple. Grown kids come back to the place where coming back doesn't cost them anything.",
+     "v": {
+      "rod": "THEY COME BACK WHERE IT DOESN'T COST THEM."
+     },
+     "dest": [
+      "cost"
+     ]
+    },
+    {
+     "t": 371.804,
+     "d": 3.172,
+     "txt": "And Sam's life here is one story. Not a prophecy.",
+     "v": {
+      "rod": "A STORY. NOT A PROPHECY."
+     },
+     "dest": [
+      "story"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trocas",
+   "cena": "trocas",
+   "et": "It's never too late",
+   "ini": 375.927,
+   "fim": 403.082,
+   "falas": [
+    {
+     "t": 375.927,
+     "d": 2.679,
+     "txt": "And it is almost never too late. At any age.",
+     "v": {
+      "n": 0,
+      "tit": 1
+     },
+     "dest": [
+      "late"
+     ]
+    },
+    {
+     "t": 379.106,
+     "d": 2.477,
+     "txt": "Three swaps, for the next hard conversation.",
+     "v": {
+      "n": 0,
+      "tit": null
+     },
+     "dest": [
+      "three",
+      "swaps"
+     ]
+    },
+    {
+     "t": 382.083,
+     "d": 3.671,
+     "txt": "Instead of \"after all I've done,\" try \"tell me what it was like for you.\"",
+     "v": {
+      "n": 1
+     },
+     "dest": [
+      "tell"
+     ]
+    },
+    {
+     "t": 386.254,
+     "d": 4.345,
+     "txt": "Instead of \"that never happened,\" try \"I don't remember it that way. Tell me.\"",
+     "v": {
+      "n": 2
+     },
+     "dest": [
+      "remember"
+     ]
+    },
+    {
+     "t": 391.098,
+     "d": 3.79,
+     "txt": "And instead of \"you're too sensitive,\" try \"that hurt you. I'm sorry.\"",
+     "v": {
+      "n": 3
+     },
+     "dest": [
+      "sorry"
+     ]
+    },
+    {
+     "t": 395.389,
+     "d": 6.744,
+     "txt": "Most of the people who reconciled in that research didn't settle the past. They just started listening in the present.",
+     "v": {
+      "n": 3,
+      "yet": 1
+     },
+     "dest": [
+      "listening"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fim1",
+   "cena": "duo",
+   "idade": 6,
+   "gap": 0.2,
+   "ini": 403.082,
+   "fim": 407.1,
+   "falas": [
+    {
+     "t": 403.082,
+     "d": 3.317,
+     "txt": "Same kid. Same broken glass. Two different homes.",
+     "v": {
+      "ba": {
+       "t": [
+        "AFTER ALL I'VE",
+        "DONE FOR YOU!"
+       ],
+       "q": "p",
+       "d": [
+        "DONE"
+       ]
+      },
+      "bb": {
+       "t": [
+        "TELL ME WHAT",
+        "IT WAS LIKE."
+       ],
+       "q": "p",
+       "d": [
+        "TELL"
+       ]
+      },
+      "pa": "raiva",
+      "pb": "calma"
+     },
+     "dest": [
+      "homes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fim2",
+   "cena": "fim",
+   "ini": 407.1,
+   "fim": 418.154,
+   "falas": [
+    {
+     "t": 407.1,
+     "d": 6.102,
+     "txt": "Next time: the parent who never says sorry, and the one who does. And what one apology does to a kid.",
+     "v": {
+      "n": 1
+     },
+     "dest": [
+      "sorry"
+     ]
+    },
+    {
+     "t": 413.701,
+     "d": 3.503,
+     "txt": "Subscribe so you don't miss it. I'll see you in the next childhood.",
+     "v": {
+      "n": 2
+     },
+     "dest": [
+      "subscribe"
+     ]
+    }
+   ]
+  }
+ ]
+}

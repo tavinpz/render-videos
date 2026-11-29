@@ -32,8 +32,8 @@ export const ALTURA: Record<number, number> = { 5: 184, 6: 190, 8: 215, 10: 235,
 // Peão. tipo 'icone' = pictograma de uma cor só (gráficos). 'sam' | 'pai' | 'filho' = personagem com pele, cabelo, roupa, boca e sombra.
 // `olhar` desloca os olhos (-1..1), `incl` inclina, `humor` = feliz | triste | neutro, `velho` = cabelo grisalho.
 export type TipoPeao = 'icone' | 'sam' | 'pai' | 'filho';
-export const Peao: React.FC<{ x: number; base?: number; h: number; cor: string; olho?: string; olhar?: [number, number]; incl?: number; contorno?: string; oculos?: boolean; op?: number; pisca?: number; tipo?: TipoPeao; humor?: string; velho?: boolean; coque?: boolean; olhao?: boolean; lagrima?: boolean }> =
-  ({ x, base = CHAO, h, cor, olho, olhar = [0, 0], incl = 0, contorno, oculos, op = 1, pisca = 0, tipo = 'icone', humor = 'neutro', velho, coque, olhao, lagrima }) => {
+export const Peao: React.FC<{ x: number; base?: number; h: number; cor: string; olho?: string; olhar?: [number, number]; incl?: number; contorno?: string; oculos?: boolean; op?: number; pisca?: number; tipo?: TipoPeao; humor?: string; velho?: boolean; coque?: boolean; olhao?: boolean; lagrima?: boolean; bracos?: string; g?: number }> =
+  ({ x, base = CHAO, h, cor, olho, olhar = [0, 0], incl = 0, contorno, oculos, op = 1, pisca = 0, tipo = 'icone', humor = 'neutro', velho, coque, olhao, lagrima, bracos = 'baixo', g = 0 }) => {
     const rh = h * 0.2, topo = rh * 1.72, wn = h * 0.2, wb = h * 0.44, r = h * 0.035;
     const corpo = `M ${-wn / 2} ${topo} Q 0 ${topo - wn * 0.42} ${wn / 2} ${topo} L ${wb / 2} ${h - r} Q ${wb / 2} ${h} ${wb / 2 - r} ${h} L ${-wb / 2 + r} ${h} Q ${-wb / 2} ${h} ${-wb / 2} ${h - r} Z`;
     const meio = `M 0 ${topo - wn * 0.2} L ${wn / 2} ${topo} L ${wb / 2} ${h - r} Q ${wb / 2} ${h} ${wb / 2 - r} ${h} L 0 ${h} Z`;
@@ -54,6 +54,17 @@ export const Peao: React.FC<{ x: number; base?: number; h: number; cor: string; 
         <g transform={`translate(${x} ${base - h}) rotate(${incl} 0 ${h})`}>
           <path d={corpo} fill={cor} /><path d={meio} fill="#000" opacity={0.13} />
           <path d={`M ${-wn * 0.34} ${topo + rh * 0.05} Q 0 ${topo + rh * 0.5} ${wn * 0.34} ${topo + rh * 0.05}`} fill="none" stroke="#fff" strokeWidth={rh * 0.1} opacity={0.35} strokeLinecap="round" />
+          {(() => { // braços (v3): ombro -> cotovelo -> mão, cor da roupa com contorno escuro
+            const sw = Math.max(6, h * 0.055), oy = topo + rh * 0.32, ox = wn * 0.62, yb = topo + (h - topo) * 0.5, osc = Math.sin(g / 9) * h * 0.03;
+            const P2 = (pts: number[][]) => pts.map((q, n) => (n ? 'L ' : 'M ') + q[0] + ' ' + q[1]).join(' ');
+            const lados: number[][][] = bracos === 'aponta' || bracos === 'aponta-e' ? (() => { const sg = bracos === 'aponta' ? 1 : -1; return [[[-sg * ox, oy], [-sg * wb * 0.32, yb], [-sg * wb * 0.3, yb + h * 0.1]], [[sg * ox, oy], [sg * (ox + h * 0.2), oy - h * 0.02 + osc * 0.6], [sg * (ox + h * 0.38), oy - h * 0.05 + osc]]]; })()
+              : bracos === 'medo' ? [[[-ox, oy], [-wb * 0.42, oy + h * 0.12], [-rh * 1.05, rh * 1.3]], [[ox, oy], [wb * 0.42, oy + h * 0.12], [rh * 1.05, rh * 1.3]]]
+              : bracos === 'festa' ? [[[-ox, oy], [-ox - h * 0.12, oy - h * 0.1], [-ox - h * 0.08, oy - h * 0.25 + osc]], [[ox, oy], [ox + h * 0.12, oy - h * 0.1], [ox + h * 0.08, oy - h * 0.25 - osc]]]
+              : bracos === 'abraco' ? [[[-ox, oy], [-wb * 0.45, yb - h * 0.05], [-wb * 0.62, yb - h * 0.12]], [[ox, oy], [wb * 0.4, yb], [wb * 0.15, yb + h * 0.02]]]
+              : bracos === 'mao' ? [[[-ox, oy], [-wb * 0.34, yb], [-wb * 0.33, yb + h * 0.1]], [[ox, oy], [ox + h * 0.1, yb - h * 0.04], [ox + h * 0.24, yb - h * 0.06]]]
+              : [[[-ox, oy], [-wb * 0.34, yb + osc * 0.3], [-wb * 0.33, yb + h * 0.1]], [[ox, oy], [wb * 0.34, yb - osc * 0.3], [wb * 0.33, yb + h * 0.1]]];
+            return lados.map((pts, n) => <g key={n}><path d={P2(pts)} fill="none" stroke="#000" strokeOpacity={0.35} strokeWidth={sw + 5} strokeLinecap="round" strokeLinejoin="round" /><path d={P2(pts)} fill="none" stroke={cor} strokeWidth={sw} strokeLinecap="round" strokeLinejoin="round" /><circle cx={pts[2][0]} cy={pts[2][1]} r={sw * 0.62} fill={P.pele} stroke="#000" strokeOpacity={0.3} strokeWidth={2} /></g>);
+          })()}
           {coque && <circle cx={0} cy={-rh * 0.12} r={rh * 0.42} fill={cab} />}
           <circle cx={0} cy={rh} r={rh} fill={P.pele} />
           <path d={`M 0 0 A ${rh} ${rh} 0 0 1 0 ${rh * 2} A ${rh * 1.25} ${rh} 0 0 0 0 0 Z`} fill="#000" opacity={0.07} />
@@ -65,8 +76,10 @@ export const Peao: React.FC<{ x: number; base?: number; h: number; cor: string; 
           {lagrima && <path d={`M ${eo * 1.1 + er * 1.2} ${rh * 1.3} q ${er * 1.3} ${er * 2.4} 0 ${er * 3.4} q ${-er * 1.3} ${-er * 1} 0 ${-er * 3.4} Z`} fill="#7CC8F5" stroke="#3F82C7" strokeWidth={rh * 0.03} />}
           {humor === 'triste' && <><path d={`M ${-eo - er * 1.6 + ex} ${rh * 0.78 + ey} l ${er * 2.6} ${-er * 0.9}`} stroke={tinta} strokeWidth={rh * 0.07} strokeLinecap="round" /><path d={`M ${eo + er * 1.6 + ex} ${rh * 0.78 + ey} l ${-er * 2.6} ${-er * 0.9}`} stroke={tinta} strokeWidth={rh * 0.07} strokeLinecap="round" /></>}
           {humor === 'choque' ? <ellipse cx={ex * 0.5} cy={my + m * 0.5} rx={m * 0.55} ry={m * 0.8} fill={tinta} /> : humor === 'riso' ? <path d={`M ${-m * 1.2} ${my - m * 0.1} Q 0 ${my + m * 1.7} ${m * 1.2} ${my - m * 0.1} Z`} fill={tinta} /> : null}
-          {humor !== 'choque' && humor !== 'riso' && <path d={humor === 'feliz' ? `M ${-m + ex * 0.5} ${my} Q ${ex * 0.5} ${my + m * 0.95} ${m + ex * 0.5} ${my}` : humor === 'triste' ? `M ${-m * 0.8 + ex * 0.5} ${my + m * 0.4} Q ${ex * 0.5} ${my - m * 0.3} ${m * 0.8 + ex * 0.5} ${my + m * 0.4}` : `M ${-m * 0.7 + ex * 0.5} ${my + m * 0.2} Q ${ex * 0.5} ${my + m * 0.45} ${m * 0.7 + ex * 0.5} ${my + m * 0.2}`} fill="none" stroke={tinta} strokeWidth={rh * 0.085} strokeLinecap="round" />}
+          {humor !== 'choque' && humor !== 'riso' && humor !== 'raiva' && <path d={humor === 'feliz' ? `M ${-m + ex * 0.5} ${my} Q ${ex * 0.5} ${my + m * 0.95} ${m + ex * 0.5} ${my}` : humor === 'triste' ? `M ${-m * 0.8 + ex * 0.5} ${my + m * 0.4} Q ${ex * 0.5} ${my - m * 0.3} ${m * 0.8 + ex * 0.5} ${my + m * 0.4}` : `M ${-m * 0.7 + ex * 0.5} ${my + m * 0.2} Q ${ex * 0.5} ${my + m * 0.45} ${m * 0.7 + ex * 0.5} ${my + m * 0.2}`} fill="none" stroke={tinta} strokeWidth={rh * 0.085} strokeLinecap="round" />}
           {oculos && <g fill="none" stroke={tinta} strokeWidth={rh * 0.07}><circle cx={-eo + ex} cy={rh * 1.05 + ey} r={er * 2.2} fill="#fff" fillOpacity={0.25} /><circle cx={eo + ex} cy={rh * 1.05 + ey} r={er * 2.2} fill="#fff" fillOpacity={0.25} /><path d={`M ${-eo + ex + er * 2.2} ${rh * 1.05 + ey} L ${eo + ex - er * 2.2} ${rh * 1.05 + ey}`} /></g>}
+          {humor === 'raiva' && <><path d={`M ${-eo - er * 1.7 + ex} ${rh * 0.66 + ey} L ${-eo + er * 1.3 + ex} ${rh * 0.86 + ey}`} stroke={tinta} strokeWidth={rh * 0.11} strokeLinecap="round" /><path d={`M ${eo + er * 1.7 + ex} ${rh * 0.66 + ey} L ${eo - er * 1.3 + ex} ${rh * 0.86 + ey}`} stroke={tinta} strokeWidth={rh * 0.11} strokeLinecap="round" />
+            <path d={`M ${-m * 1.3} ${my - m * 0.2} Q 0 ${my - m * 0.7} ${m * 1.3} ${my - m * 0.2} Q ${m * 1.1} ${my + m * 1.6} 0 ${my + m * 1.5} Q ${-m * 1.1} ${my + m * 1.6} ${-m * 1.3} ${my - m * 0.2} Z`} fill={tinta} /><path d={`M ${-m * 0.9} ${my - m * 0.25} L ${m * 0.9} ${my - m * 0.25}`} stroke="#fff" strokeWidth={rh * 0.08} /><path d={`M ${-m * 0.6} ${my + m * 1.15} Q 0 ${my + m * 0.8} ${m * 0.6} ${my + m * 1.15}`} fill="#E8574A" /></>}
         </g>
       </g>
     );

@@ -1,0 +1,1628 @@
+{
+ "total": 424.116,
+ "cfg": {
+  "id": "tc006",
+  "titA": "\u201cBe like your brother.\u201d",
+  "titB": "\u201cYou're not your brother.\u201d",
+  "conta": "FELT SEEN",
+  "idades": [
+   6,
+   10,
+   16,
+   22,
+   30,
+   45,
+   60
+  ],
+  "vida": [
+   [
+    6,
+    "\u201cBe like your brother.\u201d",
+    "\u201cYou're not your brother.\u201d"
+   ],
+   [
+    16,
+    "Stops trying.",
+    "Finds a thing."
+   ],
+   [
+    30,
+    "Competes with everyone.",
+    "Calls the brother."
+   ],
+   [
+    60,
+    "Empty chair at the table.",
+    "Two brothers, one table."
+   ]
+  ],
+  "honesto": [
+   "Every parent",
+   "compares."
+  ],
+  "cards": [
+   {
+    "ano": "2013",
+    "quem": "Jensen et al.",
+    "onde": "Journal of Marriage and Family",
+    "n": "young adult siblings",
+    "t": [
+     "Feeling less favored:",
+     "more depressive",
+     "symptoms, even at 23."
+    ],
+    "x": [
+     "A link, not a sentence."
+    ],
+    "chip": "SUPPORTS IT",
+    "cor": "mar"
+   },
+   {
+    "ano": "2013",
+    "quem": "Siennick",
+    "onde": "Siblings into adulthood",
+    "n": "pairs of siblings",
+    "t": [
+     "Unequal help from",
+     "parents: worse",
+     "sibling relationships."
+    ],
+    "chip": "SUPPORTS IT",
+    "cor": "mar"
+   },
+   {
+    "ano": "BUT",
+    "quem": "The honest limit",
+    "onde": "What these studies cannot do",
+    "n": "",
+    "t": [
+     "Kids are different.",
+     "Parents often treat them",
+     "differently for good reasons.",
+     "It is the FEELING that hurts."
+    ],
+    "chip": "THE LIMIT",
+    "cor": "ouro"
+   }
+  ],
+  "trocas": [
+   [
+    "\u201cBe like your brother.\u201d",
+    "\u201cWhat do YOU like?\u201d"
+   ],
+   [
+    "\u201cYour sister never\u2026\u201d",
+    "\u201cYou did that your way.\u201d"
+   ],
+   [
+    "\u201cLook at him.\u201d",
+    "\u201cLook at you.\u201d"
+   ]
+  ],
+  "yet": {
+   "e": "SEE",
+   "d": "THEM.",
+   "tam": 200
+  },
+  "lista": {
+   "tit": "SKIPPED",
+   "it": [
+    "Thanksgiving",
+    "The wedding",
+    "The birthday"
+   ]
+  },
+  "prox": {
+   "e1": "AFTER ALL",
+   "e2": "I'VE DONE",
+   "d1": "TELL ME",
+   "d2": "HOW IT WAS",
+   "tam2": 120
+  }
+ },
+ "blocos": [
+  {
+   "id": "gancho1",
+   "cena": "duo",
+   "idade": 6,
+   "gap": 0.05,
+   "ini": 0.5,
+   "fim": 12.489,
+   "falas": [
+    {
+     "t": 0.5,
+     "d": 1.563,
+     "txt": "\"Why can't you be more like your brother?\"",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "WHY CAN'T YOU BE",
+        "LIKE YOUR BROTHER?!"
+       ],
+       "q": "p",
+       "d": [
+        "BROTHER"
+       ]
+      },
+      "pa": "raiva",
+      "fa": {
+       "medo": 1
+      }
+     },
+     "dest": [
+      "brother"
+     ]
+    },
+    {
+     "t": 2.563,
+     "d": 3.859,
+     "txt": "Same kid. Different house. \"You're not your brother. And that's okay.\"",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "YOU'RE NOT",
+        "YOUR BROTHER."
+       ],
+       "q": "p",
+       "d": [
+        "NOT"
+       ]
+      },
+      "pb": "calma"
+     },
+     "dest": [
+      "okay"
+     ]
+    },
+    {
+     "t": 6.923,
+     "d": 5.016,
+     "txt": "Thirty years from now, one of these kids won't even sit at the same table as his brother.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gancho2",
+   "cena": "texto",
+   "ini": 12.489,
+   "fim": 22.737,
+   "falas": [
+    {
+     "t": 12.489,
+     "d": 3.308,
+     "txt": "This is the whole life of both of them, side by side.",
+     "v": {
+      "big": {
+       "e": "THE WHOLE LIFE,",
+       "d": "SIDE BY SIDE",
+       "tam": 78
+      }
+     },
+     "dest": [
+      "whole",
+      "life"
+     ]
+    },
+    {
+     "t": 16.297,
+     "d": 5.491,
+     "txt": "And two real studies, on what being the less favorite child does to you. Even at twenty-three.",
+     "v": {
+      "sub": "TWO REAL STUDIES"
+     },
+     "dest": [
+      "favorite"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "cena": "duo",
+   "idade": 6,
+   "et": "Age 6: The report card",
+   "cap": {
+    "n": "ONE",
+    "tit": "THE REPORT CARD"
+   },
+   "pre": 2.0,
+   "ini": 22.737,
+   "fim": 64.651,
+   "falas": [
+    {
+     "t": 24.737,
+     "d": 5.263,
+     "txt": "Meet Sam. Sam is six. Sam has a big brother, Leo. Leo is good at everything.",
+     "v": {
+      "fa": {
+       "pula": 1
+      },
+      "fb": {
+       "pula": 1
+      }
+     },
+     "dest": [
+      "leo"
+     ]
+    },
+    {
+     "t": 30.5,
+     "d": 2.496,
+     "txt": "Both report cards come home on the same day.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "oa": [
+       "nota:B"
+      ],
+      "ob": [
+       "nota:B"
+      ]
+     },
+     "dest": [
+      "same",
+      "day"
+     ]
+    },
+    {
+     "t": 33.496,
+     "d": 4.924,
+     "txt": "In the first home, the parent reads Sam's card, and then reads Leo's. Out loud.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "LEO GOT",
+        "ALL As."
+       ],
+       "q": "p",
+       "d": [
+        "LEO"
+       ]
+      },
+      "pa": "raiva"
+     },
+     "dest": [
+      "out",
+      "loud"
+     ]
+    },
+    {
+     "t": 38.92,
+     "d": 4.02,
+     "txt": "And then comes the sentence. Sam will hear it a thousand more times.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "WHY CAN'T YOU BE",
+        "LIKE YOUR BROTHER?!"
+       ],
+       "q": "p",
+       "d": [
+        "BROTHER"
+       ]
+      },
+      "pa": "raiva",
+      "fa": {
+       "medo": 1,
+       "chora": 1
+      }
+     },
+     "dest": [
+      "thousand"
+     ]
+    },
+    {
+     "t": 43.44,
+     "d": 3.949,
+     "txt": "Sam doesn't hear \"work harder.\" Sam hears: you are the worse one.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "I'M THE",
+        "WORSE ONE."
+       ],
+       "q": "k",
+       "d": [
+        "WORSE"
+       ],
+       "pensa": 1
+      },
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "worse"
+     ]
+    },
+    {
+     "t": 47.889,
+     "d": 4.415,
+     "txt": "In the second home, Leo also got all A's. And nobody mentions it.",
+     "v": {
+      "foco": "b",
+      "ba": null
+     },
+     "dest": [
+      "nobody"
+     ]
+    },
+    {
+     "t": 52.804,
+     "d": 5.03,
+     "txt": "The parent looks at Sam's card. Only Sam's. \"This B in reading. What happened there?\"",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "TELL ME ABOUT",
+        "THIS B."
+       ],
+       "q": "p",
+       "d": [
+        "THIS"
+       ]
+      },
+      "pb": "calma"
+     },
+     "dest": [
+      "only"
+     ]
+    },
+    {
+     "t": 58.335,
+     "d": 5.366,
+     "txt": "Same grades. Same brother. One kid is being measured. The other one is being looked at.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "big": {
+       "e": "MEASURED",
+       "d": "SEEN",
+       "tam": 140
+      }
+     },
+     "dest": [
+      "measured",
+      "looked"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "cena": "duo",
+   "idade": 10,
+   "et": "Age 10: The quit",
+   "cap": {
+    "n": "TWO",
+    "tit": "THE QUIT"
+   },
+   "pre": 2.0,
+   "ini": 64.651,
+   "fim": 97.796,
+   "falas": [
+    {
+     "t": 66.651,
+     "d": 5.37,
+     "txt": "Ten. Both Sams try out for the soccer team. The same team Leo was the captain of.",
+     "v": {
+      "ca": 0,
+      "cb": 1
+     },
+     "dest": [
+      "captain"
+     ]
+    },
+    {
+     "t": 72.521,
+     "d": 5.399,
+     "txt": "The first Sam plays okay. Not like Leo. And the drive home is quiet. Then it isn't.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "LEO SCORED",
+        "THREE AT YOUR AGE."
+       ],
+       "q": "p",
+       "d": [
+        "LEO"
+       ]
+      }
+     },
+     "dest": [
+      "quiet"
+     ]
+    },
+    {
+     "t": 78.42,
+     "d": 5.8,
+     "txt": "So Sam quits. Not because Sam hates soccer. Because Sam can't win a race against a ghost.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "I'LL NEVER",
+        "BE LEO."
+       ],
+       "q": "k",
+       "d": [
+        "NEVER"
+       ],
+       "pensa": 1
+      },
+      "oa": [
+       "carimbo:QUIT"
+      ],
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "ghost"
+     ]
+    },
+    {
+     "t": 84.72,
+     "d": 4.8,
+     "txt": "The second Sam plays okay too. And on the drive home, the question is different.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "DID YOU",
+        "HAVE FUN?"
+       ],
+       "q": "p",
+       "d": [
+        "FUN"
+       ]
+      }
+     },
+     "dest": [
+      "different"
+     ]
+    },
+    {
+     "t": 90.02,
+     "d": 6.826,
+     "txt": "Sam says, honestly, not really. I like drawing more. And the answer is, then let's find you a drawing class.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "I LIKE",
+        "DRAWING MORE."
+       ],
+       "q": "k",
+       "d": []
+      },
+      "ob": [
+       "carimbo2:FOUND A THING"
+      ],
+      "cb": 1,
+      "fb": {
+       "pula": 1
+      }
+     },
+     "dest": [
+      "drawing"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2b",
+   "cena": "estudo",
+   "idade": 10,
+   "est": {
+    "tag": "THE STUDY",
+    "titulo": [
+     "\u201cLife Still Isn't Fair\u201d:",
+     "Parental Differential",
+     "Treatment"
+    ],
+    "meta": [
+     "Jensen, Whiteman, Fingerman & Birditt \u00b7 2013",
+     "Journal of Marriage and Family",
+     "Young adult siblings, two per family"
+    ]
+   },
+   "ini": 97.796,
+   "fim": 129.855,
+   "falas": [
+    {
+     "t": 97.796,
+     "d": 7.991,
+     "txt": "Now, this part is not a story. In twenty thirteen, Alexander Jensen and three colleagues studied pairs of grown siblings.",
+     "v": {
+      "dir": {
+       "k": "nomes",
+       "t": [
+        "Alexander Jensen",
+        "Karen Fingerman"
+       ],
+       "s": "PAIRS OF YOUNG ADULT SIBLINGS \u00b7 2013"
+      }
+     },
+     "dest": [
+      "siblings"
+     ]
+    },
+    {
+     "t": 106.287,
+     "d": 6.983,
+     "txt": "Both siblings in each family answered separately. How warm was mom to you? To your sibling? How much conflict?",
+     "v": {
+      "dir": {
+       "k": "frases",
+       "n": 2,
+       "cab": [
+        "Each sibling, separately:"
+       ],
+       "fr": [
+        [
+         "Mom and dad,",
+         "to me:",
+         "coral"
+        ],
+        [
+         "Mom and dad,",
+         "to my sibling:",
+         "mar"
+        ]
+       ]
+      }
+     },
+     "dest": [
+      "separately"
+     ]
+    },
+    {
+     "t": 113.77,
+     "d": 4.862,
+     "txt": "The average age was almost twenty-four. These were adults. Living on their own.",
+     "v": {
+      "dir": {
+       "k": "selo",
+       "t": [
+        "AVERAGE AGE:",
+        "ALMOST 24."
+       ]
+      }
+     },
+     "dest": [
+      "adults"
+     ]
+    },
+    {
+     "t": 119.132,
+     "d": 7.111,
+     "txt": "And it still mattered. The ones who felt less favored reported more symptoms of depression. The favored ones, fewer.",
+     "v": {
+      "dir": {
+       "k": "itens",
+       "cab": [
+        "Felt less favored:"
+       ],
+       "n": 2,
+       "auto": 1,
+       "it": [
+        "More depressive symptoms",
+        "More distance from the sibling"
+       ],
+       "marca": "\u2022"
+      }
+     },
+     "dest": [
+      "depression"
+     ]
+    },
+    {
+     "t": 126.743,
+     "d": 2.162,
+     "txt": "The title they gave the paper says it all.",
+     "v": {
+      "rod": "\u201cLIFE STILL ISN'T FAIR.\u201d"
+     },
+     "dest": [
+      "title"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "cena": "duo",
+   "idade": 16,
+   "et": "Age 16: The bedroom door",
+   "cap": {
+    "n": "THREE",
+    "tit": "THE BEDROOM DOOR"
+   },
+   "pre": 2.0,
+   "ini": 129.855,
+   "fim": 163.114,
+   "falas": [
+    {
+     "t": 131.855,
+     "d": 5.041,
+     "txt": "Sixteen. Leo is away at college. And the comparison should be over. It isn't.",
+     "v": {
+      "ca": 0,
+      "cb": 1
+     },
+     "dest": [
+      "over"
+     ]
+    },
+    {
+     "t": 137.396,
+     "d": 6.879,
+     "txt": "The first Sam has stopped trying at almost everything. Why try, when trying just gives them something to compare?",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "WHY EVEN",
+        "TRY?"
+       ],
+       "q": "k",
+       "d": [
+        "TRY"
+       ],
+       "pensa": 1
+      },
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "trying"
+     ]
+    },
+    {
+     "t": 144.775,
+     "d": 4.324,
+     "txt": "Sam spends most nights behind a closed door. The parents call it a phase.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "IT'S JUST",
+        "A PHASE."
+       ],
+       "q": "p",
+       "d": [
+        "PHASE"
+       ]
+      }
+     },
+     "dest": [
+      "phase"
+     ]
+    },
+    {
+     "t": 149.599,
+     "d": 6.403,
+     "txt": "The second Sam has a sketchbook full of drawings. Some are bad. Some are really good. And they're all Sam's.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "LOOK WHAT",
+        "I MADE!"
+       ],
+       "q": "k",
+       "d": []
+      },
+      "ob": [
+       "carimbo2:PROUD"
+      ],
+      "cb": 2,
+      "fb": {
+       "pula": 1
+      }
+     },
+     "dest": [
+      "sketchbook"
+     ]
+    },
+    {
+     "t": 156.502,
+     "d": 5.663,
+     "txt": "Here's the strange part. Both Sams are exactly as talented. Only one of them found out.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "big": {
+       "e": "GAVE UP",
+       "d": "FOUND OUT",
+       "tam": 120
+      }
+     },
+     "dest": [
+      "found",
+      "out"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta1",
+   "cena": "texto",
+   "ini": 163.114,
+   "fim": 174.497,
+   "falas": [
+    {
+     "t": 163.114,
+     "d": 4.322,
+     "txt": "Quick question. Were you ever compared to a brother, a sister, or a cousin?",
+     "v": {
+      "big": {
+       "e": "WERE YOU",
+       "d": "COMPARED?",
+       "tam": 110
+      }
+     },
+     "dest": [
+      "compared"
+     ]
+    },
+    {
+     "t": 167.936,
+     "d": 5.611,
+     "txt": "Comment the name you were compared to. Just the name. You'd be surprised how many people share it.",
+     "v": {
+      "sub": "COMMENT JUST THE NAME"
+     },
+     "dest": [
+      "name"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "cena": "duo",
+   "idade": 22,
+   "et": "Age 22: The money",
+   "cap": {
+    "n": "FOUR",
+    "tit": "THE MONEY"
+   },
+   "pre": 2.0,
+   "ini": 174.497,
+   "fim": 203.171,
+   "falas": [
+    {
+     "t": 176.497,
+     "d": 3.934,
+     "txt": "Twenty-two. Both Sams need help with rent. Just for one month.",
+     "v": {
+      "ca": 0,
+      "cb": 2,
+      "oa": [
+       "email"
+      ],
+      "ob": [
+       "email"
+      ]
+     },
+     "dest": [
+      "rent"
+     ]
+    },
+    {
+     "t": 180.931,
+     "d": 7.878,
+     "txt": "The first Sam finds out Leo got help with a car last year. A whole car. Sam asks for one month of rent and gets a lecture.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "YOUR BROTHER",
+        "NEVER ASKED."
+       ],
+       "q": "p",
+       "d": [
+        "NEVER"
+       ]
+      },
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "lecture"
+     ]
+    },
+    {
+     "t": 189.309,
+     "d": 3.375,
+     "txt": "It's not the money. It's the proof. Sam was right all along.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "I KNEW IT."
+       ],
+       "q": "k",
+       "d": [
+        "KNEW"
+       ],
+       "pensa": 1
+      },
+      "oa": [
+       "email",
+       "carimbo:SECOND PLACE"
+      ]
+     },
+     "dest": [
+      "proof"
+     ]
+    },
+    {
+     "t": 193.184,
+     "d": 9.037,
+     "txt": "The second Sam also gets less money than Leo did. But the parent explains why. Leo needed the car for work. And says, what do you need?",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "WHAT DO",
+        "YOU NEED?"
+       ],
+       "q": "p",
+       "d": [
+        "YOU"
+       ]
+      },
+      "cb": 3
+     },
+     "dest": [
+      "explains"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c4b",
+   "cena": "estudo",
+   "idade": 22,
+   "est": {
+    "tag": "THE STUDY",
+    "titulo": [
+     "Still the Favorite?"
+    ],
+    "meta": [
+     "Sonja Siennick \u00b7 2013",
+     "Siblings followed from teens into adulthood",
+     "Who got more help, and what it did"
+    ]
+   },
+   "ini": 203.171,
+   "fim": 227.667,
+   "falas": [
+    {
+     "t": 203.171,
+     "d": 6.851,
+     "txt": "Another study looked at exactly this moment. Sonja Siennick followed siblings from their teens into adulthood.",
+     "v": {
+      "dir": {
+       "k": "nomes",
+       "t": [
+        "Sonja Siennick"
+       ],
+       "s": "TEENS INTO ADULTHOOD \u00b7 2013"
+      }
+     },
+     "dest": [
+      "adulthood"
+     ]
+    },
+    {
+     "t": 210.522,
+     "d": 5.105,
+     "txt": "She found that the favorite in high school was often still the favorite in young adulthood.",
+     "v": {
+      "dir": {
+       "k": "selo",
+       "t": [
+        "THE FAVORITE",
+        "STAYS THE FAVORITE."
+       ]
+      }
+     },
+     "dest": [
+      "still"
+     ]
+    },
+    {
+     "t": 216.127,
+     "d": 6.461,
+     "txt": "And when parents gave one grown sibling more money than the other, the relationship between the siblings got worse.",
+     "v": {
+      "rod": "UNEQUAL HELP. WORSE SIBLINGS."
+     },
+     "dest": [
+      "worse"
+     ]
+    },
+    {
+     "t": 223.088,
+     "d": 3.629,
+     "txt": "Not the relationship with the parent. The one between the brothers.",
+     "v": {
+      "rod": "THE PARENTS CAUSED IT. THE BROTHERS PAID FOR IT."
+     },
+     "dest": [
+      "brothers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "cena": "duo",
+   "idade": 30,
+   "et": "Age 30: The promotion",
+   "cap": {
+    "n": "FIVE",
+    "tit": "THE PROMOTION"
+   },
+   "pre": 2.0,
+   "ini": 227.667,
+   "fim": 257.595,
+   "falas": [
+    {
+     "t": 229.667,
+     "d": 3.408,
+     "txt": "Thirty. Both Sams get promoted at work. The same week.",
+     "v": {
+      "ca": 0,
+      "cb": 3,
+      "oa": [
+       "oferta"
+      ],
+      "ob": [
+       "oferta"
+      ]
+     },
+     "dest": [
+      "promoted"
+     ]
+    },
+    {
+     "t": 233.575,
+     "d": 5.296,
+     "txt": "The first Sam's first thought isn't joy. It's math. Is it a bigger title than Leo's?",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "IS IT MORE",
+        "THAN LEO'S?"
+       ],
+       "q": "k",
+       "d": [
+        "LEO"
+       ],
+       "pensa": 1
+      },
+      "oa": [
+       "oferta",
+       "carimbo:NOT ENOUGH"
+      ]
+     },
+     "dest": [
+      "math"
+     ]
+    },
+    {
+     "t": 239.372,
+     "d": 7.977,
+     "txt": "Sam competes with everyone now. Coworkers. Friends. A comparison that started at a kitchen table never really stops.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "never"
+     ]
+    },
+    {
+     "t": 247.849,
+     "d": 5.105,
+     "txt": "The second Sam calls home. And then calls Leo. They go out to celebrate. Together.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "DRINKS ON ME,",
+        "BIG BROTHER."
+       ],
+       "q": "k",
+       "d": []
+      },
+      "ob": [
+       "oferta",
+       "carimbo2:CALLED LEO"
+      ],
+      "cb": 4
+     },
+     "dest": [
+      "together"
+     ]
+    },
+    {
+     "t": 253.454,
+     "d": 3.191,
+     "txt": "Look at the count at the top. Times each Sam felt seen.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null
+     },
+     "dest": [
+      "seen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "cena": "duo",
+   "idade": 45,
+   "et": "Age 45: Two kids",
+   "cap": {
+    "n": "SIX",
+    "tit": "TWO KIDS OF THEIR OWN"
+   },
+   "pre": 2.0,
+   "ini": 257.595,
+   "fim": 289.333,
+   "falas": [
+    {
+     "t": 259.595,
+     "d": 5.474,
+     "txt": "Forty-five. Both Sams have two kids of their own. And one of them is easier than the other.",
+     "v": {
+      "ca": 0,
+      "cb": 5
+     },
+     "dest": [
+      "easier"
+     ]
+    },
+    {
+     "t": 265.569,
+     "d": 4.638,
+     "txt": "The first Sam swore never to compare. And one bad day, it slips out anyway.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "WHY CAN'T YOU",
+        "BE LIKE YOUR SISTER?"
+       ],
+       "q": "p",
+       "d": [
+        "SISTER"
+       ]
+      },
+      "pa": "raiva"
+     },
+     "dest": [
+      "slips"
+     ]
+    },
+    {
+     "t": 270.707,
+     "d": 4.021,
+     "txt": "And Sam hears the voice that came out. And it is not Sam's voice.",
+     "v": {
+      "foco": "a",
+      "bb": null
+     },
+     "dest": [
+      "voice"
+     ]
+    },
+    {
+     "t": 275.228,
+     "d": 7.997,
+     "txt": "The second Sam has the same bad day. The same easy kid and the same hard kid. And catches the words before they leave.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "YOU'RE NOT",
+        "YOUR BROTHER."
+       ],
+       "q": "p",
+       "d": [
+        "NOT"
+       ]
+      },
+      "pb": "calma"
+     },
+     "dest": [
+      "catches"
+     ]
+    },
+    {
+     "t": 283.725,
+     "d": 4.658,
+     "txt": "Comparison is a script. It gets handed down unless someone puts it down.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "big": {
+       "e": "HANDED DOWN",
+       "d": "PUT DOWN",
+       "tam": 100
+      }
+     },
+     "dest": [
+      "handed",
+      "down"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta2",
+   "cena": "texto",
+   "ini": 289.333,
+   "fim": 297.63,
+   "falas": [
+    {
+     "t": 289.333,
+     "d": 7.347,
+     "txt": "If you have a brother or a sister who grew up in that first home with you, send them this. They'll know exactly which chair was theirs.",
+     "v": {
+      "big": {
+       "e": "SEND THIS",
+       "d": "TO YOUR SIBLING",
+       "tam": 96
+      },
+      "sub": "THEY'LL KNOW",
+      "icone": "share"
+     },
+     "dest": [
+      "send"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "cena": "duo",
+   "idade": 60,
+   "et": "Age 60: The table",
+   "cap": {
+    "n": "SEVEN",
+    "tit": "THE TABLE"
+   },
+   "pre": 2.0,
+   "ini": 297.63,
+   "fim": 327.898,
+   "falas": [
+    {
+     "t": 299.63,
+     "d": 10.288,
+     "txt": "Sixty. The second Sam's Thanksgiving table is crowded. Leo is there. Leo always comes. They argue about football and laugh about the old report cards.",
+     "v": {
+      "foco": "b",
+      "ba": null,
+      "bb": {
+       "t": [
+        "REMEMBER YOUR",
+        "B IN READING?"
+       ],
+       "q": "p",
+       "d": [
+        "READING"
+       ]
+      },
+      "ca": 0,
+      "cb": 6
+     },
+     "dest": [
+      "crowded"
+     ]
+    },
+    {
+     "t": 310.418,
+     "d": 8.116,
+     "txt": "The first Sam hasn't sat at a table with Leo in years. Nobody remembers the fight that started it. Everybody remembers the reason.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "oa": [
+       "lista"
+      ],
+      "fa": {
+       "triste": 1
+      }
+     },
+     "dest": [
+      "years"
+     ]
+    },
+    {
+     "t": 319.034,
+     "d": 3.819,
+     "txt": "Leo never did anything wrong. Leo was just the measuring stick.",
+     "v": {
+      "foco": "a",
+      "bb": null,
+      "ba": {
+       "t": [
+        "IT WAS NEVER",
+        "ABOUT LEO."
+       ],
+       "q": "k",
+       "d": [
+        "NEVER"
+       ],
+       "pensa": 1
+      }
+     },
+     "dest": [
+      "measuring"
+     ]
+    },
+    {
+     "t": 323.353,
+     "d": 3.596,
+     "txt": "Comparison doesn't make kids better. It makes them strangers.",
+     "v": {
+      "foco": null,
+      "ba": null,
+      "bb": null,
+      "big": {
+       "e": "COMPARED",
+       "d": "STRANGERS",
+       "tam": 120
+      }
+     },
+     "dest": [
+      "strangers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vida",
+   "cena": "vida",
+   "et": "The whole life, side by side",
+   "ini": 327.898,
+   "fim": 344.169,
+   "falas": [
+    {
+     "t": 327.898,
+     "d": 2.161,
+     "txt": "Here's the whole life, side by side.",
+     "v": {
+      "n": 0
+     },
+     "dest": [
+      "side"
+     ]
+    },
+    {
+     "t": 330.56,
+     "d": 2.583,
+     "txt": "Six. \"Be like your brother.\" \"You're not your brother.\"",
+     "v": {
+      "n": 1
+     },
+     "dest": []
+    },
+    {
+     "t": 333.642,
+     "d": 2.525,
+     "txt": "Sixteen. Stops trying. Finds a thing.",
+     "v": {
+      "n": 2
+     },
+     "dest": []
+    },
+    {
+     "t": 336.668,
+     "d": 2.834,
+     "txt": "Thirty. Competes with everyone. Calls the brother.",
+     "v": {
+      "n": 3
+     },
+     "dest": []
+    },
+    {
+     "t": 340.002,
+     "d": 3.217,
+     "txt": "Sixty. An empty chair. Two brothers at one table.",
+     "v": {
+      "n": 4
+     },
+     "dest": [
+      "table"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "honesto",
+   "cena": "honesto",
+   "et": "The honest part",
+   "ini": 344.169,
+   "fim": 379.747,
+   "falas": [
+    {
+     "t": 344.169,
+     "d": 4.084,
+     "txt": "Now, the honest part. Every parent compares. In their head, at least.",
+     "v": {
+      "n": 0
+     },
+     "dest": [
+      "every"
+     ]
+    },
+    {
+     "t": 348.753,
+     "d": 6.834,
+     "txt": "In that study of grown siblings, feeling less favored was linked to more depression. A link. Not a sentence.",
+     "v": {
+      "n": 1
+     },
+     "dest": [
+      "link"
+     ]
+    },
+    {
+     "t": 356.087,
+     "d": 4.811,
+     "txt": "And unequal help was linked to worse relationships between the siblings themselves.",
+     "v": {
+      "n": 2,
+      "x": 1
+     },
+     "dest": [
+      "siblings"
+     ]
+    },
+    {
+     "t": 361.397,
+     "d": 6.162,
+     "txt": "But kids are different, and sometimes they need different things. A car for work is not favoritism.",
+     "v": {
+      "n": 3,
+      "x": 1
+     },
+     "dest": [
+      "different"
+     ]
+    },
+    {
+     "t": 368.06,
+     "d": 5.909,
+     "txt": "What the research points to is not equal treatment. It's whether the difference feels fair, and explained.",
+     "v": {
+      "rod": "NOT EQUAL. FAIR, AND EXPLAINED."
+     },
+     "dest": [
+      "fair"
+     ]
+    },
+    {
+     "t": 374.469,
+     "d": 4.328,
+     "txt": "And Sam's life here is one story. An illustration, not a prophecy.",
+     "v": {
+      "rod": "A STORY. NOT A PROPHECY."
+     },
+     "dest": [
+      "story"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trocas",
+   "cena": "trocas",
+   "et": "It's never too late",
+   "ini": 379.747,
+   "fim": 405.168,
+   "falas": [
+    {
+     "t": 379.747,
+     "d": 3.404,
+     "txt": "And the script can change. At six, or at forty-five.",
+     "v": {
+      "n": 0,
+      "tit": 1
+     },
+     "dest": [
+      "change"
+     ]
+    },
+    {
+     "t": 383.651,
+     "d": 3.984,
+     "txt": "Three swaps for the next time a comparison is on the tip of your tongue.",
+     "v": {
+      "n": 0,
+      "tit": null
+     },
+     "dest": [
+      "three",
+      "swaps"
+     ]
+    },
+    {
+     "t": 388.134,
+     "d": 2.741,
+     "txt": "Instead of \"be like your brother,\" try \"what do you like?\"",
+     "v": {
+      "n": 1
+     },
+     "dest": [
+      "like"
+     ]
+    },
+    {
+     "t": 391.375,
+     "d": 3.772,
+     "txt": "Instead of \"your sister never did that,\" try \"you did that your way.\"",
+     "v": {
+      "n": 2
+     },
+     "dest": [
+      "way"
+     ]
+    },
+    {
+     "t": 395.647,
+     "d": 2.352,
+     "txt": "And instead of \"look at him,\" try \"look at you.\"",
+     "v": {
+      "n": 3
+     },
+     "dest": [
+      "you"
+     ]
+    },
+    {
+     "t": 398.499,
+     "d": 5.72,
+     "txt": "And if you were the one who was compared, you are allowed to stop running that race. You were never in it.",
+     "v": {
+      "n": 3,
+      "yet": 1
+     },
+     "dest": [
+      "race"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fim1",
+   "cena": "duo",
+   "idade": 6,
+   "gap": 0.2,
+   "ini": 405.168,
+   "fim": 408.666,
+   "falas": [
+    {
+     "t": 405.168,
+     "d": 2.798,
+     "txt": "Same kid. Same brother. Two different homes.",
+     "v": {
+      "ba": {
+       "t": [
+        "WHY CAN'T YOU BE",
+        "LIKE YOUR BROTHER?!"
+       ],
+       "q": "p",
+       "d": [
+        "BROTHER"
+       ]
+      },
+      "bb": {
+       "t": [
+        "YOU'RE NOT",
+        "YOUR BROTHER."
+       ],
+       "q": "p",
+       "d": [
+        "NOT"
+       ]
+      },
+      "pa": "raiva",
+      "pb": "calma"
+     },
+     "dest": [
+      "homes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fim2",
+   "cena": "fim",
+   "ini": 408.666,
+   "fim": 419.116,
+   "falas": [
+    {
+     "t": 408.666,
+     "d": 5.497,
+     "txt": "Next time: why grown kids stop calling home. And the one sentence that sends them away.",
+     "v": {
+      "n": 1
+     },
+     "dest": [
+      "calling"
+     ]
+    },
+    {
+     "t": 414.663,
+     "d": 3.503,
+     "txt": "Subscribe so you don't miss it. I'll see you in the next childhood.",
+     "v": {
+      "n": 2
+     },
+     "dest": [
+      "subscribe"
+     ]
+    }
+   ]
+  }
+ ]
+}
