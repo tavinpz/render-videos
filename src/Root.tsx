@@ -6,6 +6,7 @@ import { BunkerEp } from './bunker/Serie';
 import { Arte } from './arte/Arte';
 import { ArteCapa } from './arte/Capa';
 import { SNBVideo } from './snb/Video';
+import { Crosswind04_3D, CW04_FRAMES } from './u2/Video3D';
 import { SNBThumb } from './snb/Thumbs';
 import { TCVideo } from './tc/Video';
 import { HTCQuadro } from './htc/Quadros';
@@ -31,6 +32,7 @@ export const Root: React.FC = () => (
       }}
     />
     {/* Strong Not Big: vídeo guiado por public/<pasta>/tempos.json (props.n limita os quadros num teste curto) */}
+    <Composition id="CW04Video" component={Crosswind04_3D as any} width={1920} height={1080} fps={30} durationInFrames={CW04_FRAMES} defaultProps={{ pasta: 'u2' }} />
     <Composition id="SNBVideo" component={SNBVideo as any} width={1920} height={1080} fps={30} durationInFrames={300} defaultProps={{ pasta: 'snb/v01' }}
       calculateMetadata={async ({ props }: any) => { const tempos = await fetch(staticFile(`${props.pasta}/tempos.json`)).then((x) => x.json()); return { durationInFrames: props.n || Math.ceil(tempos.total * 30), props: { ...props, tempos } }; }} />
     {/* Bunker (alemão): vídeo 1, tempos fixos em public/bunker/v01/tempos.json (as props pasta/n da fila são ignoradas) */}
