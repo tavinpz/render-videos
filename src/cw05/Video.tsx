@@ -85,7 +85,7 @@ const S1: React.FC<CenaProps> = ({ g, D, ts }) => {
   const chama = L(g, [ts[2], ts[2] + 12], [0, 1]) * (0.75 + 0.25 * Math.sin(g * 1.3));
   // planos: A frente baixa (0..ts1) · B carrinho chegando (ts1..ts2) · C bem perto das chamas (ts2..ts3) · D aberto (ts3..)
   let cam: [V3, V3, number];
-  if (g < ts[1]) cam = [lerpV([30, 2.2, 20], [24, 1.6, 15], sm(L(g, [0, ts[1]], [0, 1], lin))), [2, 2.4, 0], 34];
+  if (g < ts[1]) cam = [lerpV([24, 1.7, 15], [19, 1.3, 11.5], sm(L(g, [0, ts[1]], [0, 1], lin))), [2, 2.4, 0], 34];
   else if (g < ts[2]) cam = [[NAC_X_PARTIDA + 9 - t * 0.05, 1.4, NAC_Z + 9], [NAC_X_PARTIDA, 0.9, NAC_Z + 1.5], 34];
   else if (g < ts[3]) cam = [[NAC_X_PARTIDA + 3.4, 0.7, NAC_Z + 5.2 - (g - ts[2]) * 0.006], [NAC_X_PARTIDA - 0.2, 0.7, NAC_Z + 1.6], 40];
   else cam = [lerpV([-26, 5, 26], [-30, 7, 22], sm(L(g, [ts[3], D], [0, 1], lin))), [-2, 2, 2], 34];

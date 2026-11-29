@@ -330,9 +330,9 @@ export const Rampa: React.FC<{ dia?: boolean }> = ({ dia }) => {
       {/* faixa amarela de taxi */}
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.01, 9]}><planeGeometry args={[400, 0.25]} /><meshStandardMaterial color="#d6a623" roughness={0.6} /></mesh>
       {/* hangar ao fundo */}
-      <group position={[-6, 0, -34]}>
-        <mesh position={[0, 9, 0]} receiveShadow><boxGeometry args={[70, 18, 30]} /><meshStandardMaterial color="#3c434b" roughness={0.9} /></mesh>
-        <mesh position={[0, 7, 15.05]}><planeGeometry args={[52, 14]} /><meshStandardMaterial color="#6b5a40" emissive="#ffcf86" emissiveIntensity={dia ? 0.05 : 0.16} /></mesh>
+      <group position={[-6, 0, -70]}>
+        <mesh position={[0, 9, 0]} receiveShadow><boxGeometry args={[90, 20, 30]} /><meshStandardMaterial color="#20262d" roughness={0.95} /></mesh>
+        <mesh position={[0, 7, 15.05]}><planeGeometry args={[60, 15]} /><meshStandardMaterial color="#3a3226" emissive="#ffcf86" emissiveIntensity={dia ? 0.05 : 0.16} /></mesh>
         {[-24, -8, 8, 24].map((x) => <mesh key={x} position={[x, 16, 15.4]}><sphereGeometry args={[0.6, 10, 8]} /><meshStandardMaterial color="#fff" emissive="#ffe2b0" emissiveIntensity={6} /></mesh>)}
       </group>
       {/* torres de luz */}
