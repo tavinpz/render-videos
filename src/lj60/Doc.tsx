@@ -184,7 +184,13 @@ const Planos: React.FC<{ f: number; planos: Plano[]; fimCena: number }> = ({ f, 
   const desenha = (i: number, op: number) => {
     const p = planos[i]; const fimP = i < planos.length - 1 ? planos[i + 1].de + X : fimCena + X;
     const pr = L(f, [p.de, fimP], [0, 1], (t) => t);
-    const c: Cam = { z: p.c0.z + (p.c1.z - p.c0.z) * pr, x: p.c0.x + (p.c1.x - p.c0.x) * pr, y: p.c0.y + (p.c1.y - p.c0.y) * pr };
+    // punch: a cada fala nova, um zoom rápido de 4% (alternando entrar/sair) — dá ritmo ao plano parado
+    const falasT = BL.flatMap((b) => b.falas.map((x) => Math.round(x.t * 30)));
+    const ini_falas = [...falasT, ...Array.from({ length: 40 }, (_, k) => p.de + 70 * (k + 1)).filter((t) => !falasT.some((u) => Math.abs(u - t) < 30))].filter((t) => t > p.de + 6 && t <= f).sort((a, b) => a - b);
+    const nP = ini_falas.length, ult = nP ? ini_falas[nP - 1] : p.de;
+    const alvo = (k: number) => (k % 2 === 1 ? 1.07 : 1.0);
+    const punch = nP ? alvo(nP - 1) + (alvo(nP) - alvo(nP - 1)) * L(f, [ult, ult + 3], [0, 1]) : 1;
+    const c: Cam = { z: (p.c0.z + (p.c1.z - p.c0.z) * pr) * punch, x: p.c0.x + (p.c1.x - p.c0.x) * pr, y: p.c0.y + (p.c1.y - p.c0.y) * pr };
     const { S, tx, ty } = camera(p.img, c); const { w, h } = IM[p.img];
     const P: Pt = (nx, ny) => [tx + nx * w * S, ty + ny * h * S];
     const g = f - p.de;
