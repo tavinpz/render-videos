@@ -1,0 +1,16 @@
+name: baixar
+on:
+  push:
+    branches: ['baixar-commons']
+    paths: ['baixar/lista.txt']
+jobs:
+  b:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 baixar/run.py
+      - run: |
+          cd out && git init -q && git checkout -q -b baixar-out && git add -A
+          git -c user.name=bot -c user.email=bot@x commit -qm out
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" baixar-out
