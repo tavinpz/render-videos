@@ -12,19 +12,20 @@ import { GradeEffect } from "../paw3/grade";
 import { KnockWorld, Tempos } from "./world56";
 import { DarkWorld } from "./world58";
 import { GoodBoyWorld, YawnWorld } from "./world5960";
+import { CryWorld } from "./world57";
 
 const fwd = new THREE.Vector3();
 const Inner: React.FC<{ T: Tempos }> = ({ T }) => {
   const f = useCurrentFrame();
   const { camera, scene, gl, size } = useThree();
-  const world = useMemo(() => { const e = (T as any).ep; return (e === 58 ? new DarkWorld(T) : e === 59 ? new GoodBoyWorld(T) : e === 60 ? new YawnWorld(T) : new KnockWorld(T)) as KnockWorld; }, [T]);
+  const world = useMemo(() => { const e = (T as any).ep; return (e === 57 ? new CryWorld(T) : e === 58 ? new DarkWorld(T) : e === 59 ? new GoodBoyWorld(T) : e === 60 ? new YawnWorld(T) : new KnockWorld(T)) as KnockWorld; }, [T]);
   const fx = useMemo(() => ({
     lens: new LensBlur({ maxCoC: 18, nearScale: 1.1 }),
     bloom: new BloomEffect({ blendFunction: BlendFunction.ADD, intensity: 0.35, luminanceThreshold: 0.9, luminanceSmoothing: 0.25, mipmapBlur: true }),
     tone: new ToneMappingEffect({ mode: ToneMappingMode.NEUTRAL }),
     grade: new GradeEffect({ ky: [0.02, 0.12, 0.27, 0.53, 0.78, 0.92, 1], sat: [1.0, 1.08, 1.02], tintS: [0.012, 0.004], tintM: [-0.004, 0.006], tintH: [-0.01, 0.006], vig: [0.1, 0.55] } as any, 1),
   }), []);
-  useMemo(() => { gl.shadowMap.enabled = true; gl.shadowMap.type = THREE.PCFSoftShadowMap; gl.toneMapping = THREE.NoToneMapping; scene.background = new THREE.Color([58, 60].includes((T as any).ep) ? "#0E1428" : "#E9DCC8"); }, [gl, scene, T]);
+  useMemo(() => { gl.shadowMap.enabled = true; gl.shadowMap.type = THREE.PCFSoftShadowMap; gl.toneMapping = THREE.NoToneMapping; scene.background = new THREE.Color([57, 58, 60].includes((T as any).ep) ? "#0E1428" : "#E9DCC8"); }, [gl, scene, T]);
   const composer = useMemo(() => {
     const c = new EffectComposer(gl, { multisampling: 4, frameBufferType: THREE.HalfFloatType });
     c.addPass(new RenderPass(scene, camera));
@@ -232,11 +233,43 @@ const Overlay60: React.FC<{ T: Tempos }> = ({ T }) => {
     <Cap t={t} w={w} word={word} hi={HI60} /></AbsoluteFill>);
 };
 
+const BallI = () => <svg width="96" height="96" viewBox="0 0 96 96"><circle cx="48" cy="48" r="34" fill={RED} stroke={INK} strokeWidth="7" /><path d="M20 38 Q48 54 76 38" fill="none" stroke="#fff" strokeWidth="7" strokeLinecap="round" /></svg>;
+const HI57 = new Set(["SOUND", "LAUGHING", "COUCH", "FACE", "BAD", "QUIET", "WRONG", "BALL", "NOTHING", "HEAD", "HAND", "START", "2012", "CRYING", "MOST", "STRANGERS", "STRANGER", "STAYING", "STOPS"]);
+const Overlay57: React.FC<{ T: Tempos }> = ({ T }) => {
+  const { t, fr, wt, w, word } = useT(T);
+  const n = Math.round(interpolate(t, [wt("study", /crying/), fr("most").t0 + 0.5], [0, 15], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+  return (<AbsoluteFill style={{ pointerEvents: "none" }}>
+    <Boom t={t} a={0.02} b={fr("laugh").t0} txt="sniff..." y={430} size={112} col="#FFFFFF" rot={-4} />
+    <Pill t={t} a={0.4} b={fr("laugh").t0} txt="SOUND: UNKNOWN" dot={YEL} />
+    <Pill t={t} a={fr("laugh").t0} b={fr("couch").t0} txt="NOT LAUGHING" dot={RED} />
+    <Boom t={t} a={fr("laugh").t0 + 0.15} b={fr("couch").t0} txt="?" x={790} y={470} rot={10} size={170} col={YEL} />
+    <Pill t={t} a={fr("couch").t0} b={fr("badday").t0} txt="YOU: ON THE COUCH" dot={BLU} />
+    <Boom t={t} a={wt("couch", /face/)} b={fr("badday").t0} txt="sniff..." x={330} y={470} rot={-8} size={92} col="#FFFFFF" />
+    <Pill t={t} a={fr("badday").t0} b={fr("quiet").t0} txt="BAD DAY = ???" dot={YEL} />
+    <Pill t={t} a={fr("quiet").t0} b={fr("ball").t0} txt="QUIET = WRONG" dot={RED} />
+    <Pill t={t} a={fr("ball").t0} b={fr("nothing").t0} txt="PLAN A: BALL" dot={GRN} />
+    <Badge t={t} a={wt("ball", /ball/) - 0.15} b={fr("nothing").t0} x={810} y={470} label="FIXES ALL"><BallI /></Badge>
+    <Boom t={t} a={fr("nothing").t0} b={fr("head").t0} txt="NOTHING." y={440} size={112} col="#FFFFFF" />
+    <Pill t={t} a={fr("head").t0} b={fr("hand").t0} txt="PLAN B: MY HEAD" dot={YEL} />
+    <Boom t={t} a={wt("hand", /moves/) - 0.1} b={fr("start").t0} txt="PAT!" x={770} y={450} rot={8} size={118} />
+    <Pill t={t} a={fr("start").t0} b={fr("study").t0} txt="IT'S WORKING" dot={GRN} />
+    <Boom t={t} a={fr("start").t0 + 0.15} b={fr("study").t0} txt="WAG WAG!" x={380} y={470} rot={-8} size={96} />
+    <Card t={t} a={fr("study").t0} b={fr("me").t0} title="DOGS THAT WENT TO THE CRYING PERSON" src="Custance & Mayer, 2012 · Animal Cognition">
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(9, 50px)", gap: 12, justifyContent: "center" }}>{Array.from({ length: 18 }, (_, i) => <div key={i} style={{ width: 50, height: 50, borderRadius: 25, background: i < n ? YEL : "#E4DCCF" }} />)}</div>
+      <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 42, color: INK, textAlign: "center", marginTop: 12 }}>{n} OF 18</div></Card>
+    <Pill t={t} a={wt("most", /even/)} b={fr("me").t0} txt="EVEN TO STRANGERS" dot={BLU} />
+    <Pill t={t} a={fr("me").t0} b={fr("stay").t0} txt="ME: NOT A STRANGER" dot={YEL} />
+    <Boom t={t} a={fr("stay").t0} b={fr("end").t0} txt="STAYING." y={440} size={118} col="#FFFFFF" />
+    <Pill t={t} a={fr("end").t0} b={T.total + 1} txt="ON DUTY" dot={GRN} />
+    <Boom t={t} a={T.total - 0.45} b={T.total + 1} txt="sniff..." y={430} size={112} col="#FFFFFF" rot={-4} />
+    <Cap t={t} w={w} word={word} hi={HI57} /></AbsoluteFill>);
+};
+
 export const Paw4: React.FC<{ pasta: string; tempos: Tempos }> = ({ tempos }) => (
   <AbsoluteFill style={{ background: "#E9DCC8" }}>
     <ThreeCanvas width={1080} height={1920} shadows gl={{ alpha: false, antialias: false, stencil: false, powerPreference: "high-performance" }} camera={{ fov: 34, near: 0.05, far: 60 }}>
       <Inner T={tempos} />
     </ThreeCanvas>
-    {(() => { const e = (tempos as any).ep; return e === 58 ? <Overlay58 T={tempos} /> : e === 59 ? <Overlay59 T={tempos} /> : e === 60 ? <Overlay60 T={tempos} /> : <Overlay56 T={tempos} />; })()}
+    {(() => { const e = (tempos as any).ep; return e === 57 ? <Overlay57 T={tempos} /> : e === 58 ? <Overlay58 T={tempos} /> : e === 59 ? <Overlay59 T={tempos} /> : e === 60 ? <Overlay60 T={tempos} /> : <Overlay56 T={tempos} />; })()}
   </AbsoluteFill>
 );
