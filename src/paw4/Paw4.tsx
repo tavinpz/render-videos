@@ -14,12 +14,13 @@ import { DarkWorld } from "./world58";
 import { GoodBoyWorld, YawnWorld } from "./world5960";
 import { CryWorld } from "./world57";
 import { JealousWorld } from "./world61";
+import { GoneWorld } from "./world62";
 
 const fwd = new THREE.Vector3();
 const Inner: React.FC<{ T: Tempos }> = ({ T }) => {
   const f = useCurrentFrame();
   const { camera, scene, gl, size } = useThree();
-  const world = useMemo(() => { const e = (T as any).ep; return (e === 61 ? new JealousWorld(T) : e === 57 ? new CryWorld(T) : e === 58 ? new DarkWorld(T) : e === 59 ? new GoodBoyWorld(T) : e === 60 ? new YawnWorld(T) : new KnockWorld(T)) as KnockWorld; }, [T]);
+  const world = useMemo(() => { const e = (T as any).ep; return (e === 62 ? new GoneWorld(T) : e === 61 ? new JealousWorld(T) : e === 57 ? new CryWorld(T) : e === 58 ? new DarkWorld(T) : e === 59 ? new GoodBoyWorld(T) : e === 60 ? new YawnWorld(T) : new KnockWorld(T)) as KnockWorld; }, [T]);
   const fx = useMemo(() => ({
     lens: new LensBlur({ maxCoC: 18, nearScale: 1.1 }),
     bloom: new BloomEffect({ blendFunction: BlendFunction.ADD, intensity: 0.35, luminanceThreshold: 0.9, luminanceSmoothing: 0.25, mipmapBlur: true }),
@@ -292,11 +293,34 @@ const Overlay61: React.FC<{ T: Tempos }> = ({ T }) => {
     <Cap t={t} w={w} word={word} hi={HI61} /></AbsoluteFill>);
 };
 
+const VBar: React.FC<{ lab: string; h: number; k: number; c: string }> = ({ lab, h, k, c }) => (
+  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 10, width: 170 }}><div style={{ width: 110, height: 250, display: "flex", alignItems: "flex-end", background: "#EFE8DE", borderRadius: 22 }}><div style={{ width: 110, height: 250 * h * k, background: c, borderRadius: 22 }} /></div>
+    <div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 30, color: INK }}>{lab}</div></div>);
+const HI62 = new Set(["EXACTLY", "LONG", "GONE", "THIRTY", "SMALL", "TWO", "HOURS", "FULL", "WIGGLE", "SWEDISH", "TIMED", "2011", "HOW"]);
+const Overlay62: React.FC<{ T: Tempos }> = ({ T }) => {
+  const { t, fr, wt, w, word } = useT(T);
+  const g = (a: number) => interpolate(t, [a, a + 0.5], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const mm = Math.floor(interpolate(t, [0, fr("t30").t0], [107, 120], { extrapolateRight: "clamp" }));
+  const clock = `${Math.floor(mm / 60)}H ${String(mm % 60).padStart(2, "0")}M`;
+  return (<AbsoluteFill style={{ pointerEvents: "none" }}>
+    <Pill t={t} a={0.02} b={fr("t30").t0} txt={`ALONE: ${clock}`} dot={RED} />
+    <Boom t={t} a={0.02} b={wt("hook", /long/)} txt="TICK TOCK" y={440} size={104} col="#FFFFFF" rot={-5} />
+    <Pill t={t} a={fr("t30").t0} b={fr("t2").t0} txt="GONE: 30 MIN" dot={BLU} />
+    <Boom t={t} a={wt("t30", /Small/)} b={fr("t2").t0} txt="wag." x={770} y={470} rot={8} size={96} col="#FFFFFF" />
+    <Pill t={t} a={fr("t2").t0} b={fr("study").t0} txt="GONE: 2 HOURS" dot={YEL} />
+    <Boom t={t} a={wt("t2", /Full/)} b={fr("study").t0} txt="WAG WAG WAG!" y={450} rot={-6} size={104} />
+    <Card t={t} a={fr("study").t0} b={fr("end").t0} title="HOW HARD DOGS GREETED THE OWNER" src="Rehn & Keeling, 2011 · Applied Animal Behaviour Science">
+      <div style={{ display: "flex", gap: 18, justifyContent: "center" }}><VBar lab="30 MIN" h={0.42} k={g(fr("study").t0 + 0.15)} c="#9DB0C8" /><VBar lab="2 HOURS" h={0.95} k={g(fr("study").t0 + 0.5)} c={YEL} /><VBar lab="4 HOURS" h={1} k={g(fr("study").t0 + 0.85)} c={YEL} /></div></Card>
+    <Pill t={t} a={fr("end").t0} b={T.total + 1} txt="TIMER: RUNNING" dot={RED} />
+    <Boom t={t} a={wt("end", /How/)} b={T.total + 1} txt="?" x={800} y={480} rot={10} size={170} col={YEL} />
+    <Cap t={t} w={w} word={word} hi={HI62} /></AbsoluteFill>);
+};
+
 export const Paw4: React.FC<{ pasta: string; tempos: Tempos }> = ({ tempos }) => (
   <AbsoluteFill style={{ background: "#E9DCC8" }}>
     <ThreeCanvas width={1080} height={1920} shadows gl={{ alpha: false, antialias: false, stencil: false, powerPreference: "high-performance" }} camera={{ fov: 34, near: 0.05, far: 60 }}>
       <Inner T={tempos} />
     </ThreeCanvas>
-    {(() => { const e = (tempos as any).ep; return e === 61 ? <Overlay61 T={tempos} /> : e === 57 ? <Overlay57 T={tempos} /> : e === 58 ? <Overlay58 T={tempos} /> : e === 59 ? <Overlay59 T={tempos} /> : e === 60 ? <Overlay60 T={tempos} /> : <Overlay56 T={tempos} />; })()}
+    {(() => { const e = (tempos as any).ep; return e === 62 ? <Overlay62 T={tempos} /> : e === 61 ? <Overlay61 T={tempos} /> : e === 57 ? <Overlay57 T={tempos} /> : e === 58 ? <Overlay58 T={tempos} /> : e === 59 ? <Overlay59 T={tempos} /> : e === 60 ? <Overlay60 T={tempos} /> : <Overlay56 T={tempos} />; })()}
   </AbsoluteFill>
 );
