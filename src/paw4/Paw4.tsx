@@ -13,12 +13,13 @@ import { KnockWorld, Tempos } from "./world56";
 import { DarkWorld } from "./world58";
 import { GoodBoyWorld, YawnWorld } from "./world5960";
 import { CryWorld } from "./world57";
+import { JealousWorld } from "./world61";
 
 const fwd = new THREE.Vector3();
 const Inner: React.FC<{ T: Tempos }> = ({ T }) => {
   const f = useCurrentFrame();
   const { camera, scene, gl, size } = useThree();
-  const world = useMemo(() => { const e = (T as any).ep; return (e === 57 ? new CryWorld(T) : e === 58 ? new DarkWorld(T) : e === 59 ? new GoodBoyWorld(T) : e === 60 ? new YawnWorld(T) : new KnockWorld(T)) as KnockWorld; }, [T]);
+  const world = useMemo(() => { const e = (T as any).ep; return (e === 61 ? new JealousWorld(T) : e === 57 ? new CryWorld(T) : e === 58 ? new DarkWorld(T) : e === 59 ? new GoodBoyWorld(T) : e === 60 ? new YawnWorld(T) : new KnockWorld(T)) as KnockWorld; }, [T]);
   const fx = useMemo(() => ({
     lens: new LensBlur({ maxCoC: 18, nearScale: 1.1 }),
     bloom: new BloomEffect({ blendFunction: BlendFunction.ADD, intensity: 0.35, luminanceThreshold: 0.9, luminanceSmoothing: 0.25, mipmapBlur: true }),
@@ -265,11 +266,37 @@ const Overlay57: React.FC<{ T: Tempos }> = ({ T }) => {
     <Cap t={t} w={w} word={word} hi={HI57} /></AbsoluteFill>);
 };
 
+const HI61 = new Set(["WHO", "THAT", "ANOTHER", "DOG", "TOUCHED", "MY", "ELEVEN", "NINE", "PUSH", "HERE", "2014", "FAKE", "SEVENTY-EIGHT", "PERCENT", "FOUR", "SNAPPED", "TOY", "AGAIN"]);
+const Overlay61: React.FC<{ T: Tempos }> = ({ T }) => {
+  const { t, fr, wt, w, word } = useT(T);
+  const g = (a: number) => interpolate(t, [a, a + 0.6], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const pats = Math.round(interpolate(t, [fr("count").t0, wt("count", /Eleven/) + 0.2], [3, 11], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
+  return (<AbsoluteFill style={{ pointerEvents: "none" }}>
+    <Pill t={t} a={0.05} b={fr("smell").t0} txt="RIVAL DETECTED" dot={RED} />
+    <Boom t={t} a={0.25} b={fr("smell").t0} txt="?!" x={800} y={470} rot={10} size={160} col={YEL} />
+    <Pill t={t} a={fr("smell").t0} b={fr("pet").t0} txt="SCENT: NOT ME" dot={YEL} />
+    <Boom t={t} a={fr("smell").t0 + 0.1} b={fr("pet").t0} txt="SNIFF SNIFF" x={380} y={470} rot={-8} size={92} col="#FFFFFF" />
+    <Pill t={t} a={fr("pet").t0} b={fr("count").t0} txt="CRIME IN PROGRESS" dot={RED} />
+    <Pill t={t} a={fr("count").t0} b={fr("mine").t0} txt={`PATS: ${pats}`} dot={YEL} />
+    <Boom t={t} a={fr("count").t0 + 0.1} b={fr("mine").t0} txt="PAT PAT PAT" x={420} y={470} rot={-6} size={96} />
+    <Pill t={t} a={fr("mine").t0} b={fr("push").t0} txt="MY PATS: 9" dot={BLU} />
+    <Pill t={t} a={fr("push").t0} b={fr("study").t0} txt="PLAN: PUSH IN" dot={GRN} />
+    <Boom t={t} a={wt("push", /Right/)} b={fr("study").t0} txt="BONK!" x={760} y={470} rot={8} size={124} />
+    <Card t={t} a={fr("study").t0} b={fr("snap").t0} title="DOGS THAT PUSHED IN WHEN OWNER PETTED..." src="Harris & Prouvost, 2014 · PLOS ONE">
+      <HBar lab="FAKE DOG 78%" h={0.78} k={g(fr("most").t0 - 0.2)} c={YEL} /><HBar lab="PUMPKIN 42%" h={0.42} k={g(fr("study").t0 + 0.9)} c="#9DB0C8" /><HBar lab="BOOK 22%" h={0.22} k={g(fr("study").t0 + 0.4)} c="#9DB0C8" /></Card>
+    <Badge t={t} a={fr("snap").t0} b={fr("fake").t0} x={800} y={470} label="1 IN 4 SNAPPED"><XMark /></Badge>
+    <Boom t={t} a={wt("snap", /snapped/)} b={fr("fake").t0} txt="SNAP!" x={360} y={470} rot={-8} size={112} col={RED} />
+    <Pill t={t} a={fr("fake").t0} b={fr("end").t0} txt="RIVAL: A TOY" dot={BLU} />
+    <Boom t={t} a={wt("fake", /Didn't/)} b={fr("end").t0} txt="squeak." x={720} y={480} rot={6} size={92} col="#FFFFFF" />
+    <Pill t={t} a={fr("end").t0} b={T.total + 1} txt="RIVAL DETECTED" dot={RED} />
+    <Cap t={t} w={w} word={word} hi={HI61} /></AbsoluteFill>);
+};
+
 export const Paw4: React.FC<{ pasta: string; tempos: Tempos }> = ({ tempos }) => (
   <AbsoluteFill style={{ background: "#E9DCC8" }}>
     <ThreeCanvas width={1080} height={1920} shadows gl={{ alpha: false, antialias: false, stencil: false, powerPreference: "high-performance" }} camera={{ fov: 34, near: 0.05, far: 60 }}>
       <Inner T={tempos} />
     </ThreeCanvas>
-    {(() => { const e = (tempos as any).ep; return e === 57 ? <Overlay57 T={tempos} /> : e === 58 ? <Overlay58 T={tempos} /> : e === 59 ? <Overlay59 T={tempos} /> : e === 60 ? <Overlay60 T={tempos} /> : <Overlay56 T={tempos} />; })()}
+    {(() => { const e = (tempos as any).ep; return e === 61 ? <Overlay61 T={tempos} /> : e === 57 ? <Overlay57 T={tempos} /> : e === 58 ? <Overlay58 T={tempos} /> : e === 59 ? <Overlay59 T={tempos} /> : e === 60 ? <Overlay60 T={tempos} /> : <Overlay56 T={tempos} />; })()}
   </AbsoluteFill>
 );
