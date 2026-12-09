@@ -7,6 +7,14 @@ resumo = []
 for linha in open("refcapas/lista.txt"):
     h = linha.strip()
     if not h or h.startswith("#"): continue
+    if h.startswith("v:"):
+        vid = h[2:].strip()
+        for q in ("maxresdefault", "hqdefault"):
+            try:
+                b = urllib.request.urlopen(f"https://i.ytimg.com/vi/{vid}/{q}.jpg", timeout=30).read()
+                if len(b) > 3000: open(f"out/v_{vid}.jpg", "wb").write(b); break
+            except Exception: pass
+        continue
     url = f"https://www.youtube.com/{h}/videos"
     try:
         r = subprocess.run(["yt-dlp", "--flat-playlist", "-J", "--playlist-end", "120", url], capture_output=True, text=True, timeout=240)
