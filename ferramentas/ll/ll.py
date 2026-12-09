@@ -327,10 +327,11 @@ class Motor:
             zf = c.get("zoomf", 1.9)
             k = eout(a / 0.55); z = 1.12 + (zf - 1.12) * k
             cx = 0.5 + (zx - 0.5) * k; cy = 0.48 + (zy - 0.48) * k
-            z *= 1 + 0.03 * min(1, a / 8)   # segue andando devagar
+            z *= 1 + 0.10 * min(1, a / 9)   # segue andando (sem plano morto na explicação)
+            cx += 0.025 * math.sin(a * 0.9); cy += 0.015 * math.cos(a * 0.7)
             im, box = self.base(n, cx, cy, z)
             fx, fy = c.get("foco", [zx, zy]); X = PX0 + (fx - box[0]) / box[2] * PW; Y = PY0 + (fy - box[1]) / box[3] * PH
-            circulo(im, X, Y, c.get("raio", 190), (a - 0.45) / 0.45)
+            circulo(im, X, Y, c.get("raio", 190) * (1 + 0.05 * math.sin(a * 4) * (a > 1)), (a - 0.45) / 0.45)
             carimbo(im, X + 150, Y + 150, c.get("carimbo", "FAKE"), (a - 0.62) / 0.5)
             legenda(im, c["pista"], (a - 1.0) / 0.4)
             faixa(im, GREEN, c["nivel"], n, self.total, [("ANSWER:", (255, 255, 255)), (c["resp"], YEL)])
