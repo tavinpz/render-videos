@@ -108,7 +108,8 @@ def mix(d, R, tl, voz, dur):
     while t < dur:
         ch = prog[(b // 4) % 4]
         if b % 4 == 0:
-            for f in ch: put(M, t, tom(f / 2, beat * 4.2, 0.05, ataque=0.08, decai=0.6, harm=(1, .3)))
+            for f in ch: put(M, t, tom(f / 2, beat * 4.3, 0.05, ataque=0.15, decai=0.12, harm=(1, .3)))
+            put(M, t, tom(ch[0] / 2, beat * 4.3, 0.035, ataque=0.2, decai=0.05, harm=(1, .5, .3, .2)))
             put(M, t, tom(ch[0] / 4, beat * 2, 0.10, ataque=0.01, decai=2.5, harm=(1, .6, .2)))
         put(M, t, tom(ch[b % 3] * 2, beat, 0.035, decai=9))
         if b % 2 == 1: put(M, t + beat / 2, tom(ch[(b + 1) % 3] * 2, beat, 0.025, decai=11))
@@ -132,7 +133,10 @@ def mix(d, R, tl, voz, dur):
     # sidechain: música abaixa ~10 dB sob a voz, sem buraco (piso de 0,35)
     env = np.abs(V); k = int(0.03 * SR)
     env = np.convolve(env, np.ones(k) / k, "same")
-    g = 1 - np.clip(env / 0.05, 0, 1) * 0.68
+    vr = float(np.sqrt(np.mean(V[np.abs(V) > 0.02] ** 2))) if np.any(np.abs(V) > 0.02) else 0.1
+    mr = float(np.sqrt(np.mean(M ** 2))) + 1e-9
+    M *= (vr * 10 ** (-3.5 / 20)) / mr
+    g = 1 - np.clip(env / 0.05, 0, 1) * 0.55
     # release lento (180 ms)
     a = np.exp(-1 / (0.18 * SR)); gg = np.empty_like(g); acc = 1.0
     for i in range(0, N, 64):
@@ -141,7 +145,10 @@ def mix(d, R, tl, voz, dur):
     out = np.tanh(out * 1.1) / 1.1
     import soundfile as sf
     sf.write(f"{d}/mix_raw.wav", out, SR)
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{d}/mix_raw.wav", "-af", "loudnorm=I=-14:TP=-1.5:LRA=7", "-ar", "48000", f"{d}/mix.wav"], check=True)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{d}/mix_raw.wav", "-af", "loudnorm=I=-14:TP=-1.5:LRA=7", "-ar", "48000", f"{d}/mix_ln.wav"], check=True)
+    e = subprocess.run(["ffmpeg", "-nostats", "-i", f"{d}/mix_ln.wav", "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    I = [float(l.split()[1]) for l in e[e.rfind("Summary"):].splitlines() if l.strip().startswith("I:")][0]
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", f"{d}/mix_ln.wav", "-af", f"volume={-14 - I:.2f}dB,alimiter=limit=0.89", "-ar", "48000", f"{d}/mix.wav"], check=True)
 
 # ---------------------------------------------------------------- imagem
 _cache = {}
@@ -288,9 +295,9 @@ class Motor:
         if t < s["tt"]:
             # pergunta + contagem: push-in contínuo 1.00 -> 1.12 com leve deriva; pulso a cada segundo da contagem
             k = (t - s["t0"]) / (s["tt"] - s["t0"])
-            z = 1.0 + 0.12 * ease(k)
-            if t >= s["tq"]: z *= 1 + 0.012 * math.exp(-((t - s["tq"]) % 1.0) * 6)
-            cx = 0.5 + 0.03 * math.sin(k * 2.2); cy = 0.5 - 0.02 * k
+            z = 1.0 + 0.14 * ease(k)
+            if t >= s["tq"]: z *= 1 + 0.045 * math.exp(-((t - s["tq"]) % 1.0) * 5)
+            cx = 0.5 + 0.06 * math.sin(k * 3.0); cy = 0.5 - 0.03 * k
             im, box = self.base(n, cx, cy, z)
             sweep = None
             if t >= s["tq"]:
@@ -404,7 +411,9 @@ class Motor:
     def q_fim(self, s, t):
         lt = t - s["t0"]; R = self.R
         big, bg = cena(self.d, R.get("fim_cena", self.total))
-        im = bg.copy(); dr = ImageDraw.Draw(im)
+        v, _ = vista(big, 0.5 + 0.08 * math.sin(lt * 0.35), 0.5, 1.15 + 0.05 * math.sin(lt * 0.5))
+        im = v.resize((W, H)).filter(ImageFilter.GaussianBlur(6)); im = Image.blend(im, Image.new("RGB", (W, H), (15, 10, 10)), 0.55)
+        dr = ImageDraw.Draw(im)
         txt_c(dr, (W / 2, 190), R["fim"][0].get("tela", "HOW MANY DID YOU GET?"), F(ANTON, 110), (255, 255, 255), stroke=7)
         cores = [(220, 220, 220), (90, 180, 255), (190, 120, 255), (255, 140, 60), YEL]
         rk = R.get("ranks") or [["0 - 5", "ROOKIE"], ["6 - 10", "DETECTIVE"], ["11 - 14", "INSPECTOR"], [f"{self.total}/{self.total}", "LEGEND"]]
@@ -413,7 +422,9 @@ class Motor:
             k = eout((lt - 1.0 - i * 1.6) / 0.35)
             if k <= 0: continue
             y = 340 + i * (480 / max(1, len(ranks) - 1)) * (0.9 if len(ranks) > 4 else 1); x = W / 2 + (1 - k) * 300
-            txt_c(dr, (x - 60, y), a, F(ANTON, 86), c, stroke=5, anchor="rm"); txt_c(dr, (x + 0, y), b, F(ANTON, 86), c, stroke=5, anchor="lm")
+            hi = int((lt * 1.2) % len(ranks)) == i and lt > 7
+            fs = int(86 * (1.12 if hi else 1.0))
+            txt_c(dr, (x - 60, y), a, F(ANTON, fs), c, stroke=5, anchor="rm"); txt_c(dr, (x + 0, y), b, F(ANTON, fs), c, stroke=5, anchor="lm")
         if lt > 9:
             # área da tela final (2 vídeos + inscrever) — fica livre e sinalizada
             k = eout((lt - 9) / 0.5)
