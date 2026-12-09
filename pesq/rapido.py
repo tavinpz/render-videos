@@ -1,4 +1,5 @@
 import json, subprocess
+import os; os.makedirs("out", exist_ok=True)
 a = json.load(open('pesq/alvo.json')); out = {'canais': {}, 'videos': {}}
 def info(url):
     r = subprocess.run(['yt-dlp', '-J', '--skip-download', '--no-playlist', url], capture_output=True, text=True, timeout=120)
