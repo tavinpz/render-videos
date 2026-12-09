@@ -2,6 +2,8 @@ import React from 'react';
 import { AbsoluteFill, interpolate, random, useCurrentFrame } from 'remotion';
 import './fontes';
 import { Ben, Sala, Defs, Lata, Humor } from './Teste';
+import { Thermo, Grill, Handy, Zahl, Blut } from './Kalt';
+import { Kurve, Schichten, Jod, Haus, Warn } from './Atom';
 import {
   W, H, CHAO, AB, GIZ, ip, pop, Etq, Nao, ISol, Prateleira, Barris, Caixote, Kurbel, Lousa, Quadro, Certo, Visor, Cama,
   Bateria, Bici, Cabo, Marder, MarderCara, Duto, GradeSolta, Garrafa, Saco, Balde, Prato, Livros, Riscos,
@@ -89,6 +91,16 @@ export const Obj: React.FC<{ o?: string; f: number; t0: number; p: any }> = ({ o
     case 'diario': return <G y={470}><g transform={`translate(${X} 470) scale(2.4)`}><rect x={-70} y={-90} width={140} height={180} rx={10} fill="#7a4fa0" /><rect x={-70} y={-90} width={24} height={180} fill="#000" opacity={0.25} /><rect x={-30} y={-50} width={84} height={36} rx={4} fill="#f3ead8" /><rect x={30} y={-110} width={14} height={90} rx={4} fill="#e2b33c" transform="rotate(24 37 -65)" /></g></G>;
     case 'riscos': return <g opacity={s}><Riscos x={X - 22 * Math.min(14, p.nn || 5)} y={340} n={Math.min(14, p.nn || 5)} s={1.5} /></g>;
     case 'grade': return <G y={450}><Duto x={X} y={470} s={1.7} f={f} cano={false} ar={p.ar ? 1 : 0} fita={p.ar ? 1 : 0} /></G>;
+    case 'thermo': return <G y={820}><Thermo x={X} y={800} s={1.05} pct={p.pct ?? 0.5} val={p.val || ''} f={f} t0={t0} sobe={!!p.sobe} /></G>;
+    case 'grill': return <G><Grill x={X} y={CH + 10} s={1.15} glut={p.glut ?? 1} f={f} rauch={p.rauch ?? 0} /></G>;
+    case 'handy': return <G y={460}><Handy x={X} y={460} s={1.05} val={p.val || ''} sem={!!p.sem} f={f} /></G>;
+    case 'zahl': return <G y={450}><Zahl x={X} y={450} s={1} val={p.val || ''} sub={p.sub} /></G>;
+    case 'blut': return <G y={450}><Blut x={X} y={450} f={f} t0={t0} /></G>;
+    case 'kurve': return <G y={450}><Kurve x={X} y={470} f={f} t0={t0} n={p.nn ?? 4} /></G>;
+    case 'schicht': return <G y={480}><Schichten x={X + 40} y={520} f={f} t0={t0} n={p.nn ?? 4} mat={p.mat} /></G>;
+    case 'jod': return <G y={460}><Jod x={X} y={460} s={1.1} f={f} x45={!!p.x45} /></G>;
+    case 'haus': return <G y={700}><Haus x={X} y={600} s={0.78} f={f} staub={p.staub ?? 0} /></G>;
+    case 'warn': return <G y={460}><Warn x={X} y={470} s={0.95} f={f} t1={p.w1} t2={p.w2} /></G>;
     default: return null;
   }
 };
@@ -144,7 +156,9 @@ const CENAS: Record<string, (c: Ctx) => React.ReactNode> = {
             return <text key={i} x={70} y={150 + i * (it.length > 3 ? 104 : 130)} fontSize={t.length > 15 ? 68 : 90} opacity={o} fill={am ? '#ffd95e' : '#f2f0e4'}>{t}</text>;
           })}
         </Lousa>
-        <Ben x={520} y={1560} k={2.5} humor={HUM[p.h] || 'neutro'} olhar={0.9} apontar={0.5} fala={boca} />
+        {p.mex
+          ? <Ben x={520 + Math.sin(f / 9) * 14} y={1560} k={2.5} humor={HUM[p.h] || 'neutro'} olhar={0.9} apontar={0.42 + 0.22 * Math.sin(f / 3.2)} gesto={0.35 + 0.25 * Math.sin(f / 3.2 + 2)} inclina={Math.sin(f / 7) * 3} fala={boca} />
+          : <Ben x={520} y={1560} k={2.5} humor={HUM[p.h] || 'neutro'} olhar={0.9} apontar={0.5} fala={boca} />}
       </Sala>
     );
   },
@@ -242,23 +256,35 @@ const CENAS: Record<string, (c: Ctx) => React.ReactNode> = {
   fim: ({ f, t0, boca, p }) => (
     <Sala luz={0.5} frio={0.35} frente={
       <g>
-        <text x={W / 2} y={380} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={190} fill="#f4c64d" letterSpacing={8} style={{ filter: 'drop-shadow(0 8px 0 #000)' }}>TEIL {p.teil} …</text>
+        <text x={W / 2} y={380} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={p.tt ? 150 : 190} fill="#f4c64d" letterSpacing={8} style={{ filter: 'drop-shadow(0 8px 0 #000)' }}>{p.tt || `TEIL ${p.teil} …`}</text>
         <g transform={`translate(${W / 2} 600) scale(${pop(f, t0 + 10) * (1 + Math.sin(f / 5) * 0.03)})`}>
           <rect x={-330} y={-70} width={660} height={140} rx={30} fill="#d63b2f" stroke="#7d1f1a" strokeWidth={8} />
           <text x={0} y={26} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={70} fill="#fff">ABONNIEREN</text>
         </g>
-        <Marder x={1560} y={CHAO + 150} k={1.3} flip come={f % 30 < 6 ? 0.4 : 0} />
+        {!p.sem && <Marder x={1560} y={CHAO + 150} k={1.3} flip come={f % 30 < 6 ? 0.4 : 0} />}
         <Ben x={330} y={CHAO + 200} k={1.15} humor="sorriso" gesto={0.9 + Math.sin(f / 4) * 0.15} olhar={0.5} fala={boca} />
       </g>
     } />
   ),
 };
 
-const Placa: React.FC<{ n: number }> = ({ n }) => (
-  <g transform="translate(70 56)">
-    <rect x={3} y={5} width={n > 99 ? 340 : 300} height={96} rx={12} fill="#000" opacity={0.4} />
-    <rect width={n > 99 ? 340 : 300} height={96} rx={12} fill="#1d2626" stroke="#e7b540" strokeWidth={5} />
-    <text x={n > 99 ? 170 : 150} y={68} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={54} fill="#f4c64d" letterSpacing={3}>TAG {n}</text>
+const Placa: React.FC<{ n: number; rot?: string }> = ({ n, rot = 'TAG' }) => {
+  const w = rot === 'TAG' ? (n > 99 ? 340 : 300) : 150 + (rot.length + String(n).length) * 40;
+  return (
+    <g transform="translate(70 56)">
+      <rect x={3} y={5} width={w} height={96} rx={12} fill="#000" opacity={0.4} />
+      <rect width={w} height={96} rx={12} fill="#1d2626" stroke="#e7b540" strokeWidth={5} />
+      <text x={w / 2} y={68} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={54} fill="#f4c64d" letterSpacing={3}>{rot} {n}</text>
+    </g>
+  );
+};
+// Medidor fixo no canto (episódio de radiação): dose por hora lá fora
+const Dose: React.FC<{ t: string }> = ({ t }) => (
+  <g transform={`translate(${W - 70 - 420} 56)`}>
+    <rect x={3} y={5} width={420} height={110} rx={12} fill="#000" opacity={0.4} />
+    <rect width={420} height={110} rx={12} fill="#1d2626" stroke="#7fe07a" strokeWidth={5} />
+    <text x={24} y={46} fontFamily={AB} fontWeight={900} fontSize={30} fill="#9fb0b4">DRAUSSEN</text>
+    <text x={24} y={94} fontFamily="Courier New, monospace" fontWeight={700} fontSize={48} fill="#7fe07a">{t}</text>
   </g>
 );
 const FOCOS: [number, number][] = [[1000, 500], [1150, 480], [900, 520], [1100, 540]];
@@ -285,8 +311,13 @@ export const BunkerEp: React.FC<{ tempos: any }> = ({ tempos }) => {
   const tCorte = ci === 0 ? 0 : fr(F[ci].ini) - 6;
   const entra = tCorte === 0 ? 1 : interpolate(f, [tCorte, tCorte + 5], [0, 1], cl);
   const sai = interpolate(f, [total - 20, total - 2], [1, 0], cl);
-  let dia = 1;
-  for (let i = 0; i <= li; i++) if (F[i].d) dia = F[i].d;
+  let dia = 1, dose: string | undefined, rot = tempos.placa || 'TAG';
+  for (let i = 0; i <= li; i++) {
+    if (F[i].d !== undefined) dia = F[i].d;
+    const v = F[i].v || {};
+    if (v.dose !== undefined) dose = v.dose || undefined;
+    if (v.rot !== undefined) rot = v.rot;
+  }
   const foco = FOCOS[di % FOCOS.length];
   const z = interpolate(f, [t0, fimD], di % 2 ? [1.07, 1.02] : [1.02, 1.08], cl);
   const q = (x: number) => Math.round(fr(F[di].ini) + x * (fr(F[di].fim) - fr(F[di].ini)));
@@ -301,7 +332,7 @@ export const BunkerEp: React.FC<{ tempos: any }> = ({ tempos }) => {
           <g transform={`translate(${foco[0]} ${foco[1]}) scale(${z}) translate(${-foco[0]} ${-foco[1]})`}>{cena({ f, t0, tc: tCorte, k: li - di, q, boca, p })}</g>
         </svg>
       </AbsoluteFill>
-      <AbsoluteFill style={{ opacity: sai }}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}><Placa n={dia} /></svg></AbsoluteFill>
+      <AbsoluteFill style={{ opacity: sai }}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}><Placa n={dia} rot={rot} />{dose && <Dose t={dose} />}</svg></AbsoluteFill>
       {leg && (
         <div style={{ position: 'absolute', left: 0, right: 0, bottom: 58, display: 'flex', justifyContent: 'center' }}>
           <div style={{ maxWidth: 1380, textAlign: 'center', fontFamily: AB, fontWeight: 900, fontSize: 46, lineHeight: 1.18, color: '#fff', padding: '10px 26px', borderRadius: 14, background: 'rgba(8,12,12,0.62)', textShadow: '0 3px 0 #000' }}>{leg.t}</div>
