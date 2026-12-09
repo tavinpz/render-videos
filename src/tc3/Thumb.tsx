@@ -54,7 +54,7 @@ const EPS: Record<string, Record<string, React.FC>> = {
       <text x={60} y={1010} fontFamily={ANTON} fontSize={200} fill={RED} stroke="#FFFFFF" strokeWidth={14} paintOrder="stroke">THE FAVORITE</text></g>,
     c: () => <g transform="scale(0.6667)"><g transform="translate(-700 -600) scale(1.9)"><Cenario s="living" g={0} />
       <g filter="url(#ct)"><Pessoa a={{ r: 'S', look: 'golden', x: 820, hu: 'riso' }} g={0} /><Pessoa a={{ r: 'S', look: 'scape', x: 1180, hu: 'triste', lag: true }} g={0} /></g></g>
-      <rect x={0} y={0} width={1920} height={230} fill="#FFFFFF" /><Titulo txt="1 CROWN. 2 *KIDS." x={960} y={195} tam={200} /></g>,
+      <rect x={0} y={0} width={1920} height={230} fill="#FFFFFF" /><Titulo txt="ONLY *1 CROWN." x={960} y={195} tam={200} /></g>,
   },
   calling: {
     a: () => <g><rect width={1280} height={720} fill="#FFFFFF" /><Titulo txt="ARE *YOU ONE?" y={160} tam={156} />
