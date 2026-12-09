@@ -27,7 +27,35 @@
    "pista": "Crumbs on his pajamas and a milk mustache.",
    "fala_q": "Christmas Eve. The plate for Santa is empty, and somebody drank the milk too. Who ate Santa's cookies?",
    "fala_r": "B. Crumbs all over his pajamas, and look at that milk mustache. Santa never had a chance.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.39,
+    0.31
+   ],
+   "zoom": [
+    0.39,
+    0.31
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 2,
@@ -39,7 +67,35 @@
    "pista": "Tape on his sleeve and the same wrapping paper on his sock.",
    "fala_q": "Someone opened a corner of a present before Christmas. Who peeked?",
    "fala_r": "D. There's tape stuck to his sleeve, and a scrap of that same striped paper on his sock.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.88,
+    0.86
+   ],
+   "zoom": [
+    0.88,
+    0.86
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 3,
@@ -51,7 +107,39 @@
    "pista": "Beard on an elastic strap, and a pillow for a belly.",
    "fala_q": "The mall hired four Santas. One of them is a fake. Who?",
    "fala_r": "A. His beard is held on with an elastic strap, and his belly is a pillow sliding out of his jacket. Remember that face under the beard.",
-   "carimbo": "FAKE"
+   "carimbo": "FAKE",
+   "pos": [
+    [
+     0.15,
+     0.895
+    ],
+    [
+     0.39,
+     0.895
+    ],
+    [
+     0.61,
+     0.895
+    ],
+    [
+     0.84,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.15,
+    0.45
+   ],
+   "zoom": [
+    0.15,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 165,
+   "rosto": [
+    0.15,
+    0.13
+   ]
   },
   {
    "n": 4,
@@ -63,7 +151,35 @@
    "pista": "Snowy mittens, and his scarf is on the snowman.",
    "fala_q": "Everyone wants credit for this snowman. Who really built it?",
    "fala_r": "C. His mittens are covered in snow, and the snowman is wearing his scarf. It matches his hat.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.62,
+    0.68
+   ],
+   "zoom": [
+    0.62,
+    0.68
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 5,
@@ -75,7 +191,35 @@
    "pista": "Gold glitter on her hands, and the ladder behind her.",
    "fala_q": "The golden star on top of the tree is gone. Who took it?",
    "fala_r": "A. Her hands are covered in gold glitter from the star, and the ladder is right behind her. Nobody else could reach that high.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.08,
+    0.52
+   ],
+   "zoom": [
+    0.08,
+    0.52
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 6,
@@ -87,7 +231,35 @@
    "pista": "A hair dryer cord in his pocket, plugged into the house.",
    "fala_q": "It's minus five degrees, but this snowman melted in ten minutes. Who did it?",
    "fala_r": "C. It's freezing out here, but there's a hair dryer in his pocket, still plugged into the house.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.61,
+    0.52
+   ],
+   "zoom": [
+    0.61,
+    0.52
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 7,
@@ -99,7 +271,35 @@
    "pista": "A scorched oven mitt and soot on his nose.",
    "fala_q": "Somebody left the gingerbread in the oven way too long. Who burnt it?",
    "fala_r": "D. Look at his oven mitt. It's scorched black, and there's soot right on his nose.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.79,
+    0.47
+   ],
+   "zoom": [
+    0.79,
+    0.47
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 8,
@@ -111,7 +311,35 @@
    "pista": "Blade guards still on and a price tag on the laces.",
    "fala_q": "They all say they've been skating for an hour. Who never touched the ice?",
    "fala_r": "B. Her skates still have the plastic blade guards on, and the price tag is hanging from the laces.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.43,
+    0.82
+   ],
+   "zoom": [
+    0.43,
+    0.82
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 9,
@@ -124,7 +352,35 @@
    "fala_q": "A secret admirer left this Christmas card with a heart on it. Who wrote it?",
    "fala_r": "C. The heart is drawn in purple glitter. She's the only one with a purple glitter pen, and it's all over her fingers.",
    "carimbo": "GUILTY",
-   "dica": "Look at the pens."
+   "dica": "Look at the pens.",
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.62,
+    0.55
+   ],
+   "zoom": [
+    0.62,
+    0.55
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 10,
@@ -137,7 +393,35 @@
    "fala_q": "A red glass ornament crashed to the floor, and only the pets were home. Who did it?",
    "fala_r": "A. The cat. There's tinsel in its mouth and red glitter from the ornament on its paw.",
    "carimbo": "GUILTY",
-   "dica": "Look at the paws."
+   "dica": "Look at the paws.",
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.17,
+    0.5
+   ],
+   "zoom": [
+    0.17,
+    0.5
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 11,
@@ -150,7 +434,35 @@
    "fala_q": "Someone came in and left the front door wide open in a snowstorm. Who?",
    "fala_r": "D. Follow the footprints. He's the only one still in snow boots, and the snow on them is still melting.",
    "carimbo": "GUILTY",
-   "dica": "Follow the footprints."
+   "dica": "Follow the footprints.",
+   "pos": [
+    [
+     0.12,
+     0.13
+    ],
+    [
+     0.38,
+     0.13
+    ],
+    [
+     0.6,
+     0.13
+    ],
+    [
+     0.83,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.81,
+    0.86
+   ],
+   "zoom": [
+    0.81,
+    0.86
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 12,
@@ -163,7 +475,35 @@
    "fala_q": "All the candy canes vanished from the tree. Who ate them?",
    "fala_r": "B. Red sticky lips and fingers, and he hid a wrapper in his hood. Check the back of his head.",
    "carimbo": "GUILTY",
-   "dica": "Look behind their heads."
+   "dica": "Look behind their heads.",
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.39,
+    0.36
+   ],
+   "zoom": [
+    0.39,
+    0.36
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 13,
@@ -176,7 +516,35 @@
    "fala_q": "One mug of hot cocoa is empty, and nobody admits drinking it. Who did?",
    "fala_r": "A. There's a little marshmallow stuck right in his mustache, and a cocoa ring on his sweater.",
    "carimbo": "GUILTY",
-   "dica": "Look at their faces."
+   "dica": "Look at their faces.",
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.15,
+    0.28
+   ],
+   "zoom": [
+    0.15,
+    0.28
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 14,
@@ -189,7 +557,35 @@
    "fala_q": "One of Santa's elves is an impostor. Who is the fake elf?",
    "fala_r": "C. His pointy ear is plastic, and it's peeling off. And real elves don't wear sneakers.",
    "carimbo": "FAKE",
-   "dica": "Look at the ears and feet."
+   "dica": "Look at the ears and feet.",
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.565,
+    0.27
+   ],
+   "zoom": [
+    0.565,
+    0.27
+   ],
+   "zoomf": 1.75,
+   "raio": 165
   },
   {
    "n": 15,
@@ -202,7 +598,39 @@
    "fala_q": "Final case. Christmas Eve, and every present under the tree is gone. Who took them?",
    "fala_r": "D. The fake Santa from case three, without his costume. White beard hairs all over his sweater, and the red suit is sticking out of his backpack. He fooled you twice.",
    "carimbo": "GUILTY",
-   "callback": 3
+   "callback": 3,
+   "pos": [
+    [
+     0.15,
+     0.13
+    ],
+    [
+     0.39,
+     0.13
+    ],
+    [
+     0.61,
+     0.13
+    ],
+    [
+     0.84,
+     0.13
+    ]
+   ],
+   "foco": [
+    0.86,
+    0.48
+   ],
+   "zoom": [
+    0.86,
+    0.48
+   ],
+   "zoomf": 1.75,
+   "raio": 165,
+   "rosto": [
+    0.83,
+    0.24
+   ]
   }
  ],
  "niveis": {
