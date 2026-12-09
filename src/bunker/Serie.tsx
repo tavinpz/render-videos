@@ -1,7 +1,8 @@
 import React from 'react';
 import { AbsoluteFill, interpolate, random, useCurrentFrame } from 'remotion';
 import './fontes';
-import { Ben, Sala, Defs, Lata, Humor } from './Teste';
+import { Ben, Sala, Defs, Lata, Humor, KaltCtx, AmbCtx } from './Teste';
+import { Bahn, AutoFront, Auspuff, Tank, Neve } from './Auto';
 import { Thermo, Grill, Handy, Zahl, Blut } from './Kalt';
 import { Kurve, Schichten, Jod, Haus, Warn } from './Atom';
 import {
@@ -100,6 +101,7 @@ export const Obj: React.FC<{ o?: string; f: number; t0: number; p: any }> = ({ o
     case 'schicht': return <G y={480}><Schichten x={X + 40} y={520} f={f} t0={t0} n={p.nn ?? 4} mat={p.mat} /></G>;
     case 'jod': return <G y={460}><Jod x={X} y={460} s={1.1} f={f} x45={!!p.x45} /></G>;
     case 'haus': return <G y={700}><Haus x={X} y={600} s={0.78} f={f} staub={p.staub ?? 0} /></G>;
+    case 'tank': return <G y={460}><Tank x={X} y={480} s={1.2} pct={p.pct ?? 0.5} val={p.val} /></G>;
     case 'warn': return <G y={460}><Warn x={X} y={470} s={0.95} f={f} t1={p.w1} t2={p.w2} /></G>;
     default: return null;
   }
@@ -253,6 +255,25 @@ const CENAS: Record<string, (c: Ctx) => React.ReactNode> = {
       <Ben x={300} y={910} k={0.95} humor={HUM[p.h] || 'cetico'} olhar={0.9} gesto={0.8} inclina={5} fala={boca} />
     </Sala>
   ),
+  auto: ({ f, boca, p }) => <AutoFront f={f} boca={boca} humor={HUM[p.h] || 'neutro'} schnee={p.sn ?? 0.3} licht={p.li ?? 0.5} motor={!!p.mo} dampf={!!p.da} gesto={p.g ?? 0} apontar={p.a ?? 0} maoCabeca={!!p.m} olhar={p.ol ?? 0} />,
+  bahn: ({ f, t0, p }) => <g><Bahn f={f} noite={p.dia ? 0 : 1} luzes={p.lz ?? 1} quer={!!p.quer} helfer={!!p.helfer} raeum={p.raeum ? interpolate(f, [t0, t0 + 200], [0, 1], cl) : 0} /><Rot x={1500} y={240} t={p.t} tc={p.tc} s={pop(f, t0 + 12)} /></g>,
+  weiss: ({ f, t0, boca, p }) => (
+    <g>
+      <rect width={W} height={H} fill="#e9eff4" />
+      <g opacity={0.35 + 0.1 * Math.sin(f / 13)}><KaltCtx.Provider value={2}><Ben x={960} y={1500} k={2.2} humor={HUM[p.h] || 'medo'} olhar={Math.sin(f / 9)} fala={boca} /></KaltCtx.Provider></g>
+      <rect width={W} height={H} fill="#f4f8fb" opacity={0.45 + 0.15 * Math.sin(f / 7)} />
+      <Neve f={f * 2.4} n={260} vel={1.8} />
+      <Rot x={960} y={240} t={p.t} tc={p.tc} s={pop(f, t0 + 12)} />
+    </g>
+  ),
+  heck: ({ f, t0, boca, p }) => (
+    <g>
+      <rect width={W} height={H} fill="#0d1626" /><rect y={760} width={W} height={H - 760} fill="#dfe7ee" />
+      <Auspuff x={1180} y={820} f={f} zu={p.zu ?? 0} frei={!!p.frei} />
+      <KaltCtx.Provider value={1}><Ben x={330} y={910} k={1.05} humor={HUM[p.h] || 'neutro'} olhar={0.9} olharY={0.6} apontar={p.a ?? 0.4} gesto={p.g ?? 0.3} fala={boca} /></KaltCtx.Provider>
+      <Rot x={1180} y={200} t={p.t} tc={p.tc} s={pop(f, t0 + 12)} />
+    </g>
+  ),
   fim: ({ f, t0, boca, p }) => (
     <Sala luz={0.5} frio={0.35} frente={
       <g>
@@ -278,6 +299,14 @@ const Placa: React.FC<{ n: number; rot?: string }> = ({ n, rot = 'TAG' }) => {
     </g>
   );
 };
+// Temperatura no canto (episódio do carro): texto livre, ex. "IM AUTO 4 °C"
+const Temp: React.FC<{ t: string }> = ({ t }) => (
+  <g transform={`translate(${W - 70 - 440} 56)`}>
+    <rect x={3} y={5} width={440} height={96} rx={12} fill="#000" opacity={0.4} />
+    <rect width={440} height={96} rx={12} fill="#1d2626" stroke="#7cc4f2" strokeWidth={5} />
+    <text x={220} y={64} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={46} fill="#bfe3fa">{t}</text>
+  </g>
+);
 // Medidor fixo no canto (episódio de radiação): dose por hora lá fora
 const Dose: React.FC<{ t: string }> = ({ t }) => (
   <g transform={`translate(${W - 70 - 420} 56)`}>
@@ -311,15 +340,25 @@ export const BunkerEp: React.FC<{ tempos: any }> = ({ tempos }) => {
   const tCorte = ci === 0 ? 0 : fr(F[ci].ini) - 6;
   const entra = tCorte === 0 ? 1 : interpolate(f, [tCorte, tCorte + 5], [0, 1], cl);
   const sai = interpolate(f, [total - 20, total - 2], [1, 0], cl);
-  let dia = 1, dose: string | undefined, rot = tempos.placa || 'TAG';
+  let dia = 1, dose: string | undefined, rot = tempos.placa || 'TAG', kalt = 0, tmp: string | undefined, amb = '';
   for (let i = 0; i <= li; i++) {
     if (F[i].d !== undefined) dia = F[i].d;
     const v = F[i].v || {};
     if (v.dose !== undefined) dose = v.dose || undefined;
     if (v.rot !== undefined) rot = v.rot;
+    if (v.kalt !== undefined) kalt = v.kalt;
+    if (v.amb !== undefined) amb = v.amb;
+    if (v.tmp !== undefined) tmp = v.tmp || undefined;
   }
   const foco = FOCOS[di % FOCOS.length];
-  const z = interpolate(f, [t0, fimD], di % 2 ? [1.07, 1.02] : [1.02, 1.08], cl);
+  const z0 = interpolate(f, [t0, fimD], di % 2 ? [1.07, 1.02] : [1.02, 1.08], cl);
+  // 'punch-in' a cada fala nova dentro da mesma cena (ritmo: ≥ 3 eventos/10 s, doc 103)
+  // fala longa (> 5 s) ganha um segundo 'punch' no meio
+  const fi0 = fr(F[li].ini) - 6, fi1 = fr(F[li].fim), meio = fi1 - fi0 > 150 ? Math.round((fi0 + fi1) / 2) : 1e9;
+  const sub = li * 2 + (f >= meio ? 1 : 0), tf = f >= meio ? meio : fi0;
+  const alvo = sub % 4 < 2 ? (sub % 2 ? 1.06 : 1) : (sub % 2 ? 1 : 1.06), prev = alvo === 1 ? 1.06 : 1;
+  const z = z0 * (li === 0 && f < meio ? 1 : interpolate(f, [tf, tf + 2], [prev, alvo], cl));
+  const dx = Math.sin(f / 23) * 9 + Math.sin(f / 7.3) * 2, dy = Math.cos(f / 31) * 7;
   const q = (x: number) => Math.round(fr(F[di].ini) + x * (fr(F[di].fim) - fr(F[di].ini)));
   const cena = CENAS[p.c] || CENAS.ben;
   const t = f / FPS;
@@ -329,10 +368,10 @@ export const BunkerEp: React.FC<{ tempos: any }> = ({ tempos }) => {
       <AbsoluteFill style={{ opacity: entra * sai }}>
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
           <Defs />
-          <g transform={`translate(${foco[0]} ${foco[1]}) scale(${z}) translate(${-foco[0]} ${-foco[1]})`}>{cena({ f, t0, tc: tCorte, k: li - di, q, boca, p })}</g>
+          <AmbCtx.Provider value={amb}><KaltCtx.Provider value={kalt}><g transform={`translate(${foco[0] + dx} ${foco[1] + dy}) scale(${z}) translate(${-foco[0]} ${-foco[1]})`}>{cena({ f, t0, tc: tCorte, k: li - di, q, boca, p })}</g></KaltCtx.Provider></AmbCtx.Provider>
         </svg>
       </AbsoluteFill>
-      <AbsoluteFill style={{ opacity: sai }}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}><Placa n={dia} rot={rot} />{dose && <Dose t={dose} />}</svg></AbsoluteFill>
+      <AbsoluteFill style={{ opacity: sai }}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}><Placa n={dia} rot={rot} />{dose && <Dose t={dose} />}{tmp && <Temp t={tmp} />}</svg></AbsoluteFill>
       {leg && (
         <div style={{ position: 'absolute', left: 0, right: 0, bottom: 58, display: 'flex', justifyContent: 'center' }}>
           <div style={{ maxWidth: 1380, textAlign: 'center', fontFamily: AB, fontWeight: 900, fontSize: 46, lineHeight: 1.18, color: '#fff', padding: '10px 26px', borderRadius: 14, background: 'rgba(8,12,12,0.62)', textShadow: '0 3px 0 #000' }}>{leg.t}</div>

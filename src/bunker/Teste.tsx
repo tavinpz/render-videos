@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { createContext, useContext } from 'react';
 import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame } from 'remotion';
 import T from '../../public/bunker/tempos.json';
 
@@ -17,6 +17,11 @@ const CORTE1 = fr(fala('b1').ini - 0.3);
 const CORTE2 = fr(fala('c1').ini - 0.25);
 const CORTE3 = fr(fala('d0').ini - 0.35);
 const FIM = fr(fala('d2').fim + 0.55);
+
+// Frio do episódio (0 normal, 1 gorro+cachecol+bafo, 2 + cobertor e tremor).
+export const KaltCtx = createContext(0);
+// Ambiente da Sala: '' = bunker (padrão), 'auto' = interior escuro de carro com janela de neve
+export const AmbCtx = createContext('');
 
 export type Humor = 'neutro' | 'preocupado' | 'cetico' | 'medo' | 'sorriso';
 
@@ -81,6 +86,21 @@ export const Defs: React.FC = () => (
 // Sala do bunker: parede de concreto com textura, faixa pintada, canos, lâmpada com luz quente e piso em perspectiva.
 export const Sala: React.FC<{ luz?: number; frio?: number; frente?: React.ReactNode; children?: React.ReactNode }> = ({ luz = 1, frio = 0, frente, children }) => {
   const f = useCurrentFrame();
+  const amb = useContext(AmbCtx);
+  if (amb === 'auto') return (
+    <g>
+      <rect width={W} height={H} fill="#1a2532" />
+      <rect x={60} y={70} width={W - 120} height={470} rx={60} fill="#0c1522" stroke="#2c3a4a" strokeWidth={22} />
+      <g opacity={0.9}>{Array.from({ length: 70 }).map((_, i) => { const x = 80 + random(`wx${i}`) * (W - 160); const y = 80 + ((random(`wy${i}`) * 450 + f * (1 + random(`wv${i}`) * 1.6)) % 450); return <circle key={i} cx={x} cy={y} r={2 + random(`wr${i}`) * 3} fill="#fff" />; })}</g>
+      <path d={`M60 ${540 - 90 - 30 * Math.sin(f / 200)} Q${W / 2} 430 ${W - 60} ${500} L${W - 60} 540 L60 540 Z`} fill="#e9f0f6" opacity={0.95} />
+      <rect y={540} width={W} height={CHAO - 540} fill="#232f3d" />
+      <rect y={CHAO} width={W} height={H - CHAO} fill="#151d27" />
+      <rect y={536} width={W} height={10} fill="#3b4a5c" />
+      {children}
+      <rect width={W} height={H} fill="#0a1830" opacity={0.25 + 0.4 * frio} style={{ mixBlendMode: 'multiply' }} />
+      {frente}
+    </g>
+  );
   return (
     <g>
       <rect width={W} height={CHAO} fill="url(#parede)" />
@@ -106,6 +126,23 @@ export const Sala: React.FC<{ luz?: number; frio?: number; frente?: React.ReactN
       ))}
       {[850, 930, 1040].map((y) => <line key={y} x1={0} y1={y} x2={W} y2={y} stroke="#0e1414" strokeWidth={2.5} opacity={0.4} />)}
       <rect y={CHAO - 10} width={W} height={20} fill="#000" opacity={0.3} filter="url(#suave2)" />
+      {(amb === 'menge' || amb === 'heiss') && <g>
+        {[0, 1, 2].map((r) => Array.from({ length: 13 - r }).map((_, i) => {
+          const x = 70 + r * 50 + i * 150 + random(`mx${r}${i}`) * 40, y = 560 + r * 70, k = 0.62 + r * 0.12;
+          const cor = ['#5d6b7a', '#7a5d5d', '#4f6f5f', '#6b5d7a', '#7a6f4f', '#3f5a73'][(i + r * 3) % 6];
+          const pele = ['#e2a877', '#c98e62', '#8d5a3b', '#f0c39a'][(i * 7 + r) % 4];
+          const bob = Math.sin(f / (18 + (i % 5)) + i + r) * 3;
+          return (
+            <g key={`${r}-${i}`} transform={`translate(${x} ${y + bob}) scale(${k})`} opacity={0.92}>
+              <rect x={-46} y={-40} width={92} height={120} rx={36} fill={cor} />
+              <circle cx={0} cy={-80} r={40} fill={pele} />
+              <path d={`M-40 -92 Q0 ${-140 - random(`h${r}${i}`) * 20} 40 -92`} fill={['#2b2118', '#6b4a2b', '#1c1c1c', '#a8a29a'][(i + r) % 4]} />
+              {amb === 'heiss' && <path d="M30 -70 q6 10 0 16 q-6 -6 0 -16" fill="#9fd4ff" />}
+            </g>
+          );
+        }))}
+        <rect y={540} width={W} height={CHAO - 540} fill="#000" opacity={0.18} />
+      </g>}
       {children}
       {/* luz quente do teto */}
       <g opacity={luz}>
@@ -123,6 +160,7 @@ export const Sala: React.FC<{ luz?: number; frio?: number; frente?: React.ReactN
         const y = ((random(`py${i}`) * 700 + f * (0.25 + random(`pv${i}`) * 0.35)) % 700) + 120;
         return <circle key={i} cx={x} cy={y} r={1.6 + random(`pr${i}`) * 2.2} fill="#ffe9c4" opacity={(0.12 + random(`po${i}`) * 0.22) * luz} />;
       })}
+      {amb === 'heiss' && <rect width={W} height={H} fill="#ff7a2a" opacity={0.16} style={{ mixBlendMode: 'multiply' }} />}
       {/* noite fria */}
       <rect width={W} height={H} fill="#0a1830" opacity={frio} style={{ mixBlendMode: 'multiply' }} />
       {frente}
@@ -137,6 +175,7 @@ export const Ben: React.FC<{ x: number; y: number; k?: number; humor?: Humor; ol
   x, y, k = 1, humor = 'neutro', olhar = 0, olharY = 0, apontar = 0, fala: boca = 0, inclina = 0, gesto = 0, anda, semPernas = false, soCabeca = false, dorme = false, maoCabeca = false,
 }) => {
   const f = useCurrentFrame();
+  const kalt = useContext(KaltCtx);
   const resp = Math.sin(f / 16) * 3;
   const ciclo = f % 96;
   const pisca = dorme ? 1 : ciclo < 5 ? 1 - Math.abs(ciclo - 2) / 2.5 : 0;
@@ -147,7 +186,7 @@ export const Ben: React.FC<{ x: number; y: number; k?: number; humor?: Humor; ol
   }[humor];
   const ox = olhar * 9, oy = olharY * 6;
   const maoD = { x: 108 + apontar * 96, y: -176 - apontar * 168 };
-  const tremor = medo ? Math.sin(f * 1.9) * 1.6 : 0;
+  const tremor = medo ? Math.sin(f * 1.9) * 1.6 : kalt >= 2 ? Math.sin(f * 2.3) * 1.3 : 0;
   const aberta = Math.min(1, boca * 1.5);
   const passo = anda === undefined ? 0 : Math.sin(anda) * 20;
   const quique = anda === undefined ? 0 : -Math.abs(Math.cos(anda)) * 7;
@@ -186,6 +225,20 @@ export const Ben: React.FC<{ x: number; y: number; k?: number; humor?: Humor; ol
         <circle cx={maoD.x} cy={maoD.y} r={25} fill="url(#pele)" />
         {/* pescoço e cabeça */}
         <rect x={-26} y={-372} width={52} height={40} rx={14} fill="#d99a6c" />
+        {kalt >= 2 && (
+          <g>
+            <path d="M-128 -350 Q-150 -250 -126 -140 L-60 -150 Q-84 -250 -70 -336 Z" fill="#4f6f8f" />
+            <path d="M128 -350 Q150 -250 126 -140 L60 -150 Q84 -250 70 -336 Z" fill="#456481" />
+            <path d="M-128 -352 Q0 -386 128 -352 L112 -318 Q0 -346 -112 -318 Z" fill="#5d7fa1" />
+          </g>
+        )}
+        {kalt >= 1 && (
+          <g>
+            <rect x={-62} y={-372} width={124} height={42} rx={20} fill="#c23a32" />
+            {[-40, -8, 24].map((x) => <rect key={x} x={x} y={-370} width={10} height={38} fill="#f3ead8" opacity={0.85} />)}
+            <path d={`M30 -340 q8 70 ${-4 + Math.sin(f / 10) * 4} 120 l28 0 q-2 -60 -4 -120 Z`} fill="#b3332c" />
+          </g>
+        )}
         </g>)}
         <g transform={`rotate(${inclina + olhar * 3} 0 -360) translate(${olhar * 6} 0)`}>
           <circle cx={-100} cy={-438} r={22} fill="#e2a877" /><circle cx={100} cy={-438} r={22} fill="#eab586" />
@@ -194,6 +247,15 @@ export const Ben: React.FC<{ x: number; y: number; k?: number; humor?: Humor; ol
           {/* cabelo */}
           <path d="M-102 -470 Q-116 -566 -30 -574 Q26 -604 78 -566 Q118 -540 100 -468 Q88 -516 44 -522 Q-6 -500 -58 -520 Q-92 -512 -102 -470 Z" fill="url(#cabelo)" />
           <path d="M-20 -568 Q30 -592 74 -560" stroke="#8b674d" strokeWidth={5} fill="none" opacity={0.6} strokeLinecap="round" />
+          {kalt >= 1 && (
+            <g>
+              <path d="M-108 -498 Q-112 -628 0 -632 Q112 -628 108 -498 Z" fill="#2f6f73" />
+              <path d="M-60 -600 Q0 -626 60 -600" stroke="#3f8a8e" strokeWidth={6} fill="none" />
+              <rect x={-114} y={-516} width={228} height={34} rx={14} fill="#245a5d" />
+              {[-90, -60, -30, 0, 30, 60, 90].map((x) => <line key={x} x1={x} y1={-512} x2={x} y2={-486} stroke="#1b4446" strokeWidth={5} />)}
+              <circle cx={0} cy={-640} r={22} fill="#e9e2d0" />
+            </g>
+          )}
           {/* olhos */}
           {[-42, 42].map((ex, i) => (
             <g key={i}>
@@ -225,6 +287,10 @@ export const Ben: React.FC<{ x: number; y: number; k?: number; humor?: Humor; ol
           )}
           {maoCabeca && <circle cx={-96} cy={-520} r={25} fill="url(#pele)" />}
           {medo && <path d="M84 -500 q10 16 0 24 q-10 -8 0 -24" fill="#9fd4ff" opacity={0.85} transform={`translate(0 ${(f % 40) * 0.9})`} />}
+          {kalt >= 1 && !dorme && [0, 1].map((j) => {
+            const c = ((f + j * 27) % 54) / 54;
+            return <g key={j} opacity={(1 - c) * 0.55 * Math.min(1, c * 6)}><ellipse cx={38 + c * 110} cy={-372 - c * 70} rx={18 + c * 46} ry={12 + c * 28} fill="#eef6ff" filter="url(#suave2)" /></g>;
+          })}
         </g>
       </g>
     </g>

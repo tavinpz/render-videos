@@ -75,7 +75,7 @@ export const Zahl: React.FC<{ x: number; y: number; s: number; val: string; sub?
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-360} y={-230} width={720} height={460} rx={26} fill="#10161a" stroke="#d63b2f" strokeWidth={10} />
     <text x={0} y={70} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={val.length > 5 ? 170 : 250} fill="#f3ead8">{val}</text>
-    {sub && <text x={0} y={170} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={60} fill="#ff6a5a" letterSpacing={4}>{sub}</text>}
+    {sub && <text x={0} y={170} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={sub.length > 16 ? Math.max(36, 60 * 16 / sub.length) : 60} fill="#ff6a5a" letterSpacing={4}>{sub}</text>}
   </g>
 );
 
