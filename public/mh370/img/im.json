@@ -2,6 +2,76 @@
  "oqa_dec": {
   "w": 2400,
   "h": 1641,
-  "fonte": "QANTAS A380 \u00b7 PUBLIC DOMAIN \u00b7 ADRIAN PINGSTONE"
+  "fonte": "QANTAS A380 · PUBLIC DOMAIN · ADRIAN PINGSTONE"
+ },
+ "mro1": {
+  "w": 2400,
+  "h": 1600,
+  "fonte": "KENTARO IEMOTO FROM TOKYO, JAPAN, CC BY-SA 2.0"
+ },
+ "mro_cor": {
+  "w": 1620,
+  "h": 1080,
+  "fonte": "LAURENT ERRERA, CC BY-SA 2.0"
+ },
+ "mro_zrh": {
+  "w": 2400,
+  "h": 1595,
+  "fonte": "AERO ICARUS FROM ZÜRICH, SWITZERLAND, CC BY-SA 2.0"
+ },
+ "mro_772": {
+  "w": 2304,
+  "h": 1536,
+  "fonte": "AEROPRINTS.COM, CC BY-SA 3.0"
+ },
+ "bto_diag": {
+  "w": 2400,
+  "h": 2400,
+  "fonte": "ANDREW HENEEN, CC BY 3.0"
+ },
+ "bfo_comp": {
+  "w": 1246,
+  "h": 1261,
+  "fonte": "AUSTRALIAN TRANSPORT SAFETY BUREAU, CC BY 3.0 au"
+ },
+ "bati3d": {
+  "w": 2400,
+  "h": 1038,
+  "fonte": "ATSB · CC BY 4.0"
+ },
+ "bati_perfil": {
+  "w": 2400,
+  "h": 1214,
+  "fonte": "ATSB · CC BY 4.0"
+ },
+ "sonar_cat3": {
+  "w": 602,
+  "h": 433,
+  "fonte": "ATSB / FUGRO SURVEY · CC BY 4.0"
+ },
+ "reuniao": {
+  "w": 2400,
+  "h": 1823,
+  "fonte": "ANDREW HENEEN, CC BY 4.0"
+ },
+ "p3c": {
+  "w": 2400,
+  "h": 1343,
+  "fonte": "PUBLIC DOMAIN · U.S. NAVY"
+ },
+ "sonar_ops": {
+  "w": 1392,
+  "h": 2100,
+  "fonte": "PUBLIC DOMAIN · U.S. NAVY"
+ },
+ "mark58": {
+  "w": 2400,
+  "h": 1600,
+  "fonte": "PUBLIC DOMAIN · U.S. NAVY"
+ },
+ "preto": {
+  "w": 1920,
+  "h": 1080,
+  "fonte": ""
  }
 }

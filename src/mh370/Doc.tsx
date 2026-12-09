@@ -587,15 +587,15 @@ const R7 = [31, 33, 35.5, 38, 40.5, 42.5, 44];
 const Gancho: React.FC<{ f: number }> = ({ f }) => {
   const c = 'gancho', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: ok('ocean_shield', 'mro1'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5),
+    { de: a, img: ok('ocean_shield', 'bati3d'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5),
       gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="RIGHT NOW" sub="SOUTHERN INDIAN OCEAN · DEC 2026" op={pop(g, 6)} /></> },
-    { de: q(c, 0, 'robots'), img: ok('auv', 'mro1'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5),
+    { de: q(c, 0, 'robots'), img: ok('auv', 'bati3d'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5),
       gr: (g) => <><Fundo op={0.6} /><Numero x={110} y={300} v="~4 KM" un="DOWN · IN THE DARK" op={pop(g, 6)} cor={AM} tam={150} /></> },
-    { de: q(c, 1), img: ok('mro1', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.55, 0.5),
+    { de: q(c, 1), img: ok('mro1', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.55, 0.5),
       gr: (g) => <><Fundo op={0.55} /><Rotulo x={96} y={140} titulo="MH370 · BOEING 777 · 9M-MRO" sub="239 PEOPLE · 8 MARCH 2014" op={pop(g, 6)} /></> },
     { de: q(c, 2), img: ok('mro_cor', 'mro1'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5),
       gr: (g) => <Svg><Oceano g={g}>{R7.map((r, i) => <Anel key={i} r={r} op={L(g, [k0(c, 2, 'seven') - k0(c, 2) + i * 5, k0(c, 2, 'seven') - k0(c, 2) + i * 5 + 8], [0, 1])} />)}<Satelite g={g} /><Tx x={960} y={1000 - 120} s={34} a="middle" cor={AM} op={pop(g, k0(c, 2, 'seven') - k0(c, 2))}>7 RADIO MESSAGES · A FEW DOZEN BYTES EACH</Tx></Oceano></Svg> },
-    { de: q(c, 3), img: ok('area_v5', 'mro1'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5),
+    { de: q(c, 3), img: ok('area_v5', 'mro_zrh'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5),
       gr: (g) => <><Escurece op={0.85} /><Passos x={110} y={260} f={g} op={1} itens={[{ n: '12', t: 'YEARS', ini: 4, cor: AM }, { n: '3', t: 'SEARCHES', ini: 16, cor: AM }, { n: '0', t: 'WRECK', ini: 28, cor: K.vermelho }]} /></> },
     { de: q(c, 4), img: ok('mro_zrh', 'mro1'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5),
       gr: (g) => <><Fundo op={0.55} /><Manchete txt={<>WHY MH370 IS SO HARD TO FIND<br /><span style={{ color: K.laranja, fontSize: 80 }}>EXPLAINED BY PHYSICS</span></>} op={pop(g, 6)} y={330} tam={96} /></> },
@@ -606,11 +606,11 @@ const Apagou: React.FC<{ f: number }> = ({ f }) => {
   return <Planos f={f} fimCena={z} planos={[
     { de: a, img: ok('mro_772', 'mro1'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5),
       gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="KUALA LUMPUR → BEIJING" sub="JUST AFTER 1 AM LOCAL TIME" op={pop(g, 6)} /></> },
-    { de: q(c, 1), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5),
+    { de: q(c, 1), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5),
       gr: (g) => <Svg><Oceano g={g}><Rota p={L(g, [0, 40], [0, 0.12])} ate={2} /><Ponto la={2.75} lo={101.7} t="KL" lado="e" /><g opacity={L(g, [40, 50], [0, 1])}><circle cx={LX(103.6)} cy={LY(6.9)} r={26} fill="none" stroke={K.vermelho} strokeWidth={4} /><Tx x={LX(103.6) + 34} y={LY(6.9) - 20} s={26} cor={K.vermelho}>TRANSPONDER OFF</Tx></g></Oceano></Svg> },
-    { de: q(c, 2), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5),
+    { de: q(c, 2), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5),
       gr: (g) => <Svg><Oceano g={g}><Rota p={L(g, [0, 120], [0.12, 0.45])} ate={6} cor={K.vermelho} /><Ponto la={2.75} lo={101.7} t="KL" lado="e" /><Tx x={LX(96)} y={LY(12)} s={26} mono a="middle" cor={K.vermelho} op={pop(g, 20)}>MILITARY RADAR</Tx></Oceano></Svg> },
-    { de: q(c, 3), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5),
+    { de: q(c, 3), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5),
       gr: (g) => <Svg><Oceano g={g}><Rota p={0.45} ate={6} cor={K.vermelho} /><circle cx={LX(93.5)} cy={LY(5.5)} r={40 + (g % 30)} fill="none" stroke={K.vermelho} strokeWidth={3} opacity={1 - (g % 30) / 30} /><Tx x={LX(93.5) - 30} y={LY(5.5) + 70} s={28} a="end" cor="#fff" op={pop(g, 30)}>LAST RADAR CONTACT</Tx></Oceano></Svg> },
     { de: q(c, 4), img: ok('mro_cor', 'mro1'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5),
       gr: (g) => <><Fundo op={0.6} /><Manchete txt={<>IT WAS STILL TALKING</>} op={pop(g, k0(c, 4, 'still') - k0(c, 4))} y={380} tam={110} /></> },
@@ -632,9 +632,9 @@ const SateliteC: React.FC<{ f: number }> = ({ f }) => {
     </Svg>;
   };
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: ok('subsat', 'mro1'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} /><line x1={LX(SAT[1])} y1={160} x2={LX(SAT[1])} y2={LY(0)} stroke={K.azul} strokeDasharray="6 8" strokeWidth={2} /><circle cx={LX(SAT[1])} cy={LY(0)} r={10} fill={K.azul} /><Tx x={LX(SAT[1]) + 20} y={LY(0) - 14} s={22} mono cor={K.azul}>POINT BELOW THE SATELLITE</Tx></Oceano></Svg> },
+    { de: a, img: ok('subsat', 'mro_cor'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} /><line x1={LX(SAT[1])} y1={160} x2={LX(SAT[1])} y2={LY(0)} stroke={K.azul} strokeDasharray="6 8" strokeWidth={2} /><circle cx={LX(SAT[1])} cy={LY(0)} r={10} fill={K.azul} /><Tx x={LX(SAT[1]) + 20} y={LY(0) - 14} s={22} mono cor={K.azul}>POINT BELOW THE SATELLITE</Tx></Oceano></Svg> },
     { de: q(c, 1), img: ok('mro_cor', 'mro1'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="SATCOM" sub="DATA AND PHONE CALLS" op={pop(g, 6)} acento={K.azul} /></> },
-    { de: q(c, 2), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Hs g={g} fase={1} /> },
+    { de: q(c, 2), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Hs g={g} fase={1} /> },
     { de: q(c, 3), img: ok('mro_zrh', 'mro1'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5),
       gr: (g) => <><Escurece op={0.75} /><div style={{ position: 'absolute', left: 260, top: 280 }}><Linha ok={false} t="NO POSITION" o={pop(g, 6)} /><Linha ok={false} t="NO SPEED" o={pop(g, 14)} /><Linha ok={false} t="NO ALTITUDE" o={pop(g, 22)} /></div></> },
     { de: q(c, 4), img: ok('bto_diag', 'mro1'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.85} /><Numero x={960} y={300} a="center" v="7" un="HANDSHAKES · ~6 HOURS" op={pop(g, 6)} tam={260} cor={AM} /></> },
@@ -643,18 +643,18 @@ const SateliteC: React.FC<{ f: number }> = ({ f }) => {
 const Bto: React.FC<{ f: number }> = ({ f }) => {
   const c = 'bto', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Tela g={g} op={0.95}><Tx x={960} y={420} s={120} a="middle" op={pop(g, 6)}>299,792 KM/S</Tx><Tx x={960} y={500} s={28} mono a="middle" cor={K.cinza} op={pop(g, 14)}>FAST · BUT NOT INFINITELY FAST</Tx></Tela> },
-    { de: q(c, 1), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Tela g={g} op={0.95}><Satelite g={g} x={960} y={200} /><line x1={1500} y1={760} x2={960} y2={200} stroke={AM} strokeWidth={4} /><line x1={960} y1={200} x2={420} y2={700} stroke={AM} strokeWidth={4} strokeDasharray="12 8" /></Tela><Numero x={960} y={760} a="center" v={`${(L(g, [0, 90], [0, 0.24], (t) => t)).toFixed(6)} S`} un="ROUND TRIP" op={pop(g, 4)} tam={90} /></> },
-    { de: q(c, 2), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Painel x={260} y={330} w={620} op={pop(g, 4)} acento={K.vermelho}><div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 54, color: K.branco }}>LONGER DELAY</div><div style={{ fontFamily: MONO, fontSize: 26, color: K.cinza }}>FARTHER AWAY</div></Painel><Painel x={1020} y={330} w={620} op={pop(g, 20)} acento={K.verde}><div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 54, color: K.branco }}>SHORTER DELAY</div><div style={{ fontFamily: MONO, fontSize: 26, color: K.cinza }}>CLOSER</div></Painel></> },
-    { de: q(c, 3), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} /><Anel r={R7[3]} op={1} prog={L(g, [10, 60], [0, 1])} label="ONE DISTANCE = ONE RING" /></Oceano></Svg> },
-    { de: q(c, 4), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} />{R7.map((r, i) => <Anel key={i} r={r} op={L(g, [i * 7, i * 7 + 8], [0, 1])} label={i === 6 ? '7TH ARC' : undefined} cor={i === 6 ? K.vermelho : K.laranja} />)}</Oceano></Svg> },
-    { de: q(c, 5), img: ok('bto_diag', 'oqa_dec'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5), gr: (g) => <><Escurece op={0.85} /><Cartao img={ok('bto_diag', 'oqa_dec')} x={420} y={110} w={1080} op={pop(g, 4)} g={g} legenda="The handshake rings, as analysed after the search began" fonte={IM[ok('bto_diag', 'oqa_dec')].fonte} /></> },
+    { de: a, img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Tela g={g} op={0.95}><Tx x={960} y={420} s={120} a="middle" op={pop(g, 6)}>299,792 KM/S</Tx><Tx x={960} y={500} s={28} mono a="middle" cor={K.cinza} op={pop(g, 14)}>FAST · BUT NOT INFINITELY FAST</Tx></Tela> },
+    { de: q(c, 1), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Tela g={g} op={0.95}><Satelite g={g} x={960} y={200} /><line x1={1500} y1={760} x2={960} y2={200} stroke={AM} strokeWidth={4} /><line x1={960} y1={200} x2={420} y2={700} stroke={AM} strokeWidth={4} strokeDasharray="12 8" /></Tela><Numero x={960} y={760} a="center" v={`${(L(g, [0, 90], [0, 0.24], (t) => t)).toFixed(6)} S`} un="ROUND TRIP" op={pop(g, 4)} tam={90} /></> },
+    { de: q(c, 2), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Painel x={260} y={330} w={620} op={pop(g, 4)} acento={K.vermelho}><div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 54, color: K.branco }}>LONGER DELAY</div><div style={{ fontFamily: MONO, fontSize: 26, color: K.cinza }}>FARTHER AWAY</div></Painel><Painel x={1020} y={330} w={620} op={pop(g, 20)} acento={K.verde}><div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 54, color: K.branco }}>SHORTER DELAY</div><div style={{ fontFamily: MONO, fontSize: 26, color: K.cinza }}>CLOSER</div></Painel></> },
+    { de: q(c, 3), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} /><Anel r={R7[3]} op={1} prog={L(g, [10, 60], [0, 1])} label="ONE DISTANCE = ONE RING" /></Oceano></Svg> },
+    { de: q(c, 4), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} />{R7.map((r, i) => <Anel key={i} r={r} op={L(g, [i * 7, i * 7 + 8], [0, 1])} label={i === 6 ? '7TH ARC' : undefined} cor={i === 6 ? K.vermelho : K.laranja} />)}</Oceano></Svg> },
+    { de: q(c, 5), img: ok('bto_diag', 'preto'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5), gr: (g) => <><Escurece op={0.85} /><Cartao img={ok('bto_diag', 'preto')} x={660} y={60} w={600} op={pop(g, 4)} g={g} legenda="The handshake rings, as analysed after the search began" fonte={IM[ok('bto_diag', 'preto')].fonte} /></> },
   ]} />;
 };
 const NorteSul: React.FC<{ f: number }> = ({ f }) => {
   const c = 'norte_sul', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} /><Anel r={44} op={1} cor={K.vermelho} />
+    { de: a, img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} /><Anel r={44} op={1} cor={K.vermelho} />
       <g opacity={L(g, [q(c, 1) - a, q(c, 1) - a + 10], [0, 1])}><path d={`M${LX(93.5)},${LY(5.5)} C${LX(96)},${LY(14)} ${LX(98)},${LY(20)} ${LX(102)},${LY(26)}`} stroke={K.azul} strokeWidth={6} fill="none" strokeDasharray="14 10" /><Tx x={LX(100)} y={LY(18)} s={32} cor={K.azul}>NORTH?</Tx>
         <path d={`M${LX(93.5)},${LY(5.5)} C${LX(93)},${LY(-10)} ${LX(92.5)},${LY(-25)} ${LX(92)},${LY(-36)}`} stroke={AM} strokeWidth={6} fill="none" strokeDasharray="14 10" /><Tx x={LX(95)} y={LY(-24)} s={32} cor={AM}>SOUTH?</Tx></g>
       <Tx x={960} y={1000 - 130} s={32} a="middle" cor="#fff" op={pop(g, q(c, 2) - a)}>BOTH PATHS FIT THE DISTANCES</Tx></Oceano></Svg> },
@@ -663,138 +663,138 @@ const NorteSul: React.FC<{ f: number }> = ({ f }) => {
 const Bfo: React.FC<{ f: number }> = ({ f }) => {
   const c = 'bfo', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Tela g={g} op={0.95}><Doppler g={g} aprox={1} /></Tela><Rotulo x={96} y={110} titulo="THE DOPPLER EFFECT" op={pop(g, 4)} acento={K.azul} /></> },
-    { de: q(c, 1), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Tela g={g} op={0.95}><Doppler g={g} aprox={-1} /></Tela><Rotulo x={96} y={110} titulo="RADIO DOES IT TOO" op={pop(g, 4)} acento={K.azul} /></> },
-    { de: q(c, 2), img: ok('bfo_comp', 'oqa_dec'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Numero x={960} y={330} a="center" v="168 → 252 HZ" un="RECORDED FREQUENCY OFFSETS" op={pop(g, 4)} tam={120} cor={AM} /></> },
-    { de: q(c, 3), img: ok('subsat', 'oqa_dec'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} y={130} /><line x1={LX(SAT[1])} y1={LY(1.6)} x2={LX(SAT[1])} y2={LY(-1.6)} stroke={AM} strokeWidth={6} /><circle cx={LX(SAT[1])} cy={LY(1.6 * Math.sin(g * 0.06))} r={14} fill={AM} /><Tx x={LX(SAT[1]) + 30} y={LY(0) + 8} s={28} cor={AM}>DAILY NORTH–SOUTH WOBBLE</Tx></Oceano></Svg> },
-    { de: q(c, 4), img: ok('bfo_comp', 'oqa_dec'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5), gr: (g) => <><Escurece op={0.85} />{IM['bfo_comp'] ? <Cartao img="bfo_comp" x={420} y={110} w={1080} op={pop(g, 4)} g={g} legenda="Measured vs predicted frequency: north and south routes" fonte={IM['bfo_comp'].fonte} /> : null}</> },
-    { de: q(c, 5), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} /><Anel r={44} op={1} cor={K.vermelho} /><path d={`M${LX(93.5)},${LY(5.5)} C${LX(93)},${LY(-10)} ${LX(92.5)},${LY(-25)} ${LX(92)},${LY(-36)}`} stroke={AM} strokeWidth={7} fill="none" strokeDasharray={1400} strokeDashoffset={1400 * (1 - L(g, [0, 60], [0, 1]))} /><Carimbo txt="SOUTH" op={pop(g, 30)} cor={AM} x={1350} y={300} tam={90} /></Oceano></Svg> },
+    { de: a, img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Tela g={g} op={0.95}><Doppler g={g} aprox={1} /></Tela><Rotulo x={96} y={110} titulo="THE DOPPLER EFFECT" op={pop(g, 4)} acento={K.azul} /></> },
+    { de: q(c, 1), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Tela g={g} op={0.95}><Doppler g={g} aprox={-1} /></Tela><Rotulo x={96} y={110} titulo="RADIO DOES IT TOO" op={pop(g, 4)} acento={K.azul} /></> },
+    { de: q(c, 2), img: ok('bfo_comp', 'preto'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Numero x={960} y={330} a="center" v="168 → 252 HZ" un="RECORDED FREQUENCY OFFSETS" op={pop(g, 4)} tam={120} cor={AM} /></> },
+    { de: q(c, 3), img: ok('subsat', 'preto'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} y={130} /><line x1={LX(SAT[1])} y1={LY(1.6)} x2={LX(SAT[1])} y2={LY(-1.6)} stroke={AM} strokeWidth={6} /><circle cx={LX(SAT[1])} cy={LY(1.6 * Math.sin(g * 0.06))} r={14} fill={AM} /><Tx x={LX(SAT[1]) + 30} y={LY(0) + 8} s={28} cor={AM}>DAILY NORTH–SOUTH WOBBLE</Tx></Oceano></Svg> },
+    { de: q(c, 4), img: ok('bfo_comp', 'preto'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5), gr: (g) => <><Escurece op={0.85} />{IM['bfo_comp'] ? <Cartao img="bfo_comp" x={660} y={60} w={600} op={pop(g, 4)} g={g} legenda="Measured vs predicted frequency: north and south routes" fonte={IM['bfo_comp'].fonte} /> : null}</> },
+    { de: q(c, 5), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} /><Anel r={44} op={1} cor={K.vermelho} /><path d={`M${LX(93.5)},${LY(5.5)} C${LX(93)},${LY(-10)} ${LX(92.5)},${LY(-25)} ${LX(92)},${LY(-36)}`} stroke={AM} strokeWidth={7} fill="none" strokeDasharray={1400} strokeDashoffset={1400 * (1 - L(g, [0, 60], [0, 1]))} /><Carimbo txt="SOUTH" op={pop(g, 30)} cor={AM} x={1350} y={300} tam={90} /></Oceano></Svg> },
   ]} />;
 };
 const Setimo: React.FC<{ f: number }> = ({ f }) => {
   const c = 'setimo', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
     { de: a, img: ok('mro_cor', 'mro1'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="HOURS OF FLIGHT SOUTH" sub="AUTOPILOT OR CONTROL? UNKNOWN" op={pop(g, 6)} /></> },
-    { de: q(c, 1), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Numero x={960} y={260} a="center" v="00:19 UTC" un="AIRCRAFT LOGS ON BY ITSELF" op={pop(g, 4)} tam={150} cor={AM} /></> },
-    { de: q(c, 2), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Mostrador x={960} y={480} v={L(g, [0, 60], [12, 0])} max={100} un="FUEL %" titulo="ENGINES" op={pop(g, 4)} red={10} /></> },
+    { de: q(c, 1), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Numero x={960} y={260} a="center" v="00:19 UTC" un="AIRCRAFT LOGS ON BY ITSELF" op={pop(g, 4)} tam={150} cor={AM} /></> },
+    { de: q(c, 2), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Mostrador x={960} y={480} v={L(g, [0, 60], [12, 0])} max={100} un="FUEL %" titulo="ENGINES" op={pop(g, 4)} red={10} /></> },
     { de: q(c, 3), img: ok('mro_zrh', 'mro1'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.6, 0.5), gr: (g) => <><Fundo op={0.65} /><Passos x={110} y={220} f={g} op={1} itens={[{ n: '1', t: 'ENGINES RUN DRY', ini: 4, cor: K.vermelho }, { n: '2', t: 'GENERATORS STOP', ini: k0(c, 3, 'generators') - k0(c, 3), cor: K.vermelho }, { n: '3', t: 'APU STARTS', ini: k0(c, 3, 'small backup') - k0(c, 3), cor: AM }, { n: '4', t: 'SATELLITE BOX WAKES UP', ini: k0(c, 3, 'wakes') - k0(c, 3), cor: K.verde }]} /></> },
-    { de: q(c, 4), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Numero x={960} y={300} a="center" v="01:15 UTC" un="GROUND CALLS · NO ANSWER" op={pop(g, k0(c, 4, 'hour later') - k0(c, 4))} tam={140} cor={K.vermelho} /></> },
-    { de: q(c, 5), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} /><Anel r={44} op={1} cor={K.vermelho} w={6} label="7TH ARC · OUT OF FUEL" /></Oceano></Svg> },
+    { de: q(c, 4), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Numero x={960} y={300} a="center" v="01:15 UTC" un="GROUND CALLS · NO ANSWER" op={pop(g, k0(c, 4, 'hour later') - k0(c, 4))} tam={140} cor={K.vermelho} /></> },
+    { de: q(c, 5), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} /><Anel r={44} op={1} cor={K.vermelho} w={6} label="7TH ARC · OUT OF FUEL" /></Oceano></Svg> },
   ]} />;
 };
 const Faixa: React.FC<{ f: number }> = ({ f }) => {
   const c = 'faixa', a = ini(c), z = fim(c);
   const Band: React.FC<{ g: number; w: number; seg?: number }> = ({ g, w, seg = 0 }) => <Svg><Oceano g={g}><Satelite g={g} /><Anel r={44} op={1} cor={K.vermelho} w={w} />{seg > 0 && <Anel r={44} op={seg} cor={AM} w={w + 8} prog={0.12} />}</Oceano></Svg>;
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Band g={g} w={4} /> },
-    { de: q(c, 1), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Band g={g} w={4} seg={L(g, [10, 30], [0, 1])} /><Rotulo x={96} y={110} titulo="FUEL MATH → A FEW HUNDRED KM" op={pop(g, 6)} acento={AM} /></> },
-    { de: q(c, 2), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Band g={g} w={L(g, [0, 120], [4, 40])} /><Rotulo x={96} y={110} titulo="HOW FAR FROM THE LINE?" op={pop(g, 6)} acento={K.vermelho} /></> },
-    { de: q(c, 3), img: ok('mro1', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="NOBODY FLYING" sub="SPIRAL DOWN · CLOSE TO THE ARC" op={pop(g, 6)} acento={K.vermelho} /></> },
-    { de: q(c, 4), img: ok('mro_772', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="SOMEONE GLIDING IT" sub="100+ KM FROM THE ARC" op={pop(g, 6)} acento={AM} /></> },
-    { de: q(c, 5), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Band g={g} w={40} /><Rotulo x={96} y={110} titulo="NOT A LINE · A BAND" op={pop(g, 6)} acento={AM} /></> },
+    { de: a, img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Band g={g} w={4} /> },
+    { de: q(c, 1), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Band g={g} w={4} seg={L(g, [10, 30], [0, 1])} /><Rotulo x={96} y={110} titulo="FUEL MATH → A FEW HUNDRED KM" op={pop(g, 6)} acento={AM} /></> },
+    { de: q(c, 2), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Band g={g} w={L(g, [0, 120], [4, 40])} /><Rotulo x={96} y={110} titulo="HOW FAR FROM THE LINE?" op={pop(g, 6)} acento={K.vermelho} /></> },
+    { de: q(c, 3), img: ok('mro1', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="NOBODY FLYING" sub="SPIRAL DOWN · CLOSE TO THE ARC" op={pop(g, 6)} acento={K.vermelho} /></> },
+    { de: q(c, 4), img: ok('mro_772', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="SOMEONE GLIDING IT" sub="100+ KM FROM THE ARC" op={pop(g, 6)} acento={AM} /></> },
+    { de: q(c, 5), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Band g={g} w={40} /><Rotulo x={96} y={110} titulo="NOT A LINE · A BAND" op={pop(g, 6)} acento={AM} /></> },
   ]} />;
 };
 const PlaneioC: React.FC<{ f: number }> = ({ f }) => {
   const c = 'planeio', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Tela g={g} op={0.95}><Planeio g={g} p={L(g, [10, q(c, 2) - a + 60], [0, 1])} /></Tela> },
-    { de: q(c, 3), img: ok('mro_cor', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="LAST MESSAGES: FAST DESCENT" sub="POINTS TO A CRASH NEAR THE ARC" op={pop(g, 6)} acento={K.vermelho} /></> },
-    { de: q(c, 4), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.88} /><Painel x={260} y={330} w={620} op={pop(g, 4)} acento={K.vermelho}><div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 54, color: K.branco }}>CLOSE IN</div><div style={{ fontFamily: MONO, fontSize: 26, color: K.cinza }}>A DIVE</div></Painel><Painel x={1020} y={330} w={620} op={pop(g, 20)} acento={AM}><div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 54, color: K.branco }}>FAR OUT</div><div style={{ fontFamily: MONO, fontSize: 26, color: K.cinza }}>A GLIDE</div></Painel></> },
+    { de: a, img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Tela g={g} op={0.95}><Planeio g={g} p={L(g, [10, q(c, 2) - a + 60], [0, 1])} /></Tela> },
+    { de: q(c, 3), img: ok('mro_cor', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="LAST MESSAGES: FAST DESCENT" sub="POINTS TO A CRASH NEAR THE ARC" op={pop(g, 6)} acento={K.vermelho} /></> },
+    { de: q(c, 4), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.88} /><Painel x={260} y={330} w={620} op={pop(g, 4)} acento={K.vermelho}><div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 54, color: K.branco }}>CLOSE IN</div><div style={{ fontFamily: MONO, fontSize: 26, color: K.cinza }}>A DIVE</div></Painel><Painel x={1020} y={330} w={620} op={pop(g, 20)} acento={AM}><div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 54, color: K.branco }}>FAR OUT</div><div style={{ fontFamily: MONO, fontSize: 26, color: K.cinza }}>A GLIDE</div></Painel></> },
   ]} />;
 };
 const Destrocos2: React.FC<{ f: number }> = ({ f }) => {
   const c = 'destrocos', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.92} /><Numero x={960} y={360} a="center" v="JULY 2015" op={pop(g, 4)} tam={150} /></> },
-    { de: q(c, 1), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><circle cx={LX(55.5)} cy={LY(-21.1)} r={14} fill={AM} /><circle cx={LX(55.5)} cy={LY(-21.1)} r={30 + (g % 30)} fill="none" stroke={AM} strokeWidth={3} opacity={1 - (g % 30) / 30} /><Tx x={LX(55.5) + 26} y={LY(-21.1) + 8} s={30} cor={AM}>RÉUNION · FLAPERON</Tx></Oceano></Svg> },
-    { de: q(c, 2), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}>{[[-21.1, 55.5], [-20.3, 57.5], [-25, 33], [-21, 35.3], [-16, 50.2], [-24.8, 47.6], [-8, 39.5], [-6, 39.2], [-29, 31.5], [-20.4, 57.7], [-17.5, 49.5], [-22.5, 43.3]].map(([la, lo], i) => <circle key={i} cx={LX(lo)} cy={LY(la)} r={10} fill={AM} opacity={pop(g, i * 4)} />)}<Tx x={960} y={1000 - 130} s={32} a="middle" cor={AM} op={pop(g, 30)}>20+ PIECES CONFIRMED OR LIKELY · POSITIONS ILLUSTRATIVE</Tx></Oceano></Svg> },
-    { de: q(c, 4), img: ok('reuniao', 'oqa_dec'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="FLOAT TESTS" sub="WIND + CURRENT = DRIFT" op={pop(g, 6)} acento={K.azul} /></> },
-    { de: q(c, 5), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Anel r={44} op={1} cor={K.vermelho} /><path d={`M${LX(55.5)},${LY(-21.1)} C${LX(70)},${LY(-30)} ${LX(85)},${LY(-36)} ${LX(92)},${LY(-35)}`} stroke={K.azul} strokeWidth={6} fill="none" strokeDasharray={1600} strokeDashoffset={1600 * (1 - L(g, [6, 80], [0, 1]))} /><Tx x={LX(72)} y={LY(-36)} s={28} cor={K.azul} op={pop(g, 40)}>RUN THE OCEAN BACKWARDS</Tx></Oceano></Svg> },
+    { de: a, img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.92} /><Numero x={960} y={360} a="center" v="JULY 2015" op={pop(g, 4)} tam={150} /></> },
+    { de: q(c, 1), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><circle cx={LX(55.5)} cy={LY(-21.1)} r={14} fill={AM} /><circle cx={LX(55.5)} cy={LY(-21.1)} r={30 + (g % 30)} fill="none" stroke={AM} strokeWidth={3} opacity={1 - (g % 30) / 30} /><Tx x={LX(55.5) + 26} y={LY(-21.1) + 8} s={30} cor={AM}>RÉUNION · FLAPERON</Tx></Oceano></Svg> },
+    { de: q(c, 2), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}>{[[-21.1, 55.5], [-20.3, 57.5], [-25, 33], [-21, 35.3], [-16, 50.2], [-24.8, 47.6], [-8, 39.5], [-6, 39.2], [-29, 31.5], [-20.4, 57.7], [-17.5, 49.5], [-22.5, 43.3]].map(([la, lo], i) => <circle key={i} cx={LX(lo)} cy={LY(la)} r={10} fill={AM} opacity={pop(g, i * 4)} />)}<Tx x={960} y={1000 - 130} s={32} a="middle" cor={AM} op={pop(g, 30)}>20+ PIECES CONFIRMED OR LIKELY · POSITIONS ILLUSTRATIVE</Tx></Oceano></Svg> },
+    { de: q(c, 4), img: ok('reuniao', 'preto'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="FLOAT TESTS" sub="WIND + CURRENT = DRIFT" op={pop(g, 6)} acento={K.azul} /></> },
+    { de: q(c, 5), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Anel r={44} op={1} cor={K.vermelho} /><path d={`M${LX(55.5)},${LY(-21.1)} C${LX(70)},${LY(-30)} ${LX(85)},${LY(-36)} ${LX(92)},${LY(-35)}`} stroke={K.azul} strokeWidth={6} fill="none" strokeDasharray={1600} strokeDashoffset={1600 * (1 - L(g, [6, 80], [0, 1]))} /><Tx x={LX(72)} y={LY(-36)} s={28} cor={K.azul} op={pop(g, 40)}>RUN THE OCEAN BACKWARDS</Tx></Oceano></Svg> },
   ]} />;
 };
 const Agua: React.FC<{ f: number }> = ({ f }) => {
   const c = 'agua', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: ok('p3c', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Manchete txt="SO WHY NOT JUST LOOK?" op={pop(g, 2)} y={400} tam={100} /></> },
-    { de: q(c, 1), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Tela g={g} op={0.95}><Fundo4k g={g} p={L(g, [0, 120], [0, 1])} /></Tela> },
-    { de: q(c, 3), img: ok('sonar_ops', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="ONLY SOUND TRAVELS" sub="THE SEARCH = LISTENING TO ECHOES" op={pop(g, 6)} acento={K.azul} /></> },
+    { de: a, img: ok('p3c', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Manchete txt="SO WHY NOT JUST LOOK?" op={pop(g, 2)} y={400} tam={100} /></> },
+    { de: q(c, 1), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Tela g={g} op={0.95}><Fundo4k g={g} p={L(g, [0, 120], [0, 1])} /></Tela> },
+    { de: q(c, 3), img: ok('sonar_ops', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="ONLY SOUND TRAVELS" sub="THE SEARCH = LISTENING TO ECHOES" op={pop(g, 6)} acento={K.azul} /></> },
   ]} />;
 };
 const Pinger: React.FC<{ f: number }> = ({ f }) => {
   const c = 'pinger', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: ok('pinckney', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="UNDERWATER LOCATOR BEACONS" sub="1 PING PER SECOND" op={pop(g, 6)} acento={K.azul} /></> },
-    { de: q(c, 1), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Mostrador x={640} y={480} v={L(g, [0, 120], [30, 0])} max={30} un="DAYS OF BATTERY" titulo="BEACON" op={pop(g, 4)} red={5} /><Numero x={1150} y={380} v="~2 KM" un="RANGE" op={pop(g, 20)} tam={130} cor={AM} /></> },
-    { de: q(c, 2), img: ok('ocean_shield', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="TOWED PINGER LOCATORS · 2014" sub="A PHONE RINGING SOMEWHERE IN A CITY" op={pop(g, 6)} /></> },
-    { de: q(c, 3), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.95} /><Manchete txt={<span style={{ color: K.cinza }}>SILENCE</span>} op={pop(g, 6)} y={400} tam={130} /></> },
+    { de: a, img: ok('pinckney', 'mark58'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="UNDERWATER LOCATOR BEACONS" sub="1 PING PER SECOND" op={pop(g, 6)} acento={K.azul} /></> },
+    { de: q(c, 1), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Mostrador x={640} y={480} v={L(g, [0, 120], [30, 0])} max={30} un="DAYS OF BATTERY" titulo="BEACON" op={pop(g, 4)} red={5} /><Numero x={1150} y={380} v="~2 KM" un="RANGE" op={pop(g, 20)} tam={130} cor={AM} /></> },
+    { de: q(c, 2), img: ok('ocean_shield', 'sonar_ops'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="TOWED PINGER LOCATORS · 2014" sub="A PHONE RINGING SOMEWHERE IN A CITY" op={pop(g, 6)} /></> },
+    { de: q(c, 3), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.95} /><Manchete txt={<span style={{ color: K.cinza }}>SILENCE</span>} op={pop(g, 6)} y={400} tam={130} /></> },
   ]} />;
 };
 const Sonar: React.FC<{ f: number }> = ({ f }) => {
   const c = 'sonar', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: ok('sonar_ops', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Manchete txt="SONAR" op={pop(g, 2)} y={400} tam={150} /></> },
-    { de: q(c, 1), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Svg><Varredura g={g} /></Svg><Rotulo x={96} y={90} titulo="SIDE-SCAN SONAR" sub="ILLUSTRATION" op={pop(g, 6)} acento={AM} /></> },
-    { de: q(c, 2), img: ok('sonar_cat3', 'oqa_dec'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5), gr: (g) => <><Escurece op={0.85} />{IM['sonar_cat3'] ? <Cartao img="sonar_cat3" x={460} y={110} w={1000} op={pop(g, 4)} g={g} legenda="A real sonar contact from the MH370 search (not the aircraft)" fonte={IM['sonar_cat3'].fonte} /> : null}</> },
-    { de: q(c, 3), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Tela g={g} op={0.95}><Fundo4k g={g} p={1} /></Tela><Numero x={110} y={160} v="~100 M" un="ABOVE THE BOTTOM" op={pop(g, 6)} tam={110} cor={AM} /></> },
-    { de: q(c, 4), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Svg><Varredura g={g} larg={120} n={2} /></Svg><Rotulo x={96} y={90} titulo="CLOSER = NARROWER" sub="A FEW KM PER PASS AT BEST" op={pop(g, 6)} acento={AM} /></> },
+    { de: a, img: ok('sonar_ops', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Manchete txt="SONAR" op={pop(g, 2)} y={400} tam={150} /></> },
+    { de: q(c, 1), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Svg><Varredura g={g} /></Svg><Rotulo x={96} y={90} titulo="SIDE-SCAN SONAR" sub="ILLUSTRATION" op={pop(g, 6)} acento={AM} /></> },
+    { de: q(c, 2), img: ok('sonar_cat3', 'preto'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5), gr: (g) => <><Escurece op={0.85} />{IM['sonar_cat3'] ? <Cartao img="sonar_cat3" x={460} y={110} w={1000} op={pop(g, 4)} g={g} legenda="A real sonar contact from the MH370 search (not the aircraft)" fonte={IM['sonar_cat3'].fonte} /> : null}</> },
+    { de: q(c, 3), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Tela g={g} op={0.95}><Fundo4k g={g} p={1} /></Tela><Numero x={110} y={160} v="~100 M" un="ABOVE THE BOTTOM" op={pop(g, 6)} tam={110} cor={AM} /></> },
+    { de: q(c, 4), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Svg><Varredura g={g} larg={120} n={2} /></Svg><Rotulo x={96} y={90} titulo="CLOSER = NARROWER" sub="A FEW KM PER PASS AT BEST" op={pop(g, 6)} acento={AM} /></> },
   ]} />;
 };
 const Frequencia: React.FC<{ f: number }> = ({ f }) => {
   const c = 'frequencia', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: ok('sonar_ops', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="A CRUEL TRADE-OFF" op={pop(g, 4)} acento={K.vermelho} /></> },
-    { de: q(c, 1), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Tela g={g} op={0.95}><Barras g={g} max={10} itens={[{ t: 'HIGH FREQUENCY · SHARPNESS', v: 9, cor: K.verde, un: 'SHARP', ini: 4 }, { t: 'HIGH FREQUENCY · RANGE', v: 2, cor: K.vermelho, un: 'SHORT', ini: 30 }]} /></Tela> },
-    { de: q(c, 2), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Tela g={g} op={0.95}><Barras g={g} max={10} itens={[{ t: 'LOW FREQUENCY · SHARPNESS', v: 2.5, cor: K.vermelho, un: 'BLURRY', ini: 20 }, { t: 'LOW FREQUENCY · RANGE', v: 9, cor: K.verde, un: 'FAR', ini: 4 }]} /></Tela> },
-    { de: q(c, 3), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Manchete txt={<>WIDE <span style={{ color: K.cinza }}>OR</span> SHARP</>} op={pop(g, 4)} y={400} tam={130} /></> },
-    { de: q(c, 4), img: ok('seabed_auv', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Passos x={110} y={260} f={g} op={1} itens={[{ n: '1', t: 'WIDE FIRST PASS', ini: 4, cor: AM }, { n: '2', t: 'CLOSE SECOND LOOK', ini: 24, cor: K.verde }]} /></> },
+    { de: a, img: ok('sonar_ops', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="A CRUEL TRADE-OFF" op={pop(g, 4)} acento={K.vermelho} /></> },
+    { de: q(c, 1), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Tela g={g} op={0.95}><Barras g={g} max={10} itens={[{ t: 'HIGH FREQUENCY · SHARPNESS', v: 9, cor: K.verde, un: 'SHARP', ini: 4 }, { t: 'HIGH FREQUENCY · RANGE', v: 2, cor: K.vermelho, un: 'SHORT', ini: 30 }]} /></Tela> },
+    { de: q(c, 2), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Tela g={g} op={0.95}><Barras g={g} max={10} itens={[{ t: 'LOW FREQUENCY · SHARPNESS', v: 2.5, cor: K.vermelho, un: 'BLURRY', ini: 20 }, { t: 'LOW FREQUENCY · RANGE', v: 9, cor: K.verde, un: 'FAR', ini: 4 }]} /></Tela> },
+    { de: q(c, 3), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Manchete txt={<>WIDE <span style={{ color: K.cinza }}>OR</span> SHARP</>} op={pop(g, 4)} y={400} tam={130} /></> },
+    { de: q(c, 4), img: ok('seabed_auv_x', 'bati3d'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Passos x={110} y={260} f={g} op={1} itens={[{ n: '1', t: 'WIDE FIRST PASS', ini: 4, cor: AM }, { n: '2', t: 'CLOSE SECOND LOOK', ini: 24, cor: K.verde }]} /></> },
   ]} />;
 };
 const FundoC: React.FC<{ f: number }> = ({ f }) => {
   const c = 'fundo', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: ok('bati3d', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.5} /><Rotulo x={96} y={140} titulo="NOT A FLAT FLOOR" sub="SEARCH AREA BATHYMETRY" op={pop(g, 4)} acento={AM} /></> },
-    { de: q(c, 1), img: ok('bati_perfil', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.2, 0.5, 0.5), gr: (g) => <><Escurece op={0.75} />{IM['bati_perfil'] ? <Cartao img="bati_perfil" x={360} y={140} w={1200} op={pop(g, 4)} g={g} legenda="Ridges and valleys along one survey line" fonte={IM['bati_perfil'].fonte} /> : null}</> },
-    { de: q(c, 2), img: ok('bati3d', 'oqa_dec'), c0: cam(1.3, 0.4, 0.5), c1: cam(1.6, 0.45, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="A DEBRIS FIELD" sub="SOME OF IT IN A SONAR SHADOW" op={pop(g, 6)} acento={K.vermelho} /></> },
-    { de: q(c, 3), img: ok('bati3d', 'oqa_dec'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.85} /><Numero x={960} y={330} a="center" v="~278,000 KM²" un="SEAFLOOR MAPPED IN DETAIL" op={pop(g, 4)} tam={130} cor={AM} /></> },
-    { de: q(c, 4), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.92} /><Manchete txt={<>MARS IS BETTER MAPPED<br /><span style={{ color: K.laranja }}>THAN THIS SEAFLOOR</span></>} op={pop(g, 4)} y={360} tam={96} /></> },
+    { de: a, img: ok('bati3d', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.5} /><Rotulo x={96} y={140} titulo="NOT A FLAT FLOOR" sub="SEARCH AREA BATHYMETRY" op={pop(g, 4)} acento={AM} /></> },
+    { de: q(c, 1), img: ok('bati_perfil', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.2, 0.5, 0.5), gr: (g) => <><Escurece op={0.75} />{IM['bati_perfil'] ? <Cartao img="bati_perfil" x={360} y={140} w={1200} op={pop(g, 4)} g={g} legenda="Ridges and valleys along one survey line" fonte={IM['bati_perfil'].fonte} /> : null}</> },
+    { de: q(c, 2), img: ok('bati3d', 'preto'), c0: cam(1.3, 0.4, 0.5), c1: cam(1.6, 0.45, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="A DEBRIS FIELD" sub="SOME OF IT IN A SONAR SHADOW" op={pop(g, 6)} acento={K.vermelho} /></> },
+    { de: q(c, 3), img: ok('bati3d', 'preto'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.85} /><Numero x={960} y={330} a="center" v="~278,000 KM²" un="SEAFLOOR MAPPED IN DETAIL" op={pop(g, 4)} tam={130} cor={AM} /></> },
+    { de: q(c, 4), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.92} /><Manchete txt={<>MARS IS BETTER MAPPED<br /><span style={{ color: K.laranja }}>THAN THIS SEAFLOOR</span></>} op={pop(g, 4)} y={360} tam={96} /></> },
   ]} />;
 };
 const Robos: React.FC<{ f: number }> = ({ f }) => {
   const c = 'robos', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: ok('auv', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="ROBOT SUBMARINES" sub="SEVERAL AT ONCE · NO CABLE" op={pop(g, 6)} acento={AM} /></> },
-    { de: q(c, 1), img: ok('seabed_auv', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="DAYS UNDERWATER" sub="FOLLOW THE SEAFLOOR · SURFACE TO RECHARGE" op={pop(g, 6)} /></> },
-    { de: q(c, 2), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Svg><Varredura g={g} n={3} larg={160} /></Svg><Numero x={110} y={70} v="~1,000 KM²/DAY" un="CLAIMED MAX, 2018" op={pop(g, 6)} tam={80} cor={AM} /></> },
-    { de: q(c, 3), img: ok('ocean_shield', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="WEATHER WINDOW" sub="A FEW MONTHS A YEAR" op={pop(g, 6)} acento={K.vermelho} /></> },
+    { de: a, img: ok('auv', 'bati3d'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="ROBOT SUBMARINES" sub="SEVERAL AT ONCE · NO CABLE" op={pop(g, 6)} acento={AM} /></> },
+    { de: q(c, 1), img: ok('seabed_auv_x', 'bati3d'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="DAYS UNDERWATER" sub="FOLLOW THE SEAFLOOR · SURFACE TO RECHARGE" op={pop(g, 6)} /></> },
+    { de: q(c, 2), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Svg><Varredura g={g} n={3} larg={160} /></Svg><Numero x={110} y={70} v="~1,000 KM²/DAY" un="CLAIMED MAX, 2018" op={pop(g, 6)} tam={80} cor={AM} /></> },
+    { de: q(c, 3), img: ok('ocean_shield', 'bati3d'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="WEATHER WINDOW" sub="A FEW MONTHS A YEAR" op={pop(g, 6)} acento={K.vermelho} /></> },
   ]} />;
 };
 const Escala: React.FC<{ f: number }> = ({ f }) => {
   const c = 'escala', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Tela g={g} op={0.95}><Barras g={g} max={130} itens={[{ t: '2014–2017 · AUSTRALIA-LED', v: 120, cor: K.azul, un: '~120,000 KM²', ini: q(c, 1) - a }, { t: '2018 · OCEAN INFINITY', v: 112, cor: K.azul, un: '100,000+ KM²', ini: q(c, 2) - a }, { t: '2025–26 · NEW DEAL', v: 7.6, cor: AM, un: '~7,600 KM²', ini: q(c, 4) - a }]} /></Tela> },
-    { de: q(c, 3), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Numero x={960} y={280} a="center" v="$70M" un="ONLY IF THEY FIND IT" op={pop(g, 4)} tam={180} cor={K.verde} /></> },
-    { de: q(c, 4), img: ok('sonar_cat3', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5), gr: (g) => <><Fundo op={0.7} /><Passos x={110} y={240} f={g} op={1} itens={[{ n: '!', t: 'HUNDREDS OF TARGETS', ini: 4, cor: AM }, { n: '⚓', t: 'OLD SHIPWRECKS', ini: k0(c, 4, 'shipwrecks') - k0(c, 4), cor: K.azul }, { n: '✕', t: 'NOT THE AIRPLANE', ini: k0(c, 4, 'None') - k0(c, 4), cor: K.vermelho }]} /></> },
-    { de: q(c, 5), img: ok('ocean_shield', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Numero x={110} y={240} v="6 DEC 2026" un="BACK IN THE WATER" op={pop(g, 4)} tam={120} /><Numero x={110} y={420} v="~7,500 KM²" un="LEFT IN THIS AREA" op={pop(g, 24)} tam={100} cor={AM} /></> },
+    { de: a, img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Tela g={g} op={0.95}><Barras g={g} max={130} itens={[{ t: '2014–2017 · AUSTRALIA-LED', v: 120, cor: K.azul, un: '~120,000 KM²', ini: q(c, 1) - a }, { t: '2018 · OCEAN INFINITY', v: 112, cor: K.azul, un: '100,000+ KM²', ini: q(c, 2) - a }, { t: '2025–26 · NEW DEAL', v: 7.6, cor: AM, un: '~7,600 KM²', ini: q(c, 4) - a }]} /></Tela> },
+    { de: q(c, 3), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Numero x={960} y={280} a="center" v="$70M" un="ONLY IF THEY FIND IT" op={pop(g, 4)} tam={180} cor={K.verde} /></> },
+    { de: q(c, 4), img: ok('sonar_cat3', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.25, 0.5, 0.5), gr: (g) => <><Fundo op={0.7} /><Passos x={110} y={240} f={g} op={1} itens={[{ n: '!', t: 'HUNDREDS OF TARGETS', ini: 4, cor: AM }, { n: '⚓', t: 'OLD SHIPWRECKS', ini: k0(c, 4, 'shipwrecks') - k0(c, 4), cor: K.azul }, { n: '✕', t: 'NOT THE AIRPLANE', ini: k0(c, 4, 'None') - k0(c, 4), cor: K.vermelho }]} /></> },
+    { de: q(c, 5), img: ok('ocean_shield', 'bati3d'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Numero x={110} y={240} v="6 DEC 2026" un="BACK IN THE WATER" op={pop(g, 4)} tam={120} /><Numero x={110} y={420} v="~7,500 KM²" un="LEFT IN THIS AREA" op={pop(g, 24)} tam={100} cor={AM} /></> },
   ]} />;
 };
 const Porque: React.FC<{ f: number }> = ({ f }) => {
   const c = 'porque', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: ok('area_v5', 'oqa_dec'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Manchete txt="SO WHY IS IT SO HARD?" op={pop(g, 2)} y={400} tam={100} /></> },
-    { de: q(c, 1), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.88} /><Passos x={110} y={220} f={g} op={1} itens={[{ n: '±', t: 'RING MEASUREMENT ERROR', ini: 4, cor: AM }, { n: '±', t: 'FUEL UNCERTAINTY', ini: k0(c, 1, 'fuel') - k0(c, 1), cor: AM }, { n: '?', t: 'DIVE OR GLIDE', ini: k0(c, 1, 'last minutes') - k0(c, 1), cor: K.vermelho }]} /></> },
-    { de: q(c, 2), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} /><Anel r={44} op={1} cor={K.vermelho} w={L(g, [0, 90], [12, 48])} /></Oceano></Svg> },
-    { de: q(c, 3), img: ok('bati3d', 'oqa_dec'), c0: cam(1.1, 0.5, 0.5), c1: cam(1.4, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Carimbo txt="YOU CAN FLY RIGHT PAST IT" op={pop(g, 10)} cor={AM} tam={66} y={380} /></> },
-    { de: q(c, 4), img: ok('area_drift', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.2, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="MAYBE ALREADY SEARCHED" sub="WHAT SOME EXPERTS NOW SUSPECT" op={pop(g, 6)} acento={AM} /></> },
+    { de: a, img: ok('area_v5', 'bati3d'), c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Manchete txt="SO WHY IS IT SO HARD?" op={pop(g, 2)} y={400} tam={100} /></> },
+    { de: q(c, 1), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.88} /><Passos x={110} y={220} f={g} op={1} itens={[{ n: '±', t: 'RING MEASUREMENT ERROR', ini: 4, cor: AM }, { n: '±', t: 'FUEL UNCERTAINTY', ini: k0(c, 1, 'fuel') - k0(c, 1), cor: AM }, { n: '?', t: 'DIVE OR GLIDE', ini: k0(c, 1, 'last minutes') - k0(c, 1), cor: K.vermelho }]} /></> },
+    { de: q(c, 2), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} /><Anel r={44} op={1} cor={K.vermelho} w={L(g, [0, 90], [12, 48])} /></Oceano></Svg> },
+    { de: q(c, 3), img: ok('bati3d', 'preto'), c0: cam(1.1, 0.5, 0.5), c1: cam(1.4, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Carimbo txt="YOU CAN FLY RIGHT PAST IT" op={pop(g, 10)} cor={AM} tam={66} y={380} /></> },
+    { de: q(c, 4), img: ok('area_drift', 'reuniao'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.2, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="MAYBE ALREADY SEARCHED" sub="WHAT SOME EXPERTS NOW SUSPECT" op={pop(g, 6)} acento={AM} /></> },
   ]} />;
 };
 const SeAchar: React.FC<{ f: number }> = ({ f }) => {
   const c = 'se_achar', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: ok('mro_zrh', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Manchete txt="ANYTHING LEFT TO READ?" op={pop(g, 2)} y={400} tam={96} /></> },
-    { de: q(c, 1), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><div style={{ position: 'absolute', left: 260, top: 260 }}><Linha ok={true} t="MASSIVE IMPACT" o={pop(g, 6)} /><Linha ok={true} t="INTENSE FIRE" o={pop(g, 24)} /><Linha ok={true} t="DEEP-OCEAN PRESSURE" o={pop(g, 42)} /></div><Rotulo x={1100} y={300} titulo="FLIGHT RECORDERS" sub="ARMOURED · INSULATED MEMORY" op={pop(g, 10)} acento={K.verde} /></> },
-    { de: q(c, 2), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Numero x={110} y={200} v="AF447" un="ATLANTIC · 2009" op={pop(g, 4)} tam={130} /><Numero x={110} y={400} v="~2 YEARS · ~4 KM" un="TO FIND IT" op={pop(g, 24)} tam={100} cor={AM} /></> },
-    { de: q(c, 3), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Carimbo txt="STILL READABLE" op={pop(g, 6)} cor={K.verde} tam={100} y={380} /></> },
-    { de: q(c, 4), img: ok('mro_cor', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <Fundo op={0.6} /> },
+    { de: a, img: ok('mro_zrh', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Manchete txt="ANYTHING LEFT TO READ?" op={pop(g, 2)} y={400} tam={96} /></> },
+    { de: q(c, 1), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><div style={{ position: 'absolute', left: 260, top: 260 }}><Linha ok={true} t="MASSIVE IMPACT" o={pop(g, 6)} /><Linha ok={true} t="INTENSE FIRE" o={pop(g, 24)} /><Linha ok={true} t="DEEP-OCEAN PRESSURE" o={pop(g, 42)} /></div><Rotulo x={1100} y={300} titulo="FLIGHT RECORDERS" sub="ARMOURED · INSULATED MEMORY" op={pop(g, 10)} acento={K.verde} /></> },
+    { de: q(c, 2), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Numero x={110} y={200} v="AF447" un="ATLANTIC · 2009" op={pop(g, 4)} tam={130} /><Numero x={110} y={400} v="~2 YEARS · ~4 KM" un="TO FIND IT" op={pop(g, 24)} tam={100} cor={AM} /></> },
+    { de: q(c, 3), img: 'preto', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <><Escurece op={0.9} /><Carimbo txt="STILL READABLE" op={pop(g, 6)} cor={K.verde} tam={100} y={380} /></> },
+    { de: q(c, 4), img: ok('mro_cor', 'preto'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <Fundo op={0.6} /> },
   ]} />;
 };
 const Final: React.FC<{ f: number }> = ({ f }) => {
@@ -802,7 +802,7 @@ const Final: React.FC<{ f: number }> = ({ f }) => {
   return <Planos f={f} fimCena={z + 20} planos={[
     { de: a, img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5), gr: (g) => <Svg><Oceano g={g}><Satelite g={g} />{R7.map((r, i) => <Anel key={i} r={r} op={0.5} />)}<Anel r={44} op={1} cor={K.vermelho} w={30} /></Oceano></Svg> },
     { de: q(c, 2), img: ok('bati3d', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Manchete txt={<>A LINE BECOMES A BAND<br /><span style={{ color: K.azul }}>THE DEEP DOES THE REST</span></>} op={pop(g, 4)} y={360} tam={90} /></> },
-    { de: q(c, 3), img: ok('auv', 'oqa_dec'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="THE ROBOTS ARE DOWN THERE NOW" op={pop(g, 6)} acento={AM} /></> },
+    { de: q(c, 3), img: ok('auv', 'p3c'), c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.5, 0.5), gr: (g) => <><Fundo op={0.6} /><Rotulo x={96} y={140} titulo="THE ROBOTS ARE DOWN THERE NOW" op={pop(g, 6)} acento={AM} /></> },
     { de: q(c, 4), img: 'oqa_dec', c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5),
       gr: (g) => <><AbsoluteFill style={{ background: 'rgba(5,7,10,.6)', opacity: L(g, [0, 15], [0, 1]) }} />
         <div style={{ position: 'absolute', top: 300, width: 1920, textAlign: 'center', opacity: pop(g, 20) }}>

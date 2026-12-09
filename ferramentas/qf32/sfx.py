@@ -25,7 +25,7 @@ for k,b in enumerate(T['blocos']):
     tt=np.arange(i1-i0)/sr; env=np.minimum(1,tt/1.5)*np.minimum(1,(i1-i0-np.arange(i1-i0))/sr/1.0)
     seg=np.zeros(i1-i0)
     for j,f0 in enumerate(prog[k%4]):
-        seg+=(0.045-0.011*j)*np.sin(2*np.pi*f0*tt+0.6*np.sin(2*np.pi*0.2*tt+j))+0.009*np.sin(2*np.pi*f0*2.003*tt)
+        seg+=(0.09-0.02*j)*np.sin(2*np.pi*f0*tt+0.6*np.sin(2*np.pi*0.2*tt+j))+0.009*np.sin(2*np.pi*f0*2.003*tt)
     out[i0:i1]+=seg*env
 # V8 de escapamento aberto: rpm(t) -> pulsos de explosão (4 por volta), irregular (comando bravo)
 def v8(a,z,rpm0,rpm1,g=.2,sub=0.0,ramp=None):
@@ -72,7 +72,7 @@ def clank(t0,g=.6):
 def gota(t0,g=.05):
     m=int(.08*sr); tt=np.arange(m)/sr; f=900+600*np.exp(-tt*40); soma(int(t0*sr),np.sin(2*np.pi*np.cumsum(f)/sr)*np.exp(-tt*50)*g)
 # --- cama: ruído de cabine grave contínuo (baixo) ---
-cab=lp(rng.standard_normal(n),0.02); cab/=np.abs(cab).max(); out+=cab*0.035
+cab=lp(rng.standard_normal(n),0.02); cab/=np.abs(cab).max(); out+=cab*0.10
 # --- jato: drone de turbofan ---
 def jato(a,z,g=.07,f=110):
     i0=int(a*sr); m=int((z-a)*sr)
