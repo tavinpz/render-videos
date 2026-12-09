@@ -151,10 +151,15 @@ def cena(d, n):
         p = f"{d}/cenas/{n:02d}.png"
         if not os.path.exists(p): p = f"{d}/cenas/{n:02d}.jpg"
         im = Image.open(p).convert("RGB")
+        # o Gemini às vezes desenha uma faixa clara vazia no topo ("área livre acima das cabeças"): corta (até 17% da altura)
+        g = np.asarray(im.convert("L")).astype(float); hh, ww = g.shape; cc = g[:, int(ww * .25):int(ww * .75)]; last = -1
+        for y in range(int(hh * .25)):
+            if cc[y].std() < 14 and cc[y].mean() > 195: last = y
+        if last > 40: im = im.crop((0, min(last + 3, int(hh * .17)), ww, hh))
         # recorta para a proporção do painel e guarda em 1,25x para o zoom ter definição
         r = PW / PH; w, h = im.size
         if w / h > r: nw = int(h * r); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
-        else: nh = int(w / r); im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+        else: nh = int(w / r); im = im.crop((0, 0, w, nh))
         big = im.resize((int(PW * 1.6), int(PH * 1.6)), Image.LANCZOS)
         bg = im.resize((W // 8, H // 8)).filter(ImageFilter.GaussianBlur(3)).resize((W, H), Image.BILINEAR)
         bg = Image.blend(bg, Image.new("RGB", (W, H), (20, 12, 10)), 0.45)
@@ -233,10 +238,10 @@ def legenda(im, s, prog):
 def carimbo(im, X, Y, palavra, prog):
     if prog <= 0: return
     s = 1.0 + 0.9 * (1 - eout(min(1, prog * 2.2))); a = int(255 * min(1, prog * 3))
-    fnt = F(ANTON, int(70 * s)); tmp = Image.new("RGBA", (int(520 * s), int(200 * s)), (0, 0, 0, 0)); dr = ImageDraw.Draw(tmp)
-    tw = dr.textlength(palavra, font=fnt); bw, bh = tw + 50 * s, 105 * s
+    fnt = F(ANTON, int(96 * s)); tmp = Image.new("RGBA", (int(700 * s), int(260 * s)), (0, 0, 0, 0)); dr = ImageDraw.Draw(tmp)
+    tw = dr.textlength(palavra, font=fnt); bw, bh = tw + 60 * s, 135 * s
     ox, oy = (tmp.width - bw) / 2, (tmp.height - bh) / 2
-    dr.rounded_rectangle([ox, oy, ox + bw, oy + bh], int(10 * s), outline=(210, 20, 30, a), width=int(9 * s))
+    dr.rounded_rectangle([ox, oy, ox + bw, oy + bh], int(12 * s), fill=(255, 255, 255, int(a * 0.85)), outline=(210, 20, 30, a), width=int(11 * s))
     dr.text((tmp.width / 2, tmp.height / 2 + 3 * s), palavra, font=fnt, fill=(210, 20, 30, a), anchor="mm")
     tmp = tmp.rotate(-12, resample=Image.BICUBIC, expand=True)
     im.paste(tmp, (int(X - tmp.width / 2), int(Y - tmp.height / 2)), tmp)
