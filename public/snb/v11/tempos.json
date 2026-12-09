@@ -1,5 +1,5 @@
 {
- "total": 787.623,
+ "total": 787.605,
  "blocos": [
   {
    "cena": "gancho",
@@ -457,7 +457,7 @@
    "et": null,
    "fonte": "Rio et al., 2015 · British Journal of Sports Medicine",
    "ini": 45.797,
-   "fim": 136.67,
+   "fim": 136.642,
    "falas": [
     {
      "t": 45.797,
@@ -639,11 +639,11 @@
     },
     {
      "t": 73.093,
-     "d": 2.076,
-     "txt": "It looks like nothing. Here's why it isn't.",
+     "d": 2.048,
+     "txt": "It looks too easy. Here's why it isn't.",
      "v": {
       "icone": null,
-      "big": "LOOKS LIKE NOTHING",
+      "big": "LOOKS TOO EASY",
       "sub": null,
       "num": null,
       "lista": null,
@@ -677,7 +677,7 @@
      }
     },
     {
-     "t": 75.59,
+     "t": 75.562,
      "d": 8.93,
      "txt": "In 2015, researchers in Australia took volleyball players with painful knee tendons, the kind of pain that hits on stairs and jumps.",
      "v": {
@@ -713,7 +713,7 @@
      }
     },
     {
-     "t": 84.939,
+     "t": 84.911,
      "d": 5.069,
      "txt": "One day they did a heavy hold on a leg machine. Five holds, forty five seconds each.",
      "v": {
@@ -740,7 +740,7 @@
      }
     },
     {
-     "t": 90.429,
+     "t": 90.401,
      "d": 2.944,
      "txt": "Another day they lifted the same muscles, normal reps.",
      "v": {
@@ -767,7 +767,7 @@
      }
     },
     {
-     "t": 93.792,
+     "t": 93.764,
      "d": 4.278,
      "txt": "Before the holds, their pain on a one leg squat was about seven out of ten.",
      "v": {
@@ -798,7 +798,7 @@
      }
     },
     {
-     "t": 98.49,
+     "t": 98.462,
      "d": 2.102,
      "txt": "Right after the holds, it was almost zero.",
      "v": {
@@ -830,7 +830,7 @@
      }
     },
     {
-     "t": 101.012,
+     "t": 100.984,
      "d": 6.176,
      "txt": "And it stayed down for at least forty five minutes. The lifting session helped less, and the effect didn't last.",
      "v": {
@@ -872,7 +872,7 @@
      }
     },
     {
-     "t": 107.608,
+     "t": 107.58,
      "d": 5.94,
      "txt": "Their legs even got stronger in the same session, because the pain had stopped putting the brakes on the muscle.",
      "v": {
@@ -913,7 +913,7 @@
      }
     },
     {
-     "t": 113.968,
+     "t": 113.94,
      "d": 7.99,
      "txt": "Now, one honest note. Later studies with more people found a smaller effect, and some found lifting slowly works about as well.",
      "v": {
@@ -940,7 +940,7 @@
      }
     },
     {
-     "t": 122.378,
+     "t": 122.35,
      "d": 7.729,
      "txt": "So the wall hold isn't magic. It's a switch. It quiets the pain enough that he can do the work that actually rebuilds the tendon.",
      "v": {
@@ -976,7 +976,7 @@
      }
     },
     {
-     "t": 130.527,
+     "t": 130.499,
      "d": 5.224,
      "txt": "And that work is exercise number two. But first, you need to know what you're actually training.",
      "v": {
@@ -1023,11 +1023,11 @@
    "cena": "tendao",
    "et": null,
    "fonte": "Miller et al., 2005 · Journal of Physiology · Magnusson, Langberg & Kjaer, 2010 · Nature Reviews Rheumatology",
-   "ini": 136.67,
-   "fim": 210.45,
+   "ini": 136.642,
+   "fim": 210.422,
    "falas": [
     {
-     "t": 136.67,
+     "t": 136.642,
      "d": 3.281,
      "txt": "A tendon is a cable. Muscle on one end, bone on the other.",
      "v": {
@@ -1071,7 +1071,7 @@
      }
     },
     {
-     "t": 140.371,
+     "t": 140.343,
      "d": 2.663,
      "txt": "Every pound your muscle pulls has to travel through it.",
      "v": {
@@ -1115,7 +1115,7 @@
      }
     },
     {
-     "t": 143.454,
+     "t": 143.426,
      "d": 4.356,
      "txt": "Muscle is full of blood. It adapts in weeks. You feel the pump the same day.",
      "v": {
@@ -1157,7 +1157,7 @@
      }
     },
     {
-     "t": 148.23,
+     "t": 148.202,
      "d": 4.803,
      "txt": "A tendon is mostly packed collagen with very little blood. It adapts in months.",
      "v": {
@@ -1199,7 +1199,7 @@
      }
     },
     {
-     "t": 153.453,
+     "t": 153.425,
      "d": 2.636,
      "txt": "Here's what happens inside it after a hard session.",
      "v": {
@@ -1235,7 +1235,7 @@
      }
     },
     {
-     "t": 156.509,
+     "t": 156.481,
      "d": 7.43,
      "txt": "In 2005, a team in Copenhagen measured collagen production in the knee tendon after one hour of exercise.",
      "v": {
@@ -1271,7 +1271,7 @@
      }
     },
     {
-     "t": 164.359,
+     "t": 164.331,
      "d": 3.0,
      "txt": "It roughly doubled. And it stayed up for about three days.",
      "v": {
@@ -1313,7 +1313,7 @@
      }
     },
     {
-     "t": 167.779,
+     "t": 167.751,
      "d": 5.701,
      "txt": "Sounds great. But the same research group found the tendon also breaks down more collagen first.",
      "v": {
@@ -1355,7 +1355,7 @@
      }
     },
     {
-     "t": 173.9,
+     "t": 173.872,
      "d": 6.701,
      "txt": "For the first day or so after a hard session, the tendon is actually behind. It only comes out ahead after that.",
      "v": {
@@ -1397,7 +1397,7 @@
      }
     },
     {
-     "t": 181.021,
+     "t": 180.993,
      "d": 5.545,
      "txt": "Now picture a guy in his forties who trains hard every day, the same knees, the same elbows.",
      "v": {
@@ -1433,7 +1433,7 @@
      }
     },
     {
-     "t": 186.987,
+     "t": 186.959,
      "d": 5.085,
      "txt": "His muscles recover overnight. His tendons never get to the part where they come out ahead.",
      "v": {
@@ -1475,7 +1475,7 @@
      }
     },
     {
-     "t": 192.491,
+     "t": 192.463,
      "d": 3.091,
      "txt": "That's the knee on the stairs. That's the elbow on the coffee cup.",
      "v": {
@@ -1516,7 +1516,7 @@
      }
     },
     {
-     "t": 196.002,
+     "t": 195.974,
      "d": 5.016,
      "txt": "And after forty it gets harder, because everything about that repair job slows down.",
      "v": {
@@ -1543,7 +1543,7 @@
      }
     },
     {
-     "t": 201.438,
+     "t": 201.41,
      "d": 7.892,
      "txt": "So he didn't need more muscle. He needed exercises that load the cable hard, slowly, and then leave it alone long enough to rebuild.",
      "v": {
@@ -1584,11 +1584,11 @@
    "cena": "cabo",
    "et": null,
    "fonte": "Bojsen-Møller et al., 2005 · Journal of Applied Physiology",
-   "ini": 210.45,
-   "fim": 279.315,
+   "ini": 210.422,
+   "fim": 279.102,
    "falas": [
     {
-     "t": 210.45,
+     "t": 210.422,
      "d": 3.126,
      "txt": "Now back to the tug of war. Why would a lighter guy win it?",
      "v": {
@@ -1624,7 +1624,7 @@
      }
     },
     {
-     "t": 213.996,
+     "t": 213.968,
      "d": 3.964,
      "txt": "Think about pulling a car with a rope versus pulling it with a bungee cord.",
      "v": {
@@ -1666,7 +1666,7 @@
      }
     },
     {
-     "t": 218.379,
+     "t": 218.351,
      "d": 5.366,
      "txt": "With the bungee, your first second of effort goes into stretching the cord. The car barely moves.",
      "v": {
@@ -1693,7 +1693,7 @@
      }
     },
     {
-     "t": 224.165,
+     "t": 224.137,
      "d": 3.655,
      "txt": "A soft tendon is a bit of a bungee. A stiff tendon is a rope.",
      "v": {
@@ -1737,7 +1737,7 @@
      }
     },
     {
-     "t": 228.24,
+     "t": 228.212,
      "d": 8.619,
      "txt": "In 2005, Danish researchers measured how stiff the knee tendons of strong young men were, and how fast those men could produce force.",
      "v": {
@@ -1773,7 +1773,7 @@
      }
     },
     {
-     "t": 237.279,
+     "t": 237.251,
      "d": 5.885,
      "txt": "The men with stiffer tendons were faster at producing force. The muscle's pull reached the bone sooner.",
      "v": {
@@ -1815,7 +1815,7 @@
      }
     },
     {
-     "t": 243.584,
+     "t": 243.556,
      "d": 7.961,
      "txt": "That's the strength you use in real life. Catching yourself when you trip. Grabbing a box before it slips. Holding on when someone pulls.",
      "v": {
@@ -1849,7 +1849,7 @@
      }
     },
     {
-     "t": 251.965,
+     "t": 251.937,
      "d": 2.886,
      "txt": "Not a slow one rep max. A fast, sudden pull.",
      "v": {
@@ -1876,7 +1876,7 @@
      }
     },
     {
-     "t": 255.27,
+     "t": 255.242,
      "d": 7.077,
      "txt": "And after forty, tendons tend to get softer when they stop getting heavy work. The bungee gets longer every year you sit.",
      "v": {
@@ -1897,8 +1897,11 @@
       "c": null,
       "obj": null,
       "face": null,
-      "zoom": null,
-      "foco": null,
+      "zoom": 1.1,
+      "foco": [
+       520,
+       500
+      ],
       "arte": [
        {
         "s": "r_dor",
@@ -1910,9 +1913,53 @@
      }
     },
     {
-     "t": 262.768,
-     "d": 11.458,
-     "txt": "The good news is that the cable still listens. In a study of men and women around seventy four, fourteen weeks of heavy leg training made their knee tendons about sixty five percent stiffer.",
+     "t": 262.74,
+     "d": 2.351,
+     "txt": "The good news is that the cable still listens.",
+     "v": {
+      "icone": null,
+      "big": "THE CABLE STILL LISTENS",
+      "sub": null,
+      "num": null,
+      "lista": null,
+      "cart": null,
+      "rank": null,
+      "barras": null,
+      "anel": null,
+      "brilho": null,
+      "figs": null,
+      "mao": null,
+      "aviso": null,
+      "bigy": 1,
+      "c": 1,
+      "obj": null,
+      "face": null,
+      "zoom": 1.1,
+      "foco": [
+       760,
+       700
+      ],
+      "arte": [
+       {
+        "s": "m_joelho",
+        "x": 960,
+        "h": 1080,
+        "base": 1080,
+        "ar": 1.78,
+        "ja": 1,
+        "pulso": [
+         0.4,
+         0.68,
+         240
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "t": 265.51,
+     "d": 8.501,
+     "txt": "In a study of men and women around seventy four, fourteen weeks of heavy leg training made their knee tendons about sixty five percent stiffer.",
      "v": {
       "icone": null,
       "big": null,
@@ -1937,11 +1984,12 @@
       "face": null,
       "zoom": null,
       "foco": null,
-      "arte": null
+      "arte": null,
+      "imp": 1
      }
     },
     {
-     "t": 274.646,
+     "t": 274.432,
      "d": 3.55,
      "txt": "At seventy four. So at forty five, you are not too late. You're early.",
      "v": {
@@ -1975,11 +2023,11 @@
    "cena": "ex2_split",
    "et": null,
    "fonte": "Kongsgaard et al., 2009 · Scandinavian Journal of Medicine & Science in Sports",
-   "ini": 279.315,
-   "fim": 369.452,
+   "ini": 279.102,
+   "fim": 369.239,
    "falas": [
     {
-     "t": 279.315,
+     "t": 279.102,
      "d": 2.037,
      "txt": "Exercise two. The slow split squat.",
      "v": {
@@ -2015,7 +2063,7 @@
      }
     },
     {
-     "t": 281.772,
+     "t": 281.559,
      "d": 6.341,
      "txt": "One foot forward, one foot back. Lower yourself for three full seconds. Push back up for three full seconds.",
      "v": {
@@ -2059,7 +2107,7 @@
      }
     },
     {
-     "t": 288.533,
+     "t": 288.319,
      "d": 2.845,
      "txt": "No bouncing at the bottom. No rushing at the top.",
      "v": {
@@ -2101,7 +2149,7 @@
      }
     },
     {
-     "t": 291.798,
+     "t": 291.584,
      "d": 3.431,
      "txt": "This one comes from a study that should be more famous than it is.",
      "v": {
@@ -2128,7 +2176,7 @@
      }
     },
     {
-     "t": 295.649,
+     "t": 295.435,
      "d": 6.01,
      "txt": "In Denmark, thirty nine men with long term knee tendon pain were split into three groups for twelve weeks.",
      "v": {
@@ -2164,7 +2212,7 @@
      }
     },
     {
-     "t": 302.079,
+     "t": 301.866,
      "d": 1.78,
      "txt": "One group got steroid injections.",
      "v": {
@@ -2196,7 +2244,7 @@
      }
     },
     {
-     "t": 304.279,
+     "t": 304.066,
      "d": 4.293,
      "txt": "One group did a popular rehab exercise, squats on a slanted board.",
      "v": {
@@ -2229,7 +2277,7 @@
      }
     },
     {
-     "t": 308.992,
+     "t": 308.778,
      "d": 7.518,
      "txt": "And one group did heavy, slow lifting. Squats and leg presses, three seconds down, three seconds up, three times a week.",
      "v": {
@@ -2263,7 +2311,7 @@
      }
     },
     {
-     "t": 316.93,
+     "t": 316.716,
      "d": 3.553,
      "txt": "At twelve weeks, the injections and the slow lifting both looked good.",
      "v": {
@@ -2305,7 +2353,7 @@
      }
     },
     {
-     "t": 320.903,
+     "t": 320.689,
      "d": 1.752,
      "txt": "Six months later, the picture split.",
      "v": {
@@ -2333,7 +2381,7 @@
      }
     },
     {
-     "t": 323.275,
+     "t": 323.061,
      "d": 2.136,
      "txt": "The injection group had gotten worse again.",
      "v": {
@@ -2375,7 +2423,7 @@
      }
     },
     {
-     "t": 325.831,
+     "t": 325.617,
      "d": 4.712,
      "txt": "The heavy slow group had kept their results. And they were the most satisfied of the three.",
      "v": {
@@ -2417,7 +2465,7 @@
      }
     },
     {
-     "t": 330.963,
+     "t": 330.75,
      "d": 7.434,
      "txt": "And when the scientists looked inside the tendon, only the slow group showed signs that the collagen was actually being rebuilt.",
      "v": {
@@ -2458,7 +2506,7 @@
      }
     },
     {
-     "t": 338.817,
+     "t": 338.604,
      "d": 3.505,
      "txt": "That's the difference between quieting the pain and fixing the cable.",
      "v": {
@@ -2500,7 +2548,7 @@
      }
     },
     {
-     "t": 342.742,
+     "t": 342.528,
      "d": 5.263,
      "txt": "Front shin roughly vertical, back knee almost touching the floor, and your weight on the front heel.",
      "v": {
@@ -2544,7 +2592,7 @@
      }
     },
     {
-     "t": 348.425,
+     "t": 348.212,
      "d": 5.565,
      "txt": "Hold a chair if your balance isn't there yet. Balance is not what we're training here. The tendon is.",
      "v": {
@@ -2571,7 +2619,7 @@
      }
     },
     {
-     "t": 354.411,
+     "t": 354.197,
      "d": 6.655,
      "txt": "At home, he does it with a backpack full of books. When fifteen slow reps per leg feel easy, he adds a book.",
      "v": {
@@ -2612,7 +2660,7 @@
      }
     },
     {
-     "t": 361.486,
+     "t": 361.272,
      "d": 2.905,
      "txt": "Three sets. Three days a week. Never two days in a row.",
      "v": {
@@ -2658,7 +2706,7 @@
      }
     },
     {
-     "t": 364.81,
+     "t": 364.597,
      "d": 3.722,
      "txt": "Remember the three day repair window. This is where he respects it.",
      "v": {
@@ -2691,11 +2739,11 @@
    "cena": "ex3_degrau",
    "et": null,
    "fonte": "Alfredson et al., 1998 · American Journal of Sports Medicine",
-   "ini": 369.452,
-   "fim": 462.971,
+   "ini": 369.239,
+   "fim": 462.758,
    "falas": [
     {
-     "t": 369.452,
+     "t": 369.239,
      "d": 4.483,
      "txt": "Exercise three is for the tendon that ends most middle aged sports careers.",
      "v": {
@@ -2722,7 +2770,7 @@
      }
     },
     {
-     "t": 374.355,
+     "t": 374.141,
      "d": 0.839,
      "txt": "The Achilles.",
      "v": {
@@ -2767,7 +2815,7 @@
      }
     },
     {
-     "t": 375.814,
+     "t": 375.601,
      "d": 8.804,
      "txt": "Stand on the edge of a step on the balls of your feet. Rise up on both feet. Then shift onto one foot, and lower your heel below the step, slowly.",
      "v": {
@@ -2803,7 +2851,7 @@
      }
     },
     {
-     "t": 385.039,
+     "t": 384.825,
      "d": 2.355,
      "txt": "Up on two. Down on one. That's the whole trick.",
      "v": {
@@ -2847,7 +2895,7 @@
      }
     },
     {
-     "t": 387.814,
+     "t": 387.6,
      "d": 6.939,
      "txt": "In 1998, a Swedish surgeon tried this on fifteen recreational runners with chronic Achilles pain.",
      "v": {
@@ -2883,7 +2931,7 @@
      }
     },
     {
-     "t": 395.173,
+     "t": 394.96,
      "d": 1.756,
      "txt": "Their average age was forty four.",
      "v": {
@@ -2915,7 +2963,7 @@
      }
     },
     {
-     "t": 397.349,
+     "t": 397.136,
      "d": 2.513,
      "txt": "These were people who were all waiting for surgery.",
      "v": {
@@ -2942,7 +2990,7 @@
      }
     },
     {
-     "t": 400.282,
+     "t": 400.068,
      "d": 7.659,
      "txt": "Three sets of fifteen, knee straight and knee bent, twice a day, for twelve weeks. And they were told to keep going even if it hurt a little.",
      "v": {
@@ -2977,7 +3025,7 @@
      }
     },
     {
-     "t": 408.361,
+     "t": 408.147,
      "d": 7.278,
      "txt": "Why the bent knee too? With the knee bent, the deeper calf muscle does more of the work, and it pulls on the same tendon from a different angle.",
      "v": {
@@ -3021,7 +3069,7 @@
      }
     },
     {
-     "t": 416.059,
+     "t": 415.845,
      "d": 3.655,
      "txt": "After twelve weeks, all fifteen were back to running at their old level.",
      "v": {
@@ -3052,7 +3100,7 @@
      }
     },
     {
-     "t": 420.134,
+     "t": 419.92,
      "d": 5.832,
      "txt": "The comparison group, treated the usual way, didn't get better. All of them ended up having the surgery.",
      "v": {
@@ -3094,7 +3142,7 @@
      }
     },
     {
-     "t": 426.386,
+     "t": 426.172,
      "d": 7.244,
      "txt": "It was a small study, and the patients weren't randomly assigned. But it changed how Achilles pain is treated around the world.",
      "v": {
@@ -3121,7 +3169,7 @@
      }
     },
     {
-     "t": 434.049,
+     "t": 433.836,
      "d": 1.728,
      "txt": "Why does the lowering matter so much?",
      "v": {
@@ -3148,7 +3196,7 @@
      }
     },
     {
-     "t": 436.198,
+     "t": 435.984,
      "d": 6.928,
      "txt": "Because when you lower slowly, the tendon is stretched under load for the whole movement, not just jolted for a split second.",
      "v": {
@@ -3192,7 +3240,7 @@
      }
     },
     {
-     "t": 443.546,
+     "t": 443.332,
      "d": 8.234,
      "txt": "A review of the tendon studies found the same rule over and over. The load has to be heavy. The type of movement matters a lot less.",
      "v": {
@@ -3228,7 +3276,7 @@
      }
     },
     {
-     "t": 452.2,
+     "t": 451.987,
      "d": 4.417,
      "txt": "Holding, lowering, lifting. If it's heavy enough and long enough, the tendon listens.",
      "v": {
@@ -3263,7 +3311,7 @@
      }
     },
     {
-     "t": 457.037,
+     "t": 456.824,
      "d": 5.014,
      "txt": "He started with both feet on the way down, and only moved to one foot after three weeks.",
      "v": {
@@ -3305,11 +3353,11 @@
    "cena": "virada",
    "et": null,
    "fonte": null,
-   "ini": 462.971,
-   "fim": 519.036,
+   "ini": 462.758,
+   "fim": 518.822,
    "falas": [
     {
-     "t": 462.971,
+     "t": 462.758,
      "d": 2.655,
      "txt": "Now here's the part most tendon videos leave out.",
      "v": {
@@ -3337,7 +3385,7 @@
      }
     },
     {
-     "t": 466.046,
+     "t": 465.833,
      "d": 7.215,
      "txt": "You've probably seen it online. Holds make you stronger than lifting. Just hold a position and your tendons turn to steel.",
      "v": {
@@ -3373,7 +3421,7 @@
      }
     },
     {
-     "t": 473.681,
+     "t": 473.467,
      "d": 0.946,
      "txt": "That's half true.",
      "v": {
@@ -3400,7 +3448,7 @@
      }
     },
     {
-     "t": 475.247,
+     "t": 475.033,
      "d": 6.871,
      "txt": "Holds are great for pain. Holds can make tendons stiffer. But a hold that's too easy does almost nothing for the cable.",
      "v": {
@@ -3442,7 +3490,7 @@
      }
     },
     {
-     "t": 482.537,
+     "t": 482.324,
      "d": 5.792,
      "txt": "The wall hold works for his pain because it's hard. By forty five seconds his legs are shaking.",
      "v": {
@@ -3479,7 +3527,7 @@
      }
     },
     {
-     "t": 488.75,
+     "t": 488.536,
      "d": 5.944,
      "txt": "If you can hold it for three minutes while scrolling your phone, it stopped being tendon training a long time ago.",
      "v": {
@@ -3506,7 +3554,7 @@
      }
     },
     {
-     "t": 495.114,
+     "t": 494.9,
      "d": 8.508,
      "txt": "And a lot of those videos never tell you where a number comes from. Here, every study is on screen and in the description, so you can check it yourself.",
      "v": {
@@ -3533,7 +3581,7 @@
      }
     },
     {
-     "t": 504.042,
+     "t": 503.828,
      "d": 2.784,
      "txt": "The rule from every study in this video is the same.",
      "v": {
@@ -3560,7 +3608,7 @@
      }
     },
     {
-     "t": 507.246,
+     "t": 507.032,
      "d": 6.109,
      "txt": "Heavy enough that you can't do it forever. Slow enough that the tendon feels it the whole time. And then rest.",
      "v": {
@@ -3595,7 +3643,7 @@
      }
     },
     {
-     "t": 513.775,
+     "t": 513.561,
      "d": 4.341,
      "txt": "That's also why he didn't quit lifting completely. He quit lifting fast.",
      "v": {
@@ -3637,11 +3685,11 @@
    "cena": "ex4_toalha",
    "et": null,
    "fonte": "Tyler et al., 2010 · Journal of Shoulder and Elbow Surgery",
-   "ini": 519.036,
-   "fim": 586.827,
+   "ini": 518.822,
+   "fim": 586.81,
    "falas": [
     {
-     "t": 519.036,
+     "t": 518.822,
      "d": 2.66,
      "txt": "Which brings us to the elbow, and exercise four.",
      "v": {
@@ -3682,7 +3730,7 @@
      }
     },
     {
-     "t": 522.116,
+     "t": 521.902,
      "d": 9.445,
      "txt": "That pain on the outside of the elbow when you grab a cup or turn a doorknob has a name. Tennis elbow. Most people who get it have never played tennis.",
      "v": {
@@ -3709,7 +3757,7 @@
      }
     },
     {
-     "t": 531.981,
+     "t": 531.767,
      "d": 5.146,
      "txt": "It's a tendon problem, right where the forearm muscles that lift your wrist attach to the bone.",
      "v": {
@@ -3753,7 +3801,7 @@
      }
     },
     {
-     "t": 537.547,
+     "t": 537.333,
      "d": 3.838,
      "txt": "Grab a rolled up towel with both hands, arms straight out in front of you.",
      "v": {
@@ -3789,9 +3837,9 @@
      }
     },
     {
-     "t": 541.805,
-     "d": 6.87,
-     "txt": "Twist it hard, like you're wringing out water. Then, slowly, let the sore side untwist, over about four seconds.",
+     "t": 541.592,
+     "d": 7.066,
+     "txt": "Twist it hard, as if you're wringing out water. Then, slowly, let the sore side untwist, over about four seconds.",
      "v": {
       "icone": null,
       "big": null,
@@ -3833,7 +3881,7 @@
      }
     },
     {
-     "t": 549.096,
+     "t": 549.078,
      "d": 4.855,
      "txt": "It's a free version of an exercise tested in 2010 with a rubber bar.",
      "v": {
@@ -3869,7 +3917,7 @@
      }
     },
     {
-     "t": 554.371,
+     "t": 554.353,
      "d": 7.254,
      "txt": "Twenty one people with chronic tennis elbow. All got the usual therapy. Half also did this slow twist every day.",
      "v": {
@@ -3911,7 +3959,7 @@
      }
     },
     {
-     "t": 562.044,
+     "t": 562.027,
      "d": 4.975,
      "txt": "The twist group improved much more. Less pain, less tenderness, and a stronger wrist.",
      "v": {
@@ -3953,7 +4001,7 @@
      }
     },
     {
-     "t": 567.44,
+     "t": 567.422,
      "d": 5.454,
      "txt": "Same pattern again. Not a quick squeeze. A long, controlled stretch of the tendon under load.",
      "v": {
@@ -3997,7 +4045,7 @@
      }
     },
     {
-     "t": 573.314,
+     "t": 573.297,
      "d": 6.778,
      "txt": "Try to keep the sore elbow as straight as you can. Bending it takes the load off the exact spot you're trying to train.",
      "v": {
@@ -4024,7 +4072,7 @@
      }
     },
     {
-     "t": 580.512,
+     "t": 580.495,
      "d": 5.395,
      "txt": "Three sets of fifteen. If the pain goes above a four out of ten during the set, twist softer.",
      "v": {
@@ -4057,11 +4105,11 @@
    "cena": "linha_tempo",
    "et": null,
    "fonte": null,
-   "ini": 586.827,
-   "fim": 624.219,
+   "ini": 586.81,
+   "fim": 624.201,
    "falas": [
     {
-     "t": 586.827,
+     "t": 586.81,
      "d": 1.584,
      "txt": "So what should you expect, and when?",
      "v": {
@@ -4088,7 +4136,7 @@
      }
     },
     {
-     "t": 588.832,
+     "t": 588.814,
      "d": 2.034,
      "txt": "The studies give a pretty clear timeline.",
      "v": {
@@ -4133,7 +4181,7 @@
      }
     },
     {
-     "t": 591.286,
+     "t": 591.268,
      "d": 6.237,
      "txt": "Weeks one and two: the pain gets quieter. That's mostly the wall hold and your nervous system, not new tendon.",
      "v": {
@@ -4165,7 +4213,7 @@
      }
     },
     {
-     "t": 597.943,
+     "t": 597.926,
      "d": 6.664,
      "txt": "Weeks four to six: you feel stronger. Stairs feel lighter. That's your muscles and your nerves getting better at the job.",
      "v": {
@@ -4198,7 +4246,7 @@
      }
     },
     {
-     "t": 605.028,
+     "t": 605.01,
      "d": 7.987,
      "txt": "Week twelve and beyond: this is when the cable itself starts to change. Stiffer. Thicker in some studies. Better at passing force.",
      "v": {
@@ -4233,7 +4281,7 @@
      }
     },
     {
-     "t": 613.435,
+     "t": 613.417,
      "d": 6.05,
      "txt": "Notice the trap. The two things you can feel come first. The thing that actually protects you comes last.",
      "v": {
@@ -4260,7 +4308,7 @@
      }
     },
     {
-     "t": 619.904,
+     "t": 619.886,
      "d": 3.195,
      "txt": "Which is why most people quit right before it starts working.",
      "v": {
@@ -4300,11 +4348,11 @@
    "cena": "erros",
    "et": null,
    "fonte": "Silbernagel et al., 2007 · American Journal of Sports Medicine",
-   "ini": 624.219,
-   "fim": 681.11,
+   "ini": 624.201,
+   "fim": 681.092,
    "falas": [
     {
-     "t": 624.219,
+     "t": 624.201,
      "d": 3.81,
      "txt": "Before you start, here are the three mistakes that bring the pain right back.",
      "v": {
@@ -4331,7 +4379,7 @@
      }
     },
     {
-     "t": 628.448,
+     "t": 628.431,
      "d": 2.184,
      "txt": "Mistake one. Stopping when the pain stops.",
      "v": {
@@ -4367,7 +4415,7 @@
      }
     },
     {
-     "t": 631.052,
+     "t": 631.035,
      "d": 6.496,
      "txt": "The wall hold can make the pain fade in days. The cable underneath hasn't changed yet. That takes months.",
      "v": {
@@ -4409,7 +4457,7 @@
      }
     },
     {
-     "t": 637.968,
+     "t": 637.951,
      "d": 4.534,
      "txt": "Quit at week three, and the tendon is exactly as weak as before, just quieter.",
      "v": {
@@ -4436,7 +4484,7 @@
      }
     },
     {
-     "t": 642.922,
+     "t": 642.904,
      "d": 2.071,
      "txt": "Mistake two. Waiting for zero pain.",
      "v": {
@@ -4463,7 +4511,7 @@
      }
     },
     {
-     "t": 645.413,
+     "t": 645.395,
      "d": 8.453,
      "txt": "A Swedish team tested a simple rule with Achilles patients. Some pain during the exercise is fine, up to about five out of ten.",
      "v": {
@@ -4499,7 +4547,7 @@
      }
     },
     {
-     "t": 654.286,
+     "t": 654.268,
      "d": 6.069,
      "txt": "What matters is the next morning. If the pain and stiffness are back to normal by then, the load was right.",
      "v": {
@@ -4530,7 +4578,7 @@
      }
     },
     {
-     "t": 660.775,
+     "t": 660.757,
      "d": 4.627,
      "txt": "The patients who kept training with that rule did just as well as the ones who rested.",
      "v": {
@@ -4572,7 +4620,7 @@
      }
     },
     {
-     "t": 665.822,
+     "t": 665.805,
      "d": 4.255,
      "txt": "So you're not looking for no pain. You're looking for pain that settles overnight.",
      "v": {
@@ -4599,7 +4647,7 @@
      }
     },
     {
-     "t": 670.497,
+     "t": 670.48,
      "d": 3.48,
      "txt": "Mistake three. Doing all four exercises hard, every day.",
      "v": {
@@ -4626,7 +4674,7 @@
      }
     },
     {
-     "t": 674.398,
+     "t": 674.38,
      "d": 5.592,
      "txt": "That's the guy from the gym again, just in a living room. The cables never get their three days.",
      "v": {
@@ -4668,11 +4716,11 @@
    "cena": "semana",
    "et": null,
    "fonte": null,
-   "ini": 681.11,
-   "fim": 728.842,
+   "ini": 681.092,
+   "fim": 728.824,
    "falas": [
     {
-     "t": 681.11,
+     "t": 681.092,
      "d": 3.535,
      "txt": "So here's his week. The whole thing takes about twenty minutes a day.",
      "v": {
@@ -4708,7 +4756,7 @@
      }
     },
     {
-     "t": 685.064,
+     "t": 685.046,
      "d": 4.693,
      "txt": "Every day: the wall hold. Five times forty five seconds. And the towel twist.",
      "v": {
@@ -4742,7 +4790,7 @@
      }
     },
     {
-     "t": 690.177,
+     "t": 690.16,
      "d": 4.069,
      "txt": "Monday, Wednesday, Friday: slow split squats and slow heel drops.",
      "v": {
@@ -4788,7 +4836,7 @@
      }
     },
     {
-     "t": 694.666,
+     "t": 694.649,
      "d": 5.66,
      "txt": "Tuesday and Thursday the cables rest. That's not lazy. That's the part where they come out ahead.",
      "v": {
@@ -4815,7 +4863,7 @@
      }
     },
     {
-     "t": 700.746,
+     "t": 700.729,
      "d": 5.296,
      "txt": "And when the wall hold gets easy, he does it on one leg, with the other foot just off the floor.",
      "v": {
@@ -4842,7 +4890,7 @@
      }
     },
     {
-     "t": 706.463,
+     "t": 706.445,
      "d": 4.348,
      "txt": "And one rule he never breaks. He adds load slower than his muscles want to.",
      "v": {
@@ -4883,7 +4931,7 @@
      }
     },
     {
-     "t": 711.231,
+     "t": 711.213,
      "d": 4.688,
      "txt": "His muscles felt ready to go heavier after two weeks. His tendons needed months.",
      "v": {
@@ -4925,7 +4973,7 @@
      }
     },
     {
-     "t": 716.339,
+     "t": 716.321,
      "d": 4.794,
      "txt": "Every study here lasted at least twelve weeks. That's the minimum, not the finish line.",
      "v": {
@@ -4956,7 +5004,7 @@
      }
     },
     {
-     "t": 721.553,
+     "t": 721.535,
      "d": 6.369,
      "txt": "One warning. If a tendon is swollen, hot, or has hurt for more than a few weeks, get it checked before you load it.",
      "v": {
@@ -4989,11 +5037,11 @@
    "cena": "resumo",
    "et": null,
    "fonte": null,
-   "ini": 728.842,
-   "fim": 756.611,
+   "ini": 728.824,
+   "fim": 756.594,
    "falas": [
     {
-     "t": 728.842,
+     "t": 728.824,
      "d": 2.677,
      "txt": "Quick recap of the four, so you can screenshot this.",
      "v": {
@@ -5020,7 +5068,7 @@
      }
     },
     {
-     "t": 731.939,
+     "t": 731.921,
      "d": 4.92,
      "txt": "One. The wall hold, for knee pain. Five times forty five seconds, every day.",
      "v": {
@@ -5056,7 +5104,7 @@
      }
     },
     {
-     "t": 737.279,
+     "t": 737.261,
      "d": 6.291,
      "txt": "Two. The slow split squat, to rebuild the knee tendon. Three seconds down, three up, three days a week.",
      "v": {
@@ -5092,7 +5140,7 @@
      }
     },
     {
-     "t": 743.99,
+     "t": 743.973,
      "d": 3.746,
      "txt": "Three. Slow heel drops, for the Achilles. Up on two, down on one.",
      "v": {
@@ -5128,7 +5176,7 @@
      }
     },
     {
-     "t": 748.156,
+     "t": 748.139,
      "d": 3.63,
      "txt": "Four. The towel twist, for the elbow. Twist hard, untwist slow.",
      "v": {
@@ -5164,7 +5212,7 @@
      }
     },
     {
-     "t": 752.207,
+     "t": 752.189,
      "d": 3.285,
      "txt": "Heavy enough to be hard. Slow enough to feel it. And then rest.",
      "v": {
@@ -5205,11 +5253,11 @@
    "cena": "final",
    "et": null,
    "fonte": null,
-   "ini": 756.611,
-   "fim": 783.623,
+   "ini": 756.594,
+   "fim": 783.605,
    "falas": [
     {
-     "t": 756.611,
+     "t": 756.594,
      "d": 1.759,
      "txt": "Want a quick check on your own tendons?",
      "v": {
@@ -5245,7 +5293,7 @@
      }
     },
     {
-     "t": 758.79,
+     "t": 758.772,
      "d": 4.531,
      "txt": "Do the wall hold right now. Knees at a right angle. Time it until your legs shake.",
      "v": {
@@ -5285,7 +5333,7 @@
      }
     },
     {
-     "t": 763.741,
+     "t": 763.724,
      "d": 6.137,
      "txt": "Comment your age and your time. And tell me which of the four you need most. Knee, Achilles, or elbow.",
      "v": {
@@ -5319,7 +5367,7 @@
      }
     },
     {
-     "t": 770.299,
+     "t": 770.281,
      "d": 5.108,
      "txt": "He didn't get stronger by building more muscle. He got stronger by fixing what holds it on.",
      "v": {
@@ -5363,7 +5411,7 @@
      }
     },
     {
-     "t": 775.827,
+     "t": 775.809,
      "d": 6.276,
      "txt": "If you want to stay strong when everyone your age starts breaking, subscribe. That's all this channel is about.",
      "v": {

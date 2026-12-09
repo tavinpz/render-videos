@@ -615,11 +615,11 @@
     }
    },
    {
-    "txt": "It looks like nothing. Here's why it isn't.",
+    "txt": "It looks too easy. Here's why it isn't.",
     "p": 0,
     "v": {
      "icone": null,
-     "big": "LOOKS LIKE NOTHING",
+     "big": "LOOKS TOO EASY",
      "sub": null,
      "num": null,
      "lista": null,
@@ -1836,8 +1836,11 @@
      "c": null,
      "obj": null,
      "face": null,
-     "zoom": null,
-     "foco": null,
+     "zoom": 1.1,
+     "foco": [
+      520,
+      500
+     ],
      "arte": [
       {
        "s": "r_dor",
@@ -1849,7 +1852,50 @@
     }
    },
    {
-    "txt": "The good news is that the cable still listens. In a study of men and women around seventy four, fourteen weeks of heavy leg training made their knee tendons about sixty five percent stiffer.",
+    "txt": "The good news is that the cable still listens.",
+    "p": 0,
+    "v": {
+     "icone": null,
+     "big": "THE CABLE STILL LISTENS",
+     "sub": null,
+     "num": null,
+     "lista": null,
+     "cart": null,
+     "rank": null,
+     "barras": null,
+     "anel": null,
+     "brilho": null,
+     "figs": null,
+     "mao": null,
+     "aviso": null,
+     "bigy": 1,
+     "c": 1,
+     "obj": null,
+     "face": null,
+     "zoom": 1.1,
+     "foco": [
+      760,
+      700
+     ],
+     "arte": [
+      {
+       "s": "m_joelho",
+       "x": 960,
+       "h": 1080,
+       "base": 1080,
+       "ar": 1.78,
+       "ja": 1,
+       "pulso": [
+        0.4,
+        0.68,
+        240
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "txt": "In a study of men and women around seventy four, fourteen weeks of heavy leg training made their knee tendons about sixty five percent stiffer.",
     "p": 0,
     "v": {
      "icone": null,
@@ -1875,7 +1921,8 @@
      "face": null,
      "zoom": null,
      "foco": null,
-     "arte": null
+     "arte": null,
+     "imp": 1
     }
    },
    {
@@ -3668,7 +3715,7 @@
     }
    },
    {
-    "txt": "Twist it hard, like you're wringing out water. Then, slowly, let the sore side untwist, over about four seconds.",
+    "txt": "Twist it hard, as if you're wringing out water. Then, slowly, let the sore side untwist, over about four seconds.",
     "p": 0,
     "v": {
      "icone": null,
