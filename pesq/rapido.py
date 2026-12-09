@@ -1,8 +1,6 @@
 import json, subprocess, os, urllib.parse
 os.makedirs('out/capas', exist_ok=True)
-Q = ['MH370 satellite pings explained', 'MH370 Inmarsat handshake', 'MH370 search 2026', 'MH370 explained',
-     'Columbia foam strike explained', 'Columbia disaster physics', 'Space Shuttle Columbia explained', 'Columbia last 40 seconds',
-     'Qantas 32 explained', 'Qantas 32 A380 engine', 'A380 engine explosion', 'QF32']
+Q = ['XB-70 wingtips', 'XB-70 Valkyrie explained', 'XB-70 compression lift', 'XB-70 crash F-104', 'Gripen crash 1989', 'Gripen pilot induced oscillation', 'JAS 39 Gripen crash explained', 'why MH370 is so hard to find', 'MH370 ocean depth sonar', 'Qantas 32 physics']
 res = {}
 for q in Q:
     for sp, tag in (('CAMSAhAB', 'views_all'), ('CAMSBAgEEAE%3D', 'views_mes'), ('', 'relev')):
