@@ -7,6 +7,13 @@ resumo = []
 for linha in open("refcapas/lista.txt"):
     h = linha.strip()
     if not h or h.startswith("#"): continue
+    if h.startswith("s:"):
+        vid = h[2:].strip()
+        try:
+            subprocess.run(["yt-dlp", "--skip-download", "--write-auto-subs", "--write-subs", "--sub-langs", "en.*,en", "--sub-format", "vtt",
+                            "-o", f"out/s_{vid}.%(ext)s", f"https://www.youtube.com/watch?v={vid}"], capture_output=True, text=True, timeout=180)
+        except Exception as e: resumo.append({"handle": h, "erro": str(e)[:200]})
+        continue
     if h.startswith("v:"):
         vid = h[2:].strip()
         for q in ("maxresdefault", "hqdefault"):
