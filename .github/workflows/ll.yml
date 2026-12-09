@@ -1,5 +1,5 @@
 # Liar Lineup: motor Pillow+ffmpeg (ferramentas/ll/ll.py) em paralelo.
-# Disparo: push que mude fila-ll/<id>.txt (linha 1 = nº de máquinas; linha 2 opcional = segundos máximos, para teste curto).
+# Disparo: push que mude fila-ll/<id>.txt (linha 1 = nº de máquinas; linha 2 opcional = SÓ o número de segundos (teste curto); deixe vazia para o vídeo inteiro).
 # Entrada: public/ll/<id>/ com roteiro.json, plano.json, falas.json, mix.wav e cenas/NN.png (rodar "ll.py plano" antes).
 # Saída: ramo saida-<id> com <id>.mp4 (alta, em pedaços de 90 MB se precisar), <id>_yt.mp4 (≤ 92 MB, painel/YouTube), sha256 e quadros de conferência.
 name: ll
@@ -17,7 +17,7 @@ jobs:
         run: |
           F=$(git diff --name-only HEAD~1 HEAD -- fila-ll | grep '\.txt$' | head -1); ID=$(basename "$F" .txt)
           N=$(sed -n 1p "$F" | tr -dc 0-9); [ -z "$N" ] && N=12
-          MAX=$(sed -n 2p "$F" | tr -dc 0-9.)
+          MAX=$(sed -n 2p "$F" | grep -E '^[0-9.]+$' || true)
           NQ=$(python3 -c "import json;d=json.load(open('public/ll/$ID/plano.json'))['dur'];m='$MAX';d=min(d,float(m)) if m else d;print(int(d*30))")
           echo "id=$ID" >> $GITHUB_OUTPUT; echo "nq=$NQ" >> $GITHUB_OUTPUT
           echo "matriz=$(python3 -c "import json;Q=$NQ;N=$N;p=-(-Q//N);print(json.dumps([{'k':i,'a':i*p,'b':min(Q,(i+1)*p)} for i in range(N) if i*p<Q]))")" >> $GITHUB_OUTPUT
