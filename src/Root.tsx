@@ -11,6 +11,8 @@ import { Crosswind05_3D, CW05_FRAMES } from './cw05/Video';
 import { Crosswind05Doc, CW05DOC_FRAMES } from './cw05/Doc';
 import { SNBThumb } from './snb/Thumbs';
 import { TCVideo } from './tc/Video';
+import { TC3Video } from './tc3/Video';
+import { TC3Thumb } from './tc3/Thumb';
 import { HTCQuadro } from './htc/Quadros';
 import { HTCVideo } from './htc/Video';
 import { BPVideo } from './bp/Video';
@@ -61,6 +63,10 @@ export const Root: React.FC = () => (
     {/* Two Childhoods: vídeo guiado por public/<pasta>/tempos.json */}
     <Composition id="TCVideo" component={TCVideo as any} width={1920} height={1080} fps={30} durationInFrames={300} defaultProps={{ pasta: 'tc/v01' }}
       calculateMetadata={async ({ props }: any) => { const tempos = await fetch(staticFile(`${props.pasta}/tempos.json`)).then((x) => x.json()); return { durationInFrames: props.n || Math.ceil(tempos.total * 30), props: { ...props, tempos } }; }} />
+    {/* Two Childhoods v3 "every type of X" (09/12/2026): guiado por public/<pasta>/tempos.json */}
+    <Composition id="TC3Video" component={TC3Video as any} width={1920} height={1080} fps={30} durationInFrames={300} defaultProps={{ pasta: 'tc/v10' }}
+      calculateMetadata={async ({ props }: any) => { const tempos = await fetch(staticFile(`${props.pasta}/tempos.json`)).then((x) => x.json()); return { durationInFrames: props.n || Math.ceil(tempos.total * 30), props: { ...props, tempos } }; }} />
+    <Composition id="TC3Thumb" component={TC3Thumb as any} width={1280} height={720} fps={30} durationInFrames={1} defaultProps={{ ep: 'strict', v: 'a' }} />
     {/* Pawslated v4 (3D macio + gráficos): vertical, guiado por public/<pasta>/tempos.json (campo ep escolhe o mundo) */}
     <Composition id="Paw4" component={Paw4 as any} width={1080} height={1920} fps={30} durationInFrames={300} defaultProps={{ pasta: 'paw4/v056' }}
       calculateMetadata={async ({ props }: any) => { const tempos = await fetch(staticFile(`${props.pasta}/tempos.json`)).then((x) => x.json()); return { durationInFrames: props.n || Math.ceil(tempos.total * 30), props: { ...props, tempos } }; }} />
