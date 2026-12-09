@@ -1,0 +1,4 @@
+20
+TC3Video tc/v10
+hq 720
+# tc010 v2: fonte do Hawk corrigida (Developmental Psychology)
