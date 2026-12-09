@@ -27,7 +27,13 @@
    "pista": "Bat in his hand and glass on his shoes.",
    "fala_q": "A baseball just flew through the window. Who broke it?",
    "fala_r": "C. He's holding the bat, and there's broken glass on his sneakers.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "alibis": [
+    "I was jumping rope.",
+    "I was playing catch, but I missed nothing.",
+    "I was just reading.",
+    "I was flying my kite."
+   ]
   },
   {
    "n": 2,
@@ -39,7 +45,13 @@
    "pista": "Cheese on her chin and sauce on her shirt.",
    "fala_q": "The pizza box is empty and everyone is still hungry. Who ate it?",
    "fala_r": "A. There's still cheese on her chin and sauce on her shirt.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "alibis": [
+    "I only had a salad.",
+    "I just got home.",
+    "I was asleep.",
+    "I was on the phone."
+   ]
   },
   {
    "n": 3,
@@ -51,7 +63,13 @@
    "pista": "Open fish food can and flakes on his fingers.",
    "fala_q": "Mom asked who fed the goldfish today. Who did?",
    "fala_r": "D. He's holding the open fish food can, and the flakes are still on his fingers.",
-   "carimbo": "YES"
+   "carimbo": "YES",
+   "alibis": [
+    "I forgot.",
+    "I thought you did it.",
+    "I was feeding the cat.",
+    "I fed him this morning."
+   ]
   },
   {
    "n": 4,
@@ -63,7 +81,13 @@
    "pista": "Green and orange crayon on her hands.",
    "fala_q": "Somebody drew a dinosaur on the clean wall. Who?",
    "fala_r": "B. The dinosaur is green and orange, and so are her hands. There's a crayon behind her ear.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "alibis": [
+    "I was outside.",
+    "I was doing homework.",
+    "I was in the bath.",
+    "I was watching TV."
+   ]
   },
   {
    "n": 5,
@@ -75,7 +99,13 @@
    "pista": "Mud up to his knees.",
    "fala_q": "Muddy footprints all over the clean porch. Who made them?",
    "fala_r": "C. Mud splashed all the way up to his knees, and his boots match the prints.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "alibis": [
+    "I stayed inside.",
+    "I was on the swings.",
+    "I was at the park.",
+    "I wiped my feet."
+   ]
   },
   {
    "n": 6,
@@ -87,7 +117,13 @@
    "pista": "Balloon rubber still on the pencil.",
    "fala_q": "Bang! A balloon just popped at the party. Who did it?",
    "fala_r": "A. There's still a piece of red balloon stuck on the tip of his pencil.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "alibis": [
+    "I was eating cake.",
+    "I was opening presents.",
+    "I was dancing.",
+    "I was drawing."
+   ]
   },
   {
    "n": 7,
@@ -99,7 +135,13 @@
    "pista": "Delivery vest and scanner. Remember those round glasses.",
    "fala_q": "Someone rang the doorbell and ran. Who was it?",
    "fala_r": "D. The delivery man with the scanner. Remember his round glasses and black beanie.",
-   "carimbo": "HIM"
+   "carimbo": "HIM",
+   "alibis": [
+    "I was jogging.",
+    "I was walking my dog.",
+    "I was waiting for the bus.",
+    "I was just doing my job."
+   ]
   },
   {
    "n": 8,
@@ -111,7 +153,13 @@
    "pista": "Only one red mitten.",
    "fala_q": "Someone dropped a red mitten in the snow. Whose is it?",
    "fala_r": "B. She's wearing the other red mitten, and her right hand is freezing.",
-   "carimbo": "HERS"
+   "carimbo": "HERS",
+   "alibis": [
+    "Not mine.",
+    "I don't wear mittens.",
+    "Mine are blue.",
+    "I have both of mine."
+   ]
   },
   {
    "n": 9,
@@ -123,7 +171,13 @@
    "pista": "Juice dripping from his sleeve.",
    "fala_q": "Orange juice all over the breakfast table. Who knocked it over?",
    "fala_r": "A. His sleeve is soaked in juice, and his elbow is right next to the glass.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "alibis": [
+    "I was eating cereal.",
+    "I didn't touch anything.",
+    "I was pouring milk.",
+    "I just sat down."
+   ]
   },
   {
    "n": 10,
@@ -135,7 +189,13 @@
    "pista": "Selfie stick in hand.",
    "fala_q": "Only one of them took the group selfie. Who?",
    "fala_r": "C. The one holding the phone out with a selfie stick.",
-   "carimbo": "HIM"
+   "carimbo": "HIM",
+   "alibis": [
+    "I was in the photo.",
+    "I was the one smiling.",
+    "I took it.",
+    "I was fixing my hair."
+   ]
   },
   {
    "n": 11,
@@ -147,7 +207,14 @@
    "pista": "Bolt cutters in his backpack.",
    "fala_q": "A bike was stolen and the lock was cut. Who did it?",
    "fala_r": "D. The chain was cut, and there are bolt cutters sticking out of his backpack.",
-   "carimbo": "THIEF"
+   "carimbo": "THIEF",
+   "alibis": [
+    "I was buying groceries.",
+    "I came from work.",
+    "I was on my phone.",
+    "I was just walking by."
+   ],
+   "timer": 12
   },
   {
    "n": 12,
@@ -159,7 +226,14 @@
    "pista": "Pillow mark on his cheek and slippers.",
    "fala_q": "The meeting started at nine. Who rolled out of bed five minutes ago?",
    "fala_r": "B. Pillow crease on his cheek, messy hair, and he forgot to change his slippers.",
-   "carimbo": "HIM"
+   "carimbo": "HIM",
+   "alibis": [
+    "I've been up since six.",
+    "I ran here this morning.",
+    "I had coffee at seven.",
+    "I was the first one in."
+   ],
+   "timer": 12
   },
   {
    "n": 13,
@@ -171,7 +245,14 @@
    "pista": "Finish line ribbon still on her chest.",
    "fala_q": "The race is over. Who crossed the line first?",
    "fala_r": "A. The finish line ribbon is still stuck across her chest.",
-   "carimbo": "WINNER"
+   "carimbo": "WINNER",
+   "alibis": [
+    "I just finished.",
+    "I came second.",
+    "I tripped at the start.",
+    "I was watching."
+   ],
+   "timer": 12
   },
   {
    "n": 14,
@@ -183,7 +264,14 @@
    "pista": "Jeans, leather shoes, and dry hair.",
    "fala_q": "Four friends say they just jogged five miles. Who's lying?",
    "fala_r": "C. Nobody jogs five miles in jeans and leather shoes, and his hair is completely dry.",
-   "carimbo": "LIAR"
+   "carimbo": "LIAR",
+   "alibis": [
+    "I did five miles.",
+    "I did six miles.",
+    "I ran five miles too.",
+    "I ran the whole way."
+   ],
+   "timer": 12
   },
   {
    "n": 15,
@@ -195,7 +283,14 @@
    "pista": "Sitting on the bench with sticky notes on her fingers.",
    "fala_q": "Someone was just playing the piano. Who?",
    "fala_r": "B. She's still sitting on the piano bench, and the yellow sticky notes from the sheet music are on her fingers.",
-   "carimbo": "YES"
+   "carimbo": "YES",
+   "alibis": [
+    "I was practicing.",
+    "I was playing soccer.",
+    "I was on my tablet.",
+    "I was reading."
+   ],
+   "timer": 12
   },
   {
    "n": 16,
@@ -207,7 +302,14 @@
    "pista": "Sunburn and sand on his shoes.",
    "fala_q": "Monday morning. One of them called in sick on Friday and went to the beach. Who?",
    "fala_r": "D. Bright red sunburn and sand on his shoes. That wasn't a cold.",
-   "carimbo": "LIAR"
+   "carimbo": "LIAR",
+   "alibis": [
+    "I was sick all weekend.",
+    "I stayed in bed.",
+    "I read a book.",
+    "I had a terrible cold."
+   ],
+   "timer": 12
   },
   {
    "n": 17,
@@ -219,7 +321,14 @@
    "pista": "The remote is in her knitting bag.",
    "fala_q": "Everyone is looking for the TV remote. Who has it?",
    "fala_r": "A. Grandma. It's sticking out of her knitting bag.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "alibis": [
+    "I'm just knitting.",
+    "I looked under the couch.",
+    "I checked the kitchen.",
+    "I looked everywhere."
+   ],
+   "timer": 12
   },
   {
    "n": 18,
@@ -231,7 +340,14 @@
    "pista": "Bandaged finger and a broken string in his pocket.",
    "fala_q": "The guitar is broken right before the concert. Who did it?",
    "fala_r": "C. Bandaged finger, and the broken string is curling out of his pocket.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "alibis": [
+    "I was tuning the drums.",
+    "I was singing.",
+    "I was fixing the amp.",
+    "I was on the keyboard."
+   ],
+   "timer": 12
   },
   {
    "n": 19,
@@ -243,7 +359,14 @@
    "pista": "A cookie hidden behind her mug.",
    "fala_q": "Somebody took the last cookie in the office. Who?",
    "fala_r": "B. She's hiding it right behind her coffee mug, and there are crumbs on her blouse.",
-   "carimbo": "GUILTY"
+   "carimbo": "GUILTY",
+   "alibis": [
+    "I didn't eat any.",
+    "I'm on a diet.",
+    "I only had coffee.",
+    "I just got here."
+   ],
+   "timer": 12
   },
   {
    "n": 20,
@@ -255,7 +378,14 @@
    "pista": "Spotless jacket and a hotel key card.",
    "fala_q": "They all say they sat around the campfire all night. Who wasn't there?",
    "fala_r": "D. Not a trace of smoke on his white jacket, and he's wearing a hotel key card.",
-   "carimbo": "LIAR"
+   "carimbo": "LIAR",
+   "alibis": [
+    "I roasted marshmallows.",
+    "I told ghost stories.",
+    "I played the guitar.",
+    "I was there all night."
+   ],
+   "timer": 12
   },
   {
    "n": 21,
@@ -269,7 +399,13 @@
    "fala_r": "A. The snow on his hat and shoulders hasn't even melted yet.",
    "carimbo": "HIM",
    "dica": "Look at the shoulders.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I've been here an hour.",
+    "I'm waiting for my sister.",
+    "I bought a coffee.",
+    "I'm reading the paper."
+   ]
   },
   {
    "n": 22,
@@ -283,7 +419,13 @@
    "fala_r": "C. She has the same little heart-shaped mole on her left cheek.",
    "carimbo": "TWIN",
    "dica": "Look at the cheeks.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I don't have a twin.",
+    "I'm an only child.",
+    "I have a brother.",
+    "I look like my mom."
+   ]
   },
   {
    "n": 23,
@@ -297,7 +439,13 @@
    "fala_r": "B. Look closely at her scarf. The necklace is sparkling right underneath it.",
    "carimbo": "THIEF",
    "dica": "Look at the necks.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I was looking at rings.",
+    "I was just browsing.",
+    "I was buying a watch.",
+    "I was waiting for my wife."
+   ]
   },
   {
    "n": 24,
@@ -311,7 +459,13 @@
    "fala_r": "D. Left-handed writers drag their hand through the ink. His left hand is smudged blue.",
    "carimbo": "HIM",
    "dica": "Look at their hands.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I'm right handed.",
+    "I didn't write it.",
+    "I was in the library.",
+    "I was at my desk."
+   ]
   },
   {
    "n": 25,
@@ -325,7 +479,13 @@
    "fala_r": "A. There's a tiny earpiece with a coiled wire in his ear, and he hasn't touched his drink.",
    "carimbo": "SPY",
    "dica": "Look at the ears.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I'm a businessman.",
+    "I'm a diplomat.",
+    "I'm a journalist.",
+    "I'm the host's cousin."
+   ]
   },
   {
    "n": 26,
@@ -339,7 +499,13 @@
    "fala_r": "C. Water splashed all over her pants and socks.",
    "carimbo": "YES",
    "dica": "Look at their legs.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I was cooking.",
+    "I was on my laptop.",
+    "I was in the shower.",
+    "I was sleeping."
+   ]
   },
   {
    "n": 27,
@@ -353,7 +519,13 @@
    "fala_r": "B. That long tube isn't for posters. You can see the corner of the canvas sticking out.",
    "carimbo": "THIEF",
    "dica": "Look at what they carry.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I'm an art student.",
+    "I came for the café.",
+    "I'm a tourist.",
+    "I'm with the school trip."
+   ]
   },
   {
    "n": 28,
@@ -367,7 +539,13 @@
    "fala_r": "D. Red puffy eyes, red nose, and a whole box of tissues.",
    "carimbo": "HIM",
    "dica": "Look at the faces.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I love cats.",
+    "I have three cats.",
+    "I came for the coffee.",
+    "I'm fine, just a cold."
+   ]
   },
   {
    "n": 29,
@@ -381,7 +559,13 @@
    "fala_r": "A. There's a blue stripe on his shoulder, right where he brushed the wet door frame.",
    "carimbo": "HIM",
    "dica": "Look at the shoulders.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I was on the roof.",
+    "I was in the office.",
+    "I was in the basement.",
+    "I was fixing the lights."
+   ]
   },
   {
    "n": 30,
@@ -395,7 +579,13 @@
    "fala_r": "C. Out of breath, ticket in hand, shoelace untied. He almost made it.",
    "carimbo": "HIM",
    "dica": "Look at the posture.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I'm taking the next one.",
+    "I'm not in a hurry.",
+    "I was right on time.",
+    "I just walked here."
+   ]
   },
   {
    "n": 31,
@@ -409,7 +599,13 @@
    "fala_r": "B. His key has the same red tag as the sign on the empty spot.",
    "carimbo": "THIEF",
    "dica": "Match the colors.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I came on the train.",
+    "I'm parked over there.",
+    "I take the bus.",
+    "I was waiting for a friend."
+   ]
   },
   {
    "n": 32,
@@ -423,7 +619,13 @@
    "fala_r": "D. The real mission patch on his jacket, and the line on his forehead from a helmet.",
    "carimbo": "YES",
    "dica": "Look at the jackets.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I'm a teacher.",
+    "I'm a tourist.",
+    "I came with my kids.",
+    "I'm just visiting."
+   ]
   },
   {
    "n": 33,
@@ -437,7 +639,13 @@
    "fala_r": "A. Perfectly dry curls and not a smudge on her makeup.",
    "carimbo": "LIAR",
    "dica": "Look at the hair.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I swam twenty laps.",
+    "I swam twenty five.",
+    "I swam thirty.",
+    "I swam twenty too."
+   ]
   },
   {
    "n": 34,
@@ -451,7 +659,13 @@
    "fala_r": "C. Only her plate has the same blue frosting as the cake. The others ate cupcakes.",
    "carimbo": "GUILTY",
    "dica": "Match the colors.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I had a cupcake.",
+    "I ate the cake.",
+    "I had a cupcake too.",
+    "I didn't eat anything."
+   ]
   },
   {
    "n": 35,
@@ -465,7 +679,13 @@
    "fala_r": "B. Four gold stripes on the sleeves means captain, and his hair still has headset marks.",
    "carimbo": "PILOT",
    "dica": "Count the stripes.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I open doors.",
+    "I fly planes.",
+    "I check tickets.",
+    "I check bags."
+   ]
   },
   {
    "n": 36,
@@ -479,7 +699,13 @@
    "fala_r": "D. The letter has a purple stamp, and his sheet of purple stamps is missing exactly one.",
    "carimbo": "HIM",
    "dica": "Look at their hands.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I'm sending a gift.",
+    "I'm picking up a box.",
+    "I'm mailing a package.",
+    "I'm buying stamps."
+   ]
   },
   {
    "n": 37,
@@ -493,7 +719,13 @@
    "fala_r": "A. She's the only one holding the racket in her right hand.",
    "carimbo": "YES",
    "dica": "Look at the rackets.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I play tennis every day.",
+    "I'm left handed.",
+    "I'm left handed too.",
+    "Same here."
+   ]
   },
   {
    "n": 38,
@@ -507,7 +739,13 @@
    "fala_r": "C. The bouquet is right behind her back, and the garden scissors are in her pocket.",
    "carimbo": "GUILTY",
    "dica": "Look behind them.",
-   "timer": 12
+   "timer": 12,
+   "alibis": [
+    "I was watering.",
+    "I love those tulips.",
+    "I was weeding.",
+    "I just got home."
+   ]
   },
   {
    "n": 39,
@@ -522,7 +760,13 @@
    "carimbo": "GUILTY",
    "dica": "Remember case seven.",
    "timer": 15,
-   "callback": 7
+   "callback": 7,
+   "alibis": [
+    "I'm the night guard.",
+    "I'm the curator.",
+    "I'm a visitor.",
+    "I'm just the cleaner."
+   ]
   }
  ],
  "niveis": {
@@ -561,5 +805,6 @@
    "39/39",
    "LEGEND"
   ]
- ]
+ ],
+ "resp_extra": 0.8
 }

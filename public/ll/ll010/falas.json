@@ -1,0 +1,1046 @@
+{
+ "intro0": {
+  "txt": "Thirty nine detective riddles, from easy to impossible.",
+  "dur": 3.72
+ },
+ "intro1": {
+  "txt": "One criminal is hiding in this video. Keep your score.",
+  "dur": 3.423
+ },
+ "q01": {
+  "txt": "A baseball just flew through the window. Who broke it?",
+  "dur": 3.104
+ },
+ "r01": {
+  "txt": "C. He's holding the bat, and there's broken glass on his sneakers.",
+  "dur": 4.178
+ },
+ "a01_0": {
+  "txt": "A. I was jumping rope.",
+  "dur": 1.564
+ },
+ "a01_1": {
+  "txt": "B. I was playing catch, but I missed nothing.",
+  "dur": 2.638
+ },
+ "a01_2": {
+  "txt": "C. I was just reading.",
+  "dur": 1.55
+ },
+ "a01_3": {
+  "txt": "D. I was flying my kite.",
+  "dur": 1.847
+ },
+ "q02": {
+  "txt": "The pizza box is empty and everyone is still hungry. Who ate it?",
+  "dur": 4.247
+ },
+ "r02": {
+  "txt": "A. There's still cheese on her chin and sauce on her shirt.",
+  "dur": 3.411
+ },
+ "a02_0": {
+  "txt": "A. I only had a salad.",
+  "dur": 1.489
+ },
+ "a02_1": {
+  "txt": "B. I just got home.",
+  "dur": 1.408
+ },
+ "a02_2": {
+  "txt": "C. I was asleep.",
+  "dur": 1.308
+ },
+ "a02_3": {
+  "txt": "D. I was on the phone.",
+  "dur": 1.46
+ },
+ "q03": {
+  "txt": "Mom asked who fed the goldfish today. Who did?",
+  "dur": 3.261
+ },
+ "r03": {
+  "txt": "D. He's holding the open fish food can, and the flakes are still on his fingers.",
+  "dur": 5.352
+ },
+ "a03_0": {
+  "txt": "A. I forgot.",
+  "dur": 1.037
+ },
+ "a03_1": {
+  "txt": "B. I thought you did it.",
+  "dur": 1.474
+ },
+ "a03_2": {
+  "txt": "C. I was feeding the cat.",
+  "dur": 1.616
+ },
+ "a03_3": {
+  "txt": "D. I fed him this morning.",
+  "dur": 1.903
+ },
+ "q04": {
+  "txt": "Somebody drew a dinosaur on the clean wall. Who?",
+  "dur": 3.237
+ },
+ "r04": {
+  "txt": "B. The dinosaur is green and orange, and so are her hands. There's a crayon behind her ear.",
+  "dur": 6.451
+ },
+ "a04_0": {
+  "txt": "A. I was outside.",
+  "dur": 1.213
+ },
+ "a04_1": {
+  "txt": "B. I was doing homework.",
+  "dur": 1.745
+ },
+ "a04_2": {
+  "txt": "C. I was in the bath.",
+  "dur": 1.453
+ },
+ "a04_3": {
+  "txt": "D. I was watching TV.",
+  "dur": 1.866
+ },
+ "q05": {
+  "txt": "Muddy footprints all over the clean porch. Who made them?",
+  "dur": 3.615
+ },
+ "r05": {
+  "txt": "C. Mud splashed all the way up to his knees, and his boots match the prints.",
+  "dur": 4.969
+ },
+ "a05_0": {
+  "txt": "A. I stayed inside.",
+  "dur": 1.39
+ },
+ "a05_1": {
+  "txt": "B. I was on the swings.",
+  "dur": 1.576
+ },
+ "a05_2": {
+  "txt": "C. I was at the park.",
+  "dur": 1.486
+ },
+ "a05_3": {
+  "txt": "D. I wiped my feet.",
+  "dur": 1.591
+ },
+ "q06": {
+  "txt": "Bang! A balloon just popped at the party. Who did it?",
+  "dur": 3.247
+ },
+ "r06": {
+  "txt": "A. There's still a piece of red balloon stuck on the tip of his pencil.",
+  "dur": 4.149
+ },
+ "a06_0": {
+  "txt": "A. I was eating cake.",
+  "dur": 1.375
+ },
+ "a06_1": {
+  "txt": "B. I was opening presents.",
+  "dur": 1.893
+ },
+ "a06_2": {
+  "txt": "C. I was dancing.",
+  "dur": 1.353
+ },
+ "a06_3": {
+  "txt": "D. I was drawing.",
+  "dur": 1.319
+ },
+ "q07": {
+  "txt": "Someone rang the doorbell and ran. Who was it?",
+  "dur": 2.903
+ },
+ "r07": {
+  "txt": "D. The delivery man with the scanner. Remember his round glasses and black beanie.",
+  "dur": 5.42
+ },
+ "a07_0": {
+  "txt": "A. I was jogging.",
+  "dur": 1.26
+ },
+ "a07_1": {
+  "txt": "B. I was walking my dog.",
+  "dur": 1.932
+ },
+ "a07_2": {
+  "txt": "C. I was waiting for the bus.",
+  "dur": 1.809
+ },
+ "a07_3": {
+  "txt": "D. I was just doing my job.",
+  "dur": 2.06
+ },
+ "q08": {
+  "txt": "Someone dropped a red mitten in the snow. Whose is it?",
+  "dur": 3.129
+ },
+ "r08": {
+  "txt": "B. She's wearing the other red mitten, and her right hand is freezing.",
+  "dur": 4.247
+ },
+ "a08_0": {
+  "txt": "A. Not mine.",
+  "dur": 0.939
+ },
+ "a08_1": {
+  "txt": "B. I don't wear mittens.",
+  "dur": 1.476
+ },
+ "a08_2": {
+  "txt": "C. Mine are blue.",
+  "dur": 1.326
+ },
+ "a08_3": {
+  "txt": "D. I have both of mine.",
+  "dur": 1.657
+ },
+ "q09": {
+  "txt": "Orange juice all over the breakfast table. Who knocked it over?",
+  "dur": 3.963
+ },
+ "r09": {
+  "txt": "A. His sleeve is soaked in juice, and his elbow is right next to the glass.",
+  "dur": 4.877
+ },
+ "a09_0": {
+  "txt": "A. I was eating cereal.",
+  "dur": 1.495
+ },
+ "a09_1": {
+  "txt": "B. I didn't touch anything.",
+  "dur": 1.683
+ },
+ "a09_2": {
+  "txt": "C. I was pouring milk.",
+  "dur": 1.589
+ },
+ "a09_3": {
+  "txt": "D. I just sat down.",
+  "dur": 1.454
+ },
+ "q10": {
+  "txt": "Only one of them took the group selfie. Who?",
+  "dur": 2.693
+ },
+ "r10": {
+  "txt": "C. The one holding the phone out with a selfie stick.",
+  "dur": 3.101
+ },
+ "a10_0": {
+  "txt": "A. I was in the photo.",
+  "dur": 1.436
+ },
+ "a10_1": {
+  "txt": "B. I was the one smiling.",
+  "dur": 1.708
+ },
+ "a10_2": {
+  "txt": "C. I took it.",
+  "dur": 1.015
+ },
+ "a10_3": {
+  "txt": "D. I was fixing my hair.",
+  "dur": 1.81
+ },
+ "q11": {
+  "txt": "A bike was stolen and the lock was cut. Who did it?",
+  "dur": 3.17
+ },
+ "r11": {
+  "txt": "D. The chain was cut, and there are bolt cutters sticking out of his backpack.",
+  "dur": 4.63
+ },
+ "a11_0": {
+  "txt": "A. I was buying groceries.",
+  "dur": 1.821
+ },
+ "a11_1": {
+  "txt": "B. I came from work.",
+  "dur": 1.642
+ },
+ "a11_2": {
+  "txt": "C. I was on my phone.",
+  "dur": 1.526
+ },
+ "a11_3": {
+  "txt": "D. I was just walking by.",
+  "dur": 1.86
+ },
+ "q12": {
+  "txt": "The meeting started at nine. Who rolled out of bed five minutes ago?",
+  "dur": 4.367
+ },
+ "r12": {
+  "txt": "B. Pillow crease on his cheek, messy hair, and he forgot to change his slippers.",
+  "dur": 5.258
+ },
+ "a12_0": {
+  "txt": "A. I've been up since six.",
+  "dur": 1.416
+ },
+ "a12_1": {
+  "txt": "B. I ran here this morning.",
+  "dur": 1.833
+ },
+ "a12_2": {
+  "txt": "C. I had coffee at seven.",
+  "dur": 1.802
+ },
+ "a12_3": {
+  "txt": "D. I was the first one in.",
+  "dur": 1.819
+ },
+ "q13": {
+  "txt": "The race is over. Who crossed the line first?",
+  "dur": 2.707
+ },
+ "r13": {
+  "txt": "A. The finish line ribbon is still stuck across her chest.",
+  "dur": 3.359
+ },
+ "a13_0": {
+  "txt": "A. I just finished.",
+  "dur": 1.3
+ },
+ "a13_1": {
+  "txt": "B. I came second.",
+  "dur": 1.423
+ },
+ "a13_2": {
+  "txt": "C. I tripped at the start.",
+  "dur": 1.516
+ },
+ "a13_3": {
+  "txt": "D. I was watching.",
+  "dur": 1.321
+ },
+ "q14": {
+  "txt": "Four friends say they just jogged five miles. Who's lying?",
+  "dur": 3.864
+ },
+ "r14": {
+  "txt": "C. Nobody jogs five miles in jeans and leather shoes, and his hair is completely dry.",
+  "dur": 6.4
+ },
+ "a14_0": {
+  "txt": "A. I did five miles.",
+  "dur": 1.623
+ },
+ "a14_1": {
+  "txt": "B. I did six miles.",
+  "dur": 1.724
+ },
+ "a14_2": {
+  "txt": "C. I ran five miles too.",
+  "dur": 1.926
+ },
+ "a14_3": {
+  "txt": "D. I ran the whole way.",
+  "dur": 1.642
+ },
+ "q15": {
+  "txt": "Someone was just playing the piano. Who?",
+  "dur": 2.417
+ },
+ "r15": {
+  "txt": "B. She's still sitting on the piano bench, and the yellow sticky notes from the sheet music are on her fingers.",
+  "dur": 6.878
+ },
+ "a15_0": {
+  "txt": "A. I was practicing.",
+  "dur": 1.346
+ },
+ "a15_1": {
+  "txt": "B. I was playing soccer.",
+  "dur": 1.705
+ },
+ "a15_2": {
+  "txt": "C. I was on my tablet.",
+  "dur": 1.635
+ },
+ "a15_3": {
+  "txt": "D. I was reading.",
+  "dur": 1.269
+ },
+ "q16": {
+  "txt": "Monday morning. One of them called in sick on Friday and went to the beach. Who?",
+  "dur": 5.084
+ },
+ "r16": {
+  "txt": "D. Bright red sunburn and sand on his shoes. That wasn't a cold.",
+  "dur": 4.325
+ },
+ "a16_0": {
+  "txt": "A. I was sick all weekend.",
+  "dur": 1.588
+ },
+ "a16_1": {
+  "txt": "B. I stayed in bed.",
+  "dur": 1.43
+ },
+ "a16_2": {
+  "txt": "C. I read a book.",
+  "dur": 1.29
+ },
+ "a16_3": {
+  "txt": "D. I had a terrible cold.",
+  "dur": 1.847
+ },
+ "q17": {
+  "txt": "Everyone is looking for the TV remote. Who has it?",
+  "dur": 3.319
+ },
+ "r17": {
+  "txt": "A. Grandma. It's sticking out of her knitting bag.",
+  "dur": 2.896
+ },
+ "a17_0": {
+  "txt": "A. I'm just knitting.",
+  "dur": 1.301
+ },
+ "a17_1": {
+  "txt": "B. I looked under the couch.",
+  "dur": 1.73
+ },
+ "a17_2": {
+  "txt": "C. I checked the kitchen.",
+  "dur": 1.515
+ },
+ "a17_3": {
+  "txt": "D. I looked everywhere.",
+  "dur": 1.483
+ },
+ "q18": {
+  "txt": "The guitar is broken right before the concert. Who did it?",
+  "dur": 3.525
+ },
+ "r18": {
+  "txt": "C. Bandaged finger, and the broken string is curling out of his pocket.",
+  "dur": 4.568
+ },
+ "a18_0": {
+  "txt": "A. I was tuning the drums.",
+  "dur": 1.596
+ },
+ "a18_1": {
+  "txt": "B. I was singing.",
+  "dur": 1.084
+ },
+ "a18_2": {
+  "txt": "C. I was fixing the amp.",
+  "dur": 1.638
+ },
+ "a18_3": {
+  "txt": "D. I was on the keyboard.",
+  "dur": 1.675
+ },
+ "q19": {
+  "txt": "Somebody took the last cookie in the office. Who?",
+  "dur": 3.083
+ },
+ "r19": {
+  "txt": "B. She's hiding it right behind her coffee mug, and there are crumbs on her blouse.",
+  "dur": 5.356
+ },
+ "a19_0": {
+  "txt": "A. I didn't eat any.",
+  "dur": 1.312
+ },
+ "a19_1": {
+  "txt": "B. I'm on a diet.",
+  "dur": 1.414
+ },
+ "a19_2": {
+  "txt": "C. I only had coffee.",
+  "dur": 1.658
+ },
+ "a19_3": {
+  "txt": "D. I just got here.",
+  "dur": 1.433
+ },
+ "q20": {
+  "txt": "They all say they sat around the campfire all night. Who wasn't there?",
+  "dur": 4.165
+ },
+ "r20": {
+  "txt": "D. Not a trace of smoke on his white jacket, and he's wearing a hotel key card.",
+  "dur": 5.576
+ },
+ "a20_0": {
+  "txt": "A. I roasted marshmallows.",
+  "dur": 1.894
+ },
+ "a20_1": {
+  "txt": "B. I told ghost stories.",
+  "dur": 1.875
+ },
+ "a20_2": {
+  "txt": "C. I played the guitar.",
+  "dur": 1.558
+ },
+ "a20_3": {
+  "txt": "D. I was there all night.",
+  "dur": 1.629
+ },
+ "q21": {
+  "txt": "Four passengers waiting for the train. One just walked in from outside. Who?",
+  "dur": 5.395
+ },
+ "r21": {
+  "txt": "A. The snow on his hat and shoulders hasn't even melted yet.",
+  "dur": 3.901
+ },
+ "d21": {
+  "txt": "Look at the shoulders.",
+  "dur": 1.22
+ },
+ "a21_0": {
+  "txt": "A. I've been here an hour.",
+  "dur": 1.48
+ },
+ "a21_1": {
+  "txt": "B. I'm waiting for my sister.",
+  "dur": 1.96
+ },
+ "a21_2": {
+  "txt": "C. I bought a coffee.",
+  "dur": 1.494
+ },
+ "a21_3": {
+  "txt": "D. I'm reading the paper.",
+  "dur": 1.581
+ },
+ "q22": {
+  "txt": "One of these girls is the twin from the photo. Which one?",
+  "dur": 3.626
+ },
+ "r22": {
+  "txt": "C. She has the same little heart-shaped mole on her left cheek.",
+  "dur": 3.619
+ },
+ "d22": {
+  "txt": "Look at the cheeks.",
+  "dur": 1.123
+ },
+ "a22_0": {
+  "txt": "A. I don't have a twin.",
+  "dur": 1.343
+ },
+ "a22_1": {
+  "txt": "B. I'm an only child.",
+  "dur": 1.561
+ },
+ "a22_2": {
+  "txt": "C. I have a brother.",
+  "dur": 1.337
+ },
+ "a22_3": {
+  "txt": "D. I look like my mom.",
+  "dur": 1.606
+ },
+ "q23": {
+  "txt": "A diamond necklace vanished from the display. Who has it?",
+  "dur": 3.55
+ },
+ "r23": {
+  "txt": "B. Look closely at her scarf. The necklace is sparkling right underneath it.",
+  "dur": 4.816
+ },
+ "d23": {
+  "txt": "Look at the necks.",
+  "dur": 1.041
+ },
+ "a23_0": {
+  "txt": "A. I was looking at rings.",
+  "dur": 1.766
+ },
+ "a23_1": {
+  "txt": "B. I was just browsing.",
+  "dur": 1.674
+ },
+ "a23_2": {
+  "txt": "C. I was buying a watch.",
+  "dur": 1.759
+ },
+ "a23_3": {
+  "txt": "D. I was waiting for my wife.",
+  "dur": 2.046
+ },
+ "q24": {
+  "txt": "The note on the board was written by a left-handed student. Who wrote it?",
+  "dur": 4.406
+ },
+ "r24": {
+  "txt": "D. Left-handed writers drag their hand through the ink. His left hand is smudged blue.",
+  "dur": 5.798
+ },
+ "d24": {
+  "txt": "Look at their hands.",
+  "dur": 1.197
+ },
+ "a24_0": {
+  "txt": "A. I'm right handed.",
+  "dur": 1.325
+ },
+ "a24_1": {
+  "txt": "B. I didn't write it.",
+  "dur": 1.364
+ },
+ "a24_2": {
+  "txt": "C. I was in the library.",
+  "dur": 1.698
+ },
+ "a24_3": {
+  "txt": "D. I was at my desk.",
+  "dur": 1.47
+ },
+ "q25": {
+  "txt": "One guest at this party is a spy. Who?",
+  "dur": 2.609
+ },
+ "r25": {
+  "txt": "A. There's a tiny earpiece with a coiled wire in his ear, and he hasn't touched his drink.",
+  "dur": 5.56
+ },
+ "d25": {
+  "txt": "Look at the ears.",
+  "dur": 1.1
+ },
+ "a25_0": {
+  "txt": "A. I'm a businessman.",
+  "dur": 1.34
+ },
+ "a25_1": {
+  "txt": "B. I'm a diplomat.",
+  "dur": 1.392
+ },
+ "a25_2": {
+  "txt": "C. I'm a journalist.",
+  "dur": 1.436
+ },
+ "a25_3": {
+  "txt": "D. I'm the host's cousin.",
+  "dur": 1.694
+ },
+ "q26": {
+  "txt": "The plants were just watered. Who did it?",
+  "dur": 2.315
+ },
+ "r26": {
+  "txt": "C. Water splashed all over her pants and socks.",
+  "dur": 3.081
+ },
+ "d26": {
+  "txt": "Look at their legs.",
+  "dur": 1.204
+ },
+ "a26_0": {
+  "txt": "A. I was cooking.",
+  "dur": 1.124
+ },
+ "a26_1": {
+  "txt": "B. I was on my laptop.",
+  "dur": 1.782
+ },
+ "a26_2": {
+  "txt": "C. I was in the shower.",
+  "dur": 1.492
+ },
+ "a26_3": {
+  "txt": "D. I was sleeping.",
+  "dur": 1.267
+ },
+ "q27": {
+  "txt": "A painting was cut out of its frame. Who stole it?",
+  "dur": 2.989
+ },
+ "r27": {
+  "txt": "B. That long tube isn't for posters. You can see the corner of the canvas sticking out.",
+  "dur": 5.74
+ },
+ "d27": {
+  "txt": "Look at what they carry.",
+  "dur": 1.356
+ },
+ "a27_0": {
+  "txt": "A. I'm an art student.",
+  "dur": 1.583
+ },
+ "a27_1": {
+  "txt": "B. I came for the café.",
+  "dur": 1.758
+ },
+ "a27_2": {
+  "txt": "C. I'm a tourist.",
+  "dur": 1.258
+ },
+ "a27_3": {
+  "txt": "D. I'm with the school trip.",
+  "dur": 1.681
+ },
+ "q28": {
+  "txt": "One of these visitors is allergic to cats. Who?",
+  "dur": 3.137
+ },
+ "r28": {
+  "txt": "D. Red puffy eyes, red nose, and a whole box of tissues.",
+  "dur": 4.171
+ },
+ "d28": {
+  "txt": "Look at the faces.",
+  "dur": 1.208
+ },
+ "a28_0": {
+  "txt": "A. I love cats.",
+  "dur": 1.174
+ },
+ "a28_1": {
+  "txt": "B. I have three cats.",
+  "dur": 1.55
+ },
+ "a28_2": {
+  "txt": "C. I came for the coffee.",
+  "dur": 1.734
+ },
+ "a28_3": {
+  "txt": "D. I'm fine, just a cold.",
+  "dur": 2.053
+ },
+ "q29": {
+  "txt": "The paint on the door is still wet. Someone just walked through. Who?",
+  "dur": 4.076
+ },
+ "r29": {
+  "txt": "A. There's a blue stripe on his shoulder, right where he brushed the wet door frame.",
+  "dur": 4.713
+ },
+ "d29": {
+  "txt": "Look at the shoulders.",
+  "dur": 1.22
+ },
+ "a29_0": {
+  "txt": "A. I was on the roof.",
+  "dur": 1.417
+ },
+ "a29_1": {
+  "txt": "B. I was in the office.",
+  "dur": 1.639
+ },
+ "a29_2": {
+  "txt": "C. I was in the basement.",
+  "dur": 1.613
+ },
+ "a29_3": {
+  "txt": "D. I was fixing the lights.",
+  "dur": 1.766
+ },
+ "q30": {
+  "txt": "The bus just left. Who ran for it and missed it?",
+  "dur": 2.917
+ },
+ "r30": {
+  "txt": "C. Out of breath, ticket in hand, shoelace untied. He almost made it.",
+  "dur": 4.498
+ },
+ "d30": {
+  "txt": "Look at the posture.",
+  "dur": 1.14
+ },
+ "a30_0": {
+  "txt": "A. I'm taking the next one.",
+  "dur": 1.753
+ },
+ "a30_1": {
+  "txt": "B. I'm not in a hurry.",
+  "dur": 1.482
+ },
+ "a30_2": {
+  "txt": "C. I was right on time.",
+  "dur": 1.661
+ },
+ "a30_3": {
+  "txt": "D. I just walked here.",
+  "dur": 1.529
+ },
+ "q31": {
+  "txt": "A car disappeared from this parking spot. Who took it?",
+  "dur": 3.261
+ },
+ "r31": {
+  "txt": "B. His key has the same red tag as the sign on the empty spot.",
+  "dur": 4.447
+ },
+ "d31": {
+  "txt": "Match the colors.",
+  "dur": 1.087
+ },
+ "a31_0": {
+  "txt": "A. I came on the train.",
+  "dur": 1.517
+ },
+ "a31_1": {
+  "txt": "B. I'm parked over there.",
+  "dur": 1.644
+ },
+ "a31_2": {
+  "txt": "C. I take the bus.",
+  "dur": 1.402
+ },
+ "a31_3": {
+  "txt": "D. I was waiting for a friend.",
+  "dur": 1.977
+ },
+ "q32": {
+  "txt": "One of these visitors has actually been to space. Who?",
+  "dur": 3.398
+ },
+ "r32": {
+  "txt": "D. The real mission patch on his jacket, and the line on his forehead from a helmet.",
+  "dur": 5.228
+ },
+ "d32": {
+  "txt": "Look at the jackets.",
+  "dur": 1.281
+ },
+ "a32_0": {
+  "txt": "A. I'm a teacher.",
+  "dur": 1.148
+ },
+ "a32_1": {
+  "txt": "B. I'm a tourist.",
+  "dur": 1.248
+ },
+ "a32_2": {
+  "txt": "C. I came with my kids.",
+  "dur": 1.742
+ },
+ "a32_3": {
+  "txt": "D. I'm just visiting.",
+  "dur": 1.593
+ },
+ "q33": {
+  "txt": "Everyone says they swam twenty laps. Who never got in?",
+  "dur": 3.484
+ },
+ "r33": {
+  "txt": "A. Perfectly dry curls and not a smudge on her makeup.",
+  "dur": 3.605
+ },
+ "d33": {
+  "txt": "Look at the hair.",
+  "dur": 1.032
+ },
+ "a33_0": {
+  "txt": "A. I swam twenty laps.",
+  "dur": 1.521
+ },
+ "a33_1": {
+  "txt": "B. I swam twenty five.",
+  "dur": 1.757
+ },
+ "a33_2": {
+  "txt": "C. I swam thirty.",
+  "dur": 1.351
+ },
+ "a33_3": {
+  "txt": "D. I swam twenty too.",
+  "dur": 1.665
+ },
+ "q34": {
+  "txt": "One slice of the birthday cake is missing. Who took it?",
+  "dur": 3.424
+ },
+ "r34": {
+  "txt": "C. Only her plate has the same blue frosting as the cake. The others ate cupcakes.",
+  "dur": 5.641
+ },
+ "d34": {
+  "txt": "Match the colors.",
+  "dur": 1.087
+ },
+ "a34_0": {
+  "txt": "A. I had a cupcake.",
+  "dur": 1.274
+ },
+ "a34_1": {
+  "txt": "B. I ate the cake.",
+  "dur": 1.415
+ },
+ "a34_2": {
+  "txt": "C. I had a cupcake too.",
+  "dur": 1.658
+ },
+ "a34_3": {
+  "txt": "D. I didn't eat anything.",
+  "dur": 1.561
+ },
+ "q35": {
+  "txt": "Four uniforms, but only one of them flies planes. Who is the real pilot?",
+  "dur": 5.122
+ },
+ "r35": {
+  "txt": "B. Four gold stripes on the sleeves means captain, and his hair still has headset marks.",
+  "dur": 5.957
+ },
+ "d35": {
+  "txt": "Count the stripes.",
+  "dur": 1.06
+ },
+ "a35_0": {
+  "txt": "A. I open doors.",
+  "dur": 1.408
+ },
+ "a35_1": {
+  "txt": "B. I fly planes.",
+  "dur": 1.459
+ },
+ "a35_2": {
+  "txt": "C. I check tickets.",
+  "dur": 1.441
+ },
+ "a35_3": {
+  "txt": "D. I check bags.",
+  "dur": 1.444
+ },
+ "q36": {
+  "txt": "Someone mailed a secret letter. Who sent it?",
+  "dur": 2.635
+ },
+ "r36": {
+  "txt": "D. The letter has a purple stamp, and his sheet of purple stamps is missing exactly one.",
+  "dur": 5.84
+ },
+ "d36": {
+  "txt": "Look at their hands.",
+  "dur": 1.197
+ },
+ "a36_0": {
+  "txt": "A. I'm sending a gift.",
+  "dur": 1.418
+ },
+ "a36_1": {
+  "txt": "B. I'm picking up a box.",
+  "dur": 1.77
+ },
+ "a36_2": {
+  "txt": "C. I'm mailing a package.",
+  "dur": 1.725
+ },
+ "a36_3": {
+  "txt": "D. I'm buying stamps.",
+  "dur": 1.648
+ },
+ "q37": {
+  "txt": "Only one of these tennis players is right-handed. Who?",
+  "dur": 3.352
+ },
+ "r37": {
+  "txt": "A. She's the only one holding the racket in her right hand.",
+  "dur": 3.497
+ },
+ "d37": {
+  "txt": "Look at the rackets.",
+  "dur": 1.216
+ },
+ "a37_0": {
+  "txt": "A. I play tennis every day.",
+  "dur": 1.918
+ },
+ "a37_1": {
+  "txt": "B. I'm left handed.",
+  "dur": 1.437
+ },
+ "a37_2": {
+  "txt": "C. I'm left handed too.",
+  "dur": 1.714
+ },
+ "a37_3": {
+  "txt": "D. Same here.",
+  "dur": 1.09
+ },
+ "q38": {
+  "txt": "The prize tulips were cut from the garden. Who did it?",
+  "dur": 3.139
+ },
+ "r38": {
+  "txt": "C. The bouquet is right behind her back, and the garden scissors are in her pocket.",
+  "dur": 5.027
+ },
+ "d38": {
+  "txt": "Look behind them.",
+  "dur": 1.134
+ },
+ "a38_0": {
+  "txt": "A. I was watering.",
+  "dur": 1.173
+ },
+ "a38_1": {
+  "txt": "B. I love those tulips.",
+  "dur": 1.752
+ },
+ "a38_2": {
+  "txt": "C. I was weeding.",
+  "dur": 1.247
+ },
+ "a38_3": {
+  "txt": "D. I just got home.",
+  "dur": 1.398
+ },
+ "q39": {
+  "txt": "Final case. The biggest diamond in the museum is gone. Who took it?",
+  "dur": 4.604
+ },
+ "r39": {
+  "txt": "D. It's the delivery man from case seven, now dressed as a cleaner. Same round glasses, same beanie, and the diamond is sitting in his mop bucket.",
+  "dur": 10.354
+ },
+ "d39": {
+  "txt": "Remember case seven.",
+  "dur": 1.32
+ },
+ "a39_0": {
+  "txt": "A. I'm the night guard.",
+  "dur": 1.384
+ },
+ "a39_1": {
+  "txt": "B. I'm the curator.",
+  "dur": 1.412
+ },
+ "a39_2": {
+  "txt": "C. I'm a visitor.",
+  "dur": 1.281
+ },
+ "a39_3": {
+  "txt": "D. I'm just the cleaner.",
+  "dur": 1.61
+ },
+ "nv_HARD": {
+  "txt": "Level two. Hard. If you got eight out of ten so far, you're already a detective.",
+  "dur": 5.489
+ },
+ "nv_GENIUS": {
+  "txt": "Level three. Genius. Most people drop below half from here.",
+  "dur": 4.179
+ },
+ "nv_MASTER": {
+  "txt": "Level four. Master. These are the ones that fool real detectives.",
+  "dur": 4.746
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember every face you've seen.",
+  "dur": 3.025
+ },
+ "fim0": {
+  "txt": "So, what's your final score?",
+  "dur": 1.619
+ },
+ "fim1": {
+  "txt": "Zero to fifteen, rookie. Sixteen to twenty five, detective. Twenty six to thirty five, inspector. Thirty six to thirty eight, chief. And thirty nine out of thirty nine, you're a legend. Tell me your score in the comments. Your next lineup is right here.",
+  "dur": 16.903
+ }
+}

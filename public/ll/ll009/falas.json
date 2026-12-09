@@ -1,0 +1,174 @@
+{
+ "intro0": {
+  "txt": "Fifteen Christmas riddles. Ten seconds each.",
+  "dur": 2.989
+ },
+ "intro1": {
+  "txt": "And one fake Santa is hiding in this video.",
+  "dur": 2.535
+ },
+ "q01": {
+  "txt": "Christmas Eve. The plate for Santa is empty, and somebody drank the milk too. Who ate Santa's cookies?",
+  "dur": 6.981
+ },
+ "r01": {
+  "txt": "B. Crumbs all over his pajamas, and look at that milk mustache. Santa never had a chance.",
+  "dur": 6.041
+ },
+ "q02": {
+  "txt": "Someone opened a corner of a present before Christmas. Who peeked?",
+  "dur": 4.143
+ },
+ "r02": {
+  "txt": "D. There's tape stuck to his sleeve, and a scrap of that same striped paper on his sock.",
+  "dur": 5.694
+ },
+ "q03": {
+  "txt": "The mall hired four Santas. One of them is a fake. Who?",
+  "dur": 3.808
+ },
+ "r03": {
+  "txt": "A. His beard is held on with an elastic strap, and his belly is a pillow sliding out of his jacket. Remember that face under the beard.",
+  "dur": 9.297
+ },
+ "q04": {
+  "txt": "Everyone wants credit for this snowman. Who really built it?",
+  "dur": 3.498
+ },
+ "r04": {
+  "txt": "C. His mittens are covered in snow, and the snowman is wearing his scarf. It matches his hat.",
+  "dur": 5.946
+ },
+ "q05": {
+  "txt": "The golden star on top of the tree is gone. Who took it?",
+  "dur": 3.46
+ },
+ "r05": {
+  "txt": "A. Her hands are covered in gold glitter from the star, and the ladder is right behind her. Nobody else could reach that high.",
+  "dur": 7.926
+ },
+ "q06": {
+  "txt": "It's minus five degrees, but this snowman melted in ten minutes. Who did it?",
+  "dur": 4.827
+ },
+ "r06": {
+  "txt": "C. It's freezing out here, but there's a hair dryer in his pocket, still plugged into the house.",
+  "dur": 5.707
+ },
+ "q07": {
+  "txt": "Somebody left the gingerbread in the oven way too long. Who burnt it?",
+  "dur": 4.253
+ },
+ "r07": {
+  "txt": "D. Look at his oven mitt. It's scorched black, and there's soot right on his nose.",
+  "dur": 5.036
+ },
+ "q08": {
+  "txt": "They all say they've been skating for an hour. Who never touched the ice?",
+  "dur": 4.176
+ },
+ "r08": {
+  "txt": "B. Her skates still have the plastic blade guards on, and the price tag is hanging from the laces.",
+  "dur": 6.539
+ },
+ "q09": {
+  "txt": "A secret admirer left this Christmas card with a heart on it. Who wrote it?",
+  "dur": 4.609
+ },
+ "r09": {
+  "txt": "C. The heart is drawn in purple glitter. She's the only one with a purple glitter pen, and it's all over her fingers.",
+  "dur": 7.869
+ },
+ "d09": {
+  "txt": "Look at the pens.",
+  "dur": 1.12
+ },
+ "q10": {
+  "txt": "A red glass ornament crashed to the floor, and only the pets were home. Who did it?",
+  "dur": 5.263
+ },
+ "r10": {
+  "txt": "A. The cat. There's tinsel in its mouth and red glitter from the ornament on its paw.",
+  "dur": 5.39
+ },
+ "d10": {
+  "txt": "Look at the paws.",
+  "dur": 1.144
+ },
+ "q11": {
+  "txt": "Someone came in and left the front door wide open in a snowstorm. Who?",
+  "dur": 4.589
+ },
+ "r11": {
+  "txt": "D. Follow the footprints. He's the only one still in snow boots, and the snow on them is still melting.",
+  "dur": 6.745
+ },
+ "d11": {
+  "txt": "Follow the footprints.",
+  "dur": 1.277
+ },
+ "q12": {
+  "txt": "All the candy canes vanished from the tree. Who ate them?",
+  "dur": 3.597
+ },
+ "r12": {
+  "txt": "B. Red sticky lips and fingers, and he hid a wrapper in his hood. Check the back of his head.",
+  "dur": 5.883
+ },
+ "d12": {
+  "txt": "Look behind their heads.",
+  "dur": 1.438
+ },
+ "q13": {
+  "txt": "One mug of hot cocoa is empty, and nobody admits drinking it. Who did?",
+  "dur": 4.992
+ },
+ "r13": {
+  "txt": "A. There's a little marshmallow stuck right in his mustache, and a cocoa ring on his sweater.",
+  "dur": 5.53
+ },
+ "d13": {
+  "txt": "Look at their faces.",
+  "dur": 1.263
+ },
+ "q14": {
+  "txt": "One of Santa's elves is an impostor. Who is the fake elf?",
+  "dur": 3.768
+ },
+ "r14": {
+  "txt": "C. His pointy ear is plastic, and it's peeling off. And real elves don't wear sneakers.",
+  "dur": 6.076
+ },
+ "d14": {
+  "txt": "Look at the ears and feet.",
+  "dur": 1.515
+ },
+ "q15": {
+  "txt": "Final case. Christmas Eve, and every present under the tree is gone. Who took them?",
+  "dur": 5.427
+ },
+ "r15": {
+  "txt": "D. The fake Santa from case three, without his costume. White beard hairs all over his sweater, and the red suit is sticking out of his backpack. He fooled you twice.",
+  "dur": 10.864
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. Half of you stop here.",
+  "dur": 2.65
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Only one percent get all of these.",
+  "dur": 3.369
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember the fake Santa.",
+  "dur": 2.628
+ },
+ "fim0": {
+  "txt": "So, how many did you get?",
+  "dur": 1.544
+ },
+ "fim1": {
+  "txt": "Zero to five, rookie. Six to ten, detective. Eleven to fourteen, inspector. And fifteen out of fifteen, you're a Christmas legend. Tell me your score in the comments. The next lineup is right here.",
+  "dur": 13.882
+ }
+}

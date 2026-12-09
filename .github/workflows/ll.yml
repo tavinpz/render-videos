@@ -48,7 +48,7 @@ jobs:
         run: |
           ID=${{ needs.plano.outputs.id }}; NQ=${{ needs.plano.outputs.nq }}; D=$(python3 -c "print($NQ/30)")
           mkdir -p pub/conf; ls w/p*.mp4 | sort | sed "s#^w/#file '#;s#\$#'#" > w/l.txt
-          ffmpeg -v error -y -f concat -safe 0 -i w/l.txt -i public/ll/$ID/mix.wav -t $D -c:v copy -c:a aac -b:a 192k -movflags +faststart w/$ID.mp4
+          ffmpeg -v error -y -f concat -safe 0 -i w/l.txt -i public/ll/$ID/mix.m4a -t $D -c:v copy -c:a copy -movflags +faststart w/$ID.mp4
           VB=$(python3 -c "print(min(6000, int(90*8*1024*1024/$D/1000 - 200)))")
           ffmpeg -v error -y -i w/$ID.mp4 -c:v libx264 -preset medium -b:v ${VB}k -maxrate $((VB*2))k -bufsize $((VB*4))k -c:a copy -movflags +faststart pub/${ID}_yt.mp4
           for t in 2 6 20 60 120 200 300 400; do ffmpeg -loglevel error -ss $t -i w/$ID.mp4 -frames:v 1 -vf scale=640:-1 pub/conf/q_$t.jpg || true; done

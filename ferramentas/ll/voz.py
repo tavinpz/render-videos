@@ -19,6 +19,7 @@ for i, x in enumerate(R["intro"]): gera(f"intro{i}", x["txt"])
 for c in R["casos"]:
     gera(f"q{c['n']:02d}", c["fala_q"]); gera(f"r{c['n']:02d}", c["fala_r"])
     if c.get("dica"): gera(f"d{c['n']:02d}", c["dica"])
+    for i, a in enumerate(c.get("alibis", [])): gera(f"a{c['n']:02d}_{i}", f"{'ABCD'[i]}. {a}")
 for k, t in R.get("niveis", {}).items(): gera(f"nv_{k}", t)
 for i, x in enumerate(R["fim"]): gera(f"fim{i}", x["txt"])
 json.dump({k: v["txt"] for k, v in falas.items()}, open(f"{d}/voz/_txt.json", "w"), indent=1)

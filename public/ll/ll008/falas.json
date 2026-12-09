@@ -1,0 +1,174 @@
+{
+ "intro0": {
+  "txt": "Fifteen riddles. Ten seconds each.",
+  "dur": 2.42
+ },
+ "intro1": {
+  "txt": "And one of these suspects already lied to you.",
+  "dur": 2.51
+ },
+ "q01": {
+  "txt": "Four kids at the nurse's office, all saying they're too sick for school. One of them is faking. Who?",
+  "dur": 6.198
+ },
+ "r01": {
+  "txt": "C. He's dipping the thermometer into his hot cocoa. The other three look tired and pale. He's the only one smiling.",
+  "dur": 7.816
+ },
+ "q02": {
+  "txt": "The coach needs one more player, and suddenly everyone is hurt. Who is faking the injury?",
+  "dur": 5.823
+ },
+ "r02": {
+  "txt": "B. He says his right arm is broken, but that's the exact arm carrying the heavy bag. Real injuries don't lift weights.",
+  "dur": 8.391
+ },
+ "q03": {
+  "txt": "Four runners just crossed the finish line of a twenty six mile marathon. One of them never ran it. Who?",
+  "dur": 6.69
+ },
+ "r03": {
+  "txt": "D. After twenty six miles, the others are soaked in sweat. He's bone dry, his shoes are spotless, and he's holding a taxi receipt. Remember his face.",
+  "dur": 10.687
+ },
+ "q04": {
+  "txt": "Four artists say they painted all morning. One of them has never painted in his life. Who is the fake painter?",
+  "dur": 7.279
+ },
+ "r04": {
+  "txt": "A. Not one drop of paint on his shirt, and his brush is still in the plastic wrapper. The other three are covered in color.",
+  "dur": 7.876
+ },
+ "q05": {
+  "txt": "Everyone says they spent the whole week at the beach. One of them is lying. Who?",
+  "dur": 4.87
+ },
+ "r05": {
+  "txt": "B. Look at that white mask around her eyes. That's a ski goggle tan, and she's wearing snow boots. She was on a mountain, not a beach.",
+  "dur": 9.159
+ },
+ "q06": {
+  "txt": "A customer's wallet just went missing in this restaurant. One of these waiters doesn't work here. Who?",
+  "dur": 6.059
+ },
+ "r06": {
+  "txt": "C. Three waiters wear the same red apron with the golden fork. His apron is from a pizza place, and the wallet in his pocket isn't his.",
+  "dur": 9.529
+ },
+ "q07": {
+  "txt": "It's pouring outside, and they all say they just walked here in the rain. Who wasn't in the rain?",
+  "dur": 5.721
+ },
+ "r07": {
+  "txt": "A. The others are dripping wet and their umbrellas are open. Her hair is perfect, and her umbrella is still strapped shut. She came by car.",
+  "dur": 9.173
+ },
+ "q08": {
+  "txt": "Four friends, four fish, and four stories about the one that almost got away. Who didn't catch his fish?",
+  "dur": 7.087
+ },
+ "r08": {
+  "txt": "D. His fish still has the supermarket price sticker on it. He caught it in aisle seven.",
+  "dur": 5.776
+ },
+ "q09": {
+  "txt": "It's midnight, and mom checks on the sleepover. Everyone looks asleep. Who is only pretending?",
+  "dur": 5.995
+ },
+ "r09": {
+  "txt": "B. Eyes closed, but there's a phone glowing inside the sleeping bag. Nobody sleeps with the screen on.",
+  "dur": 6.697
+ },
+ "d09": {
+  "txt": "Look at the light.",
+  "dur": 1.003
+ },
+ "q10": {
+  "txt": "One of these kids says the dog ate his homework. Who is lying?",
+  "dur": 3.929
+ },
+ "r10": {
+  "txt": "C. A dog's teeth don't make straight zigzag lines. Those are scissor cuts, and the scissors are still in his back pocket.",
+  "dur": 8.034
+ },
+ "d10": {
+  "txt": "Look at the edges.",
+  "dur": 1.223
+ },
+ "q11": {
+  "txt": "A painting disappeared from the museum last night. One of these guards isn't a real guard. Who?",
+  "dur": 6.322
+ },
+ "r11": {
+  "txt": "D. His uniform is way too small. It belongs to someone else. And that little kit in his pocket is a set of lockpicks.",
+  "dur": 8.192
+ },
+ "d11": {
+  "txt": "Look at the fit.",
+  "dur": 0.982
+ },
+ "q12": {
+  "txt": "Home baking contest. Everyone swears they baked their own cake. Who didn't?",
+  "dur": 5.099
+ },
+ "r12": {
+  "txt": "A. The others have flour everywhere and a sink full of bowls. Her apron is spotless, and the pink bakery box is sitting in the trash behind her.",
+  "dur": 9.658
+ },
+ "d12": {
+  "txt": "Look behind them.",
+  "dur": 1.134
+ },
+ "q13": {
+  "txt": "Four people say this lost dog belongs to them. Only one is telling the truth. Who is the real owner?",
+  "dur": 7.126
+ },
+ "r13": {
+  "txt": "D. His leash is the same red as the collar, and the dog only has eyes for him. The other three are faking it.",
+  "dur": 7.58
+ },
+ "d13": {
+  "txt": "Watch the dog.",
+  "dur": 1.094
+ },
+ "q14": {
+  "txt": "A patient is waiting, and one of these doctors has never been to medical school. Who is the fake doctor?",
+  "dur": 6.592
+ },
+ "r14": {
+  "txt": "B. His stethoscope is on backwards, with the earpieces pointing out. And there's still a costume store tag hanging from his sleeve.",
+  "dur": 8.696
+ },
+ "d14": {
+  "txt": "Look at the ears.",
+  "dur": 1.1
+ },
+ "q15": {
+  "txt": "Final case. The golden trophy was stolen from the glass cabinet five minutes ago. Who took it?",
+  "dur": 6.321
+ },
+ "r15": {
+  "txt": "B. It's the man from case three, the one who took a taxi through the marathon. Glass on his sleeve, and the trophy is poking out of his jacket. He lied to you twice.",
+  "dur": 11.063
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. Half of you stop here.",
+  "dur": 2.65
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Only one percent get all of these.",
+  "dur": 3.369
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember who lied to you.",
+  "dur": 2.632
+ },
+ "fim0": {
+  "txt": "So, how many did you catch?",
+  "dur": 1.611
+ },
+ "fim1": {
+  "txt": "Zero to five, rookie. Six to ten, detective. Eleven to fourteen, inspector. And fifteen out of fifteen, you're a legend. Tell me your score in the comments, and the case that fooled you. The next lineup is waiting right here.",
+  "dur": 15.454
+ }
+}

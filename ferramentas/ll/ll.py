@@ -64,10 +64,14 @@ def plano(d):
             tl.append({"tipo": "nivel", "nivel": c["nivel"], "caso": n, "t0": t, "t1": t + dn}); t += dn
         nv_ant = c["nivel"]
         tq = fala(f"q{n:02d}", t + 0.25) + 0.45
+        al = []
+        for i, a in enumerate(c.get("alibis", [])):
+            k = f"a{n:02d}_{i}"; ta = t + tq; da = fala(k, ta) + 0.22; al.append([round(ta, 3), round(ta + da, 3), i]); tq += da
+        if al: tq += 0.2
         tim = c.get("timer", R.get("timer", 10))
-        seg = {"tipo": "caso", "n": n, "t0": t, "tq": t + tq, "tt": t + tq + tim}
+        seg = {"tipo": "caso", "n": n, "t0": t, "tq": t + tq, "tt": t + tq + tim, "al": al}
         if c.get("dica"): fala(f"d{n:02d}", seg["tq"] + tim * 0.55)
-        tr = fala(f"r{n:02d}", seg["tt"] + 0.55) + 0.55 + 0.7
+        tr = fala(f"r{n:02d}", seg["tt"] + 0.55) + 0.55 + 0.7 + R.get("resp_extra", 0)
         if c.get("callback"): tr += 1.2
         seg["t1"] = seg["tt"] + tr; tl.append(seg); t = seg["t1"]
     # FIM
@@ -288,7 +292,11 @@ class Motor:
                 u = (t - s["tq"]) / tim * 2.0  # varre A→D duas vezes durante a contagem
                 ph = (u % 1.0) * 4
                 sweep = [max(0, 1 - abs(ph - i - 0.5) * 1.6) for i in range(4)]
+            bal = None
+            for a0, a1, ai in s.get("al", []):
+                if a0 <= t < a1: sweep = [1.0 if j == ai else 0 for j in range(4)]; bal = (ai, c["alibis"][ai], (t - a0) / 0.18)
             letras(im, pos, box, sweep=sweep)
+            if bal: self.balao(im, pos, box, *bal)
             if t >= s["tq"] and (s["tt"] - t) <= 3:
                 # vinheta vermelha pulsando nos últimos 3 s
                 a = int(70 * (0.5 + 0.5 * math.sin((t - s["tq"]) * 2 * math.pi * 2)))
@@ -318,6 +326,22 @@ class Motor:
             if a < 0.12: im = Image.blend(im, Image.new("RGB", (W, H), (255, 255, 255)), 0.5 * (1 - a / 0.12))
         pontos(im, n if t < s["tt"] else n + 1, self.total, None)
         return im
+
+    def balao(self, im, pos, box, i, txt, prog):
+        px, py = pos[i]; X = PX0 + (px - box[0]) / box[2] * PW; Y = PY0 + (py - box[1]) / box[3] * PH + 52
+        dr = ImageDraw.Draw(im); fnt = F(POP, 30); s = 0.6 + 0.4 * eout(prog)
+        tw = min(520, dr.textlength(txt, font=fnt)) + 44
+        # quebra em linhas que caibam em 480 px
+        ln = [""]
+        for wd in txt.split():
+            if dr.textlength((ln[-1] + " " + wd).strip(), font=fnt) > 480: ln.append(wd)
+            else: ln[-1] = (ln[-1] + " " + wd).strip()
+        tw = max(dr.textlength(l, font=fnt) for l in ln) + 44; th = 22 + 40 * len(ln)
+        x0 = min(max(X - tw / 2, PX0 + 10), PX1 - tw - 10); y0 = Y + 6
+        dr.polygon([(X - 14, y0 + 2), (X + 14, y0 + 2), (X, y0 - 18)], fill=(255, 255, 255), outline=(0, 0, 0))
+        dr.rounded_rectangle([x0, y0, x0 + tw, y0 + th], 18, fill=(255, 255, 255), outline=(0, 0, 0), width=4)
+        dr.line([(X - 12, y0 + 2), (X + 12, y0 + 2)], fill=(255, 255, 255), width=5)
+        for k, l in enumerate(ln): txt_c(dr, (x0 + tw / 2, y0 + 30 + 40 * k), l, fnt, (20, 20, 20))
 
     def callback(self, im, c, a):
         if a <= 0: return
@@ -366,9 +390,9 @@ class Motor:
             dr = ImageDraw.Draw(im); niv = ["EASY", "HARD", "GENIUS", "MASTER", "FINAL"]; k = niv.index(s["nivel"]) if s["nivel"] in niv else 0
             for i, (fx, nome) in enumerate(self.R["ranks"]):
                 y = 330 + i * 92; on = i < k
-                dr.rounded_rectangle([1490, y - 36, 1860, y + 36], 16, fill=(30, 30, 30) if not on else (40, 120, 60), outline=YEL if i == k else (255, 255, 255), width=4 if i == k else 2)
-                txt_c(dr, (1510, y + 2), fx, F(ANTON, 40), (255, 255, 255), anchor="lm"); txt_c(dr, (1845, y + 2), nome, F(ANTON, 40), YEL if on else (255, 255, 255), anchor="rm")
-            txt_c(dr, (1675, 260), "SCORE", F(ANTON, 54), (255, 255, 255), stroke=4)
+                dr.rounded_rectangle([1420, y - 36, 1880, y + 36], 16, fill=(30, 30, 30) if not on else (40, 120, 60), outline=YEL if i == k else (255, 255, 255), width=4 if i == k else 2)
+                txt_c(dr, (1440, y + 2), fx, F(ANTON, 40), (255, 255, 255), anchor="lm"); txt_c(dr, (1865, y + 2), nome, F(ANTON, 40), YEL if on else (255, 255, 255), anchor="rm")
+            txt_c(dr, (1650, 260), "SCORE", F(ANTON, 54), (255, 255, 255), stroke=4)
         if lt < 0.1: im = Image.blend(im, Image.new("RGB", (W, H), (255, 255, 255)), 0.6)
         return im
 
