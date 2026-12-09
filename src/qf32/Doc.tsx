@@ -490,11 +490,16 @@ const Gancho: React.FC<{ f: number }> = ({ f }) => {
   const c = 'gancho', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
     { de: a, img: 'oqa_dec', c0: cam(1.05, 0.5, 0.5), c1: cam(1.3, 0.45, 0.45),
-      gr: (g) => <><Rotulo x={96} y={140} titulo="AIRBUS A380" sub="THE LARGEST PASSENGER JET EVER BUILT" op={pop(g, 6)} />
-        <Rotulo x={96} y={300} titulo="4 MIN AFTER TAKEOFF" sub="SINGAPORE · 4 NOVEMBER 2010" op={pop(g, k0(c, 0, 'four minutes'))} acento={K.vermelho} /></> },
-    { de: q(c, 1), img: 'oqa_baixo', c0: cam(1.1, 0.35, 0.5), c1: cam(1.45, 0.28, 0.5), flash: true,
-      gr: (g, P) => { const [ex, ey] = P(0.3, 0.42); return <><Svg><circle cx={ex} cy={ey} r={30 + g * 1.5} fill="none" stroke={AMAR} strokeWidth={5} opacity={L(g, [0, 40], [1, 0])} /></Svg>
-        <Chamada p={[ex, ey]} para={[ex + 360, ey - 260]} titulo="ENGINE 2" sub="LEFT WING · INBOARD" op={L(g, [6, 18], [0, 1])} acento={K.vermelho} /></>; } },
+      gr: (g) => <Rotulo x={96} y={140} titulo="AIRBUS A380" sub="THE LARGEST PASSENGER JET EVER BUILT" op={pop(g, 6)} /> },
+    { de: q(c, 0, 'biggest'), img: 'oqa_syd', c0: cam(1.1, 0.45, 0.5), c1: cam(1.3, 0.55, 0.5),
+      gr: (g) => <><Fundo op={0.4} /><Numero x={110} y={250} v="73 M" un="LONG · 4 ENGINES" op={pop(g, 6)} tam={130} /></> },
+    { de: q(c, 0, 'four minutes'), img: 'sia_sin', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5),
+      gr: (g) => <><Svg><Mapa g={g} p={L(g, [0, 70], [0, 1])} falha={L(g, [70, 80], [0, 1])} /></Svg><Rotulo x={96} y={110} titulo="4 MIN AFTER TAKEOFF" sub="SINGAPORE · 4 NOVEMBER 2010" op={pop(g, 4)} acento={K.vermelho} /></> },
+    { de: q(c, 0, 'blew'), img: 'oqc_motores', c0: cam(1.0, 0.5, 0.5), c1: cam(1.1, 0.5, 0.5), flash: true,
+      gr: (g) => <><Escurece op={0.8} /><Cartao img={ok('dano_motor', 'oqc_motores')} x={330} y={110} w={1260} op={pop(g, 2)} g={g} legenda="QF32: engine 2 after landing" fonte={IM[ok('dano_motor', 'oqc_motores')].fonte} /></> },
+    { de: q(c, 1), img: 'oqa_baixo', c0: cam(1.1, 0.65, 0.5), c1: cam(1.45, 0.72, 0.5), flash: true,
+      gr: (g, P) => { const [ex, ey] = P(0.72, 0.41); return <><Svg><circle cx={ex} cy={ey} r={30 + g * 1.5} fill="none" stroke={AMAR} strokeWidth={5} opacity={L(g, [0, 40], [1, 0])} /></Svg>
+        <Chamada p={[ex, ey]} para={[ex - 360, ey - 260]} titulo="ENGINE 2" sub="LEFT WING · INBOARD" op={L(g, [6, 18], [0, 1])} acento={K.vermelho} /></>; } },
     { de: q(c, 2), img: 'oqd_noite', c0: cam(1.05, 0.5, 0.5), c1: cam(1.2, 0.5, 0.5),
       gr: (g) => <><Escurece op={0.8} /><Cartao img={ok('dano_asa', 'oqa_syd')} x={360} y={110} w={1200} op={pop(g, 4)} g={g} legenda="QF32: engine 2 after landing" fonte={IM[ok('dano_asa', 'oqa_syd')].fonte} /></> },
     { de: q(c, 2, 'and when'), img: 'oqa_syd', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5),
@@ -616,7 +621,7 @@ const Quatro: React.FC<{ f: number }> = ({ f }) => {
 const Asa: React.FC<{ f: number }> = ({ f }) => {
   const c = 'asa', a = ini(c), z = fim(c);
   return <Planos f={f} fimCena={z} planos={[
-    { de: a, img: 'oqa_baixo', c0: cam(1.2, 0.3, 0.45), c1: cam(1.6, 0.27, 0.45),
+    { de: a, img: 'oqa_baixo', c0: cam(1.2, 0.72, 0.45), c1: cam(1.6, 0.75, 0.45),
       gr: (g) => <><Fundo op={0.5} /><Rotulo x={96} y={160} titulo="LEFT WING" sub="FULL OF FUEL" op={pop(g, 6)} acento={K.laranja} /></> },
     { de: q(c, 1), img: 'oqa_baixo', c0: cam(1.0, 0.5, 0.5), c1: cam(1.0, 0.5, 0.5),
       gr: (g) => <><Tela g={g} op={0.92}><CaixaAsa g={g} furo={L(g, [8, 20], [0, 1])} carga={0} /></Tela><Rotulo x={96} y={110} titulo="THROUGH THE FRONT SPAR" sub="THE MAIN BEAM OF THE WING" op={pop(g, 6)} acento={K.vermelho} /></> },

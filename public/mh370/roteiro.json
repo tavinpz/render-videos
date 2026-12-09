@@ -1,0 +1,203 @@
+[
+ {
+  "cena": "gancho",
+  "falas": [
+   "Right now, a ship is crawling across one of the loneliest stretches of ocean on Earth. Its robots are flying in the dark, four kilometres down, looking for a Boeing seven seven seven.",
+   "Malaysia Airlines flight three seventy. Two hundred and thirty nine people. It vanished in twenty fourteen.",
+   "And here's the strange part. We know roughly where it ended. Not from radar. Not from a black box. From seven tiny radio messages, each one only a few dozen bytes long.",
+   "So why, after twelve years, three searches, and more seabed scanned than some countries, has nobody found it?",
+   "The answer isn't a conspiracy. It's physics. And once you see it, the search starts to make a lot more sense."
+  ]
+ },
+ {
+  "cena": "apagou",
+  "falas": [
+   "March eighth, twenty fourteen. Just after one in the morning, local time. The airplane is flying from Kuala Lumpur to Beijing.",
+   "Over the South China Sea, its transponder goes silent. To air traffic control, the airplane simply disappears.",
+   "But military radar keeps seeing something. A blip that turns around, crosses back over Malaysia, and heads out over the Andaman Sea.",
+   "Then, about an hour after the transponder went quiet, it slips beyond the edge of radar. And from that moment on, no human eye, and no radar, ever sees it again.",
+   "If that were the whole story, nobody would know which ocean to search. But the airplane was still talking. It just wasn't saying much."
+  ]
+ },
+ {
+  "cena": "satelite",
+  "falas": [
+   "Twenty two thousand miles above the equator, a satellite was listening. An Inmarsat satellite, parked over the Indian Ocean.",
+   "Airliners use satellites like this for data and phone calls. And even when nobody is using them, the system checks in.",
+   "If the ground station hasn't heard from an airplane for about an hour, it sends a tiny message. Are you still there? And the airplane's box answers. Yes.",
+   "That's a handshake. It contains no position. No speed. No altitude. Nothing a pilot would ever look at.",
+   "After the airplane left radar, there were seven of them. Over almost six hours. And they are the reason anyone knows where to look."
+  ]
+ },
+ {
+  "cena": "bto",
+  "falas": [
+   "Here's the first piece of physics. Radio waves travel at the speed of light. Fast, but not infinitely fast.",
+   "Every time a handshake bounced from the ground station, up to the satellite, down to the airplane and back, the system recorded how long the round trip took. Down to millionths of a second.",
+   "Longer delay means the airplane is farther from the satellite. Shorter delay means it's closer.",
+   "So each handshake gives you one number. A distance. And every point on Earth at that distance from the satellite forms a ring.",
+   "Seven handshakes. Seven rings. Like ripples spreading out around a point on the map below the satellite.",
+   "The airplane was somewhere on the first ring at the first handshake. Somewhere on the second ring an hour later. And so on, all the way to the seventh."
+  ]
+ },
+ {
+  "cena": "norte_sul",
+  "falas": [
+   "But a ring is a big place. Each one stretches thousands of kilometres, north into Asia and south into the Indian Ocean.",
+   "Did the airplane fly north, toward Kazakhstan? Or south, into nothing?",
+   "The distances alone can't tell you. Both paths fit. And that's where the second piece of physics comes in."
+  ]
+ },
+ {
+  "cena": "bfo",
+  "falas": [
+   "You know the Doppler effect. An ambulance siren sounds higher as it comes toward you and lower as it drives away.",
+   "Radio does the same thing. When the airplane moves toward the satellite, its signal arrives at a slightly higher frequency. Moving away, slightly lower.",
+   "The system recorded that frequency shift too. A tiny offset, measured in a few hundred hertz.",
+   "Now here's the clever bit. That satellite wasn't perfectly still. Over the years its orbit had drifted, and it wobbled slightly north and south every day.",
+   "That wobble meant an airplane flying north and an airplane flying south would produce different Doppler patterns. Even at the same distance.",
+   "When engineers compared the two, only one matched. South. Toward the southern Indian Ocean, far from any runway."
+  ]
+ },
+ {
+  "cena": "setimo",
+  "falas": [
+   "So the airplane flew south for hours, on autopilot or under control, nobody can say. Until the last two messages.",
+   "At nineteen minutes past midnight, universal time, the airplane's satellite box did something unusual. It didn't wait to be asked. It logged on by itself.",
+   "That happens when the box loses power and then gets it back. And the best explanation is fuel.",
+   "When the engines run dry, the airplane's main generators stop. A small backup engine in the tail, the A P U, starts up automatically. It runs for a short time on the fuel left in the lines. And that power wakes up the satellite box.",
+   "About three minutes later, it says hello one last time. And then silence. An hour later, the ground station called again. Nobody answered.",
+   "That final hello is the seventh ring. The seventh arc. The airplane ran out of fuel very close to it."
+  ]
+ },
+ {
+  "cena": "faixa",
+  "falas": [
+   "So now we have a line on the map. A curved line, thousands of kilometres long, crossing the southern Indian Ocean.",
+   "Where along that line? That depends on speed, altitude and which way the airplane turned. Fuel calculations narrow it down to a stretch of a few hundred kilometres.",
+   "And how far from the line? That depends on one question nobody can answer for sure. What happened in the last minutes.",
+   "If nobody was flying, the airplane would spiral down fast and hit the water close to the arc. Within a few dozen kilometres.",
+   "But a seven seven seven with no engines is still a glider. From high altitude, with someone at the controls, it could glide more than a hundred kilometres.",
+   "So the search zone isn't a line. It's a band. And every extra kilometre of width adds thousands of square kilometres of seabed."
+  ]
+ },
+ {
+  "cena": "planeio",
+  "falas": [
+   "Let's do that glide math, because it's the reason the band is so wide.",
+   "A big airliner with no engines doesn't drop like a rock. Its wings still make lift. A seven seven seven can travel roughly seventeen kilometres forward for every kilometre it falls.",
+   "Start at ten kilometres up, and in theory you have something like a hundred and seventy kilometres of glide.",
+   "In practice, the last messages suggest the airplane was descending fast at the very end. A steep, fast descent points to a crash close to the arc.",
+   "But fast at one moment doesn't prove fast all the way down. A pilot could have pulled out of it. So searchers have to cover both stories. Close in, and far out."
+  ]
+ },
+ {
+  "cena": "destrocos",
+  "falas": [
+   "Then, in July twenty fifteen, the ocean gave something back.",
+   "On Reunion Island, off the coast of Africa, a piece of wing washed up. A flaperon from a Boeing seven seven seven. It was confirmed to be from flight three seventy.",
+   "Since then, more than twenty pieces confirmed or believed to be from the airplane have turned up on beaches around the western Indian Ocean.",
+   "That proved the airplane went into the Indian Ocean. And it gave scientists another tool. Drift.",
+   "Oceanographers built copies of the flaperon and let them float, to see how fast and where the wind and currents push them.",
+   "Then they ran the ocean backwards. Where could a piece have started, to reach Reunion sixteen months later? The answers pointed back to the seventh arc."
+  ]
+ },
+ {
+  "cena": "agua",
+  "falas": [
+   "So why not just look?",
+   "Because the ocean breaks almost every tool we have. Radio dies within a few metres of seawater. Light fades to black in a few hundred.",
+   "Down where the wreck lies, it is completely dark, near freezing, and the pressure is around four hundred times what you feel at the surface.",
+   "The only thing that travels well through deep water is sound. So the entire search is done by listening to echoes."
+  ]
+ },
+ {
+  "cena": "pinger",
+  "falas": [
+   "The black boxes have their own sound. Underwater locator beacons that ping once a second when they get wet.",
+   "But they run on batteries that last about thirty days. And their signal only carries a couple of kilometres.",
+   "In twenty fourteen, ships towed listening devices along the most likely path. Without a precise position, it was like trying to hear a phone ringing somewhere in a city, from the street, in the dark.",
+   "The batteries ran out. Since then, the wreck has made no sound at all."
+  ]
+ },
+ {
+  "cena": "sonar",
+  "falas": [
+   "So searchers make their own sound. Sonar.",
+   "A vehicle flies just above the seabed and sends pulses of sound out to both sides. Hard objects, like metal, bounce the sound back strongly. Soft mud swallows it.",
+   "From those echoes, a computer draws a picture of the sea floor. Wreckage shows up as bright spots with dark shadows behind them.",
+   "But here's the catch. To see something the size of an airplane part, the sonar has to fly close. Often around a hundred metres above the bottom, and closer still to take a second look.",
+   "And the closer you fly, the narrower the strip you can see. A few kilometres wide at best."
+  ]
+ },
+ {
+  "cena": "frequencia",
+  "falas": [
+   "And there's a cruel trade-off hiding inside sonar.",
+   "High frequency sound gives you a sharp picture. You can see small pieces, edges, shapes. But seawater soaks up high frequencies quickly. The sound dies out over a short distance.",
+   "Low frequency sound travels much farther. But the picture comes back blurry. A piece of wing and a boulder start to look the same.",
+   "So you can search wide, or you can search sharp. You can't do both at once.",
+   "That's why searches happen twice. A wide first pass to flag anything suspicious, and then a closer, slower look at each contact."
+  ]
+ },
+ {
+  "cena": "fundo",
+  "falas": [
+   "Now add the terrain. This isn't a flat, sandy floor.",
+   "Parts of the search area are cut by ridges, cliffs and deep valleys from ancient volcanic activity. Some slopes are steep enough that sonar can't see behind them.",
+   "An airplane that hits the water at high speed breaks into thousands of pieces. A debris field spread across the bottom, some of it tucked into the shadow of a ridge.",
+   "In the first search, scientists mapped about two hundred and seventy eight thousand square kilometres of seafloor in detail. Much of it had never been mapped before. Ever.",
+   "We have better maps of the surface of Mars than of the floor of the southern Indian Ocean."
+  ]
+ },
+ {
+  "cena": "robos",
+  "falas": [
+   "This is where the new search is different. Instead of towing a single sonar on a long cable behind a ship, Ocean Infinity sends out several robot submarines at once.",
+   "They're not tethered. They dive on their own, follow the shape of the sea floor, and run for days before coming back up to recharge and hand over their data.",
+   "More robots means more strips scanned in parallel. Back in twenty eighteen, the company said its fleet could cover up to around a thousand square kilometres a day in good conditions.",
+   "But even a thousand square kilometres a day is slow when the weather only allows a few months of work a year. The southern Indian Ocean in winter is one of the roughest seas on the planet."
+  ]
+ },
+ {
+  "cena": "escala",
+  "falas": [
+   "So let's put the numbers together.",
+   "The first underwater search, led by Australia, covered around a hundred and twenty thousand square kilometres. Roughly the size of England. Nearly three years of work. Nothing.",
+   "In twenty eighteen, Ocean Infinity came back with a fleet of robot submarines, and covered over a hundred thousand more. Nothing.",
+   "Then came a new deal with Malaysia. No find, no fee. Seventy million dollars, paid only if they find the airplane.",
+   "In early twenty twenty six they scanned more than seven thousand square kilometres. Analysts flagged hundreds of possible targets and checked the most promising ones. Some turned out to be old shipwrecks. None were the airplane.",
+   "And on December sixth, twenty twenty six, the robots went back into the water. About seven and a half thousand square kilometres left in this target area."
+  ]
+ },
+ {
+  "cena": "porque",
+  "falas": [
+   "So why is it so hard?",
+   "Because every piece of the problem adds width. The rings have a small measurement error. The fuel numbers have uncertainty. The last minutes could mean a dive or a long glide.",
+   "Every uncertainty widens the band. And area grows fast. Make the band twice as wide and you have twice as much seabed to scan, at a few kilometres per pass, four kilometres down.",
+   "And the hardest part? You can fly right past it. A debris field in a sonar shadow, or a contact that looks like a rock, can be missed even inside an area that was searched.",
+   "That's exactly what some experts now suspect. That the airplane may lie in an area already covered."
+  ]
+ },
+ {
+  "cena": "se_achar",
+  "falas": [
+   "And if they do find it, will there be anything left to read?",
+   "Probably yes. Flight recorders are built for exactly this. Their memory sits inside armoured, insulated cases designed to survive a massive impact, an intense fire, and the crushing pressure of the deep ocean.",
+   "There's a precedent. Air France four four seven went into the Atlantic in two thousand nine. Its wreck was found almost two years later, nearly four kilometres down.",
+   "The recorders were brought up, and the data was still readable. It told investigators exactly what happened in the cockpit.",
+   "So the story of flight three seventy may still be sitting down there, on a memory chip, waiting in the dark."
+  ]
+ },
+ {
+  "cena": "final",
+  "falas": [
+   "So that's how a Boeing seven seven seven can hide.",
+   "Not because nobody knows where it went. Seven handshakes, the speed of light and the Doppler effect drew a line across the ocean. A drifting flaperon pointed back to it.",
+   "It's hidden because the last few minutes turn a line into a band, and the deep ocean turns every square kilometre into hours of listening in the dark.",
+   "The robots are down there right now. If they find it, the answer to one of the biggest mysteries in aviation will have come from physics.",
+   "If you want to see what happens when an airplane survives the impossible instead, watch how a crippled A three eighty landed anyway. It's on the screen now. And subscribe, so you don't miss what the search finds next."
+  ]
+ }
+]
