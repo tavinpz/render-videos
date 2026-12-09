@@ -1,0 +1,127 @@
+{
+ "oqa_dec": {
+  "w": 2400,
+  "h": 1641,
+  "fonte": "PUBLIC DOMAIN · ADRIAN PINGSTONE"
+ },
+ "oqa_baixo": {
+  "w": 2245,
+  "h": 1705,
+  "fonte": "PUBLIC DOMAIN · ADRIAN PINGSTONE"
+ },
+ "oqa_syd": {
+  "w": 2400,
+  "h": 1600,
+  "fonte": "PHOTO: BIDGEE, CC BY-SA 3.0 au"
+ },
+ "oqa_lax": {
+  "w": 2400,
+  "h": 1526,
+  "fonte": "PHOTO: WALLY H, CC BY-SA 4.0"
+ },
+ "oqa_sin": {
+  "w": 2400,
+  "h": 1477,
+  "fonte": "PHOTO: CHARLES FROM PORT CHESTER, NEW YORK, CC BY 2.0"
+ },
+ "oqd_noite": {
+  "w": 2400,
+  "h": 1606,
+  "fonte": "PHOTO: AERO ICARUS FROM ZÜRICH, SWITZERLAND, CC BY-SA 2.0"
+ },
+ "trent1": {
+  "w": 2288,
+  "h": 1712,
+  "fonte": "PHOTO: DR BRAINS, CC0"
+ },
+ "trent3": {
+  "w": 2288,
+  "h": 1712,
+  "fonte": "PHOTO: DR BRAINS, CC0"
+ },
+ "trent6": {
+  "w": 2288,
+  "h": 1712,
+  "fonte": "PHOTO: DR BRAINS, CC0"
+ },
+ "trent11": {
+  "w": 2288,
+  "h": 1712,
+  "fonte": "PHOTO: DR BRAINS, CC0"
+ },
+ "oqc_motores": {
+  "w": 2400,
+  "h": 1594,
+  "fonte": "PHOTO: EMMETT ANDERSON, CC BY 2.0"
+ },
+ "oqc_nacelle": {
+  "w": 2400,
+  "h": 1594,
+  "fonte": "PHOTO: EMMETT ANDERSON, CC BY 2.0"
+ },
+ "trent_lado": {
+  "w": 2082,
+  "h": 1561,
+  "fonte": "PHOTO: TIBBOH, CC BY-SA 4.0"
+ },
+ "sia_sin": {
+  "w": 2400,
+  "h": 1669,
+  "fonte": "PHOTO: TERENCE ONG, CC BY 3.0"
+ },
+ "oqb_sin": {
+  "w": 2400,
+  "h": 1598,
+  "fonte": "PHOTO: AERO ICARUS FROM ZÜRICH, SWITZERLAND, CC BY-SA 2.0"
+ },
+ "qantas_a380": {
+  "w": 2400,
+  "h": 1594,
+  "fonte": "PHOTO: JORGE LÁSCAR FROM AUSTRALIA, CC BY 2.0"
+ },
+ "trent_p123": {
+  "w": 2400,
+  "h": 1800,
+  "fonte": "PHOTO: DAVID MONNIAUX, CC BY-SA 3.0"
+ },
+ "sr71": {
+  "w": 1920,
+  "h": 1545,
+  "fonte": "ARCHIVE · NASA"
+ },
+ "dano_motor": {
+  "w": 1122,
+  "h": 659,
+  "fonte": "PHOTO: AUSTRALIAN TRANSPORT SAFETY BUREAU, CC BY-SA 3.0 au"
+ },
+ "dano_asa": {
+  "w": 1038,
+  "h": 594,
+  "fonte": "PHOTO: AUSTRALIAN TRANSPORT SAFETY BUREAU, CC BY 3.0 au"
+ },
+ "cockpit": {
+  "w": 2400,
+  "h": 1600,
+  "fonte": "PHOTO: NADDSY, CC BY 2.0"
+ },
+ "mapa_real": {
+  "w": 252,
+  "h": 271,
+  "fonte": "PHOTO: ADVANSTRA, CC BY-SA 3.0"
+ },
+ "disco_dart": {
+  "w": 2400,
+  "h": 1600,
+  "fonte": "PHOTO: OLIVIER CLEYNEN, CC BY-SA 3.0"
+ },
+ "espuma": {
+  "w": 2400,
+  "h": 1594,
+  "fonte": "PUBLIC DOMAIN · U.S. NAVY"
+ },
+ "batam": {
+  "w": 2400,
+  "h": 1607,
+  "fonte": "PHOTO: MUSNAHTERINJAK, CC BY-SA 3.0"
+ }
+}

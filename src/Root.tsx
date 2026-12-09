@@ -10,6 +10,7 @@ import { Crosswind04_3D, CW04_FRAMES } from './u2/Video3D';
 import { Crosswind05_3D, CW05_FRAMES } from './cw05/Video';
 import { Crosswind05Doc, CW05DOC_FRAMES } from './cw05/Doc';
 import { Crosswind06Doc, CW06DOC_FRAMES } from './lj60/Doc';
+import { Crosswind07Doc, CW07_FRAMES } from './qf32/Doc';
 import { SNBThumb } from './snb/Thumbs';
 import { TCVideo } from './tc/Video';
 import { HTCQuadro } from './htc/Quadros';
@@ -35,6 +36,7 @@ export const Root: React.FC = () => (
       }}
     />
     {/* Strong Not Big: vídeo guiado por public/<pasta>/tempos.json (props.n limita os quadros num teste curto) */}
+    <Composition id="CW07Doc" component={Crosswind07Doc as any} width={1920} height={1080} fps={30} durationInFrames={CW07_FRAMES} defaultProps={{ pasta: 'qf32' }} />
     <Composition id="CW06Doc" component={Crosswind06Doc as any} width={1920} height={1080} fps={30} durationInFrames={CW06DOC_FRAMES} defaultProps={{ pasta: 'lj60' }} />
     <Composition id="CW05Doc" component={Crosswind05Doc as any} width={1920} height={1080} fps={30} durationInFrames={CW05DOC_FRAMES} defaultProps={{ pasta: 'cw05' }} />
     <Composition id="CW05Video" component={Crosswind05_3D as any} width={1920} height={1080} fps={30} durationInFrames={CW05_FRAMES} defaultProps={{ pasta: 'cw05' }} />

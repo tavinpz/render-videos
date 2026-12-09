@@ -1,0 +1,4 @@
+6
+CW07Doc qf32 1400
+hq 4000
+# Crosswind #07 Qantas 32: teste curto (47 s do gancho)

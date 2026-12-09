@@ -1,0 +1,756 @@
+{
+ "total": 904.069,
+ "blocos": [
+  {
+   "cena": "gancho",
+   "ini": 0.4,
+   "fim": 46.17,
+   "falas": [
+    {
+     "t": 0.4,
+     "d": 10.29,
+     "txt": "This is an Airbus A three eighty. The biggest passenger jet ever built. And four minutes after takeoff from Singapore, one of its engines blew itself apart."
+    },
+    {
+     "t": 11.11,
+     "d": 5.52,
+     "txt": "A chunk of spinning metal went straight through the left wing. In through the front. Out through the top."
+    },
+    {
+     "t": 17.05,
+     "d": 9.685,
+     "txt": "It cut wires, hydraulic lines and fuel tanks. And when the crew finally looked at their screens, the airplane was failing in dozens of places at once."
+    },
+    {
+     "t": 27.155,
+     "d": 5.653,
+     "txt": "Qantas flight thirty two should have been a disaster. Four hundred and sixty nine people on board."
+    },
+    {
+     "t": 33.228,
+     "d": 9.118,
+     "txt": "It landed anyway. With one dead engine, one engine that refused to die, and forty tonnes more airplane than its brakes were ever meant to stop."
+    },
+    {
+     "t": 42.766,
+     "d": 2.084,
+     "txt": "This is how. Explained by physics."
+    }
+   ]
+  },
+  {
+   "cena": "crenca",
+   "ini": 46.17,
+   "fim": 80.124,
+   "falas": [
+    {
+     "t": 46.17,
+     "d": 8.494,
+     "txt": "Here's the strange part. Jet engines are built to fail safely. If a fan blade snaps off, the engine case is designed to catch it."
+    },
+    {
+     "t": 55.084,
+     "d": 6.673,
+     "txt": "Engineers literally test this. They blow a blade off on purpose at full power, and the case has to hold."
+    },
+    {
+     "t": 62.177,
+     "d": 6.77,
+     "txt": "But there's one part no case on earth can catch. The disc. The heavy metal wheel the blades are mounted on."
+    },
+    {
+     "t": 69.367,
+     "d": 3.996,
+     "txt": "So engineers don't contain a disc. They make sure it never breaks."
+    },
+    {
+     "t": 73.783,
+     "d": 5.571,
+     "txt": "On November fourth, twenty ten, one did. And the reason came down to half a millimetre."
+    }
+   ]
+  },
+  {
+   "cena": "motor",
+   "ini": 80.124,
+   "fim": 130.294,
+   "falas": [
+    {
+     "t": 80.124,
+     "d": 8.948,
+     "txt": "To see why, you have to open the engine. A Rolls Royce Trent nine hundred. Each one makes around seventy six thousand pounds of thrust."
+    },
+    {
+     "t": 89.492,
+     "d": 9.856,
+     "txt": "Inside, it's really three engines on three shafts, one inside the other. A huge fan at the front. Then a middle compressor. Then a high pressure core."
+    },
+    {
+     "t": 99.768,
+     "d": 8.72,
+     "txt": "Each compressor is driven by its own turbine at the back. And the one that matters today is the middle one. The intermediate pressure turbine."
+    },
+    {
+     "t": 108.908,
+     "d": 6.467,
+     "txt": "It's a single disc, with blades around the edge, bolted to a drive arm that turns the compressor up front."
+    },
+    {
+     "t": 115.795,
+     "d": 6.664,
+     "txt": "That connection is everything. The compressor is a brake. It's the load that keeps the turbine from running away."
+    },
+    {
+     "t": 122.878,
+     "d": 6.646,
+     "txt": "Take the load away, and the turbine is just a wheel in a hurricane of hot gas. With nothing holding it back."
+    }
+   ]
+  },
+  {
+   "cena": "tubo",
+   "ini": 130.294,
+   "fim": 194.981,
+   "falas": [
+    {
+     "t": 130.294,
+     "d": 5.375,
+     "txt": "Now, deep in the middle of the engine, there's a chamber full of bearings. And bearings need oil."
+    },
+    {
+     "t": 136.089,
+     "d": 7.59,
+     "txt": "The oil arrives through a short steel tube called a stub pipe. It's a few centimetres long. You could hold it in your hand."
+    },
+    {
+     "t": 144.098,
+     "d": 6.9,
+     "txt": "When it was made, a machine bored out the inside of that pipe to fit a filter. But the bore was slightly off center."
+    },
+    {
+     "t": 151.419,
+     "d": 5.583,
+     "txt": "On one side, the wall ended up thinner than it should have been. About half a millimetre in places."
+    },
+    {
+     "t": 157.422,
+     "d": 5.254,
+     "txt": "Nobody caught it. And about a hundred pipes like it were made before the error was understood."
+    },
+    {
+     "t": 163.096,
+     "d": 7.875,
+     "txt": "That's how metal fatigue works. A load far too small to break something once can break it if you repeat it thousands of times."
+    },
+    {
+     "t": 171.391,
+     "d": 9.333,
+     "txt": "Bend a paperclip once, nothing happens. Bend it back and forth, and it snaps. Not because you got stronger. Because the crack grew a little every time."
+    },
+    {
+     "t": 181.144,
+     "d": 8.183,
+     "txt": "Every flight, the engine heats up and cools down. Every flight, that thin wall flexes. And slowly, a crack began to grow."
+    },
+    {
+     "t": 189.747,
+     "d": 4.464,
+     "txt": "Nobody could see it. It was buried deep inside the hottest part of the engine."
+    }
+   ]
+  },
+  {
+   "cena": "fogo",
+   "ini": 194.981,
+   "fim": 232.396,
+   "falas": [
+    {
+     "t": 194.981,
+     "d": 7.139,
+     "txt": "On this flight, the crack finally opened. Oil sprayed out as a fine mist, into a space next to the hot turbine."
+    },
+    {
+     "t": 202.541,
+     "d": 7.483,
+     "txt": "Here's the physics problem. That oil can light itself at around two hundred and eighty degrees Celsius. No spark needed."
+    },
+    {
+     "t": 210.444,
+     "d": 3.11,
+     "txt": "The air in there was hotter than three hundred and sixty five."
+    },
+    {
+     "t": 213.974,
+     "d": 7.093,
+     "txt": "So the mist caught fire. Inside the engine. And for about a minute, nothing on the flight deck said anything was wrong."
+    },
+    {
+     "t": 221.486,
+     "d": 7.254,
+     "txt": "The fire burned through seals and reached the drive arm. The thin piece of metal connecting that turbine to its compressor."
+    },
+    {
+     "t": 229.161,
+     "d": 2.465,
+     "txt": "It got hot. It got soft. And it let go."
+    }
+   ]
+  },
+  {
+   "cena": "disparo",
+   "ini": 232.396,
+   "fim": 285.064,
+   "falas": [
+    {
+     "t": 232.396,
+     "d": 7.554,
+     "txt": "Now the turbine has no load. Hot gas is still pouring through it at full climb power. And it starts to accelerate."
+    },
+    {
+     "t": 240.37,
+     "d": 7.307,
+     "txt": "A spinning disc is held together by its own strength. The faster it spins, the harder every part of it pulls outward."
+    },
+    {
+     "t": 248.097,
+     "d": 7.295,
+     "txt": "That force grows with the square of the speed. Spin it ten percent faster, and the stress goes up by about twenty percent."
+    },
+    {
+     "t": 255.812,
+     "d": 5.274,
+     "txt": "The disc was never designed to go that fast. In about four seconds, it reached its limit."
+    },
+    {
+     "t": 261.506,
+     "d": 1.792,
+     "txt": "And it burst. Into three pieces."
+    },
+    {
+     "t": 263.718,
+     "d": 12.172,
+     "txt": "The captain later estimated the disc at about a hundred and sixty kilograms. Moving that fast, that's tens of millions of joules. Energy you'd normally measure in kilograms of explosive."
+    },
+    {
+     "t": 276.31,
+     "d": 7.984,
+     "txt": "No engine case can stop that. The pieces went out through the side of the engine, in a flat plane, at the speed of a rifle bullet."
+    }
+   ]
+  },
+  {
+   "cena": "contencao",
+   "ini": 285.064,
+   "fim": 330.382,
+   "falas": [
+    {
+     "t": 285.064,
+     "d": 4.563,
+     "txt": "So why can an engine catch a blade, but not a disc? It's all about mass."
+    },
+    {
+     "t": 290.048,
+     "d": 10.405,
+     "txt": "A fan blade weighs a few kilograms. The case around it is wrapped in layers of tough fibre, like a bulletproof vest. It stretches, absorbs the hit, and holds."
+    },
+    {
+     "t": 300.873,
+     "d": 12.262,
+     "txt": "Kinetic energy grows with mass. A disc piece can weigh ten or twenty times more than a blade. Wrapping enough armour around every engine to stop that would make the airplane too heavy to fly."
+    },
+    {
+     "t": 313.554,
+     "d": 9.289,
+     "txt": "So the industry made a different deal. Discs are treated as parts that must never fail. They're inspected, tracked, and replaced long before they wear out."
+    },
+    {
+     "t": 323.264,
+     "d": 6.348,
+     "txt": "That system works almost perfectly. Which is exactly why nobody was watching a tiny oil pipe."
+    }
+   ]
+  },
+  {
+   "cena": "quatro",
+   "ini": 330.382,
+   "fim": 359.146,
+   "falas": [
+    {
+     "t": 330.382,
+     "d": 7.839,
+     "txt": "Now, losing one engine on an A three eighty, on its own, is not a crisis. The airplane is built to keep climbing on three."
+    },
+    {
+     "t": 338.641,
+     "d": 7.674,
+     "txt": "Pilots train for it constantly. An engine failure after takeoff is one of the most practised emergencies in aviation."
+    },
+    {
+     "t": 346.735,
+     "d": 4.966,
+     "txt": "If engine two had simply stopped, this would have been a routine return to Singapore."
+    },
+    {
+     "t": 352.121,
+     "d": 6.255,
+     "txt": "What made Q F thirty two different was not the engine that died. It was where the pieces went next."
+    }
+   ]
+  },
+  {
+   "cena": "asa",
+   "ini": 359.146,
+   "fim": 402.092,
+   "falas": [
+    {
+     "t": 359.146,
+     "d": 3.32,
+     "txt": "And right next to engine two, there's a wing. Full of fuel."
+    },
+    {
+     "t": 362.886,
+     "d": 7.772,
+     "txt": "The biggest piece hit the leading edge of the left wing. It punched through the front spar, the main beam that carries the wing's load."
+    },
+    {
+     "t": 371.079,
+     "d": 6.119,
+     "txt": "It tore through a fuel tank, and came out through the top skin. Leaving a hole you could put your arm through."
+    },
+    {
+     "t": 377.618,
+     "d": 5.502,
+     "txt": "Inside the tank, there was a short flash of fire. And then nothing. The fuel didn't explode."
+    },
+    {
+     "t": 383.539,
+     "d": 10.048,
+     "txt": "Why not? Because fuel only burns when it's mixed with the right amount of air. And a full tank of cold jet fuel is mostly liquid with very little room for vapour."
+    },
+    {
+     "t": 394.007,
+     "d": 7.315,
+     "txt": "Other fragments sprayed the belly and the wing root. And that's where the real trouble started. Because that's where the wires run."
+    }
+   ]
+  },
+  {
+   "cena": "estrutura",
+   "ini": 402.092,
+   "fim": 450.619,
+   "falas": [
+    {
+     "t": 402.092,
+     "d": 3.806,
+     "txt": "But wait. A hole through the front spar. Shouldn't the wing have folded?"
+    },
+    {
+     "t": 406.318,
+     "d": 9.13,
+     "txt": "Here's the thing about airliner wings. They're not built to carry the worst load they'll ever see. They're built to carry one and a half times that, without breaking."
+    },
+    {
+     "t": 415.868,
+     "d": 7.347,
+     "txt": "And they're designed so a single broken part doesn't bring the whole thing down. The load just finds another way around."
+    },
+    {
+     "t": 423.635,
+     "d": 8.517,
+     "txt": "An A three eighty wing is a giant box. A front spar, a rear spar, and thick skins on top and bottom, all sharing the work."
+    },
+    {
+     "t": 432.572,
+     "d": 6.846,
+     "txt": "Punch a hole in one wall of a box, and the other three walls take up the slack. That's exactly what happened here."
+    },
+    {
+     "t": 439.838,
+     "d": 10.011,
+     "txt": "In normal flight, the wing was nowhere near its limit. So even damaged, it had strength to spare. The danger was never the wing snapping. It was everything else."
+    }
+   ]
+  },
+  {
+   "cena": "sistemas",
+   "ini": 450.619,
+   "fim": 505.066,
+   "falas": [
+    {
+     "t": 450.619,
+     "d": 7.476,
+     "txt": "Behind the leading edge of an A three eighty are bundles of wiring that control almost everything on that side of the airplane."
+    },
+    {
+     "t": 458.515,
+     "d": 6.006,
+     "txt": "Debris cut through them. And the airplane started reporting failures faster than anyone could read them."
+    },
+    {
+     "t": 464.941,
+     "d": 8.172,
+     "txt": "One of its two hydraulic systems was partly gone. The other was weakened. Electrical power from engines one and two was lost."
+    },
+    {
+     "t": 473.533,
+     "d": 5.629,
+     "txt": "The leading edge slats on the left wing were dead. Parts of the ailerons and spoilers wouldn't move."
+    },
+    {
+     "t": 479.582,
+     "d": 8.082,
+     "txt": "The brakes on the left wing gear were gone. The anti skid on the right was reduced. Normal landing gear extension didn't work."
+    },
+    {
+     "t": 488.084,
+     "d": 7.554,
+     "txt": "Fuel was leaking from the wing. Fuel was stuck in tanks it couldn't be pumped out of. And the system for dumping fuel was out."
+    },
+    {
+     "t": 496.058,
+     "d": 8.239,
+     "txt": "Engines one and four, on the far ends of the wings, dropped into degraded modes. They were running. But they weren't fully under control."
+    }
+   ]
+  },
+  {
+   "cena": "cabine",
+   "ini": 505.066,
+   "fim": 546.741,
+   "falas": [
+    {
+     "t": 505.066,
+     "d": 7.923,
+     "txt": "On the flight deck that day, there weren't two pilots. There were five. It was a check flight, so two extra senior captains were on board."
+    },
+    {
+     "t": 513.41,
+     "d": 8.391,
+     "txt": "And they had a problem no simulator had prepared them for. The airplane's own computer was giving them checklists, one after another."
+    },
+    {
+     "t": 522.221,
+     "d": 8.043,
+     "txt": "Some of them contradicted each other. A checklist would say move fuel, while fuel was pouring out of the very tank it wanted to use."
+    },
+    {
+     "t": 530.684,
+     "d": 7.01,
+     "txt": "So the crew made a choice that saved the airplane. They stopped asking what had failed, and started asking what still worked."
+    },
+    {
+     "t": 538.114,
+     "d": 7.856,
+     "txt": "They climbed to a safe altitude, entered a holding pattern, and worked through it, one item at a time. It took about fifty minutes."
+    }
+   ]
+  },
+  {
+   "cena": "esperar",
+   "ini": 546.741,
+   "fim": 580.79,
+   "falas": [
+    {
+     "t": 546.741,
+     "d": 4.424,
+     "txt": "You might be asking: with fuel leaking out of the wing, why not land right away?"
+    },
+    {
+     "t": 551.584,
+     "d": 5.016,
+     "txt": "Because landing an airplane you don't understand is how you crash a flyable airplane."
+    },
+    {
+     "t": 557.021,
+     "d": 8.289,
+     "txt": "The crew knew roughly how much fuel was leaking, and how much they had left. And they had plenty. Time was the one thing they could afford."
+    },
+    {
+     "t": 565.73,
+     "d": 9.678,
+     "txt": "What they couldn't afford was arriving at the runway and discovering a failure they hadn't found yet. Like a flap that wouldn't extend. Or gear that wouldn't come down."
+    },
+    {
+     "t": 575.828,
+     "d": 4.193,
+     "txt": "So they spent the fuel to buy information. And it was the right trade."
+    }
+   ]
+  },
+  {
+   "cena": "controle",
+   "ini": 580.79,
+   "fim": 623.421,
+   "falas": [
+    {
+     "t": 580.79,
+     "d": 5.71,
+     "txt": "Then they had to answer the most important question. Can this thing still fly slowly enough to land?"
+    },
+    {
+     "t": 586.921,
+     "d": 7.867,
+     "txt": "An A three eighty lands with slats and flaps extended. They change the shape of the wing so it can make enough lift at low speed."
+    },
+    {
+     "t": 595.208,
+     "d": 10.117,
+     "txt": "But the left wing had no slats. So the left wing would stop lifting sooner than the right. And an airplane whose wings stall at different speeds wants to roll over."
+    },
+    {
+     "t": 605.745,
+     "d": 7.843,
+     "txt": "So the crew tested it, up high, where there was room to recover. They put the airplane in its landing setup and checked how it handled."
+    },
+    {
+     "t": 614.008,
+     "d": 3.501,
+     "txt": "It was heavy on the controls. Slow to respond. But it flew."
+    },
+    {
+     "t": 617.929,
+     "d": 4.721,
+     "txt": "The answer was yes. But only if they came in fast. Much faster than normal."
+    }
+   ]
+  },
+  {
+   "cena": "peso",
+   "ini": 623.421,
+   "fim": 694.253,
+   "falas": [
+    {
+     "t": 623.421,
+     "d": 2.445,
+     "txt": "And that's where the second problem hit. Weight."
+    },
+    {
+     "t": 626.285,
+     "d": 6.199,
+     "txt": "Q F thirty two had just taken off for an eight hour flight to Sydney. Its tanks were nearly full."
+    },
+    {
+     "t": 632.904,
+     "d": 6.546,
+     "txt": "An A three eighty is allowed to land at around three hundred and ninety one tonnes. This one was far above that."
+    },
+    {
+     "t": 639.87,
+     "d": 8.257,
+     "txt": "Normally you'd dump fuel. But the jettison system was damaged. And with fuel leaking from the wing, nobody wanted to pump it around."
+    },
+    {
+     "t": 648.547,
+     "d": 7.467,
+     "txt": "So they would land heavy. Roughly forty tonnes over the limit at touchdown. That's like adding the weight of twenty five cars."
+    },
+    {
+     "t": 656.434,
+     "d": 9.527,
+     "txt": "Now do the physics. A moving airplane carries kinetic energy. Half the mass, times the speed squared. And the brakes have to turn all of it into heat."
+    },
+    {
+     "t": 666.381,
+     "d": 7.152,
+     "txt": "A normal A three eighty landing, at its maximum landing weight, is already close to nine hundred million joules."
+    },
+    {
+     "t": 673.953,
+     "d": 10.338,
+     "txt": "This one was heavier, and coming in thirty five knots faster. Because speed is squared, that adds up fast. Roughly one point six billion joules. Almost double."
+    },
+    {
+     "t": 684.711,
+     "d": 6.502,
+     "txt": "Double the energy. Into half the brakes on one side. With slats missing and only one thrust reverser."
+    },
+    {
+     "t": 691.633,
+     "d": 1.85,
+     "txt": "That's what the runway had to absorb."
+    }
+   ]
+  },
+  {
+   "cena": "conta",
+   "ini": 694.253,
+   "fim": 730.027,
+   "falas": [
+    {
+     "t": 694.253,
+     "d": 7.426,
+     "txt": "The crew typed all of it into the landing performance computer. Every failure. Every missing slat. Every dead brake."
+    },
+    {
+     "t": 702.099,
+     "d": 5.606,
+     "txt": "The first answer it gave was basically no. There was too much wrong for the software to calculate."
+    },
+    {
+     "t": 708.125,
+     "d": 4.801,
+     "txt": "So they simplified the inputs, keeping the most important failures, and ran it again."
+    },
+    {
+     "t": 713.346,
+     "d": 6.721,
+     "txt": "This time it came back with a number. They could stop on runway twenty center at Changi. Four kilometres long."
+    },
+    {
+     "t": 720.487,
+     "d": 1.945,
+     "txt": "With about a hundred metres to spare."
+    },
+    {
+     "t": 722.852,
+     "d": 6.405,
+     "txt": "A hundred metres. On an airplane seventy three metres long. That's barely more than one airplane length."
+    }
+   ]
+  },
+  {
+   "cena": "pouso",
+   "ini": 730.027,
+   "fim": 774.622,
+   "falas": [
+    {
+     "t": 730.027,
+     "d": 8.425,
+     "txt": "They came down the approach at around a hundred and sixty six knots. About thirty five knots faster than a normal A three eighty landing."
+    },
+    {
+     "t": 738.872,
+     "d": 5.804,
+     "txt": "The captain flew the last part by hand. And the airplane touched down on runway twenty center."
+    },
+    {
+     "t": 745.096,
+     "d": 5.769,
+     "txt": "Full braking. Only one thrust reverser available. The runway lights started rushing past."
+    },
+    {
+     "t": 751.284,
+     "d": 5.371,
+     "txt": "The airplane slowed. And slowed. And stopped, about a hundred and fifty metres from the end."
+    },
+    {
+     "t": 757.075,
+     "d": 7.501,
+     "txt": "The brakes read nine hundred degrees Celsius. And because the sensor lags behind, the real temperature was likely higher."
+    },
+    {
+     "t": 764.996,
+     "d": 8.856,
+     "txt": "Several tyres went flat. Tyres like these carry small plugs that melt when they get too hot, letting the air out before the tyre can burst."
+    }
+   ]
+  },
+  {
+   "cena": "motor1",
+   "ini": 774.622,
+   "fim": 827.183,
+   "falas": [
+    {
+     "t": 774.622,
+     "d": 6.537,
+     "txt": "And then the strangest part of the whole flight. The crew shut down the engines. And engine one kept running."
+    },
+    {
+     "t": 781.579,
+     "d": 3.862,
+     "txt": "They pulled the fuel lever. Nothing. They hit the fire switch. Nothing."
+    },
+    {
+     "t": 785.861,
+     "d": 8.386,
+     "txt": "Why? Because the commands to close its fuel valve travelled through the same wires the debris had cut. The engine never got the message."
+    },
+    {
+     "t": 794.666,
+     "d": 8.824,
+     "txt": "So now picture it. A running engine. Fuel pouring from the left wing onto the ground. And brakes glowing at nine hundred degrees, right next to it."
+    },
+    {
+     "t": 803.91,
+     "d": 9.083,
+     "txt": "Evacuating down slides into that would have been its own danger. So the captain kept everyone on board, while fire crews covered the fuel with foam."
+    },
+    {
+     "t": 813.413,
+     "d": 4.861,
+     "txt": "Passengers left through a single door and a set of stairs. It took about an hour."
+    },
+    {
+     "t": 818.694,
+     "d": 7.719,
+     "txt": "And engine one? Firefighters finally pumped foam straight into its intake. It stopped about three hours after landing."
+    }
+   ]
+  },
+  {
+   "cena": "depois",
+   "ini": 827.183,
+   "fim": 862.6,
+   "falas": [
+    {
+     "t": 827.183,
+     "d": 5.259,
+     "txt": "Nobody on the airplane was hurt. All four hundred and sixty nine people walked off."
+    },
+    {
+     "t": 832.862,
+     "d": 7.214,
+     "txt": "On Batam Island below, people found pieces of the engine on the ground. A large piece of the disc landed there."
+    },
+    {
+     "t": 840.496,
+     "d": 8.143,
+     "txt": "Investigators traced everything back to that one pipe. The minimum wall thickness was raised from half a millimetre to seven tenths."
+    },
+    {
+     "t": 849.059,
+     "d": 8.792,
+     "txt": "Rolls Royce added software that watches for a turbine starting to run away, and shuts the engine down before a disc can reach bursting speed."
+    },
+    {
+     "t": 858.271,
+     "d": 3.56,
+     "txt": "And the airplane, VH O Q A, was repaired and flew again."
+    }
+   ]
+  },
+  {
+   "cena": "final",
+   "ini": 862.6,
+   "fim": 900.069,
+   "falas": [
+    {
+     "t": 862.6,
+     "d": 2.672,
+     "txt": "So how did a crippled A three eighty land anyway?"
+    },
+    {
+     "t": 865.692,
+     "d": 9.325,
+     "txt": "The fuel tank didn't explode, because liquid fuel needs air to burn. The wing held, because it was built with far more strength than it ever needs."
+    },
+    {
+     "t": 875.437,
+     "d": 7.061,
+     "txt": "And the crew got it down, because they stopped trying to fix everything, and figured out exactly what the physics would still allow."
+    },
+    {
+     "t": 882.918,
+     "d": 5.518,
+     "txt": "One pipe wall, half a millimetre too thin. Against a whole airplane designed to survive."
+    },
+    {
+     "t": 888.857,
+     "d": 10.442,
+     "txt": "If you like seeing the engineering behind the headlines, subscribe. Because next, we're looking at a jet that flew at Mach three... and had to be started by two car engines."
+    }
+   ]
+  }
+ ],
+ "cortado": 0.2
+}
