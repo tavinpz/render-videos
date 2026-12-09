@@ -1,0 +1,29 @@
+{
+ "estilo": "Colorful 2D cartoon illustration for a YouTube thumbnail, clean bold black outlines, bright saturated colors, high contrast, 16:9. Characters are large, waist-up or full body, filling the lower 80% of the frame; keep the top 20% simple background. No text, no letters, no numbers anywhere.",
+ "capas": [
+  {
+   "img": "Four mall Santa Clauses in red suits standing side by side in a snowy Christmas village with lights and a tree, all smiling, each a little different, big and clear.",
+   "faixa": [
+    "WHO IS THE",
+    "FAKE SANTA?"
+   ],
+   "titulo": "99% Fail These 15 Christmas Riddles"
+  },
+  {
+   "img": "Four kids in Christmas pajamas standing in front of a fireplace with stockings, an empty plate with crumbs and an empty milk glass on a little table in front, all kids looking innocent.",
+   "faixa": [
+    "WHO ATE THE",
+    "COOKIES?"
+   ],
+   "titulo": "Who Ate Santa's Cookies? 15 Christmas Riddles"
+  },
+  {
+   "img": "Four elves in green outfits and pointy hats standing side by side in Santa's workshop full of toys, all smiling, looking very similar.",
+   "faixa": [
+    "WHO IS THE",
+    "FAKE ELF?"
+   ],
+   "titulo": "15 Christmas Riddles Only 1% Can Solve"
+  }
+ ]
+}

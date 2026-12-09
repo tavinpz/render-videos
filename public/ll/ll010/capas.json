@@ -1,0 +1,29 @@
+{
+ "estilo": "Colorful 2D cartoon illustration for a YouTube thumbnail, clean bold black outlines, bright saturated colors, high contrast, 16:9. Characters are large, waist-up or full body, filling the lower 80% of the frame; keep the top 20% simple background. No text, no letters, no numbers anywhere.",
+ "capas": [
+  {
+   "img": "Four suspects standing side by side in a museum vault with an empty glass pedestal under a spotlight, dramatic lighting, each looking nervous or smug.",
+   "faixa": [
+    "WHO STOLE THE",
+    "DIAMOND?"
+   ],
+   "titulo": "39 Detective Riddles. Only 1% Solve Them All"
+  },
+  {
+   "img": "Four elegant guests at a fancy embassy party holding drinks, standing side by side, one of them very slightly suspicious, chandeliers behind.",
+   "faixa": [
+    "WHO IS THE",
+    "SPY?"
+   ],
+   "titulo": "Only 1% Can Solve All 39 Detective Riddles"
+  },
+  {
+   "img": "Four people in a police lineup room against a height chart wall, each holding a number card with no numbers written on it, one looking away nervously.",
+   "faixa": [
+    "WHO IS",
+    "LYING?"
+   ],
+   "titulo": "39 Mystery Riddles From Easy to Impossible"
+  }
+ ]
+}

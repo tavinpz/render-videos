@@ -1,0 +1,222 @@
+{
+ "id": "ll009-christmas",
+ "titulo": "99% Fail These 15 Christmas Riddles",
+ "voz": "am_michael",
+ "vel": 0.95,
+ "timer": 10,
+ "intro": [
+  {
+   "txt": "Fifteen Christmas riddles. Ten seconds each.",
+   "tela": "15 CHRISTMAS RIDDLES"
+  },
+  {
+   "txt": "And one fake Santa is hiding in this video.",
+   "tela": "10 SECONDS EACH"
+  }
+ ],
+ "intro_sub": "ONE FAKE SANTA IS HIDING",
+ "estilo": "Colorful 2D cartoon illustration for a Christmas detective riddle video, cozy festive December atmosphere with snow, lights and decorations, clean bold black outlines, soft cel shading, warm detailed background with textures, bright saturated colors, 16:9 widescreen. Exactly four people standing side by side in one row facing the camera, full body visible from head to shoes, evenly spaced so each person fills one quarter of the width, nobody overlapping. Plain background area above their heads. No text, no letters, no numbers, no labels anywhere in the image.",
+ "casos": [
+  {
+   "n": 1,
+   "nivel": "EASY",
+   "q": "WHO ATE SANTA'S",
+   "kw": "COOKIES?",
+   "resp": "B",
+   "cena": "A cozy living room on Christmas Eve with a fireplace, stockings and a decorated tree. A plate for Santa on a small table is empty except crumbs, and the glass of milk is empty. Four kids in pajamas. The second kid from the left (position B) has cookie crumbs on his pajama shirt and a white milk mustache on his upper lip.",
+   "pista": "Crumbs on his pajamas and a milk mustache.",
+   "fala_q": "Christmas Eve. The plate for Santa is empty, and somebody drank the milk too. Who ate Santa's cookies?",
+   "fala_r": "B. Crumbs all over his pajamas, and look at that milk mustache. Santa never had a chance.",
+   "carimbo": "GUILTY"
+  },
+  {
+   "n": 2,
+   "nivel": "EASY",
+   "q": "WHO PEEKED AT THE",
+   "kw": "PRESENTS?",
+   "resp": "D",
+   "cena": "Under a big Christmas tree full of wrapped presents. One present has a torn corner. Four kids in festive sweaters standing in front of the tree. The fourth kid on the right (position D) has a strip of clear tape stuck to his sleeve and a small scrap of the same red striped wrapping paper stuck to his sock.",
+   "pista": "Tape on his sleeve and the same wrapping paper on his sock.",
+   "fala_q": "Someone opened a corner of a present before Christmas. Who peeked?",
+   "fala_r": "D. There's tape stuck to his sleeve, and a scrap of that same striped paper on his sock.",
+   "carimbo": "GUILTY"
+  },
+  {
+   "n": 3,
+   "nivel": "EASY",
+   "q": "WHO IS THE FAKE",
+   "kw": "SANTA?",
+   "resp": "A",
+   "cena": "A shopping mall Christmas village with fake snow. Four Santa Clauses in red suits standing in a row. The first Santa on the left (position A) is a bald man with a thin black mustache under the fake beard; his white beard hangs on a visible elastic strap around his ears and a bed pillow is sliding out from under his jacket. The other three have real white beards and real round bellies.",
+   "pista": "Beard on an elastic strap, and a pillow for a belly.",
+   "fala_q": "The mall hired four Santas. One of them is a fake. Who?",
+   "fala_r": "A. His beard is held on with an elastic strap, and his belly is a pillow sliding out of his jacket. Remember that face under the beard.",
+   "carimbo": "FAKE"
+  },
+  {
+   "n": 4,
+   "nivel": "EASY",
+   "q": "WHO BUILT THE",
+   "kw": "SNOWMAN?",
+   "resp": "C",
+   "cena": "A snowy front yard with a big snowman wearing a striped blue and white scarf. Four kids in winter clothes, each claiming they built it. The third kid from the left (position C) has soaking wet, snow-covered mittens and is missing his scarf; his hat has the same blue and white stripes as the snowman's scarf. The other three have dry clean mittens and full scarves.",
+   "pista": "Snowy mittens, and his scarf is on the snowman.",
+   "fala_q": "Everyone wants credit for this snowman. Who really built it?",
+   "fala_r": "C. His mittens are covered in snow, and the snowman is wearing his scarf. It matches his hat.",
+   "carimbo": "GUILTY"
+  },
+  {
+   "n": 5,
+   "nivel": "HARD",
+   "q": "WHO STOLE THE",
+   "kw": "STAR?",
+   "resp": "A",
+   "cena": "A living room with a tall Christmas tree that is missing the star on top. Four family members. The first person on the left (position A) has golden glitter on both hands, and a small step ladder is standing right behind her. The others have clean hands.",
+   "pista": "Gold glitter on her hands, and the ladder behind her.",
+   "fala_q": "The golden star on top of the tree is gone. Who took it?",
+   "fala_r": "A. Her hands are covered in gold glitter from the star, and the ladder is right behind her. Nobody else could reach that high.",
+   "carimbo": "GUILTY"
+  },
+  {
+   "n": 6,
+   "nivel": "HARD",
+   "q": "WHO MELTED THE",
+   "kw": "SNOWMAN?",
+   "resp": "C",
+   "cena": "A backyard where a snowman has melted into a puddle with a carrot nose and a hat lying in it. Four neighbors standing in a row. The third person from the left (position C) has a hair dryer cord hanging out of his coat pocket, plugged into an extension cord that runs back to the house. The others hold shovels and hot drinks.",
+   "pista": "A hair dryer cord in his pocket, plugged into the house.",
+   "fala_q": "It's minus five degrees, but this snowman melted in ten minutes. Who did it?",
+   "fala_r": "C. It's freezing out here, but there's a hair dryer in his pocket, still plugged into the house.",
+   "carimbo": "GUILTY"
+  },
+  {
+   "n": 7,
+   "nivel": "HARD",
+   "q": "WHO BURNT THE",
+   "kw": "GINGERBREAD?",
+   "resp": "D",
+   "cena": "A festive kitchen with a tray of burnt black gingerbread men on the counter and a little smoke. Four bakers in Christmas aprons. The fourth baker on the right (position D) wears an oven mitt with black burn marks and has soot on his nose. The others have clean mitts.",
+   "pista": "A scorched oven mitt and soot on his nose.",
+   "fala_q": "Somebody left the gingerbread in the oven way too long. Who burnt it?",
+   "fala_r": "D. Look at his oven mitt. It's scorched black, and there's soot right on his nose.",
+   "carimbo": "GUILTY"
+  },
+  {
+   "n": 8,
+   "nivel": "HARD",
+   "q": "WHO WASN'T",
+   "kw": "SKATING?",
+   "resp": "B",
+   "cena": "An outdoor ice skating rink at night with string lights. Four people sitting on a bench in ice skates after skating. Three have rosy cheeks, snowy hats and wet skate blades. The second person from the left (position B) wears brand new skates with plastic blade guards still on and a price tag hanging from the laces.",
+   "pista": "Blade guards still on and a price tag on the laces.",
+   "fala_q": "They all say they've been skating for an hour. Who never touched the ice?",
+   "fala_r": "B. Her skates still have the plastic blade guards on, and the price tag is hanging from the laces.",
+   "carimbo": "GUILTY"
+  },
+  {
+   "n": 9,
+   "nivel": "GENIUS",
+   "q": "WHO WROTE THE",
+   "kw": "CARD?",
+   "resp": "C",
+   "cena": "A cozy table with a Christmas card that has a big purple glitter heart drawn on it. Four friends. The third person from the left (position C) holds a purple glitter pen and has tiny purple sparkles on her fingertips. The others hold pens of other colors, black, blue and green.",
+   "pista": "Purple glitter pen, purple sparkles on her fingers.",
+   "fala_q": "A secret admirer left this Christmas card with a heart on it. Who wrote it?",
+   "fala_r": "C. The heart is drawn in purple glitter. She's the only one with a purple glitter pen, and it's all over her fingers.",
+   "carimbo": "GUILTY",
+   "dica": "Look at the pens."
+  },
+  {
+   "n": 10,
+   "nivel": "GENIUS",
+   "q": "WHO BROKE THE",
+   "kw": "ORNAMENT?",
+   "resp": "A",
+   "cena": "A living room with a broken red glass Christmas ornament in pieces on the floor under the tree. Four pets sitting in a row: a fluffy white cat on the left (position A) with a strand of silver tinsel hanging from its mouth and red glitter on one paw, then a golden puppy, a rabbit, and a parrot. The other pets are clean.",
+   "pista": "Tinsel in its mouth and red glitter on its paw.",
+   "fala_q": "A red glass ornament crashed to the floor, and only the pets were home. Who did it?",
+   "fala_r": "A. The cat. There's tinsel in its mouth and red glitter from the ornament on its paw.",
+   "carimbo": "GUILTY",
+   "dica": "Look at the paws."
+  },
+  {
+   "n": 11,
+   "nivel": "GENIUS",
+   "q": "WHO LEFT THE DOOR",
+   "kw": "OPEN?",
+   "resp": "D",
+   "cena": "A house entrance with the front door wide open and snow blowing in, snowy boot prints on the floor leading inside to the right. Four family members inside in socks and slippers. The fourth person on the right (position D) is the only one still wearing snow boots, with melting snow on them matching the boot prints.",
+   "pista": "The only one in snow boots, and the prints lead to him.",
+   "fala_q": "Someone came in and left the front door wide open in a snowstorm. Who?",
+   "fala_r": "D. Follow the footprints. He's the only one still in snow boots, and the snow on them is still melting.",
+   "carimbo": "GUILTY",
+   "dica": "Follow the footprints."
+  },
+  {
+   "n": 12,
+   "nivel": "GENIUS",
+   "q": "WHO ATE THE",
+   "kw": "CANDY CANES?",
+   "resp": "B",
+   "cena": "A Christmas tree with empty hooks where candy canes used to hang. Four kids. The second kid from the left (position B) has red and white sticky stripes on his lips and fingers, and a crumpled candy cane wrapper peeking out of his hoodie hood behind his head. The others have clean hands.",
+   "pista": "Red sticky lips, and a wrapper hidden in his hood.",
+   "fala_q": "All the candy canes vanished from the tree. Who ate them?",
+   "fala_r": "B. Red sticky lips and fingers, and he hid a wrapper in his hood. Check the back of his head.",
+   "carimbo": "GUILTY",
+   "dica": "Look behind their heads."
+  },
+  {
+   "n": 13,
+   "nivel": "GENIUS",
+   "q": "WHO DRANK THE",
+   "kw": "COCOA?",
+   "resp": "A",
+   "cena": "A table with four Christmas mugs of hot cocoa, one of them is completely empty. Four grown ups in Christmas sweaters. The first person on the left (position A), a man with a big gray mustache, has a tiny white marshmallow stuck in his mustache and a chocolate ring on his sweater. The others have clean mustaches or no mustache.",
+   "pista": "A marshmallow stuck in his mustache.",
+   "fala_q": "One mug of hot cocoa is empty, and nobody admits drinking it. Who did?",
+   "fala_r": "A. There's a little marshmallow stuck right in his mustache, and a cocoa ring on his sweater.",
+   "carimbo": "GUILTY",
+   "dica": "Look at their faces."
+  },
+  {
+   "n": 14,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE FAKE",
+   "kw": "ELF?",
+   "resp": "C",
+   "cena": "Santa's workshop with toys and wrapping. Four elves in green outfits and pointy hats. Three have real pointy ears and curly elf shoes. The third elf from the left (position C) has a plastic fake pointy ear that is peeling off at the edge showing the round ear underneath, and wears modern sneakers instead of elf shoes.",
+   "pista": "A plastic ear peeling off, and sneakers.",
+   "fala_q": "One of Santa's elves is an impostor. Who is the fake elf?",
+   "fala_r": "C. His pointy ear is plastic, and it's peeling off. And real elves don't wear sneakers.",
+   "carimbo": "FAKE",
+   "dica": "Look at the ears and feet."
+  },
+  {
+   "n": 15,
+   "nivel": "FINAL",
+   "q": "WHO STOLE THE",
+   "kw": "PRESENTS?",
+   "resp": "D",
+   "cena": "A Christmas Eve party in a living room, the space under the tree is empty, all presents gone. Four guests in ugly Christmas sweaters. The fourth person on the right (position D) is the same bald man with a thin black mustache, now in a green sweater, with white fake-beard hairs stuck on his sweater and a red Santa suit sleeve sticking out of his backpack.",
+   "pista": "The fake Santa from case 3. Beard hairs and the red suit in his bag.",
+   "fala_q": "Final case. Christmas Eve, and every present under the tree is gone. Who took them?",
+   "fala_r": "D. The fake Santa from case three, without his costume. White beard hairs all over his sweater, and the red suit is sticking out of his backpack. He fooled you twice.",
+   "carimbo": "GUILTY",
+   "callback": 3
+  }
+ ],
+ "niveis": {
+  "HARD": "Hard cases now. Half of you stop here.",
+  "GENIUS": "Genius level. Only one percent get all of these.",
+  "FINAL": "Final case. Remember the fake Santa."
+ },
+ "fim": [
+  {
+   "txt": "So, how many did you get?",
+   "tela": "HOW MANY DID YOU GET?"
+  },
+  {
+   "txt": "Zero to five, rookie. Six to ten, detective. Eleven to fourteen, inspector. And fifteen out of fifteen, you're a Christmas legend. Tell me your score in the comments. The next lineup is right here."
+  }
+ ]
+}

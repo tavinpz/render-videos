@@ -1,0 +1,29 @@
+{
+ "estilo": "Colorful 2D cartoon illustration for a YouTube thumbnail, clean bold black outlines, bright saturated colors, high contrast, 16:9. Characters are large, waist-up or full body, filling the lower 80% of the frame; keep the top 20% simple background. No text, no letters, no numbers anywhere.",
+ "capas": [
+  {
+   "img": "Four doctors in white coats standing side by side in a bright hospital hallway, looking at the viewer with slightly suspicious expressions, each with a stethoscope around the neck, all looking normal.",
+   "faixa": [
+    "WHO IS",
+    "FAKING IT?"
+   ],
+   "titulo": "15 Riddles, 10 Seconds Each. Who Is Faking It?"
+  },
+  {
+   "img": "Four marathon runners with race bibs at a city finish line, three exhausted and sweaty, one standing with arms crossed and a smug face, close-up waist-up.",
+   "faixa": [
+    "WHO DIDN'T",
+    "RUN?"
+   ],
+   "titulo": "Who Is Faking It? 15 Riddles Only 1% Solve"
+  },
+  {
+   "img": "Four kids in sleeping bags on a living room floor at night, all with eyes closed pretending to sleep, a parent's shadow in the doorway light, cozy and funny.",
+   "faixa": [
+    "WHO IS",
+    "AWAKE?"
+   ],
+   "titulo": "15 Detective Riddles. Spot the Faker in 10s"
+  }
+ ]
+}

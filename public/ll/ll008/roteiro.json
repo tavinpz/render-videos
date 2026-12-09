@@ -1,0 +1,219 @@
+{
+ "id": "ll008-faking-it",
+ "titulo": "15 Riddles, 10 Seconds Each. Who Is Faking It?",
+ "intro": [
+  {
+   "txt": "Fifteen riddles. Ten seconds each.",
+   "tela": "15 RIDDLES"
+  },
+  {
+   "txt": "And one of these suspects already lied to you.",
+   "tela": "10 SECONDS EACH"
+  }
+ ],
+ "estilo": "Colorful 2D cartoon illustration for a detective riddle video, clean bold black outlines, soft cel shading, warm detailed background with textures, bright saturated colors, 16:9 widescreen. Exactly four people standing side by side in one row facing the camera, full body visible from head to shoes, evenly spaced so each person fills one quarter of the width, nobody overlapping. Plain background area above their heads. No text, no letters, no numbers, no labels anywhere in the image.",
+ "casos": [
+  {
+   "n": 1,
+   "nivel": "EASY",
+   "q": "WHO IS FAKING",
+   "kw": "SICK?",
+   "resp": "C",
+   "fala_q": "Four kids at the nurse's office, all saying they're too sick for school. One of them is faking. Who?",
+   "cena": "A school nurse's office. Four kids each holding a thermometer and looking ill. The third kid from the left (position C) secretly dips the thermometer into a steaming mug of hot cocoa behind his back, with a sneaky smile. The others look genuinely tired, with tissues and blankets.",
+   "pista": "He's dipping the thermometer into hot cocoa.",
+   "fala_r": "C. He's dipping the thermometer into his hot cocoa. The other three look tired and pale. He's the only one smiling.",
+   "carimbo": "FAKE"
+  },
+  {
+   "n": 2,
+   "nivel": "EASY",
+   "q": "WHO IS FAKING THE",
+   "kw": "INJURY?",
+   "resp": "B",
+   "fala_q": "The coach needs one more player, and suddenly everyone is hurt. Who is faking the injury?",
+   "cena": "A soccer team bench next to a green field. Four players in matching jerseys. The second player from the left (position B) wears an arm sling on his right arm but is lifting a heavy sports bag with that same 'injured' right arm, smiling. The others have ice packs and bandaged knees.",
+   "pista": "The 'broken' arm is carrying a heavy bag.",
+   "fala_r": "B. He says his right arm is broken, but that's the exact arm carrying the heavy bag. Real injuries don't lift weights.",
+   "carimbo": "FAKE"
+  },
+  {
+   "n": 3,
+   "nivel": "EASY",
+   "q": "WHO DIDN'T RUN THE",
+   "kw": "MARATHON?",
+   "resp": "D",
+   "fala_q": "Four runners just crossed the finish line of a twenty six mile marathon. One of them never ran it. Who?",
+   "cena": "The finish line of a city marathon with a big banner (no readable text). Four runners with race bibs. Three are sweaty, red faced, with wet hair and dirty shoes. The fourth runner on the right (position D) is a man with a short ginger beard and a green baseball cap, completely dry, spotless white shoes, calmly holding a paper taxi receipt and a coffee.",
+   "pista": "Totally dry, clean shoes, and a taxi receipt in his hand.",
+   "fala_r": "D. After twenty six miles, the others are soaked in sweat. He's bone dry, his shoes are spotless, and he's holding a taxi receipt. Remember his face.",
+   "carimbo": "LIAR"
+  },
+  {
+   "n": 4,
+   "nivel": "EASY",
+   "q": "WHO IS THE FAKE",
+   "kw": "PAINTER?",
+   "resp": "A",
+   "fala_q": "Four artists say they painted all morning. One of them has never painted in his life. Who is the fake painter?",
+   "cena": "An art studio with easels and colorful paintings. Four painters with brushes. Three have paint splashes all over their aprons, hands and faces. The first person on the left (position A) wears a spotless white shirt and holds a brand new brush still inside its plastic wrapper.",
+   "pista": "Spotless shirt, and the brush is still in its wrapper.",
+   "fala_r": "A. Not one drop of paint on his shirt, and his brush is still in the plastic wrapper. The other three are covered in color.",
+   "carimbo": "FAKE"
+  },
+  {
+   "n": 5,
+   "nivel": "HARD",
+   "q": "WHO LIED ABOUT THE",
+   "kw": "BEACH?",
+   "resp": "B",
+   "fala_q": "Everyone says they spent the whole week at the beach. One of them is lying. Who?",
+   "cena": "An airport arrivals hall. Four travelers back from vacation, all with suitcases. Three have beach tans with sunglasses-shaped tan lines and flip flops. The second person from the left (position B) has a sunburned face except for a big pale white rectangle around the eyes shaped like ski goggles, and wears winter boots.",
+   "pista": "Ski-goggle tan around the eyes, and winter boots.",
+   "fala_r": "B. Look at that white mask around her eyes. That's a ski goggle tan, and she's wearing snow boots. She was on a mountain, not a beach.",
+   "carimbo": "LIAR"
+  },
+  {
+   "n": 6,
+   "nivel": "HARD",
+   "q": "WHO IS THE FAKE",
+   "kw": "WAITER?",
+   "resp": "C",
+   "fala_q": "A customer's wallet just went missing in this restaurant. One of these waiters doesn't work here. Who?",
+   "cena": "An elegant Italian restaurant. Four waiters in black vests holding trays. Three wear the same burgundy apron with a small golden fork logo. The third waiter from the left (position C) wears a bright blue apron with a pizza slice logo from another restaurant, and a wallet that is not his is sticking out of his pocket.",
+   "pista": "His apron is from a different restaurant, and that wallet isn't his.",
+   "fala_r": "C. Three waiters wear the same red apron with the golden fork. His apron is from a pizza place, and the wallet in his pocket isn't his.",
+   "carimbo": "FAKE"
+  },
+  {
+   "n": 7,
+   "nivel": "HARD",
+   "q": "WHO WASN'T IN THE",
+   "kw": "RAIN?",
+   "resp": "A",
+   "fala_q": "It's pouring outside, and they all say they just walked here in the rain. Who wasn't in the rain?",
+   "cena": "A building lobby on a stormy day with rain visible through the glass doors. Four people. Three have dripping wet hair, soaked coats and open wet umbrellas making puddles. The first person on the left (position A) has perfectly dry styled hair and a closed umbrella still tied with its strap, no puddle under it.",
+   "pista": "Dry hair, and the umbrella is still strapped shut.",
+   "fala_r": "A. The others are dripping wet and their umbrellas are open. Her hair is perfect, and her umbrella is still strapped shut. She came by car.",
+   "carimbo": "LIAR"
+  },
+  {
+   "n": 8,
+   "nivel": "HARD",
+   "q": "WHO IS LYING ABOUT",
+   "kw": "FISHING?",
+   "resp": "D",
+   "fala_q": "Four friends, four fish, and four stories about the one that almost got away. Who didn't catch his fish?",
+   "cena": "A wooden pier by a lake at sunrise. Four people proudly holding up the fish they say they caught, with fishing rods. Three have wet sleeves and muddy boots. The fourth person on the right (position D) holds a fish that still has a white supermarket price sticker on its side and a shopping bag at his feet.",
+   "pista": "The fish still has a supermarket price sticker.",
+   "fala_r": "D. His fish still has the supermarket price sticker on it. He caught it in aisle seven.",
+   "carimbo": "LIAR"
+  },
+  {
+   "n": 9,
+   "nivel": "GENIUS",
+   "q": "WHO IS FAKING",
+   "kw": "SLEEP?",
+   "resp": "B",
+   "fala_q": "It's midnight, and mom checks on the sleepover. Everyone looks asleep. Who is only pretending?",
+   "cena": "A kids' sleepover in a cozy living room at night, four kids lying side by side in sleeping bags with eyes closed. The second kid from the left (position B) has eyes closed but a faint blue phone glow is shining from inside the sleeping bag onto the chin, and one sock foot is sticking out tapping.",
+   "pista": "A phone is glowing inside the sleeping bag.",
+   "fala_r": "B. Eyes closed, but there's a phone glowing inside the sleeping bag. Nobody sleeps with the screen on.",
+   "dica": "Look at the light.",
+   "carimbo": "FAKE"
+  },
+  {
+   "n": 10,
+   "nivel": "GENIUS",
+   "q": "WHO IS LYING ABOUT",
+   "kw": "HOMEWORK?",
+   "resp": "C",
+   "fala_q": "One of these kids says the dog ate his homework. Who is lying?",
+   "cena": "A classroom, four students standing in front of the teacher's desk handing in homework. The third student from the left (position C) holds up a sheet of paper with perfectly straight zigzag edges, clearly cut with scissors, and a pair of scissors is sticking out of his back pocket. A tiny sleepy puppy sits on the floor near him.",
+   "pista": "Those 'bite marks' are straight scissor cuts.",
+   "fala_r": "C. A dog's teeth don't make straight zigzag lines. Those are scissor cuts, and the scissors are still in his back pocket.",
+   "dica": "Look at the edges.",
+   "carimbo": "LIAR"
+  },
+  {
+   "n": 11,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE FAKE",
+   "kw": "GUARD?",
+   "resp": "D",
+   "fala_q": "A painting disappeared from the museum last night. One of these guards isn't a real guard. Who?",
+   "cena": "A museum hall with framed paintings and a velvet rope. Four security guards in dark blue uniforms with radios. Three uniforms fit perfectly. The fourth guard on the right (position D) wears a uniform that is much too small, pants far above the ankles and sleeves too short, and a small lockpick set is peeking out of his chest pocket.",
+   "pista": "The uniform doesn't fit, and there's a lockpick set in his pocket.",
+   "fala_r": "D. His uniform is way too small. It belongs to someone else. And that little kit in his pocket is a set of lockpicks.",
+   "dica": "Look at the fit.",
+   "carimbo": "FAKE"
+  },
+  {
+   "n": 12,
+   "nivel": "GENIUS",
+   "q": "WHO DIDN'T BAKE THE",
+   "kw": "CAKE?",
+   "resp": "A",
+   "fala_q": "Home baking contest. Everyone swears they baked their own cake. Who didn't?",
+   "cena": "A home baking contest in a bright kitchen. Four bakers proudly showing their cakes. Three have flour on their aprons, messy bowls and egg shells nearby. The first baker on the left (position A) has a perfectly clean apron, and behind her a pink bakery box with a ribbon is sticking out of the trash bin.",
+   "pista": "Clean apron, and the bakery box is in the trash.",
+   "fala_r": "A. The others have flour everywhere and a sink full of bowls. Her apron is spotless, and the pink bakery box is sitting in the trash behind her.",
+   "dica": "Look behind them.",
+   "carimbo": "LIAR"
+  },
+  {
+   "n": 13,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE REAL",
+   "kw": "OWNER?",
+   "resp": "D",
+   "fala_q": "Four people say this lost dog belongs to them. Only one is telling the truth. Who is the real owner?",
+   "cena": "A park with a found-dog poster on a tree (no readable text). A happy golden retriever with a red collar sits in the middle. Four people each claim the dog. The fourth person on the right (position D) holds a red leash that matches the dog's red collar exactly, and the dog is wagging and looking only at him. The others hold leashes of other colors.",
+   "pista": "Matching red leash, and the dog only looks at him.",
+   "fala_r": "D. His leash is the same red as the collar, and the dog only has eyes for him. The other three are faking it.",
+   "dica": "Watch the dog.",
+   "carimbo": "OWNER"
+  },
+  {
+   "n": 14,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE FAKE",
+   "kw": "DOCTOR?",
+   "resp": "B",
+   "fala_q": "A patient is waiting, and one of these doctors has never been to medical school. Who is the fake doctor?",
+   "cena": "A hospital hallway. Four doctors in white coats with stethoscopes around their necks. The second doctor from the left (position B) wears the stethoscope with the earpieces pointing outward, backwards, the wrong way, and a costume store price tag hangs from his coat sleeve.",
+   "pista": "Stethoscope on backwards, and a costume tag on the sleeve.",
+   "fala_r": "B. His stethoscope is on backwards, with the earpieces pointing out. And there's still a costume store tag hanging from his sleeve.",
+   "dica": "Look at the ears.",
+   "carimbo": "FAKE"
+  },
+  {
+   "n": 15,
+   "nivel": "FINAL",
+   "q": "WHO STOLE THE",
+   "kw": "TROPHY?",
+   "resp": "B",
+   "fala_q": "Final case. The golden trophy was stolen from the glass cabinet five minutes ago. Who took it?",
+   "cena": "A sports club hall with an empty, broken glass trophy cabinet. Four people standing in a row. The second person from the left (position B) is the same man with a short ginger beard and a green baseball cap, wearing a bulky zipped jacket with a golden trophy handle poking out of the collar, and a few glass shards sparkle on his sleeve.",
+   "pista": "The marathon faker from case 3. Trophy under the jacket.",
+   "fala_r": "B. It's the man from case three, the one who took a taxi through the marathon. Glass on his sleeve, and the trophy is poking out of his jacket. He lied to you twice.",
+   "callback": 3,
+   "carimbo": "GUILTY"
+  }
+ ],
+ "fim": [
+  {
+   "txt": "So, how many did you catch?",
+   "tela": "HOW MANY DID YOU GET?"
+  },
+  {
+   "txt": "Zero to five, rookie. Six to ten, detective. Eleven to fourteen, inspector. And fifteen out of fifteen, you're a legend. Tell me your score in the comments, and the case that fooled you. The next lineup is waiting right here."
+  }
+ ],
+ "niveis": {
+  "HARD": "Hard cases now. Half of you stop here.",
+  "GENIUS": "Genius level. Only one percent get all of these.",
+  "FINAL": "Final case. Remember who lied to you."
+ },
+ "intro_sub": "ONE OF THEM ALREADY LIED"
+}

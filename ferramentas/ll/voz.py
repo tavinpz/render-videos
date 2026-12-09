@@ -1,0 +1,26 @@
+# Gera as falas com Kokoro (am_michael, 0,95) a partir do roteiro.json. Saída: <dir>/voz/<chave>.wav + falas.json
+import json, sys, os, soundfile as sf, numpy as np
+from kokoro_onnx import Kokoro
+d = sys.argv[1]; R = json.load(open(f"{d}/roteiro.json"))
+K = Kokoro("/home/claude/kok/kokoro-v1.0.onnx", "/home/claude/kok/voices-v1.0.bin")
+VOZ, VEL = R.get("voz", "am_michael"), R.get("vel", 0.95)
+os.makedirs(f"{d}/voz", exist_ok=True)
+falas = {}
+def gera(k, t):
+    p = f"{d}/voz/{k}.wav"
+    if not os.path.exists(p) or json.load(open(f"{d}/voz/_txt.json")).get(k) != t if os.path.exists(f"{d}/voz/_txt.json") else True:
+        a, sr = K.create(t, voice=VOZ, speed=VEL, lang="en-us")
+        # corta silêncio das pontas
+        idx = np.where(np.abs(a) > 0.01)[0]
+        if len(idx): a = a[max(0, idx[0]-400): idx[-1]+1200]
+        sf.write(p, a, sr)
+    info = sf.info(p); falas[k] = {"txt": t, "dur": round(info.duration, 3)}
+for i, x in enumerate(R["intro"]): gera(f"intro{i}", x["txt"])
+for c in R["casos"]:
+    gera(f"q{c['n']:02d}", c["fala_q"]); gera(f"r{c['n']:02d}", c["fala_r"])
+    if c.get("dica"): gera(f"d{c['n']:02d}", c["dica"])
+for k, t in R.get("niveis", {}).items(): gera(f"nv_{k}", t)
+for i, x in enumerate(R["fim"]): gera(f"fim{i}", x["txt"])
+json.dump({k: v["txt"] for k, v in falas.items()}, open(f"{d}/voz/_txt.json", "w"), indent=1)
+json.dump(falas, open(f"{d}/falas.json", "w"), indent=1, ensure_ascii=False)
+print(len(falas), "falas", round(sum(v["dur"] for v in falas.values()), 1), "s")
