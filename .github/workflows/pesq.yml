@@ -1,7 +1,7 @@
 name: pesq
 on:
   push:
-    branches: ['pesquisa-cw']
+    branches: ['pesquisa-cw2']
 jobs:
   p:
     runs-on: ubuntu-latest
@@ -10,9 +10,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q -U yt-dlp pillow
-      - run: python3 pesq/run.py
+      - run: python3 pesq/rapido.py
       - run: python3 pesq/commons.py || true
       - run: |
-          cd out && git init -q && git checkout -q -b pesquisa-cw-out && git add -A
+          cd out && git init -q && git checkout -q -b pesquisa-cw2-out && git add -A
           git -c user.name=bot -c user.email=bot@x commit -qm out
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" pesquisa-cw-out
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" pesquisa-cw2-out
