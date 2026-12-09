@@ -13,12 +13,12 @@ os.makedirs('out', exist_ok=True)
 T = [l.strip() for l in open('baixar/lista.txt') if l.strip() and not l.startswith('#')]
 # também busca mais arquivos por termos (só lista, não baixa)
 busca = {}
-for q in ['MH370', '9M-MRO', 'Malaysia Airlines Boeing 777', 'MH370 flaperon', 'Inmarsat-3 F1', 'Ocean Infinity', 'autonomous underwater vehicle seabed', 'Southern Indian Ocean bathymetry', 'MH370 search area', 'side-scan sonar']:
+for q in ['MH370 debris', 'Bluefin-21', 'towed pinger locator', 'Inmarsat satellite', 'Indian Ocean storm waves', 'Boeing 777 cockpit night', 'flight data recorder', 'Air France 447 recorders']:
     u = 'https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=' + urllib.parse.quote(q)
     try: busca[q] = [x['title'] for x in json.load(abre(urllib.request.Request(u, headers=UA), timeout=30))['query']['search']]
     except Exception as e: busca[q] = [str(e)]
     time.sleep(3)
-for cat in ['Category:Malaysia Airlines Flight 370', 'Category:9M-MRO (aircraft)', 'Category:Search for Malaysia Airlines Flight 370']:
+for cat in ['Category:Debris of Malaysia Airlines Flight 370']:
     u = 'https://commons.wikimedia.org/w/api.php?action=query&list=categorymembers&cmtype=file&cmlimit=100&format=json&cmtitle=' + urllib.parse.quote(cat)
     try: busca[cat] = [x['title'] for x in json.load(abre(urllib.request.Request(u, headers=UA), timeout=30))['query']['categorymembers']]
     except Exception as e: busca[cat] = [str(e)]
