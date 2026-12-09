@@ -1,0 +1,61 @@
+# Liar Lineup: motor Pillow+ffmpeg (ferramentas/ll/ll.py) em paralelo.
+# Disparo: push que mude fila-ll/<id>.txt (linha 1 = nº de máquinas; linha 2 opcional = segundos máximos, para teste curto).
+# Entrada: public/ll/<id>/ com roteiro.json, plano.json, falas.json, mix.wav e cenas/NN.png (rodar "ll.py plano" antes).
+# Saída: ramo saida-<id> com <id>.mp4 (alta, em pedaços de 90 MB se precisar), <id>_yt.mp4 (≤ 92 MB, painel/YouTube), sha256 e quadros de conferência.
+name: ll
+on:
+  push:
+    paths: ['fila-ll/*.txt']
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs: { id: '${{ steps.p.outputs.id }}', matriz: '${{ steps.p.outputs.matriz }}', nq: '${{ steps.p.outputs.nq }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          F=$(git diff --name-only HEAD~1 HEAD -- fila-ll | grep '\.txt$' | head -1); ID=$(basename "$F" .txt)
+          N=$(sed -n 1p "$F" | tr -dc 0-9); [ -z "$N" ] && N=12
+          MAX=$(sed -n 2p "$F" | tr -dc 0-9.)
+          NQ=$(python3 -c "import json;d=json.load(open('public/ll/$ID/plano.json'))['dur'];m='$MAX';d=min(d,float(m)) if m else d;print(int(d*30))")
+          echo "id=$ID" >> $GITHUB_OUTPUT; echo "nq=$NQ" >> $GITHUB_OUTPUT
+          echo "matriz=$(python3 -c "import json;Q=$NQ;N=$N;p=-(-Q//N);print(json.dumps([{'k':i,'a':i*p,'b':min(Q,(i+1)*p)} for i in range(N) if i*p<Q]))")" >> $GITHUB_OUTPUT
+          echo "$ID: $NQ quadros em $N partes"
+  render:
+    needs: plano
+    runs-on: ubuntu-latest
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { p: '${{ fromJson(needs.plano.outputs.matriz) }}' } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: ffmpeg + pillow
+        run: |
+          for i in 1 2 3 4 5; do command -v ffmpeg && break; (timeout 120 sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq -o Acquire::Retries=5 ffmpeg > /dev/null) || sleep 15; done
+          pip install -q pillow numpy soundfile
+      - run: python3 ferramentas/ll/ll.py quadros public/ll/${{ needs.plano.outputs.id }} ${{ matrix.p.a }} ${{ matrix.p.b }} p$(printf %03d ${{ matrix.p.k }}).mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: 'p-${{ matrix.p.k }}', path: 'p*.mp4', retention-days: 2 }
+  juntar:
+    needs: [plano, render]
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'p-*', merge-multiple: true, path: w }
+      - run: for i in 1 2 3 4 5; do command -v ffmpeg && break; (timeout 120 sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq -o Acquire::Retries=5 ffmpeg > /dev/null) || sleep 15; done
+      - name: juntar
+        run: |
+          ID=${{ needs.plano.outputs.id }}; NQ=${{ needs.plano.outputs.nq }}; D=$(python3 -c "print($NQ/30)")
+          mkdir -p pub/conf; ls w/p*.mp4 | sort | sed "s#^w/#file '#;s#\$#'#" > w/l.txt
+          ffmpeg -v error -y -f concat -safe 0 -i w/l.txt -i public/ll/$ID/mix.wav -t $D -c:v copy -c:a aac -b:a 192k -movflags +faststart w/$ID.mp4
+          VB=$(python3 -c "print(min(6000, int(90*8*1024*1024/$D/1000 - 200)))")
+          ffmpeg -v error -y -i w/$ID.mp4 -c:v libx264 -preset medium -b:v ${VB}k -maxrate $((VB*2))k -bufsize $((VB*4))k -c:a copy -movflags +faststart pub/${ID}_yt.mp4
+          for t in 2 6 20 60 120 200 300 400; do ffmpeg -loglevel error -ss $t -i w/$ID.mp4 -frames:v 1 -vf scale=640:-1 pub/conf/q_$t.jpg || true; done
+          split -b 90m -d w/$ID.mp4 pub/${ID}.mp4.part_; sha256sum w/$ID.mp4 pub/${ID}_yt.mp4 > pub/sha256.txt; ls -la pub
+      - name: publicar
+        run: |
+          ID=${{ needs.plano.outputs.id }}
+          cd pub && git init -q -b saida-$ID && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
+          git add -A && git commit -qm "ll $ID ($(date -u +%FT%TZ))"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" saida-$ID
