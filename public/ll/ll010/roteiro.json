@@ -105,7 +105,17 @@
     "I was on the swings.",
     "I was at the park.",
     "I wiped my feet."
-   ]
+   ],
+   "foco": [
+    0.61,
+    0.72
+   ],
+   "zoom": [
+    0.61,
+    0.72
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 6,
@@ -141,6 +151,10 @@
     "I was walking my dog.",
     "I was waiting for the bus.",
     "I was just doing my job."
+   ],
+   "rosto": [
+    0.84,
+    0.25
    ]
   },
   {
@@ -214,7 +228,17 @@
     "I was on my phone.",
     "I was just walking by."
    ],
-   "timer": 12
+   "timer": 12,
+   "foco": [
+    0.84,
+    0.35
+   ],
+   "zoom": [
+    0.84,
+    0.35
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 12,
@@ -233,7 +257,17 @@
     "I had coffee at seven.",
     "I was the first one in."
    ],
-   "timer": 12
+   "timer": 12,
+   "foco": [
+    0.39,
+    0.22
+   ],
+   "zoom": [
+    0.39,
+    0.22
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 13,
@@ -252,7 +286,35 @@
     "I tripped at the start.",
     "I was watching."
    ],
-   "timer": 12
+   "timer": 12,
+   "foco": [
+    0.15,
+    0.42
+   ],
+   "zoom": [
+    0.15,
+    0.42
+   ],
+   "zoomf": 1.75,
+   "raio": 170,
+   "pos": [
+    [
+     0.16,
+     0.895
+    ],
+    [
+     0.39,
+     0.895
+    ],
+    [
+     0.61,
+     0.895
+    ],
+    [
+     0.84,
+     0.895
+    ]
+   ]
   },
   {
    "n": 14,
@@ -271,7 +333,35 @@
     "I ran five miles too.",
     "I ran the whole way."
    ],
-   "timer": 12
+   "timer": 12,
+   "foco": [
+    0.61,
+    0.55
+   ],
+   "zoom": [
+    0.61,
+    0.55
+   ],
+   "zoomf": 1.75,
+   "raio": 170,
+   "pos": [
+    [
+     0.16,
+     0.895
+    ],
+    [
+     0.39,
+     0.895
+    ],
+    [
+     0.61,
+     0.895
+    ],
+    [
+     0.84,
+     0.895
+    ]
+   ]
   },
   {
    "n": 15,
@@ -328,7 +418,17 @@
     "I checked the kitchen.",
     "I looked everywhere."
    ],
-   "timer": 12
+   "timer": 12,
+   "foco": [
+    0.12,
+    0.72
+   ],
+   "zoom": [
+    0.12,
+    0.72
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 18,
@@ -347,7 +447,35 @@
     "I was fixing the amp.",
     "I was on the keyboard."
    ],
-   "timer": 12
+   "timer": 12,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    0.6,
+    0.5
+   ],
+   "zoomf": 1.75,
+   "raio": 170,
+   "pos": [
+    [
+     0.16,
+     0.895
+    ],
+    [
+     0.39,
+     0.895
+    ],
+    [
+     0.61,
+     0.895
+    ],
+    [
+     0.84,
+     0.895
+    ]
+   ]
   },
   {
    "n": 19,
@@ -366,7 +494,17 @@
     "I only had coffee.",
     "I just got here."
    ],
-   "timer": 12
+   "timer": 12,
+   "foco": [
+    0.39,
+    0.42
+   ],
+   "zoom": [
+    0.39,
+    0.42
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 20,
@@ -405,7 +543,17 @@
     "I'm waiting for my sister.",
     "I bought a coffee.",
     "I'm reading the paper."
-   ]
+   ],
+   "foco": [
+    0.2,
+    0.42
+   ],
+   "zoom": [
+    0.2,
+    0.42
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 22,
@@ -425,7 +573,17 @@
     "I'm an only child.",
     "I have a brother.",
     "I look like my mom."
-   ]
+   ],
+   "foco": [
+    0.6,
+    0.3
+   ],
+   "zoom": [
+    0.6,
+    0.3
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 23,
@@ -445,7 +603,17 @@
     "I was just browsing.",
     "I was buying a watch.",
     "I was waiting for my wife."
-   ]
+   ],
+   "foco": [
+    0.39,
+    0.3
+   ],
+   "zoom": [
+    0.39,
+    0.3
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 24,
@@ -465,7 +633,17 @@
     "I didn't write it.",
     "I was in the library.",
     "I was at my desk."
-   ]
+   ],
+   "foco": [
+    0.87,
+    0.52
+   ],
+   "zoom": [
+    0.87,
+    0.52
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 25,
@@ -485,7 +663,17 @@
     "I'm a diplomat.",
     "I'm a journalist.",
     "I'm the host's cousin."
-   ]
+   ],
+   "foco": [
+    0.185,
+    0.3
+   ],
+   "zoom": [
+    0.185,
+    0.3
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 26,
@@ -545,7 +733,17 @@
     "I have three cats.",
     "I came for the coffee.",
     "I'm fine, just a cold."
-   ]
+   ],
+   "foco": [
+    0.84,
+    0.33
+   ],
+   "zoom": [
+    0.84,
+    0.33
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 29,
@@ -585,7 +783,17 @@
     "I'm not in a hurry.",
     "I was right on time.",
     "I just walked here."
-   ]
+   ],
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "zoom": [
+    0.6,
+    0.5
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 31,
@@ -605,7 +813,17 @@
     "I'm parked over there.",
     "I take the bus.",
     "I was waiting for a friend."
-   ]
+   ],
+   "foco": [
+    0.34,
+    0.55
+   ],
+   "zoom": [
+    0.34,
+    0.55
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 32,
@@ -625,7 +843,17 @@
     "I'm a tourist.",
     "I came with my kids.",
     "I'm just visiting."
-   ]
+   ],
+   "foco": [
+    0.84,
+    0.33
+   ],
+   "zoom": [
+    0.84,
+    0.33
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 33,
@@ -665,6 +893,34 @@
     "I ate the cake.",
     "I had a cupcake too.",
     "I didn't eat anything."
+   ],
+   "foco": [
+    0.61,
+    0.5
+   ],
+   "zoom": [
+    0.61,
+    0.5
+   ],
+   "zoomf": 1.75,
+   "raio": 170,
+   "pos": [
+    [
+     0.16,
+     0.895
+    ],
+    [
+     0.39,
+     0.895
+    ],
+    [
+     0.61,
+     0.895
+    ],
+    [
+     0.84,
+     0.895
+    ]
    ]
   },
   {
@@ -685,7 +941,17 @@
     "I fly planes.",
     "I check tickets.",
     "I check bags."
-   ]
+   ],
+   "foco": [
+    0.39,
+    0.5
+   ],
+   "zoom": [
+    0.39,
+    0.5
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 36,
