@@ -763,7 +763,17 @@
     "I was in the office.",
     "I was in the basement.",
     "I was fixing the lights."
-   ]
+   ],
+   "foco": [
+    0.1,
+    0.33
+   ],
+   "zoom": [
+    0.1,
+    0.33
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 30,
@@ -861,7 +871,7 @@
    "q": "WHO LIED ABOUT",
    "kw": "SWIMMING?",
    "resp": "A",
-   "cena": "An indoor pool. Four people in swimsuits with towels. Three have wet hair and goggle marks around their eyes. The first person on the left (position A) has completely dry curly hair and a perfect full face of makeup.",
+   "cena": "Indoor pool, four adults in modest swimwear; A has dry curly hair and full makeup.",
    "pista": "Dry hair and perfect makeup.",
    "fala_q": "Everyone says they swam twenty laps. Who never got in?",
    "fala_r": "A. Perfectly dry curls and not a smudge on her makeup.",
@@ -873,7 +883,17 @@
     "I swam twenty five.",
     "I swam thirty.",
     "I swam twenty too."
-   ]
+   ],
+   "foco": [
+    0.15,
+    0.22
+   ],
+   "zoom": [
+    0.15,
+    0.22
+   ],
+   "zoomf": 1.75,
+   "raio": 170
   },
   {
    "n": 34,
@@ -1032,6 +1052,20 @@
     "I'm the curator.",
     "I'm a visitor.",
     "I'm just the cleaner."
+   ],
+   "foco": [
+    0.92,
+    0.8
+   ],
+   "zoom": [
+    0.86,
+    0.6
+   ],
+   "zoomf": 1.75,
+   "raio": 170,
+   "rosto": [
+    0.85,
+    0.27
    ]
   }
  ],
