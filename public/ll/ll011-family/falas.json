@@ -1,0 +1,166 @@
+{
+ "intro0": {
+  "txt": "Fifteen riddles. Get your whole family to play.",
+  "dur": 3.161
+ },
+ "intro1": {
+  "txt": "And one of these suspects is going to lie to you twice.",
+  "dur": 3.147
+ },
+ "q01": {
+  "txt": "A little boy is crying at the bottom of the slide. One of these four women is his mom. Who?",
+  "dur": 6.07
+ },
+ "r01": {
+  "txt": "B. She's holding a blue dinosaur backpack that matches his shirt, and she's got the baby wipes ready. Moms come prepared.",
+  "dur": 8.579
+ },
+ "q02": {
+  "txt": "Four men having coffee. One of them got married this morning. Who?",
+  "dur": 4.406
+ },
+ "r02": {
+  "txt": "C. There's rice and flower petals in his hair, and a flower on his suit. Somebody threw those at him a few hours ago.",
+  "dur": 7.855
+ },
+ "q03": {
+  "txt": "A moving truck just left this street. Which one is the new neighbor?",
+  "dur": 3.919
+ },
+ "r03": {
+  "txt": "A. He's carrying a moving box with a roll of packing tape on his wrist. Everyone else looks like they've lived here for years. Remember his face.",
+  "dur": 9.458
+ },
+ "q04": {
+  "txt": "It's Grandma's birthday. Three grandkids brought presents. Who forgot?",
+  "dur": 4.442
+ },
+ "r04": {
+  "txt": "B. Empty hands, a gas station snack bag, and checking the calendar in a panic. Grandma noticed.",
+  "dur": 6.838
+ },
+ "q05": {
+  "txt": "Four coworkers on a Monday morning. One of them just got back from vacation. Who?",
+  "dur": 5.433
+ },
+ "r05": {
+  "txt": "C. Sunburn with a white sunglasses outline, flip-flops on a rainy day, and a seashell necklace. That's a beach tan.",
+  "dur": 7.728
+ },
+ "q06": {
+  "txt": "Family dinner. Everyone says they helped cook. One of them did nothing. Who?",
+  "dur": 4.635
+ },
+ "r06": {
+  "txt": "B. That apron still has the fold lines from the store, and there's not one stain on it. Everyone else is covered in sauce and flour.",
+  "dur": 9.005
+ },
+ "q07": {
+  "txt": "Mom asked who walked the dog this morning. All four say it was them. Who really did?",
+  "dur": 5.411
+ },
+ "r07": {
+  "txt": "D. Muddy sneakers, a leash in his pocket, and the muddy paw prints go straight to him. The other three are in clean socks.",
+  "dur": 8.295
+ },
+ "q08": {
+  "txt": "Crash. A baseball just went through the neighbor's window. Who threw it?",
+  "dur": 3.95
+ },
+ "r08": {
+  "txt": "A. He's still wearing the baseball glove, and the ball landed right at his feet. The others are holding a kite, a jump rope and a book.",
+  "dur": 8.602
+ },
+ "q09": {
+  "txt": "The parents just got home. Four people are in the living room. Who's the babysitter?",
+  "dur": 5.281
+ },
+ "r09": {
+  "txt": "C. Crayon on her arms, glitter everywhere, a baby monitor on her belt and a toy dinosaur in her pocket. That's three hours with toddlers.",
+  "dur": 9.872
+ },
+ "q10": {
+  "txt": "The teacher is collecting homework. Who didn't do it?",
+  "dur": 2.909
+ },
+ "r10": {
+  "txt": "D. Half his homework is missing in a bite shape, and there's a puppy in his backpack. The oldest excuse in the world, except this time it's true.",
+  "dur": 9.492
+ },
+ "q11": {
+  "txt": "Someone wrapped all the presents last night, and won't admit it. Who?",
+  "dur": 3.892
+ },
+ "r11": {
+  "txt": "C. Tape stuck to his fingers and hair, a ribbon bow on his elbow, and wrapping paper on his socks. Gift wrappers always leave evidence.",
+  "dur": 9.202
+ },
+ "d11": {
+  "txt": "Look at their hands.",
+  "dur": 1.197
+ },
+ "q12": {
+  "txt": "Four guests on the sofa, and the host has a cat. One of them is allergic. Who?",
+  "dur": 5.094
+ },
+ "r12": {
+  "txt": "A. Red nose, watery eyes, a box of tissues, and she picked the seat as far from the cat as possible.",
+  "dur": 7.071
+ },
+ "d12": {
+  "txt": "Look at the faces.",
+  "dur": 1.208
+ },
+ "q13": {
+  "txt": "Family breakfast. One of the kids was up all night. Who?",
+  "dur": 3.491
+ },
+ "r13": {
+  "txt": "B. Dark circles, bed hair, headphone marks on the ears and a game controller at breakfast. That was an all-nighter.",
+  "dur": 7.729
+ },
+ "d13": {
+  "txt": "Look at their eyes.",
+  "dur": 1.222
+ },
+ "q14": {
+  "txt": "Bedtime. All four kids say they brushed their teeth. One is lying. Who?",
+  "dur": 4.465
+ },
+ "r14": {
+  "txt": "D. His toothbrush is completely dry, and there's chocolate on his teeth. The other three still have foam on their faces.",
+  "dur": 7.881
+ },
+ "d14": {
+  "txt": "Look at the toothbrushes.",
+  "dur": 1.376
+ },
+ "q15": {
+  "txt": "Final case. Grandma's Christmas cookies are gone, and the tin is empty. Who took them?",
+  "dur": 5.809
+ },
+ "r15": {
+  "txt": "C. It's the new neighbor from case three. Cookie crumbs all over his purple scarf, and the tin lid is in his pocket. He moved in this morning and already stole Christmas.",
+  "dur": 11.263
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. This is where families start arguing.",
+  "dur": 3.726
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Only one percent get all of these.",
+  "dur": 3.369
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember the new neighbor?",
+  "dur": 2.378
+ },
+ "fim0": {
+  "txt": "So, who won in your house?",
+  "dur": 1.459
+ },
+ "fim1": {
+  "txt": "Zero to five, rookie. Six to ten, detective. Eleven to fourteen, inspector. And fifteen out of fifteen, you're the family legend. Tell me everyone's score in the comments, and which case fooled the most people. The next lineup is waiting right here.",
+  "dur": 16.982
+ }
+}

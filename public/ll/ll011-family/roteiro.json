@@ -26,29 +26,29 @@
    "carimbo": "MOM",
    "pos": [
     [
-     0.13,
-     0.895
+     0.2,
+     0.1
     ],
     [
-     0.37,
-     0.895
+     0.39,
+     0.1
     ],
     [
-     0.62,
-     0.895
+     0.58,
+     0.1
     ],
     [
-     0.86,
-     0.895
+     0.77,
+     0.1
     ]
    ],
    "foco": [
-    0.37,
-    0.45
+    0.33,
+    0.7
    ],
    "zoom": [
-    0.37,
-    0.45
+    0.33,
+    0.7
    ],
    "zoomf": 1.75,
    "raio": 170
@@ -66,29 +66,29 @@
    "carimbo": "MARRIED",
    "pos": [
     [
-     0.13,
-     0.895
+     0.16,
+     0.15
     ],
     [
-     0.37,
-     0.895
+     0.38,
+     0.15
     ],
     [
      0.62,
-     0.895
+     0.15
     ],
     [
-     0.86,
-     0.895
+     0.83,
+     0.15
     ]
    ],
    "foco": [
     0.62,
-    0.45
+    0.33
    ],
    "zoom": [
     0.62,
-    0.45
+    0.33
    ],
    "zoomf": 1.75,
    "raio": 170
@@ -106,29 +106,29 @@
    "carimbo": "NEW",
    "pos": [
     [
-     0.13,
-     0.895
+     0.17,
+     0.08
     ],
     [
-     0.37,
-     0.895
+     0.38,
+     0.08
     ],
     [
      0.62,
-     0.895
+     0.08
     ],
     [
-     0.86,
-     0.895
+     0.84,
+     0.08
     ]
    ],
    "foco": [
-    0.13,
-    0.45
+    0.15,
+    0.48
    ],
    "zoom": [
-    0.13,
-    0.45
+    0.15,
+    0.48
    ],
    "zoomf": 1.75,
    "raio": 170
@@ -146,29 +146,29 @@
    "carimbo": "FORGOT",
    "pos": [
     [
-     0.13,
-     0.895
+     0.21,
+     0.1
     ],
     [
-     0.37,
-     0.895
+     0.42,
+     0.1
     ],
     [
-     0.62,
-     0.895
+     0.61,
+     0.1
     ],
     [
-     0.86,
-     0.895
+     0.81,
+     0.1
     ]
    ],
    "foco": [
-    0.37,
-    0.45
+    0.41,
+    0.48
    ],
    "zoom": [
-    0.37,
-    0.45
+    0.41,
+    0.48
    ],
    "zoomf": 1.75,
    "raio": 170
@@ -186,29 +186,29 @@
    "carimbo": "TAN",
    "pos": [
     [
-     0.13,
-     0.895
+     0.2,
+     0.09
     ],
     [
-     0.37,
-     0.895
+     0.4,
+     0.09
     ],
     [
-     0.62,
-     0.895
+     0.6,
+     0.09
     ],
     [
-     0.86,
-     0.895
+     0.8,
+     0.09
     ]
    ],
    "foco": [
-    0.62,
-    0.45
+    0.6,
+    0.32
    ],
    "zoom": [
-    0.62,
-    0.45
+    0.6,
+    0.32
    ],
    "zoomf": 1.75,
    "raio": 170
@@ -226,28 +226,28 @@
    "carimbo": "LIAR",
    "pos": [
     [
-     0.13,
-     0.895
+     0.15,
+     0.08
     ],
     [
-     0.37,
-     0.895
+     0.39,
+     0.08
     ],
     [
-     0.62,
-     0.895
+     0.6,
+     0.08
     ],
     [
-     0.86,
-     0.895
+     0.85,
+     0.08
     ]
    ],
    "foco": [
-    0.37,
+    0.39,
     0.45
    ],
    "zoom": [
-    0.37,
+    0.39,
     0.45
    ],
    "zoomf": 1.75,
@@ -266,29 +266,29 @@
    "carimbo": "WALKED",
    "pos": [
     [
-     0.13,
-     0.895
+     0.24,
+     0.06
     ],
     [
-     0.37,
-     0.895
+     0.42,
+     0.06
     ],
     [
-     0.62,
-     0.895
+     0.58,
+     0.06
     ],
     [
-     0.86,
-     0.895
+     0.76,
+     0.06
     ]
    ],
    "foco": [
-    0.86,
-    0.45
+    0.77,
+    0.52
    ],
    "zoom": [
-    0.86,
-    0.45
+    0.77,
+    0.52
    ],
    "zoomf": 1.75,
    "raio": 170
@@ -300,35 +300,35 @@
    "kw": "WINDOW?",
    "resp": "A",
    "fala_q": "Crash. A baseball just went through the neighbor's window. Who threw it?",
-   "cena": "A backyard with a wooden fence and a house with a broken window behind, a baseball lying on the grass. Four kids standing side by side looking innocent. The first kid from the left (position A) wears a baseball glove on his left hand and is hiding a baseball bat behind his back. The others hold a kite, a jump rope and a book.",
-   "pista": "Glove on his hand, bat behind his back.",
-   "fala_r": "A. Baseball glove on his hand, and a bat hidden behind his back. The others are holding a kite, a jump rope and a book.",
+   "cena": "A backyard with a wooden fence and a house with a broken window behind, a baseball lying on the grass. Four kids standing side by side looking innocent. The first kid from the left (position A) wears a baseball glove on his left hand. The others hold a kite, a jump rope and a book.",
+   "pista": "Baseball glove on his hand.",
+   "fala_r": "A. He's still wearing the baseball glove, and the ball landed right at his feet. The others are holding a kite, a jump rope and a book.",
    "carimbo": "GUILTY",
    "pos": [
     [
-     0.13,
-     0.895
+     0.16,
+     0.06
     ],
     [
-     0.37,
-     0.895
+     0.39,
+     0.06
     ],
     [
      0.62,
-     0.895
+     0.06
     ],
     [
-     0.86,
-     0.895
+     0.85,
+     0.06
     ]
    ],
    "foco": [
-    0.13,
-    0.45
+    0.22,
+    0.66
    ],
    "zoom": [
-    0.13,
-    0.45
+    0.22,
+    0.66
    ],
    "zoomf": 1.75,
    "raio": 170
@@ -346,29 +346,29 @@
    "carimbo": "SITTER",
    "pos": [
     [
-     0.13,
-     0.895
+     0.16,
+     0.07
     ],
     [
-     0.37,
-     0.895
+     0.38,
+     0.07
     ],
     [
-     0.62,
-     0.895
+     0.61,
+     0.07
     ],
     [
      0.86,
-     0.895
+     0.07
     ]
    ],
    "foco": [
     0.62,
-    0.45
+    0.56
    ],
    "zoom": [
     0.62,
-    0.45
+    0.56
    ],
    "zoomf": 1.75,
    "raio": 170
@@ -386,29 +386,29 @@
    "carimbo": "NO HW",
    "pos": [
     [
-     0.13,
-     0.895
+     0.17,
+     0.06
     ],
     [
-     0.37,
-     0.895
+     0.39,
+     0.06
     ],
     [
-     0.62,
-     0.895
+     0.61,
+     0.06
     ],
     [
-     0.86,
-     0.895
+     0.84,
+     0.06
     ]
    ],
    "foco": [
-    0.86,
-    0.45
+    0.78,
+    0.76
    ],
    "zoom": [
-    0.86,
-    0.45
+    0.78,
+    0.76
    ],
    "zoomf": 1.75,
    "raio": 170
@@ -426,29 +426,29 @@
    "carimbo": "WRAPPER",
    "pos": [
     [
-     0.13,
-     0.895
+     0.15,
+     0.12
     ],
     [
-     0.37,
-     0.895
+     0.38,
+     0.12
     ],
     [
      0.62,
-     0.895
+     0.12
     ],
     [
      0.86,
-     0.895
+     0.12
     ]
    ],
    "foco": [
     0.62,
-    0.45
+    0.42
    ],
    "zoom": [
     0.62,
-    0.45
+    0.42
    ],
    "zoomf": 1.75,
    "raio": 170,
@@ -467,29 +467,29 @@
    "carimbo": "ACHOO",
    "pos": [
     [
-     0.13,
-     0.895
+     0.22,
+     0.15
     ],
     [
-     0.37,
-     0.895
+     0.4,
+     0.15
     ],
     [
-     0.62,
-     0.895
+     0.58,
+     0.15
     ],
     [
-     0.86,
-     0.895
+     0.76,
+     0.15
     ]
    ],
    "foco": [
-    0.13,
-    0.45
+    0.22,
+    0.4
    ],
    "zoom": [
-    0.13,
-    0.45
+    0.22,
+    0.4
    ],
    "zoomf": 1.75,
    "raio": 170,
@@ -508,29 +508,29 @@
    "carimbo": "NO SLEEP",
    "pos": [
     [
-     0.13,
-     0.895
+     0.16,
+     0.08
     ],
     [
-     0.37,
-     0.895
+     0.38,
+     0.08
     ],
     [
      0.62,
-     0.895
+     0.08
     ],
     [
-     0.86,
-     0.895
+     0.84,
+     0.08
     ]
    ],
    "foco": [
-    0.37,
-    0.45
+    0.38,
+    0.31
    ],
    "zoom": [
-    0.37,
-    0.45
+    0.38,
+    0.31
    ],
    "zoomf": 1.75,
    "raio": 170,
@@ -549,29 +549,29 @@
    "carimbo": "LIAR",
    "pos": [
     [
-     0.13,
-     0.895
+     0.18,
+     0.1
     ],
     [
-     0.37,
-     0.895
+     0.4,
+     0.1
     ],
     [
      0.62,
-     0.895
+     0.1
     ],
     [
-     0.86,
-     0.895
+     0.85,
+     0.1
     ]
    ],
    "foco": [
     0.86,
-    0.45
+    0.38
    ],
    "zoom": [
     0.86,
-    0.45
+    0.38
    ],
    "zoomf": 1.75,
    "raio": 170,
@@ -590,36 +590,36 @@
    "carimbo": "GUILTY",
    "pos": [
     [
-     0.13,
-     0.895
+     0.24,
+     0.07
     ],
     [
-     0.37,
-     0.895
+     0.42,
+     0.07
     ],
     [
-     0.62,
-     0.895
+     0.6,
+     0.07
     ],
     [
-     0.86,
-     0.895
+     0.78,
+     0.07
     ]
    ],
    "foco": [
-    0.62,
-    0.45
+    0.6,
+    0.5
    ],
    "zoom": [
-    0.62,
-    0.45
+    0.6,
+    0.5
    ],
    "zoomf": 1.75,
    "raio": 170,
    "callback": 3,
    "rosto": [
-    0.62,
-    0.16
+    0.6,
+    0.2
    ]
   }
  ],
