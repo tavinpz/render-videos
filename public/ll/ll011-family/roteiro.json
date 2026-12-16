@@ -1,0 +1,641 @@
+{
+ "id": "ll011-family",
+ "titulo": "Challenge Your Family: 15 Riddles. Who Gets the Most Right?",
+ "intro": [
+  {
+   "txt": "Fifteen riddles. Get your whole family to play.",
+   "tela": "15 RIDDLES"
+  },
+  {
+   "txt": "And one of these suspects is going to lie to you twice.",
+   "tela": "WHO GETS THE MOST?"
+  }
+ ],
+ "estilo": "Colorful 2D cartoon illustration for a detective riddle video, clean bold black outlines, soft cel shading, warm detailed background with textures, bright saturated colors, 16:9 widescreen. Exactly four people standing side by side in one row facing the camera, full body visible from head to shoes, evenly spaced so each person fills one quarter of the width, nobody overlapping. Plain background area above their heads. No text, no letters, no numbers, no labels anywhere in the image.",
+ "casos": [
+  {
+   "n": 1,
+   "nivel": "EASY",
+   "q": "WHO IS THE",
+   "kw": "MOM?",
+   "resp": "B",
+   "fala_q": "A little boy is crying at the bottom of the slide. One of these four women is his mom. Who?",
+   "cena": "A sunny playground with a slide. A little boy in a blue dinosaur T-shirt sits crying at the bottom of the slide on the right. Four women stand side by side in front. The second woman from the left (position B) holds a small blue dinosaur backpack that matches the boy's shirt, and has a baby wipes pack sticking out of her bag. The other three hold coffee cups and phones.",
+   "pista": "She's holding his dinosaur backpack.",
+   "fala_r": "B. She's holding a blue dinosaur backpack that matches his shirt, and she's got the baby wipes ready. Moms come prepared.",
+   "carimbo": "MOM",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.37,
+    0.45
+   ],
+   "zoom": [
+    0.37,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170
+  },
+  {
+   "n": 2,
+   "nivel": "EASY",
+   "q": "WHO JUST GOT",
+   "kw": "MARRIED?",
+   "resp": "C",
+   "fala_q": "Four men having coffee. One of them got married this morning. Who?",
+   "cena": "A cozy cafe. Four men sitting on stools in a row facing the camera. The third man from the left (position C) wears a dark suit with a white flower on the lapel, and has white rice and pink flower petals stuck in his hair. The other three wear casual sweaters and hoodies.",
+   "pista": "Rice and petals in his hair.",
+   "fala_r": "C. There's rice and flower petals in his hair, and a flower on his suit. Somebody threw those at him a few hours ago.",
+   "carimbo": "MARRIED",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.62,
+    0.45
+   ],
+   "zoom": [
+    0.62,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170
+  },
+  {
+   "n": 3,
+   "nivel": "EASY",
+   "q": "WHO IS THE NEW",
+   "kw": "NEIGHBOR?",
+   "resp": "A",
+   "fala_q": "A moving truck just left this street. Which one is the new neighbor?",
+   "cena": "A suburban street with a house and an empty driveway. Four people standing side by side on the sidewalk. The first person from the left (position A) is a tall thin man with a curly black mustache, round glasses and a long purple scarf, holding a big cardboard moving box, with a roll of packing tape on his wrist. The other three hold a watering can, a dog leash and a newspaper.",
+   "pista": "Moving box and packing tape.",
+   "fala_r": "A. He's carrying a moving box with a roll of packing tape on his wrist. Everyone else looks like they've lived here for years. Remember his face.",
+   "carimbo": "NEW",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.13,
+    0.45
+   ],
+   "zoom": [
+    0.13,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170
+  },
+  {
+   "n": 4,
+   "nivel": "EASY",
+   "q": "WHO FORGOT",
+   "kw": "GRANDMA?",
+   "resp": "B",
+   "fala_q": "It's Grandma's birthday. Three grandkids brought presents. Who forgot?",
+   "cena": "The front porch of a grandmother's house with balloons on the door. Four young adults standing side by side. The first, third and fourth hold wrapped gifts and flowers. The second person from the left (position B) is empty-handed, looking at a phone calendar in panic, with a crumpled gas station snack bag in the other hand.",
+   "pista": "Empty hands and a gas station bag.",
+   "fala_r": "B. Empty hands, a gas station snack bag, and checking the calendar in a panic. Grandma noticed.",
+   "carimbo": "FORGOT",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.37,
+    0.45
+   ],
+   "zoom": [
+    0.37,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170
+  },
+  {
+   "n": 5,
+   "nivel": "EASY",
+   "q": "WHO JUST CAME BACK FROM",
+   "kw": "VACATION?",
+   "resp": "C",
+   "fala_q": "Four coworkers on a Monday morning. One of them just got back from vacation. Who?",
+   "cena": "A modern office on a rainy day, rain on the window behind. Four coworkers standing side by side. The third person from the left (position C) has a bright red sunburned face with a white outline where sunglasses were, flip-flops on his feet, and a seashell necklace. The other three are pale, wearing sweaters and holding umbrellas.",
+   "pista": "Sunburn with a sunglasses outline.",
+   "fala_r": "C. Sunburn with a white sunglasses outline, flip-flops on a rainy day, and a seashell necklace. That's a beach tan.",
+   "carimbo": "TAN",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.62,
+    0.45
+   ],
+   "zoom": [
+    0.62,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170
+  },
+  {
+   "n": 6,
+   "nivel": "HARD",
+   "q": "WHO DIDN'T",
+   "kw": "COOK?",
+   "resp": "B",
+   "fala_q": "Family dinner. Everyone says they helped cook. One of them did nothing. Who?",
+   "cena": "A family kitchen with pots on the stove. Four people in aprons standing side by side. The first, third and fourth have aprons stained with tomato sauce and flour on their hands and arms. The second person from the left (position B) has a perfectly spotless white apron, still with the folded store crease lines, and clean hands holding a phone.",
+   "pista": "The apron is still brand new.",
+   "fala_r": "B. That apron still has the fold lines from the store, and there's not one stain on it. Everyone else is covered in sauce and flour.",
+   "carimbo": "LIAR",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.37,
+    0.45
+   ],
+   "zoom": [
+    0.37,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170
+  },
+  {
+   "n": 7,
+   "nivel": "HARD",
+   "q": "WHO WALKED THE",
+   "kw": "DOG?",
+   "resp": "D",
+   "fala_q": "Mom asked who walked the dog this morning. All four say it was them. Who really did?",
+   "cena": "A living room with a golden retriever sitting on the right. Muddy paw prints on the floor lead from the door to the fourth person. Four teenagers stand side by side. The fourth person from the left (position D) has muddy sneakers and a red dog leash hanging from his hoodie pocket. The others wear clean socks or slippers.",
+   "pista": "Muddy shoes and a leash in the pocket.",
+   "fala_r": "D. Muddy sneakers, a leash in his pocket, and the muddy paw prints go straight to him. The other three are in clean socks.",
+   "carimbo": "WALKED",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.86,
+    0.45
+   ],
+   "zoom": [
+    0.86,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170
+  },
+  {
+   "n": 8,
+   "nivel": "HARD",
+   "q": "WHO BROKE THE",
+   "kw": "WINDOW?",
+   "resp": "A",
+   "fala_q": "Crash. A baseball just went through the neighbor's window. Who threw it?",
+   "cena": "A backyard with a wooden fence and a house with a broken window behind, a baseball lying on the grass. Four kids standing side by side looking innocent. The first kid from the left (position A) wears a baseball glove on his left hand and is hiding a baseball bat behind his back. The others hold a kite, a jump rope and a book.",
+   "pista": "Glove on his hand, bat behind his back.",
+   "fala_r": "A. Baseball glove on his hand, and a bat hidden behind his back. The others are holding a kite, a jump rope and a book.",
+   "carimbo": "GUILTY",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.13,
+    0.45
+   ],
+   "zoom": [
+    0.13,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170
+  },
+  {
+   "n": 9,
+   "nivel": "HARD",
+   "q": "WHO IS THE",
+   "kw": "BABYSITTER?",
+   "resp": "C",
+   "fala_q": "The parents just got home. Four people are in the living room. Who's the babysitter?",
+   "cena": "A living room full of toys and building blocks on the floor. Four young adults standing side by side. The third person from the left (position C) has crayon scribbles on her arms, colorful glitter on her sweater, a baby monitor clipped to her belt and a toy dinosaur sticking out of her pocket. The others look neat and tidy.",
+   "pista": "Crayon, glitter and a baby monitor.",
+   "fala_r": "C. Crayon on her arms, glitter everywhere, a baby monitor on her belt and a toy dinosaur in her pocket. That's three hours with toddlers.",
+   "carimbo": "SITTER",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.62,
+    0.45
+   ],
+   "zoom": [
+    0.62,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170
+  },
+  {
+   "n": 10,
+   "nivel": "HARD",
+   "q": "WHO DIDN'T DO THEIR",
+   "kw": "HOMEWORK?",
+   "resp": "D",
+   "fala_q": "The teacher is collecting homework. Who didn't do it?",
+   "cena": "A bright classroom. Four students standing side by side, each holding a sheet of paper. The fourth student from the left (position D) holds a paper with a big bite-shaped piece torn off the corner, and a small puppy is peeking out of his open backpack at his feet. The other three hold complete, neat papers.",
+   "pista": "The puppy is in the backpack.",
+   "fala_r": "D. Half his homework is missing in a bite shape, and there's a puppy in his backpack. The oldest excuse in the world, except this time it's true.",
+   "carimbo": "NO HW",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.86,
+    0.45
+   ],
+   "zoom": [
+    0.86,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170
+  },
+  {
+   "n": 11,
+   "nivel": "GENIUS",
+   "q": "WHO WRAPPED THE",
+   "kw": "GIFTS?",
+   "resp": "C",
+   "fala_q": "Someone wrapped all the presents last night, and won't admit it. Who?",
+   "cena": "A living room with a decorated Christmas tree and wrapped presents under it. Four kids in pajamas standing side by side. The third kid from the left (position C) has small pieces of clear tape stuck to his fingers and hair, a red ribbon bow stuck on his elbow, and scraps of wrapping paper on his socks. The others look clean.",
+   "pista": "Tape on his fingers, a bow on his elbow.",
+   "fala_r": "C. Tape stuck to his fingers and hair, a ribbon bow on his elbow, and wrapping paper on his socks. Gift wrappers always leave evidence.",
+   "carimbo": "WRAPPER",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.62,
+    0.45
+   ],
+   "zoom": [
+    0.62,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170,
+   "dica": "Look at their hands."
+  },
+  {
+   "n": 12,
+   "nivel": "GENIUS",
+   "q": "WHO IS ALLERGIC TO THE",
+   "kw": "CAT?",
+   "resp": "A",
+   "fala_q": "Four guests on the sofa, and the host has a cat. One of them is allergic. Who?",
+   "cena": "A cozy living room with a long sofa and a fluffy orange cat sitting on the right end. Four guests sitting side by side. The first guest from the left (position A) sits as far as possible from the cat, with a red nose, watery eyes and a box of tissues on her lap. The other three smile and one is petting the cat.",
+   "pista": "Red nose, tissues, far from the cat.",
+   "fala_r": "A. Red nose, watery eyes, a box of tissues, and she picked the seat as far from the cat as possible.",
+   "carimbo": "ACHOO",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.13,
+    0.45
+   ],
+   "zoom": [
+    0.13,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170,
+   "dica": "Look at the faces."
+  },
+  {
+   "n": 13,
+   "nivel": "GENIUS",
+   "q": "WHO STAYED UP ALL",
+   "kw": "NIGHT?",
+   "resp": "B",
+   "fala_q": "Family breakfast. One of the kids was up all night. Who?",
+   "cena": "A family breakfast table in the morning. Four teenagers sitting side by side behind the table facing the camera. The second teen from the left (position B) has dark circles under the eyes, messy bed hair, red marks of headphones around the ears, and a game controller next to the cereal bowl. The others look fresh and awake.",
+   "pista": "Dark circles and a controller.",
+   "fala_r": "B. Dark circles, bed hair, headphone marks on the ears and a game controller at breakfast. That was an all-nighter.",
+   "carimbo": "NO SLEEP",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.37,
+    0.45
+   ],
+   "zoom": [
+    0.37,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170,
+   "dica": "Look at their eyes."
+  },
+  {
+   "n": 14,
+   "nivel": "GENIUS",
+   "q": "WHO DIDN'T BRUSH THEIR",
+   "kw": "TEETH?",
+   "resp": "D",
+   "fala_q": "Bedtime. All four kids say they brushed their teeth. One is lying. Who?",
+   "cena": "A family bathroom with a mirror. Four kids in pajamas standing side by side, each holding a toothbrush. The first three have wet toothbrushes with white foam and a little toothpaste on their chins. The fourth kid from the left (position D) holds a perfectly dry toothbrush and has chocolate smudged on his front teeth.",
+   "pista": "Dry toothbrush, chocolate on his teeth.",
+   "fala_r": "D. His toothbrush is completely dry, and there's chocolate on his teeth. The other three still have foam on their faces.",
+   "carimbo": "LIAR",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.86,
+    0.45
+   ],
+   "zoom": [
+    0.86,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170,
+   "dica": "Look at the toothbrushes."
+  },
+  {
+   "n": 15,
+   "nivel": "FINAL",
+   "q": "WHO STOLE THE",
+   "kw": "COOKIES?",
+   "resp": "C",
+   "fala_q": "Final case. Grandma's Christmas cookies are gone, and the tin is empty. Who took them?",
+   "cena": "A warm family Christmas party in a living room with a tree. An empty open cookie tin on a table on the left. Four adults standing side by side. The third person from the left (position C) is a tall thin man with a curly black mustache, round glasses and a long purple scarf, with cookie crumbs all over his purple scarf and a red cookie tin lid sticking out of his coat pocket. The others hold drinks and a gift.",
+   "pista": "The new neighbor from case 3. Crumbs on the scarf.",
+   "fala_r": "C. It's the new neighbor from case three. Cookie crumbs all over his purple scarf, and the tin lid is in his pocket. He moved in this morning and already stole Christmas.",
+   "carimbo": "GUILTY",
+   "pos": [
+    [
+     0.13,
+     0.895
+    ],
+    [
+     0.37,
+     0.895
+    ],
+    [
+     0.62,
+     0.895
+    ],
+    [
+     0.86,
+     0.895
+    ]
+   ],
+   "foco": [
+    0.62,
+    0.45
+   ],
+   "zoom": [
+    0.62,
+    0.45
+   ],
+   "zoomf": 1.75,
+   "raio": 170,
+   "callback": 3,
+   "rosto": [
+    0.62,
+    0.16
+   ]
+  }
+ ],
+ "fim": [
+  {
+   "txt": "So, who won in your house?",
+   "tela": "WHO WON IN YOUR HOUSE?"
+  },
+  {
+   "txt": "Zero to five, rookie. Six to ten, detective. Eleven to fourteen, inspector. And fifteen out of fifteen, you're the family legend. Tell me everyone's score in the comments, and which case fooled the most people. The next lineup is waiting right here."
+  }
+ ],
+ "niveis": {
+  "HARD": "Hard cases now. This is where families start arguing.",
+  "GENIUS": "Genius level. Only one percent get all of these.",
+  "FINAL": "Final case. Remember the new neighbor?"
+ },
+ "intro_sub": "ONE OF THEM WILL LIE TWICE"
+}
