@@ -1,0 +1,79 @@
+{
+ "capas": [
+  {
+   "faixa": [
+    "WHO IS",
+    "THE MOM?"
+   ],
+   "titulo": "Challenge Your Family: 15 Riddles. Who Gets the Most Right?",
+   "letras": [
+    [
+     0.13,
+     0.88
+    ],
+    [
+     0.37,
+     0.88
+    ],
+    [
+     0.6,
+     0.88
+    ],
+    [
+     0.83,
+     0.88
+    ]
+   ]
+  },
+  {
+   "faixa": [
+    "WHO STOLE THE",
+    "COOKIES?"
+   ],
+   "titulo": "15 Family Riddles. Only 1% Get Them All",
+   "letras": [
+    [
+     0.14,
+     0.9
+    ],
+    [
+     0.38,
+     0.9
+    ],
+    [
+     0.62,
+     0.9
+    ],
+    [
+     0.86,
+     0.9
+    ]
+   ]
+  },
+  {
+   "faixa": [
+    "WHO JUST GOT",
+    "MARRIED?"
+   ],
+   "titulo": "99% of Families Fail These 15 Riddles",
+   "letras": [
+    [
+     0.12,
+     0.9
+    ],
+    [
+     0.37,
+     0.9
+    ],
+    [
+     0.62,
+     0.9
+    ],
+    [
+     0.84,
+     0.9
+    ]
+   ]
+  }
+ ]
+}
