@@ -1,10 +1,10 @@
 {
  "id": "ll012-sisters",
- "titulo": "Which Two Are Sisters? 23 Family Riddles, 10 Seconds Each",
+ "titulo": "Which Two Are Sisters? 25 Family Riddles, 10 Seconds Each",
  "intro": [
   {
-   "txt": "Twenty-three family riddles. Ten seconds each.",
-   "tela": "23 RIDDLES"
+   "txt": "Twenty-five family riddles. Ten seconds each.",
+   "tela": "25 RIDDLES"
   },
   {
    "txt": "And one of these people is not family at all.",
@@ -12,6 +12,8 @@
   }
  ],
  "intro_sub": "ONE OF THEM IS NOT FAMILY",
+ "resp_extra": 0.0,
+ "corte_meio": true,
  "estilo": "Generate an image. Colorful 2D cartoon illustration for a detective riddle video, clean bold black outlines, soft cel shading, warm detailed background with texture, bright saturated colors, 16:9 widescreen. The four numbered people stand in one row facing the camera, evenly spaced, full body visible from head to shoes, nobody overlapping, some background space above their heads. Exactly the people described and nobody else. The special details described must be large and clearly visible. Absolutely no text, letters, numbers or labels in the image. Scene: ",
  "casos": [
   {
@@ -27,23 +29,38 @@
    "carimbo": "SISTERS",
    "pos": [
     [
-     0.15,
-     0.09
+     0.245,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.425,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.61,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.795,
+     0.055
     ]
    ],
-   "resp2": "D"
+   "resp2": "D",
+   "img": 1,
+   "foco": [
+    0.425,
+    0.235
+   ],
+   "zoomf": 1.12,
+   "raio": 120,
+   "foco2": [
+    0.795,
+    0.235
+   ],
+   "zoom": [
+    0.61,
+    0.5
+   ]
   },
   {
    "n": 2,
@@ -58,21 +75,32 @@
    "carimbo": "GRANDSON",
    "pos": [
     [
-     0.15,
-     0.09
+     0.437,
+     0.155
     ],
     [
-     0.38,
-     0.09
+     0.574,
+     0.155
     ],
     [
-     0.62,
-     0.09
+     0.71,
+     0.155
     ],
     [
-     0.85,
-     0.09
+     0.855,
+     0.155
     ]
+   ],
+   "img": 2,
+   "foco": [
+    0.71,
+    0.543
+   ],
+   "zoomf": 1.8,
+   "raio": 170,
+   "zoom": [
+    0.71,
+    0.543
    ]
   },
   {
@@ -88,21 +116,36 @@
    "carimbo": "STRANGER",
    "pos": [
     [
-     0.15,
-     0.09
+     0.255,
+     0.075
     ],
     [
-     0.38,
-     0.09
+     0.42,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.57,
+     0.07
     ],
     [
-     0.85,
-     0.09
+     0.76,
+     0.055
     ]
+   ],
+   "img": 3,
+   "foco": [
+    0.76,
+    0.182
+   ],
+   "zoomf": 1.6,
+   "raio": 180,
+   "zoom": [
+    0.76,
+    0.182
+   ],
+   "rosto": [
+    0.76,
+    0.15
    ]
   },
   {
@@ -118,21 +161,32 @@
    "carimbo": "DAD",
    "pos": [
     [
-     0.15,
-     0.09
+     0.237,
+     0.097
     ],
     [
-     0.38,
-     0.09
+     0.416,
+     0.097
     ],
     [
-     0.62,
-     0.09
+     0.568,
+     0.097
     ],
     [
-     0.85,
-     0.09
+     0.73,
+     0.097
     ]
+   ],
+   "img": 4,
+   "foco": [
+    0.24,
+    0.415
+   ],
+   "zoomf": 1.8,
+   "raio": 180,
+   "zoom": [
+    0.24,
+    0.415
    ]
   },
   {
@@ -148,21 +202,32 @@
    "carimbo": "BROTHER",
    "pos": [
     [
-     0.15,
-     0.09
+     0.37,
+     0.118
     ],
     [
-     0.38,
-     0.09
+     0.54,
+     0.118
     ],
     [
-     0.62,
-     0.09
+     0.69,
+     0.118
     ],
     [
      0.85,
-     0.09
+     0.118
     ]
+   ],
+   "img": 5,
+   "foco": [
+    0.49,
+    0.436
+   ],
+   "zoomf": 1.8,
+   "raio": 180,
+   "zoom": [
+    0.49,
+    0.436
    ]
   },
   {
@@ -178,21 +243,32 @@
    "carimbo": "MOTHER",
    "pos": [
     [
-     0.15,
-     0.09
+     0.387,
+     0.065
     ],
     [
-     0.38,
-     0.09
+     0.54,
+     0.065
     ],
     [
-     0.62,
-     0.09
+     0.69,
+     0.065
     ],
     [
-     0.85,
-     0.09
+     0.84,
+     0.065
     ]
+   ],
+   "img": 6,
+   "foco": [
+    0.69,
+    0.245
+   ],
+   "zoomf": 1.7,
+   "raio": 170,
+   "zoom": [
+    0.69,
+    0.245
    ]
   },
   {
@@ -201,28 +277,39 @@
    "q": "WHO HAS A",
    "kw": "NEWBORN?",
    "resp": "A",
-   "fala_q": "Four coworkers in the elevator. One of them has a new baby at home. Who?",
+   "fala_q": "Four coworkers by the elevator. One of them has a new baby at home. Who?",
    "cena": "Inside a wide office lobby by the elevators. Four office workers in suits side by side. 1st: messy hair, dark circles under his eyes, his tie is crooked, white milk stain on his shoulder and a tiny baby sock stuck on his jacket. 2nd, 3rd and 4th: neat, fresh and smiling, holding folders.",
    "pista": "Milk stain and a baby sock on his jacket.",
    "fala_r": "A. Milk on his shoulder, a tiny sock stuck to his jacket, and he hasn't slept since Tuesday.",
    "carimbo": "NEW DAD",
    "pos": [
     [
-     0.15,
-     0.09
+     0.237,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.42,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.6,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.787,
+     0.055
     ]
+   ],
+   "img": 7,
+   "foco": [
+    0.22,
+    0.352
+   ],
+   "zoomf": 1.8,
+   "raio": 180,
+   "zoom": [
+    0.22,
+    0.352
    ]
   },
   {
@@ -238,21 +325,32 @@
    "carimbo": "LOCKED OUT",
    "pos": [
     [
-     0.15,
-     0.09
+     0.286,
+     0.139
     ],
     [
-     0.38,
-     0.09
+     0.437,
+     0.107
     ],
     [
-     0.62,
-     0.09
+     0.595,
+     0.118
     ],
     [
-     0.85,
-     0.09
+     0.763,
+     0.107
     ]
+   ],
+   "img": 8,
+   "foco": [
+    0.76,
+    0.5
+   ],
+   "zoomf": 1.6,
+   "raio": 220,
+   "zoom": [
+    0.76,
+    0.5
    ]
   },
   {
@@ -263,28 +361,43 @@
    "resp": "A",
    "fala_q": "Four people at the same table. Two of them are married to each other. Which two?",
    "cena": "A restaurant table seen from the front, four people sitting side by side behind it. 1st: a man with brown hair holding up a glass, a big thick bright red wedding ring with a heart clearly visible on his finger. 2nd: a blond man leaning close to the 3rd. 3rd: a woman with black hair leaning close to the 2nd, both laughing, with no rings on their hands. 4th: a woman with red hair holding up a glass, the same big thick bright red wedding ring with a heart clearly visible on her finger.",
-   "pista": "The same red ring on both hands.",
-   "fala_r": "A and D. B and C are only good friends, look at their hands. The same red ring is on A and on D.",
+   "pista": "The same red heart necklace.",
+   "fala_r": "A and D. B and C are only good friends. The same big red heart is hanging on A, and on D. That was the wedding gift.",
    "carimbo": "MARRIED",
    "pos": [
     [
-     0.15,
-     0.09
+     0.216,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.426,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.568,
+     0.07
     ],
     [
-     0.85,
-     0.09
+     0.795,
+     0.055
     ]
    ],
-   "resp2": "D"
+   "resp2": "D",
+   "img": 9,
+   "foco": [
+    0.222,
+    0.415
+   ],
+   "zoomf": 1.12,
+   "raio": 105,
+   "foco2": [
+    0.79,
+    0.431
+   ],
+   "zoom": [
+    0.506,
+    0.5
+   ]
   },
   {
    "n": 10,
@@ -299,21 +412,32 @@
    "carimbo": "BABY",
    "pos": [
     [
-     0.15,
-     0.09
+     0.26,
+     0.139
     ],
     [
-     0.38,
-     0.09
+     0.397,
+     0.187
     ],
     [
-     0.62,
-     0.09
+     0.607,
+     0.182
     ],
     [
-     0.85,
-     0.09
+     0.747,
+     0.139
     ]
+   ],
+   "img": 10,
+   "foco": [
+    0.397,
+    0.288
+   ],
+   "zoomf": 1.8,
+   "raio": 140,
+   "zoom": [
+    0.397,
+    0.288
    ]
   },
   {
@@ -329,21 +453,32 @@
    "carimbo": "HIS SON",
    "pos": [
     [
-     0.15,
-     0.09
+     0.158,
+     0.16
     ],
     [
-     0.38,
-     0.09
+     0.314,
+     0.16
     ],
     [
-     0.62,
-     0.09
+     0.46,
+     0.16
     ],
     [
-     0.85,
-     0.09
+     0.605,
+     0.16
     ]
+   ],
+   "img": 11,
+   "foco": [
+    0.158,
+    0.341
+   ],
+   "zoomf": 1.8,
+   "raio": 180,
+   "zoom": [
+    0.158,
+    0.341
    ]
   },
   {
@@ -359,21 +494,32 @@
    "carimbo": "ALASKA",
    "pos": [
     [
-     0.15,
-     0.09
+     0.274,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.41,
+     0.075
     ],
     [
-     0.62,
-     0.09
+     0.568,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.74,
+     0.055
     ]
+   ],
+   "img": 12,
+   "foco": [
+    0.57,
+    0.861
+   ],
+   "zoomf": 1.7,
+   "raio": 170,
+   "zoom": [
+    0.57,
+    0.861
    ]
   },
   {
@@ -389,21 +535,32 @@
    "carimbo": "ADOPTING",
    "pos": [
     [
-     0.15,
-     0.09
+     0.434,
+     0.065
     ],
     [
-     0.38,
-     0.09
+     0.58,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.71,
+     0.107
     ],
     [
-     0.85,
-     0.09
+     0.847,
+     0.118
     ]
+   ],
+   "img": 13,
+   "foco": [
+    0.89,
+    0.479
+   ],
+   "zoomf": 1.8,
+   "raio": 180,
+   "zoom": [
+    0.89,
+    0.479
    ]
   },
   {
@@ -419,21 +576,32 @@
    "carimbo": "GUILTY",
    "pos": [
     [
-     0.15,
-     0.09
+     0.308,
+     0.065
     ],
     [
-     0.38,
-     0.09
+     0.497,
+     0.081
     ],
     [
-     0.62,
-     0.09
+     0.684,
+     0.129
     ],
     [
-     0.85,
-     0.09
+     0.842,
+     0.245
     ]
+   ],
+   "img": 14,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoomf": 1.7,
+   "raio": 200,
+   "zoom": [
+    0.5,
+    0.5
    ]
   },
   {
@@ -449,21 +617,32 @@
    "carimbo": "HER DATE",
    "pos": [
     [
-     0.15,
-     0.09
+     0.393,
+     0.086
     ],
     [
-     0.38,
-     0.09
+     0.547,
+     0.086
     ],
     [
-     0.62,
-     0.09
+     0.698,
+     0.086
     ],
     [
-     0.85,
-     0.09
+     0.842,
+     0.086
     ]
+   ],
+   "img": 15,
+   "foco": [
+    0.72,
+    0.415
+   ],
+   "zoomf": 1.8,
+   "raio": 150,
+   "zoom": [
+    0.72,
+    0.415
    ]
   },
   {
@@ -479,25 +658,77 @@
    "carimbo": "BARBER",
    "pos": [
     [
-     0.15,
-     0.09
+     0.144,
+     0.203
     ],
     [
-     0.38,
-     0.09
+     0.31,
+     0.203
     ],
     [
-     0.62,
-     0.09
+     0.46,
+     0.203
     ],
     [
-     0.85,
-     0.09
+     0.616,
+     0.203
     ]
+   ],
+   "img": 16,
+   "foco": [
+    0.13,
+    0.585
+   ],
+   "zoomf": 1.8,
+   "raio": 170,
+   "zoom": [
+    0.13,
+    0.585
    ]
   },
   {
    "n": 17,
+   "nivel": "HARD",
+   "q": "WHO IS THE DENTIST'S",
+   "kw": "DAUGHTER?",
+   "resp": "C",
+   "fala_q": "Halloween night. One of these kids has a dentist at home. Who?",
+   "cena": "A street on Halloween night with pumpkins. Four kids in costumes side by side, each holding an open orange bucket. 1st: pirate, bucket full of colorful candy. 2nd: astronaut, bucket full of colorful candy. 3rd: little girl witch with a very sad face, her bucket is full of TOOTHBRUSHES and dental floss. 4th: dinosaur, bucket full of colorful candy.",
+   "pista": "A bucket full of toothbrushes.",
+   "fala_r": "C. Three buckets of candy, and one bucket of toothbrushes. Her mom thinks it's a great idea. She doesn't.",
+   "carimbo": "DENTIST",
+   "pos": [
+    [
+     0.197,
+     0.129
+    ],
+    [
+     0.41,
+     0.171
+    ],
+    [
+     0.616,
+     0.107
+    ],
+    [
+     0.8,
+     0.155
+    ]
+   ],
+   "img": 24,
+   "foco": [
+    0.605,
+    0.713
+   ],
+   "zoomf": 1.7,
+   "raio": 170,
+   "zoom": [
+    0.605,
+    0.713
+   ]
+  },
+  {
+   "n": 18,
    "nivel": "GENIUS",
    "q": "WHO IS THE FAKE",
    "kw": "GRANDMA?",
@@ -509,26 +740,37 @@
    "carimbo": "FAKE",
    "pos": [
     [
-     0.15,
-     0.09
+     0.214,
+     0.091
     ],
     [
-     0.38,
-     0.09
+     0.41,
+     0.097
     ],
     [
-     0.62,
-     0.09
+     0.59,
+     0.086
     ],
     [
-     0.85,
-     0.09
+     0.784,
+     0.055
     ]
    ],
-   "dica": "Look at the hair."
+   "dica": "Look at the hair.",
+   "img": 17,
+   "foco": [
+    0.79,
+    0.182
+   ],
+   "zoomf": 1.8,
+   "raio": 170,
+   "zoom": [
+    0.79,
+    0.182
+   ]
   },
   {
-   "n": 18,
+   "n": 19,
    "nivel": "GENIUS",
    "q": "WHO IS SECRETLY",
    "kw": "PREGNANT?",
@@ -540,26 +782,37 @@
    "carimbo": "SECRET",
    "pos": [
     [
-     0.15,
-     0.09
+     0.221,
+     0.081
     ],
     [
-     0.38,
-     0.09
+     0.395,
+     0.081
     ],
     [
-     0.62,
-     0.09
+     0.605,
+     0.081
     ],
     [
-     0.85,
-     0.09
+     0.776,
+     0.081
     ]
    ],
-   "dica": "Check the glasses."
+   "dica": "Check the glasses.",
+   "img": 18,
+   "foco": [
+    0.4,
+    0.458
+   ],
+   "zoomf": 1.7,
+   "raio": 200,
+   "zoom": [
+    0.4,
+    0.458
+   ]
   },
   {
-   "n": 19,
+   "n": 20,
    "nivel": "GENIUS",
    "q": "WHO JUST GOT",
    "kw": "ENGAGED?",
@@ -571,26 +824,37 @@
    "carimbo": "SAID YES",
    "pos": [
     [
-     0.15,
-     0.09
+     0.168,
+     0.113
     ],
     [
-     0.38,
-     0.09
+     0.39,
+     0.113
     ],
     [
-     0.62,
-     0.09
+     0.605,
+     0.113
     ],
     [
-     0.85,
-     0.09
+     0.81,
+     0.113
     ]
    ],
-   "dica": "Look at the pockets."
+   "dica": "Look at the pockets.",
+   "img": 19,
+   "foco": [
+    0.645,
+    0.564
+   ],
+   "zoomf": 1.9,
+   "raio": 130,
+   "zoom": [
+    0.645,
+    0.564
+   ]
   },
   {
-   "n": 20,
+   "n": 21,
    "nivel": "GENIUS",
    "q": "WHOSE",
    "kw": "BIRTHDAY IS IT?",
@@ -602,57 +866,79 @@
    "carimbo": "BIRTHDAY",
    "pos": [
     [
-     0.15,
-     0.09
+     0.174,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.41,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.61,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.823,
+     0.055
     ]
    ],
-   "dica": "Look at the floor."
+   "dica": "Look at the floor.",
+   "img": 20,
+   "foco": [
+    0.13,
+    0.734
+   ],
+   "zoomf": 1.7,
+   "raio": 220,
+   "zoom": [
+    0.13,
+    0.734
+   ]
   },
   {
-   "n": 21,
+   "n": 22,
    "nivel": "GENIUS",
    "q": "WHO STOLE THE TURKEY",
    "kw": "LEG?",
    "resp": "D",
-   "fala_q": "The turkey has only one leg left. Somebody couldn't wait. Who?",
+   "fala_q": "Dinner hasn't even started. But somebody already ate the turkey leg. Who?",
    "cena": "A dining room. On the table at the far left a roast turkey with one leg missing. Four family members side by side. 1st: holds napkins. 2nd: holds plates. 3rd: holds a candle. 4th: an uncle with shiny grease around his mouth, one arm behind his back, with a turkey drumstick bone clearly peeking out from behind him.",
    "pista": "A drumstick behind his back.",
    "fala_r": "D. Shiny lips, one hand behind his back, and the bone is sticking out. There's an uncle like that in every family.",
    "carimbo": "HUNGRY",
    "pos": [
     [
-     0.15,
-     0.09
+     0.361,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.514,
+     0.075
     ],
     [
-     0.62,
-     0.09
+     0.656,
+     0.198
     ],
     [
-     0.85,
-     0.09
+     0.8,
+     0.055
     ]
    ],
-   "dica": "Look behind their backs."
+   "dica": "Look behind their backs.",
+   "img": 21,
+   "foco": [
+    0.89,
+    0.617
+   ],
+   "zoomf": 1.8,
+   "raio": 120,
+   "zoom": [
+    0.89,
+    0.617
+   ]
   },
   {
-   "n": 22,
+   "n": 23,
    "nivel": "GENIUS",
    "q": "WHICH ONE IS YOUNG",
    "kw": "GRANDPA?",
@@ -664,26 +950,81 @@
    "carimbo": "GRANDPA",
    "pos": [
     [
-     0.15,
-     0.09
+     0.4,
+     0.144
     ],
     [
-     0.38,
-     0.09
+     0.524,
+     0.118
     ],
     [
-     0.62,
-     0.09
+     0.703,
+     0.095
     ],
     [
-     0.85,
-     0.09
+     0.884,
+     0.065
     ]
    ],
-   "dica": "Look at his cheek."
+   "dica": "Look at his cheek.",
+   "img": 22,
+   "foco": [
+    0.7,
+    0.346
+   ],
+   "zoomf": 2.0,
+   "raio": 150,
+   "zoom": [
+    0.7,
+    0.346
+   ]
   },
   {
-   "n": 23,
+   "n": 24,
+   "nivel": "GENIUS",
+   "q": "WHO IS MOM'S",
+   "kw": "FAVORITE?",
+   "resp": "A",
+   "fala_q": "Mom says she loves all four of them the same. Look at the room. Who's the favorite?",
+   "cena": "A living room. The wall behind is full of framed photos, and every single photo shows the same boy with ORANGE HAIR and big round glasses. Four siblings side by side. 1st: the boy with ORANGE HAIR and big round glasses, proud smile. 2nd: girl with black hair, annoyed. 3rd: boy with brown hair, annoyed. 4th: girl with blonde hair, annoyed.",
+   "pista": "Every photo on the wall is him.",
+   "fala_r": "A. Look at the wall. Every single photo is the same kid. The other three have noticed.",
+   "carimbo": "FAVORITE",
+   "pos": [
+    [
+     0.242,
+     0.235
+    ],
+    [
+     0.426,
+     0.235
+    ],
+    [
+     0.595,
+     0.203
+    ],
+    [
+     0.768,
+     0.256
+    ]
+   ],
+   "dica": "Look at the wall.",
+   "img": 25,
+   "foco": [
+    0.5,
+    0.235
+   ],
+   "zoomf": 1.3,
+   "raio": 300,
+   "zoom": [
+    0.5,
+    0.235
+   ],
+   "cdx": 230,
+   "cdy": 230
+  },
+  {
+   "n": 25,
    "nivel": "FINAL",
    "q": "WHO STOLE GRANDMA'S",
    "kw": "RING?",
@@ -691,52 +1032,67 @@
    "fala_q": "Final case. Grandma's ring was in this box an hour ago. Who took it?",
    "cena": "A cozy living room. On the far left an upset grandmother holds an empty open ring box. Four adults side by side. 1st: young woman in a bright blue T-shirt with a white tree. 2nd: a tall man with slicked-back silver hair, a thin black goatee and a green plaid suit, a huge sparkling ruby ring squeezed on his little finger, grinning. 3rd: old man in a bright blue T-shirt with a white tree. 4th: middle-aged woman in a bright blue T-shirt with a white tree.",
    "pista": "The stranger from case 3. Ruby on his finger.",
-   "fala_r": "B. It's the stranger from case three. First he ate all the food, and now Grandma's ruby is on his little finger. He was never family.",
+   "fala_r": "B. It's the stranger from case three. First he ate all the food, and now Grandma's ruby is on his finger. He was never family.",
    "carimbo": "THIEF",
    "pos": [
     [
-     0.15,
-     0.09
+     0.379,
+     0.081
     ],
     [
-     0.38,
-     0.09
+     0.539,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.708,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.872,
+     0.075
     ]
    ],
-   "callback": 3
+   "img": 23,
+   "callback": 3,
+   "foco": [
+    0.525,
+    0.447
+   ],
+   "zoomf": 1.7,
+   "raio": 180,
+   "zoom": [
+    0.525,
+    0.447
+   ],
+   "rosto": [
+    0.54,
+    0.158
+   ]
   }
  ],
  "intro_cenas": [
   1,
   9,
-  18,
+  19,
   6,
-  21,
+  22,
   12
  ],
  "ranks": [
   [
-   "0 - 8",
+   "0 - 9",
    "ROOKIE"
   ],
   [
-   "9 - 15",
+   "10 - 17",
    "DETECTIVE"
   ],
   [
-   "16 - 22",
+   "18 - 24",
    "INSPECTOR"
   ],
   [
-   "23/23",
+   "25/25",
    "LEGEND"
   ]
  ],
@@ -746,7 +1102,7 @@
    "tela": "WHO WON IN YOUR HOUSE?"
   },
   {
-   "txt": "Zero to eight, rookie. Nine to fifteen, detective. Sixteen to twenty-two, inspector. And twenty-three out of twenty-three, you're a legend. Tell me everyone's score in the comments, and which case started a fight. The next lineup is waiting right here."
+   "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Tell me everyone's score in the comments, and which case started a fight. The next lineup is waiting right here."
   }
  ],
  "niveis": {

@@ -80,7 +80,7 @@ def plano(d):
     tl.append({"tipo": "fim", "t0": f0, "tr": f0 + d0, "t1": fim_t1})
     dur = fim_t1
     json.dump({"dur": dur, "tl": tl, "voz": voz, "total": total}, open(f"{d}/plano.json", "w"), indent=1)
-    mix(d, R, tl, voz, dur)
+    import som; som.mixar(d, R, tl, voz, dur, wav_load)   # som real (Mixkit); o mix() sintetizado abaixo não é mais usado
     print(f"duração {dur:.1f} s ({int(dur//60)}:{int(dur%60):02d}); caso 1 começa em {[s for s in tl if s['tipo']=='caso'][0]['t0']:.2f} s")
 
 def tom(f, dur, vol=0.3, ataque=0.005, decai=8.0, harm=(1, .5, .25)):
@@ -162,11 +162,12 @@ def cena(d, n):
         g = np.asarray(im.convert("L")).astype(float); hh, ww = g.shape; cc = g[:, int(ww * .25):int(ww * .75)]; last = -1
         for y in range(int(hh * .25)):
             if cc[y].std() < 14 and cc[y].mean() > 195: last = y
-        if last > 40: im = im.crop((0, min(last + 3, int(hh * .17)), ww, hh))
+        novo = json.load(open(f"{d}/roteiro.json")).get("corte_meio")   # cenas novas: sem corte do topo claro; sobra vertical dividida
+        if last > 40 and not novo: im = im.crop((0, min(last + 3, int(hh * .17)), ww, hh))
         # recorta para a proporção do painel e guarda em 1,25x para o zoom ter definição
         r = PW / PH; w, h = im.size
         if w / h > r: nw = int(h * r); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
-        else: nh = int(w / r); im = im.crop((0, 0, w, nh))
+        else: nh = int(w / r); y0 = (h - nh) // 2 if novo else 0; im = im.crop((0, y0, w, y0 + nh))
         big = im.resize((int(PW * 1.6), int(PH * 1.6)), Image.LANCZOS)
         bg = im.resize((W // 8, H // 8)).filter(ImageFilter.GaussianBlur(3)).resize((W, H), Image.BILINEAR)
         bg = Image.blend(bg, Image.new("RGB", (W, H), (20, 12, 10)), 0.45)
@@ -291,7 +292,7 @@ class Motor:
     def q_caso(self, s, t):
         c = self.casos[s["n"]]; n = c["n"]; lt = t - s["t0"]
         tim = s["tt"] - s["tq"]
-        pos = self.pos(c); ri = "ABCD".index(c["resp"])
+        pos = self.pos(c); ri = "ABCD".index(c["resp"]); r2 = c.get("resp2")
         if t < s["tt"]:
             # pergunta + contagem: push-in contínuo 1.00 -> 1.12 com leve deriva; pulso a cada segundo da contagem
             k = (t - s["t0"]) / (s["tt"] - s["t0"])
@@ -325,6 +326,7 @@ class Motor:
             # resposta: zoom no culpado, círculo, carimbo, legenda
             a = t - s["tt"]; zx, zy = c.get("zoom", [pos[ri][0], 0.55])
             zf = c.get("zoomf", 1.9)
+            if r2: zx, zy = c.get("zoom", [0.5, 0.5]); zf = c.get("zoomf", 1.12)
             k = eout(a / 0.55); z = 1.12 + (zf - 1.12) * k
             cx = 0.5 + (zx - 0.5) * k; cy = 0.48 + (zy - 0.48) * k
             z *= 1 + 0.10 * min(1, a / 9)   # segue andando (sem plano morto na explicação)
@@ -332,9 +334,13 @@ class Motor:
             im, box = self.base(n, cx, cy, z)
             fx, fy = c.get("foco", [zx, zy]); X = PX0 + (fx - box[0]) / box[2] * PW; Y = PY0 + (fy - box[1]) / box[3] * PH
             circulo(im, X, Y, c.get("raio", 190) * (1 + 0.05 * math.sin(a * 4) * (a > 1)), (a - 0.45) / 0.45)
-            carimbo(im, X + 150, Y + 150, c.get("carimbo", "FAKE"), (a - 0.62) / 0.5)
+            if r2:
+                gx, gy = c.get("foco2", [pos["ABCD".index(r2)][0], 0.5]); X2 = PX0 + (gx - box[0]) / box[2] * PW; Y2 = PY0 + (gy - box[1]) / box[3] * PH
+                circulo(im, X2, Y2, c.get("raio", 150) * (1 + 0.05 * math.sin(a * 4) * (a > 1)), (a - 0.6) / 0.45)
+                carimbo(im, (X + X2) / 2, (Y + Y2) / 2 + 170, c.get("carimbo", "BOTH"), (a - 0.62) / 0.5)
+            else: carimbo(im, X + c.get("cdx", 150), Y + c.get("cdy", 150), c.get("carimbo", "FAKE"), (a - 0.62) / 0.5)
             legenda(im, c["pista"], (a - 1.0) / 0.4)
-            faixa(im, GREEN, c["nivel"], n, self.total, [("ANSWER:", (255, 255, 255)), (c["resp"], YEL)])
+            faixa(im, GREEN, c["nivel"], n, self.total, [("ANSWER:", (255, 255, 255)), (c["resp"] + (" & " + r2 if r2 else ""), YEL)])
             if c.get("callback"): self.callback(im, c, a - (s["t1"] - s["tt"]) + 6.5)
             if a < 0.12: im = Image.blend(im, Image.new("RGB", (W, H), (255, 255, 255)), 0.5 * (1 - a / 0.12))
         pontos(im, n if t < s["tt"] else n + 1, self.total, None)
@@ -422,15 +428,11 @@ class Motor:
         for i, (a, b, c) in enumerate(ranks):
             k = eout((lt - 1.0 - i * 1.6) / 0.35)
             if k <= 0: continue
-            y = 340 + i * (480 / max(1, len(ranks) - 1)) * (0.9 if len(ranks) > 4 else 1); x = W / 2 + (1 - k) * 300
+            y = 330 + i * (435 / max(1, len(ranks) - 1)); x = W / 2 + (1 - k) * 300
             hi = int((lt * 1.2) % len(ranks)) == i and lt > 7
             fs = int(86 * (1.12 if hi else 1.0))
             txt_c(dr, (x - 60, y), a, F(ANTON, fs), c, stroke=5, anchor="rm"); txt_c(dr, (x + 0, y), b, F(ANTON, fs), c, stroke=5, anchor="lm")
-        if lt > 9:
-            # área da tela final (2 vídeos + inscrever) — fica livre e sinalizada
-            k = eout((lt - 9) / 0.5)
-            for j in range(2):
-                x0 = 150 + j * 900; dr.rounded_rectangle([x0, 840 - (1 - k) * 60, x0 + 700, 1040 - (1 - k) * 60], 20, outline=(255, 255, 255), width=4)
+        # y > 830 fica livre para a tela final do YouTube (vídeo + inscrição)
         return im
 
 def render_quadros(d, i0, i1, out):

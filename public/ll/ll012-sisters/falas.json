@@ -1,0 +1,258 @@
+{
+ "intro0": {
+  "txt": "Twenty-five family riddles. Ten seconds each.",
+  "dur": 3.005
+ },
+ "intro1": {
+  "txt": "And one of these people is not family at all.",
+  "dur": 2.761
+ },
+ "q01": {
+  "txt": "Four girls in line for ice cream. Two of them are sisters. Which two?",
+  "dur": 4.58
+ },
+ "r01": {
+  "txt": "B and D. Forget the matching jackets, anybody can buy a jacket. Look at the faces. The same star birthmark, on the same cheek.",
+  "dur": 9.419
+ },
+ "q02": {
+  "txt": "Grandma is waiting on the bench. One of these boys is her grandson. Who?",
+  "dur": 4.784
+ },
+ "r02": {
+  "txt": "C. Look at what she's knitting. Orange and green zigzag, exactly like his sweater. Only a grandson wears that in public.",
+  "dur": 8.392
+ },
+ "q03": {
+  "txt": "A big family reunion. One of these people isn't family at all. Who?",
+  "dur": 4.81
+ },
+ "r03": {
+  "txt": "D. Everybody else got the family shirt. Nobody knows who invited the guy in the green plaid suit. Remember his face.",
+  "dur": 8.54
+ },
+ "q04": {
+  "txt": "A baby is crying in the stroller. Which one of these men is the dad?",
+  "dur": 4.349
+ },
+ "r04": {
+  "txt": "A. A burp cloth on the shoulder, a pacifier on his shirt, and a bottle in his pocket. That's the dad uniform.",
+  "dur": 7.359
+ },
+ "q05": {
+  "txt": "This little girl is waiting for her big brother. Which one is he?",
+  "dur": 3.679
+ },
+ "r05": {
+  "txt": "B. Leather jacket, tough face, and a tiny pink unicorn backpack. That's a good big brother.",
+  "dur": 6.073
+ },
+ "q06": {
+  "txt": "Four guests at the wedding. One of them is the bride's mother. Who?",
+  "dur": 3.935
+ },
+ "r06": {
+  "txt": "C. The same ginger curls, the same freckles, and nobody else is crying that hard.",
+  "dur": 5.886
+ },
+ "q07": {
+  "txt": "Four coworkers by the elevator. One of them has a new baby at home. Who?",
+  "dur": 5.162
+ },
+ "r07": {
+  "txt": "A. Milk on his shoulder, a tiny sock stuck to his jacket, and he hasn't slept since Tuesday.",
+  "dur": 5.896
+ },
+ "q08": {
+  "txt": "Four people in the hallway. One of them lives here and got locked out. Who?",
+  "dur": 4.762
+ },
+ "r08": {
+  "txt": "D. Bathrobe, one slipper, and a trash bag. He went out for ten seconds, and the door closed behind him.",
+  "dur": 6.946
+ },
+ "q09": {
+  "txt": "Four people at the same table. Two of them are married to each other. Which two?",
+  "dur": 4.718
+ },
+ "r09": {
+  "txt": "A and D. B and C are only good friends. The same big red heart is hanging on A, and on D. That was the wedding gift.",
+  "dur": 8.566
+ },
+ "q10": {
+  "txt": "There's an old baby photo on the wall. One of these adults is that baby. Who?",
+  "dur": 5.341
+ },
+ "r10": {
+  "txt": "B. People grow up and faces change. But that white streak in the hair was already there.",
+  "dur": 5.883
+ },
+ "q11": {
+  "txt": "One of these players is the coach's son. Who?",
+  "dur": 2.821
+ },
+ "r11": {
+  "txt": "A. You can change the uniform, but you can't hide those eyebrows. Or those ears.",
+  "dur": 5.45
+ },
+ "q12": {
+  "txt": "A summer barbecue. One of these cousins flew in from Alaska this morning. Who?",
+  "dur": 5.175
+ },
+ "r12": {
+  "txt": "C. Snow boots, a fur parka around his waist, and he's melting. Nobody warned him about July.",
+  "dur": 7.008
+ },
+ "q13": {
+  "txt": "Four visitors at the animal shelter. Only one came to adopt. Who?",
+  "dur": 4.649
+ },
+ "r13": {
+  "txt": "D. She already bought the bowl, the bed and the leash. That puppy has a home.",
+  "dur": 4.771
+ },
+ "q14": {
+  "txt": "Somebody broke Grandma's vase and tried to fix it. Who?",
+  "dur": 3.631
+ },
+ "r14": {
+  "txt": "B. Glue on his fingers, and the bottle is in his pocket. Nice try, though. Grandma almost didn't notice.",
+  "dur": 6.911
+ },
+ "q15": {
+  "txt": "Prom night. One of these boys is here to pick her up. Who?",
+  "dur": 3.706
+ },
+ "r15": {
+  "txt": "C. She's wearing a sunflower, and so is he. And he's the only one sweating, because her dad is watching.",
+  "dur": 6.477
+ },
+ "q16": {
+  "txt": "Little Tommy has a terrible haircut. One of his sisters did it. Who?",
+  "dur": 4.344
+ },
+ "r16": {
+  "txt": "A. His hair is all over her shirt, and the scissors are in her pocket. Tommy will be wearing a hat until March.",
+  "dur": 7.512
+ },
+ "q17": {
+  "txt": "Halloween night. One of these kids has a dentist at home. Who?",
+  "dur": 4.192
+ },
+ "r17": {
+  "txt": "C. Three buckets of candy, and one bucket of toothbrushes. Her mom thinks it's a great idea. She doesn't.",
+  "dur": 7.184
+ },
+ "q18": {
+  "txt": "Four grandmas on the porch. One of them is not a grandma at all. Who?",
+  "dur": 4.977
+ },
+ "r18": {
+  "txt": "D. The wig is sliding off, there's black hair underneath, and those are not the arms of a lady who knits.",
+  "dur": 7.185
+ },
+ "d18": {
+  "txt": "Look at the hair.",
+  "dur": 1.032
+ },
+ "q19": {
+  "txt": "A family toast. One of these women is keeping a big secret. Who's pregnant?",
+  "dur": 4.862
+ },
+ "r19": {
+  "txt": "B. Three glasses of wine, and one orange juice. Her hand is on her belly, and there's a jar of pickles in her bag. Act surprised when she tells you.",
+  "dur": 10.578
+ },
+ "d19": {
+  "txt": "Check the glasses.",
+  "dur": 1.151
+ },
+ "q20": {
+  "txt": "Four friends at the airport. One said yes last night, and hasn't told anyone. Who?",
+  "dur": 5.495
+ },
+ "r20": {
+  "txt": "C. There's an open ring box in her pocket, and she's hiding her left hand. She'll last about five minutes.",
+  "dur": 7.153
+ },
+ "d20": {
+  "txt": "Look at the pockets.",
+  "dur": 1.229
+ },
+ "q21": {
+  "txt": "Everyone has a party hat and a slice of cake. But whose birthday is it?",
+  "dur": 4.385
+ },
+ "r21": {
+  "txt": "A. Same hats, same cake. But only one of them is standing in a pile of opened presents.",
+  "dur": 5.811
+ },
+ "d21": {
+  "txt": "Look at the floor.",
+  "dur": 1.101
+ },
+ "q22": {
+  "txt": "Dinner hasn't even started. But somebody already ate the turkey leg. Who?",
+  "dur": 4.827
+ },
+ "r22": {
+  "txt": "D. Shiny lips, one hand behind his back, and the bone is sticking out. There's an uncle like that in every family.",
+  "dur": 7.538
+ },
+ "d22": {
+  "txt": "Look behind their backs.",
+  "dur": 1.466
+ },
+ "q23": {
+  "txt": "These photos are sixty years old. Which young man is Grandpa today?",
+  "dur": 4.526
+ },
+ "r23": {
+  "txt": "C. The hair left a long time ago. But the mole on the cheek and the dimple in the chin stayed.",
+  "dur": 6.11
+ },
+ "d23": {
+  "txt": "Look at his cheek.",
+  "dur": 1.123
+ },
+ "q24": {
+  "txt": "Mom says she loves all four of them the same. Look at the room. Who's the favorite?",
+  "dur": 5.192
+ },
+ "r24": {
+  "txt": "A. Look at the wall. Every single photo is the same kid. The other three have noticed.",
+  "dur": 5.846
+ },
+ "d24": {
+  "txt": "Look at the wall.",
+  "dur": 1.04
+ },
+ "q25": {
+  "txt": "Final case. Grandma's ring was in this box an hour ago. Who took it?",
+  "dur": 4.821
+ },
+ "r25": {
+  "txt": "B. It's the stranger from case three. First he ate all the food, and now Grandma's ruby is on his finger. He was never family.",
+  "dur": 8.848
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. This is where families start arguing.",
+  "dur": 3.726
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Only one percent get all of these.",
+  "dur": 3.369
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember who wasn't family?",
+  "dur": 2.669
+ },
+ "fim0": {
+  "txt": "So, who won in your house?",
+  "dur": 1.459
+ },
+ "fim1": {
+  "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Tell me everyone's score in the comments, and which case started a fight. The next lineup is waiting right here.",
+  "dur": 16.864
+ }
+}
