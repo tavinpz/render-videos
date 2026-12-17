@@ -1,10 +1,10 @@
 {
  "id": "ll013-husband",
- "titulo": "Who Is Her Real Husband? 23 Riddles, 10 Seconds Each",
+ "titulo": "Who Is Her Real Husband? 25 Riddles, 10 Seconds Each",
  "intro": [
   {
-   "txt": "Twenty-three love riddles. Ten seconds each.",
-   "tela": "23 RIDDLES"
+   "txt": "Twenty-five love riddles. Ten seconds each.",
+   "tela": "25 RIDDLES"
   },
   {
    "txt": "And one of these men is going to fool you twice.",
@@ -12,6 +12,8 @@
   }
  ],
  "intro_sub": "ONE OF THEM FOOLS YOU TWICE",
+ "resp_extra": 0.45,
+ "corte_meio": true,
  "estilo": "Generate an image. Colorful 2D cartoon illustration for a detective riddle video, clean bold black outlines, soft cel shading, warm detailed background with texture, bright saturated colors, 16:9 widescreen. The four numbered people stand in one row facing the camera, evenly spaced, full body visible from head to shoes, nobody overlapping, some background space above their heads. Exactly the people described and nobody else. The special details described must be large and clearly visible. Absolutely no text, letters, numbers or labels in the image. Scene: ",
  "casos": [
   {
@@ -27,21 +29,32 @@
    "carimbo": "HUSBAND",
    "pos": [
     [
-     0.15,
-     0.09
+     0.423,
+     0.129
     ],
     [
-     0.38,
-     0.09
+     0.568,
+     0.129
     ],
     [
-     0.62,
-     0.09
+     0.737,
+     0.129
     ],
     [
-     0.85,
-     0.09
+     0.89,
+     0.129
     ]
+   ],
+   "img": 1,
+   "foco": [
+    0.64,
+    0.84
+   ],
+   "zoomf": 1.6,
+   "raio": 200,
+   "zoom": [
+    0.64,
+    0.84
    ]
   },
   {
@@ -52,26 +65,37 @@
    "resp": "A",
    "fala_q": "Four husbands came home late from work. One of them wasn't at work. Who?",
    "cena": "A house entrance hall at night. Four men in white shirts and ties side by side. 1st: a clear red lipstick kiss mark on his white shirt collar, nervous smile. 2nd: holds a laptop bag. 3rd: holds a stack of papers. 4th: holds a lunch box.",
-   "pista": "Lipstick on his collar.",
-   "fala_r": "A. There's a red lipstick kiss on his collar. That's not how meetings end.",
+   "pista": "Lipstick on his shirt.",
+   "fala_r": "A. There's a red lipstick kiss on his shirt. That's not how meetings end.",
    "carimbo": "BUSTED",
    "pos": [
     [
-     0.15,
-     0.09
+     0.277,
+     0.091
     ],
     [
-     0.38,
-     0.09
+     0.447,
+     0.091
     ],
     [
      0.62,
-     0.09
+     0.091
     ],
     [
-     0.85,
-     0.09
+     0.784,
+     0.091
     ]
+   ],
+   "img": 2,
+   "foco": [
+    0.3,
+    0.383
+   ],
+   "zoomf": 1.9,
+   "raio": 110,
+   "zoom": [
+    0.3,
+    0.383
    ]
   },
   {
@@ -87,21 +111,36 @@
    "carimbo": "FAKE",
    "pos": [
     [
-     0.15,
-     0.09
+     0.2,
+     0.07
     ],
     [
-     0.38,
-     0.09
+     0.393,
+     0.086
     ],
     [
-     0.62,
-     0.09
+     0.607,
+     0.065
     ],
     [
-     0.85,
-     0.09
+     0.818,
+     0.075
     ]
+   ],
+   "img": 3,
+   "foco": [
+    0.4,
+    0.415
+   ],
+   "zoomf": 1.6,
+   "raio": 230,
+   "zoom": [
+    0.4,
+    0.415
+   ],
+   "rosto": [
+    0.395,
+    0.256
    ]
   },
   {
@@ -117,21 +156,32 @@
    "carimbo": "PROPOSING",
    "pos": [
     [
-     0.15,
-     0.09
+     0.198,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.403,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.61,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.795,
+     0.055
     ]
+   ],
+   "img": 4,
+   "foco": [
+    0.9,
+    0.532
+   ],
+   "zoomf": 1.8,
+   "raio": 110,
+   "zoom": [
+    0.9,
+    0.532
    ]
   },
   {
@@ -147,21 +197,32 @@
    "carimbo": "ROMANTIC",
    "pos": [
     [
-     0.15,
-     0.09
+     0.324,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.49,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.658,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.82,
+     0.055
     ]
+   ],
+   "img": 5,
+   "foco": [
+    0.49,
+    0.415
+   ],
+   "zoomf": 1.8,
+   "raio": 190,
+   "zoom": [
+    0.49,
+    0.415
    ]
   },
   {
@@ -177,21 +238,32 @@
    "carimbo": "FORGOT",
    "pos": [
     [
-     0.15,
-     0.09
+     0.226,
+     0.123
     ],
     [
-     0.38,
-     0.09
+     0.405,
+     0.139
     ],
     [
-     0.62,
-     0.09
+     0.6,
+     0.171
     ],
     [
-     0.85,
-     0.09
+     0.78,
+     0.155
     ]
+   ],
+   "img": 6,
+   "foco": [
+    0.54,
+    0.479
+   ],
+   "zoomf": 1.8,
+   "raio": 170,
+   "zoom": [
+    0.54,
+    0.479
    ]
   },
   {
@@ -207,21 +279,32 @@
    "carimbo": "FIRST DATE",
    "pos": [
     [
-     0.15,
-     0.09
+     0.184,
+     0.059
     ],
     [
-     0.38,
-     0.09
+     0.405,
+     0.059
     ],
     [
      0.62,
-     0.09
+     0.059
     ],
     [
-     0.85,
-     0.09
+     0.83,
+     0.059
     ]
+   ],
+   "img": 7,
+   "foco": [
+    0.265,
+    0.596
+   ],
+   "zoomf": 1.8,
+   "raio": 110,
+   "zoom": [
+    0.265,
+    0.596
    ]
   },
   {
@@ -237,21 +320,32 @@
    "carimbo": "GROOM",
    "pos": [
     [
-     0.15,
-     0.09
+     0.426,
+     0.075
     ],
     [
-     0.38,
-     0.09
+     0.58,
+     0.075
     ],
     [
-     0.62,
-     0.09
+     0.73,
+     0.075
     ],
     [
-     0.85,
-     0.09
+     0.89,
+     0.075
     ]
+   ],
+   "img": 8,
+   "foco": [
+    0.91,
+    0.362
+   ],
+   "zoomf": 1.8,
+   "raio": 110,
+   "zoom": [
+    0.91,
+    0.362
    ]
   },
   {
@@ -267,23 +361,38 @@
    "carimbo": "COUPLE",
    "pos": [
     [
-     0.15,
-     0.09
+     0.305,
+     0.198
     ],
     [
-     0.38,
-     0.09
+     0.442,
+     0.16
     ],
     [
-     0.62,
-     0.09
+     0.572,
+     0.16
     ],
     [
-     0.85,
-     0.09
+     0.703,
+     0.213
     ]
    ],
-   "resp2": "C"
+   "resp2": "C",
+   "img": 9,
+   "foco": [
+    0.303,
+    0.851
+   ],
+   "zoomf": 1.7,
+   "raio": 90,
+   "foco2": [
+    0.572,
+    0.851
+   ],
+   "zoom": [
+    0.44,
+    0.72
+   ]
   },
   {
    "n": 10,
@@ -298,21 +407,32 @@
    "carimbo": "THE COUCH",
    "pos": [
     [
-     0.15,
-     0.09
+     0.232,
+     0.065
     ],
     [
-     0.38,
-     0.09
+     0.405,
+     0.065
     ],
     [
-     0.62,
-     0.09
+     0.614,
+     0.065
     ],
     [
-     0.85,
-     0.09
+     0.795,
+     0.065
     ]
+   ],
+   "img": 10,
+   "foco": [
+    0.45,
+    0.521
+   ],
+   "zoomf": 1.7,
+   "raio": 170,
+   "zoom": [
+    0.45,
+    0.521
    ]
   },
   {
@@ -328,21 +448,32 @@
    "carimbo": "THE EX",
    "pos": [
     [
-     0.15,
-     0.09
+     0.179,
+     0.065
     ],
     [
-     0.38,
-     0.09
+     0.379,
+     0.065
     ],
     [
-     0.62,
-     0.09
+     0.61,
+     0.065
     ],
     [
-     0.85,
-     0.09
+     0.83,
+     0.065
     ]
+   ],
+   "img": 11,
+   "foco": [
+    0.61,
+    0.426
+   ],
+   "zoomf": 1.8,
+   "raio": 140,
+   "zoom": [
+    0.61,
+    0.426
    ]
   },
   {
@@ -358,21 +489,32 @@
    "carimbo": "ADMIRER",
    "pos": [
     [
-     0.15,
-     0.09
+     0.416,
+     0.118
     ],
     [
-     0.38,
-     0.09
+     0.577,
+     0.118
     ],
     [
-     0.62,
-     0.09
+     0.726,
+     0.118
     ],
     [
-     0.85,
-     0.09
+     0.88,
+     0.118
     ]
+   ],
+   "img": 12,
+   "foco": [
+    0.87,
+    0.575
+   ],
+   "zoomf": 1.8,
+   "raio": 150,
+   "zoom": [
+    0.87,
+    0.575
    ]
   },
   {
@@ -388,21 +530,32 @@
    "carimbo": "MARRIED",
    "pos": [
     [
-     0.15,
-     0.09
+     0.193,
+     0.075
     ],
     [
-     0.38,
-     0.09
+     0.4,
+     0.075
     ],
     [
      0.62,
-     0.09
+     0.075
     ],
     [
-     0.85,
-     0.09
+     0.823,
+     0.075
     ]
+   ],
+   "img": 13,
+   "foco": [
+    0.186,
+    0.405
+   ],
+   "zoomf": 2.1,
+   "raio": 100,
+   "zoom": [
+    0.186,
+    0.405
    ]
   },
   {
@@ -418,21 +571,32 @@
    "carimbo": "CRASHER",
    "pos": [
     [
-     0.15,
-     0.09
+     0.26,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.416,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.568,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.763,
+     0.055
     ]
+   ],
+   "img": 14,
+   "foco": [
+    0.59,
+    0.553
+   ],
+   "zoomf": 1.6,
+   "raio": 230,
+   "zoom": [
+    0.59,
+    0.553
    ]
   },
   {
@@ -448,21 +612,32 @@
    "carimbo": "DUMPED",
    "pos": [
     [
-     0.15,
-     0.09
+     0.237,
+     0.129
     ],
     [
-     0.38,
-     0.09
+     0.41,
+     0.134
     ],
     [
-     0.62,
-     0.09
+     0.584,
+     0.15
     ],
     [
-     0.85,
-     0.09
+     0.79,
+     0.15
     ]
+   ],
+   "img": 15,
+   "foco": [
+    0.41,
+    0.5
+   ],
+   "zoomf": 1.7,
+   "raio": 190,
+   "zoom": [
+    0.41,
+    0.5
    ]
   },
   {
@@ -478,25 +653,77 @@
    "carimbo": "SINGER",
    "pos": [
     [
-     0.15,
-     0.09
+     0.22,
+     0.24
     ],
     [
-     0.38,
-     0.09
+     0.405,
+     0.24
     ],
     [
-     0.62,
-     0.09
+     0.595,
+     0.24
     ],
     [
-     0.85,
-     0.09
+     0.8,
+     0.213
     ]
+   ],
+   "img": 16,
+   "foco": [
+    0.8,
+    0.394
+   ],
+   "zoomf": 1.8,
+   "raio": 190,
+   "zoom": [
+    0.8,
+    0.394
    ]
   },
   {
    "n": 17,
+   "nivel": "HARD",
+   "q": "WHO IS MOVING",
+   "kw": "IN?",
+   "resp": "C",
+   "fala_q": "His wife's mother is coming for the weekend. One of these ladies is staying a lot longer. Who?",
+   "cena": "The front door of a house. On the far right a nervous young man. Four older ladies side by side, full body. 1st: holds a small handbag. 2nd: holds a cake. 3rd: surrounded by FIVE big suitcases, with a parrot in a cage and a rolled up carpet under her arm, big smile. 4th: holds flowers.",
+   "pista": "Five suitcases and a parrot.",
+   "fala_r": "C. Five suitcases, a carpet, and a parrot. That is not a weekend.",
+   "carimbo": "MOVING IN",
+   "pos": [
+    [
+     0.124,
+     0.134
+    ],
+    [
+     0.282,
+     0.134
+    ],
+    [
+     0.502,
+     0.134
+    ],
+    [
+     0.72,
+     0.134
+    ]
+   ],
+   "img": 24,
+   "foco": [
+    0.5,
+    0.819
+   ],
+   "zoomf": 1.6,
+   "raio": 240,
+   "zoom": [
+    0.5,
+    0.819
+   ]
+  },
+  {
+   "n": 18,
    "nivel": "GENIUS",
    "q": "WHO IS THE BEST",
    "kw": "MAN?",
@@ -508,26 +735,37 @@
    "carimbo": "BEST MAN",
    "pos": [
     [
-     0.15,
-     0.09
+     0.24,
+     0.118
     ],
     [
-     0.38,
-     0.09
+     0.414,
+     0.118
     ],
     [
-     0.62,
-     0.09
+     0.6,
+     0.118
     ],
     [
-     0.85,
-     0.09
+     0.779,
+     0.118
     ]
    ],
-   "dica": "Look at their hands."
+   "dica": "Look at their hands.",
+   "img": 17,
+   "foco": [
+    0.41,
+    0.5
+   ],
+   "zoomf": 1.9,
+   "raio": 150,
+   "zoom": [
+    0.41,
+    0.5
+   ]
   },
   {
-   "n": 18,
+   "n": 19,
    "nivel": "GENIUS",
    "q": "WHO IS MEETING HER",
    "kw": "PARENTS?",
@@ -539,26 +777,37 @@
    "carimbo": "NERVOUS",
    "pos": [
     [
-     0.15,
-     0.09
+     0.205,
+     0.086
     ],
     [
-     0.38,
-     0.09
+     0.402,
+     0.086
     ],
     [
-     0.62,
-     0.09
+     0.605,
+     0.086
     ],
     [
-     0.85,
-     0.09
+     0.818,
+     0.086
     ]
    ],
-   "dica": "Look at his hand."
+   "dica": "Look at his hand.",
+   "img": 18,
+   "foco": [
+    0.115,
+    0.341
+   ],
+   "zoomf": 1.9,
+   "raio": 110,
+   "zoom": [
+    0.115,
+    0.341
+   ]
   },
   {
-   "n": 19,
+   "n": 20,
    "nivel": "GENIUS",
    "q": "WHO IS THE REAL",
    "kw": "WIFE?",
@@ -570,26 +819,37 @@
    "carimbo": "REAL WIFE",
    "pos": [
     [
-     0.15,
-     0.09
+     0.368,
+     0.139
     ],
     [
-     0.38,
-     0.09
+     0.516,
+     0.129
     ],
     [
-     0.62,
-     0.09
+     0.67,
+     0.176
     ],
     [
-     0.85,
-     0.09
+     0.826,
+     0.144
     ]
    ],
-   "dica": "Not the dress."
+   "dica": "Not the dress.",
+   "img": 19,
+   "foco": [
+    0.67,
+    0.383
+   ],
+   "zoomf": 2.0,
+   "raio": 130,
+   "zoom": [
+    0.67,
+    0.383
+   ]
   },
   {
-   "n": 20,
+   "n": 21,
    "nivel": "GENIUS",
    "q": "WHO KISSED",
    "kw": "HIM?",
@@ -601,26 +861,37 @@
    "carimbo": "KISSER",
    "pos": [
     [
-     0.15,
-     0.09
+     0.366,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.516,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.682,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.826,
+     0.055
     ]
    ],
-   "dica": "Someone cleaned up."
+   "dica": "Someone cleaned up.",
+   "img": 20,
+   "foco": [
+    0.905,
+    0.606
+   ],
+   "zoomf": 1.8,
+   "raio": 130,
+   "zoom": [
+    0.905,
+    0.606
+   ]
   },
   {
-   "n": 21,
+   "n": 22,
    "nivel": "GENIUS",
    "q": "WHO IS THE RUNAWAY",
    "kw": "BRIDE?",
@@ -632,26 +903,37 @@
    "carimbo": "RUNNING",
    "pos": [
     [
-     0.15,
-     0.09
+     0.187,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.4,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.61,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.826,
+     0.055
     ]
    ],
-   "dica": "Look at their feet."
+   "dica": "Look at their feet.",
+   "img": 21,
+   "foco": [
+    0.4,
+    0.925
+   ],
+   "zoomf": 1.7,
+   "raio": 160,
+   "zoom": [
+    0.4,
+    0.925
+   ]
   },
   {
-   "n": 22,
+   "n": 23,
    "nivel": "GENIUS",
    "q": "WHO RUINED THE",
    "kw": "DRESS?",
@@ -663,26 +945,79 @@
    "carimbo": "SPILLED IT",
    "pos": [
     [
-     0.15,
-     0.09
+     0.428,
+     0.07
     ],
     [
-     0.38,
-     0.09
+     0.576,
+     0.059
     ],
     [
-     0.62,
-     0.09
+     0.72,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.866,
+     0.065
     ]
    ],
-   "dica": "Count the wine."
+   "dica": "Count the wine.",
+   "img": 22,
+   "foco": [
+    0.37,
+    0.362
+   ],
+   "zoomf": 1.8,
+   "raio": 130,
+   "zoom": [
+    0.37,
+    0.362
+   ]
   },
   {
-   "n": 23,
+   "n": 24,
+   "nivel": "GENIUS",
+   "q": "WHICH GROOM IS",
+   "kw": "REAL?",
+   "resp": "B",
+   "fala_q": "The groom is one of four identical brothers. Even the bride can't tell. Which one is he?",
+   "cena": "A wedding chapel. At the far left a large framed photo on an easel shows a groom with black hair waving his hand, with a big blue ANCHOR tattoo on the back of his hand. Four identical men with black hair and black tuxedos side by side, each raising one hand to wave. 1st: bare hand. 2nd: a big blue ANCHOR tattoo on the back of his hand. 3rd: bare hand. 4th: bare hand.",
+   "pista": "The anchor tattoo from the photo.",
+   "fala_r": "B. Same face, same hair, same tuxedo. But the groom in the photo has an anchor on his hand, and so does B.",
+   "carimbo": "REAL GROOM",
+   "pos": [
+    [
+     0.403,
+     0.129
+    ],
+    [
+     0.563,
+     0.129
+    ],
+    [
+     0.72,
+     0.129
+    ],
+    [
+     0.88,
+     0.129
+    ]
+   ],
+   "dica": "Look at the photo.",
+   "img": 25,
+   "foco": [
+    0.49,
+    0.352
+   ],
+   "zoomf": 1.9,
+   "raio": 100,
+   "zoom": [
+    0.49,
+    0.352
+   ]
+  },
+  {
+   "n": 25,
    "nivel": "FINAL",
    "q": "WHO STOLE THE WEDDING",
    "kw": "RINGS?",
@@ -694,48 +1029,63 @@
    "carimbo": "THIEF",
    "pos": [
     [
-     0.15,
-     0.09
+     0.339,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.505,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.668,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.863,
+     0.055
     ]
    ],
-   "callback": 3
+   "img": 23,
+   "callback": 3,
+   "foco": [
+    0.866,
+    0.309
+   ],
+   "zoomf": 1.9,
+   "raio": 130,
+   "zoom": [
+    0.866,
+    0.309
+   ],
+   "rosto": [
+    0.855,
+    0.18
+   ]
   }
  ],
  "intro_cenas": [
   1,
   9,
-  18,
+  19,
   6,
-  21,
+  22,
   12
  ],
  "ranks": [
   [
-   "0 - 8",
+   "0 - 9",
    "ROOKIE"
   ],
   [
-   "9 - 15",
+   "10 - 17",
    "DETECTIVE"
   ],
   [
-   "16 - 22",
+   "18 - 24",
    "INSPECTOR"
   ],
   [
-   "23/23",
+   "25/25",
    "LEGEND"
   ]
  ],
@@ -745,7 +1095,7 @@
    "tela": "HOW MANY DID YOU GET?"
   },
   {
-   "txt": "Zero to eight, rookie. Nine to fifteen, detective. Sixteen to twenty-two, inspector. And twenty-three out of twenty-three, you're a legend. Write your score in the comments, and the case where you picked the wrong husband. The next lineup is waiting right here."
+   "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Write your score in the comments, and the case where you picked the wrong husband. The next lineup is waiting right here."
   }
  ],
  "niveis": {

@@ -1,0 +1,97 @@
+{
+ "capas": [
+  {
+   "cena": 1,
+   "box": [
+    0,
+    0.1,
+    1.0
+   ],
+   "faixa": [
+    "WHO IS HER REAL",
+    "HUSBAND?"
+   ],
+   "letras": [
+    [
+     0.423,
+     0.1
+    ],
+    [
+     0.568,
+     0.1
+    ],
+    [
+     0.737,
+     0.1
+    ],
+    [
+     0.89,
+     0.1
+    ]
+   ],
+   "titulo": "Who Is Her Real Husband? 25 Riddles, 10 Seconds Each"
+  },
+  {
+   "cena": 2,
+   "box": [
+    0.15,
+    0.08,
+    0.76
+   ],
+   "faixa": [
+    "WHO IS",
+    "CHEATING?"
+   ],
+   "letras": [
+    [
+     0.277,
+     0.12
+    ],
+    [
+     0.447,
+     0.12
+    ],
+    [
+     0.62,
+     0.12
+    ],
+    [
+     0.784,
+     0.12
+    ]
+   ],
+   "titulo": "25 Love Riddles Only 1% Can Solve"
+  },
+  {
+   "cena": 21,
+   "box": [
+    0.07,
+    0.03,
+    0.89
+   ],
+   "faixa": [
+    "WHO KISSED",
+    "HIM?"
+   ],
+   "letras": [
+    [
+     0.366,
+     0.07
+    ],
+    [
+     0.516,
+     0.06
+    ],
+    [
+     0.682,
+     0.07
+    ],
+    [
+     0.826,
+     0.07
+    ]
+   ],
+   "titulo": "Can You Solve 25 Love Riddles in 10 Seconds Each?"
+  }
+ ]
+}
