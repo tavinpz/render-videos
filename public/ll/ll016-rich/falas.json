@@ -1,0 +1,258 @@
+{
+ "intro0": {
+  "txt": "Twenty-five money riddles. Ten seconds each.",
+  "dur": 2.882
+ },
+ "intro1": {
+  "txt": "And one of these people is going to rob you twice.",
+  "dur": 2.992
+ },
+ "q01": {
+  "txt": "Four people at the bus stop. One of them is a millionaire. Who?",
+  "dur": 4.006
+ },
+ "r01": {
+  "txt": "B. The coat has holes, but the watch is solid gold. He just likes the bus.",
+  "dur": 5.15
+ },
+ "q02": {
+  "txt": "Monday morning. One of these coworkers won the lottery last night. Who?",
+  "dur": 4.468
+ },
+ "r02": {
+  "txt": "D. Champagne and a Hawaiian shirt, on a Monday morning. That's not a resignation. That's a party.",
+  "dur": 6.474
+ },
+ "q03": {
+  "txt": "All four say they're millionaires. One of them is faking it. Who?",
+  "dur": 3.873
+ },
+ "r03": {
+  "txt": "A. The suit goes back to the store tomorrow, and his shoe is made of cardboard. Remember the pink bow tie.",
+  "dur": 6.734
+ },
+ "q04": {
+  "txt": "The bill is here. One of these four has a problem. Who?",
+  "dur": 3.345
+ },
+ "r04": {
+  "txt": "C. Empty pockets, and a moth just flew out of his wallet. He's going to wash a lot of dishes.",
+  "dur": 6.546
+ },
+ "q05": {
+  "txt": "One of these people owns that giant yacht. Who?",
+  "dur": 2.964
+ },
+ "r05": {
+  "txt": "B. The guy in the suit is taking selfies. She's got the key with the float, so it doesn't sink. It's her boat.",
+  "dur": 6.898
+ },
+ "q06": {
+  "txt": "Four people in the garden of a mansion. One of them owns it. Who?",
+  "dur": 4.286
+ },
+ "r06": {
+  "txt": "D. Only one person walks around a mansion in bunny slippers. And the butler is bringing him breakfast.",
+  "dur": 6.705
+ },
+ "q07": {
+  "txt": "One of these people found a treasure on the beach. He's trying to act normal. Who?",
+  "dur": 4.896
+ },
+ "r07": {
+  "txt": "A. Metal detector, sandy knees, and pockets full of gold. Keep whistling, buddy, nobody noticed.",
+  "dur": 6.82
+ },
+ "q08": {
+  "txt": "The tip jar at the cafe is empty. One of these four took the money. Who?",
+  "dur": 4.838
+ },
+ "r08": {
+  "txt": "C. There's a hole in his pocket, and he's leaving a trail of coins. Just follow the money.",
+  "dur": 5.759
+ },
+ "q09": {
+  "txt": "The stolen money exploded with purple dye. Two of them were there. Which two?",
+  "dur": 4.921
+ },
+ "r09": {
+  "txt": "A and D. Black beanies are not a crime. Purple hands are a different story.",
+  "dur": 4.994
+ },
+ "q10": {
+  "txt": "Four gold necklaces. One of them is fake. Whose?",
+  "dur": 3.161
+ },
+ "r10": {
+  "txt": "B. Real gold doesn't change color. That neck is turning green.",
+  "dur": 4.416
+ },
+ "q11": {
+  "txt": "Four people buying milk. One of them is very famous. Who?",
+  "dur": 4.0
+ },
+ "r11": {
+  "txt": "C. Hoodie, sunglasses, fake mustache, and silver stage boots. She forgot to change the boots.",
+  "dur": 6.45
+ },
+ "q12": {
+  "txt": "This painting is supposed to be three hundred years old. The paint is still wet. Who made it?",
+  "dur": 5.549
+ },
+ "r12": {
+  "txt": "A. The painting is dripping blue, and so are his cuffs. Five hundred years old, since this morning.",
+  "dur": 6.288
+ },
+ "q13": {
+  "txt": "The old king had one grandchild, and four people say it's them. Who's telling the truth?",
+  "dur": 5.478
+ },
+ "r13": {
+  "txt": "D. One brought a toy crown, and one brought a cape. She brought the king's hair, and the king's eyes.",
+  "dur": 6.253
+ },
+ "q14": {
+  "txt": "The hotel is missing twelve towels. One of these guests has them. Who?",
+  "dur": 4.665
+ },
+ "r14": {
+  "txt": "B. Twelve towels, one bathrobe, and is that the lamp? He left the bed. That was kind of him.",
+  "dur": 5.711
+ },
+ "q15": {
+  "txt": "Someone just ran out of the restaurant without paying. Who?",
+  "dur": 3.5
+ },
+ "r15": {
+  "txt": "C. The napkin is still in his collar, and he took the fork. At least finish the meatball.",
+  "dur": 5.343
+ },
+ "q16": {
+  "txt": "Someone leaves presents at the hospital every year. One of these four is the secret Santa. Who?",
+  "dur": 6.184
+ },
+ "r16": {
+  "txt": "A. Red velvet, white fur, and a ribbon on his shoulder. Don't tell anybody. It's a secret.",
+  "dur": 6.033
+ },
+ "q17": {
+  "txt": "Four people walk out of the casino. One of them lost everything tonight. Who?",
+  "dur": 5.027
+ },
+ "r17": {
+  "txt": "C. He lost the car, the house, and the suit. They let him keep the socks.",
+  "dur": 4.507
+ },
+ "q18": {
+  "txt": "Four people just got off a twelve hour flight. One of them flew first class. Who?",
+  "dur": 5.332
+ },
+ "r18": {
+  "txt": "D. Three people need a bed. She just got out of one.",
+  "dur": 3.455
+ },
+ "d18": {
+  "txt": "Who slept well?",
+  "dur": 1.017
+ },
+ "q19": {
+  "txt": "A gold bar is missing from the vault. One of these four has it. Who?",
+  "dur": 4.36
+ },
+ "r19": {
+  "txt": "B. His coat is falling to one side, and the floor is cracking under him. Gold is very, very heavy.",
+  "dur": 6.788
+ },
+ "d19": {
+  "txt": "Look at the floor.",
+  "dur": 1.101
+ },
+ "q20": {
+  "txt": "Four new workers at the factory. One of them owns the company. Who?",
+  "dur": 4.485
+ },
+ "r20": {
+  "txt": "C. Shiny shoes, gold cufflinks, and the mustache is falling off. Everybody be nice to the new guy.",
+  "dur": 6.934
+ },
+ "d20": {
+  "txt": "Look at the shoes.",
+  "dur": 1.089
+ },
+ "q21": {
+  "txt": "Four friends, one poker night, and somebody is winning too much. Who's cheating?",
+  "dur": 4.771
+ },
+ "r21": {
+  "txt": "A. The biggest pile of chips, and extra cards in his sleeve. That's not luck.",
+  "dur": 4.921
+ },
+ "d21": {
+  "txt": "Look at the sleeves.",
+  "dur": 1.132
+ },
+ "q22": {
+  "txt": "They all slept on twenty mattresses, with one tiny pea under them. Who's the real princess?",
+  "dur": 6.202
+ },
+ "r22": {
+  "txt": "D. Forget the crown. Three of them slept like a rock. Only a real princess feels one pea under twenty mattresses.",
+  "dur": 8.09
+ },
+ "d22": {
+  "txt": "Who slept badly?",
+  "dur": 1.223
+ },
+ "q23": {
+  "txt": "The police found a room full of fake money. One of these four printed it. Who?",
+  "dur": 4.74
+ },
+ "r23": {
+  "txt": "B. Green fingers, green apron, and a green nose. He was checking his work from very close.",
+  "dur": 6.559
+ },
+ "d23": {
+  "txt": "Look for the ink.",
+  "dur": 1.096
+ },
+ "q24": {
+  "txt": "Four diamonds, one million dollars each. One of them is not a diamond. Which one?",
+  "dur": 5.71
+ },
+ "r24": {
+  "txt": "A. Diamonds don't melt. That one is ice, and in ten minutes it will be a very expensive glass of water.",
+  "dur": 7.142
+ },
+ "d24": {
+  "txt": "Look at the cushions.",
+  "dur": 1.163
+ },
+ "q25": {
+  "txt": "Final case. The vault is empty. One of these four walked out with everything. Who?",
+  "dur": 5.279
+ },
+ "r25": {
+  "txt": "C. It's the fake millionaire from case three. He kept the pink bow tie, and now he's really rich. For about five minutes.",
+  "dur": 8.27
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. Follow the money.",
+  "dur": 2.427
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Only one percent get all of these.",
+  "dur": 3.369
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember the pink bow tie?",
+  "dur": 2.724
+ },
+ "fim0": {
+  "txt": "So, how many did you get?",
+  "dur": 1.544
+ },
+ "fim1": {
+  "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Write your score in the comments, and the case that cost you the most. The next lineup is waiting right here.",
+  "dur": 16.793
+ }
+}

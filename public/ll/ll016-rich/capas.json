@@ -1,0 +1,97 @@
+{
+ "capas": [
+  {
+   "cena": 1,
+   "box": [
+    0.06,
+    0.05,
+    0.88
+   ],
+   "faixa": [
+    "WHO IS SECRETLY",
+    "RICH?"
+   ],
+   "letras": [
+    [
+     0.226,
+     0.159
+    ],
+    [
+     0.416,
+     0.146
+    ],
+    [
+     0.595,
+     0.21
+    ],
+    [
+     0.782,
+     0.21
+    ]
+   ],
+   "titulo": "Who Is Secretly Rich? 25 Riddles, 10 Seconds Each"
+  },
+  {
+   "cena": 4,
+   "box": [
+    0.07,
+    0.05,
+    0.72
+   ],
+   "faixa": [
+    "WHO CAN'T PAY THE",
+    "BILL?"
+   ],
+   "letras": [
+    [
+     0.163,
+     0.127
+    ],
+    [
+     0.337,
+     0.15
+    ],
+    [
+     0.505,
+     0.172
+    ],
+    [
+     0.674,
+     0.165
+    ]
+   ],
+   "titulo": "Can You Follow the Money? 25 Detective Riddles"
+  },
+  {
+   "cena": 3,
+   "box": [
+    0.07,
+    0.0,
+    0.88
+   ],
+   "faixa": [
+    "WHO IS THE FAKE",
+    "MILLIONAIRE?"
+   ],
+   "letras": [
+    [
+     0.202,
+     0.056
+    ],
+    [
+     0.411,
+     0.064
+    ],
+    [
+     0.597,
+     0.049
+    ],
+    [
+     0.816,
+     0.064
+    ]
+   ],
+   "titulo": "25 Mystery Riddles. The Last Thief Fools 99%"
+  }
+ ]
+}

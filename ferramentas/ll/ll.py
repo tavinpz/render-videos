@@ -296,9 +296,9 @@ class Motor:
         if t < s["tt"]:
             # pergunta + contagem: push-in contínuo 1.00 -> 1.12 com leve deriva; pulso a cada segundo da contagem
             k = (t - s["t0"]) / (s["tt"] - s["t0"])
-            z = 1.0 + 0.14 * ease(k)
+            z = 1.0 + c.get("push", 0.14) * ease(k)
             if t >= s["tq"]: z *= 1 + 0.045 * math.exp(-((t - s["tq"]) % 1.0) * 5)
-            cx = 0.5 + 0.06 * math.sin(k * 3.0); cy = 0.5 - 0.03 * k
+            cx = 0.5 + (0.06 if "push" not in c else -0.02) * math.sin(k * 3.0); cy = 0.5 - 0.03 * k
             im, box = self.base(n, cx, cy, z)
             sweep = None
             if t >= s["tq"]:
