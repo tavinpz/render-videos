@@ -52,6 +52,7 @@ BEATS = [
     dict(txt="And by third grade, the other kids had learned it from the grown ups. Same boys. Same jokes. Now nobody wanted to play with them. And worst of all, the boys had started to agree.", s='hall', a=[Y(960, hu='triste')], pop=['idade:8', 'fonte:Barnett, Frontiers in Psychology, 2018'], cam=['w', 0, 'v']),
     dict(txt="Nobody asked why they needed the laugh. Sometimes it was just joy. Sometimes it was the only good sound in their whole day.", s='dinner', n=True, a=[S('clown', 960, hu='triste')], cam=['w', 0]),
     dict(txt="At the reunion, they're still the funniest person in the room. Watch what happens when you ask them a real question. There's a joke. Then another joke. Then, if you wait, there's a person.", a=[N('clown', 640, hu='riso', br='festa'), A(1150, hu='feliz')], b=bal(1, 'NO, REALLY.', 'HOW ARE YOU?'), cam=[0, 'w', 1, 0]),
+    dict(txt="And that person will probably tell you something that isn't funny at all. And then they'll say, anyway, and do an impression of your old principal.", a=[N('clown', 640, hu='neutro'), A(1150, hu='feliz')], b=bal(0, 'ANYWAY!'), cam=['w', 0, 1]),
 
     # ---------- 4 ----------
     dict(sec=4, nome='The One They Picked On', look='bullied'),
@@ -87,6 +88,7 @@ BEATS = [
     dict(txt="At the reunion, they know everybody, and everybody likes them. And they've already worked out which door they'll leave by.", s='hall', aberta=True, a=[N('newkid', 900, hu='riso')], cam=['w', 0]),
     dict(txt="It isn't rude. It's a habit. If you leave first, then it was your idea. Nobody gets to wave at you from the back window of a car.", s='hall', aberta=True, a=[N('newkid', 900, hu='neutro')], cam=[0, 'w', 'v']),
     dict(clima='esperanca', txt="If that's you, try this. Stay twenty minutes longer than you want to. That's usually when the real conversation starts.", s='dinner', a=[N('newkid', 700, hu='feliz'), A(1150, hu='feliz')], pop=['relogio:+20 MIN'], cam=['w', 0, 1]),
+    dict(txt="And if you were the one who already lived there, go back and think of one kid who showed up in March. You might be the only person who remembers where they sat.", **C, lousa='SEAT 14', a=[K(700, hu='neutro'), S('newkid', 1150, hu='feliz')], cam=['w', 1, 0]),
 
     # ---------- 7 VIRADA ----------
     dict(sec=7, nome='The One Everybody Was Watching', look='you'),
