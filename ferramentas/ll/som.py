@@ -65,4 +65,4 @@ def mixar(d, R, tl, voz, dur, wav_load):
     e = subprocess.run(["ffmpeg", "-nostats", "-i", f"{d}/mix_raw.wav", "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
     I = [float(l.split()[1]) for l in e[e.rfind("Summary"):].splitlines() if l.strip().startswith("I:")][0]
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/mix_raw.wav", "-af", f"volume={-14 - I:.2f}dB,alimiter=limit=0.84:level=false", "-ar", "48000", f"{d}/mix.wav"], check=True)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/mix.wav", "-c:a", "aac", "-b:a", "192k", f"{d}/mix.m4a"], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{d}/mix.wav", "-af", "lowpass=f=16000,alimiter=limit=0.7:level=false", "-c:a", "aac", "-b:a", "256k", f"{d}/mix.m4a"], check=True)
