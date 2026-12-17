@@ -1,0 +1,258 @@
+{
+ "intro0": {
+  "txt": "Twenty-five liars. Ten seconds each.",
+  "dur": 2.505
+ },
+ "intro1": {
+  "txt": "And one of them is going to lie to you twice.",
+  "dur": 2.71
+ },
+ "q01": {
+  "txt": "Somebody sneaked out of the house last night. Who was it?",
+  "dur": 3.235
+ },
+ "r01": {
+  "txt": "C. Pajamas on top, muddy sneakers below, and leaves in his hair. He came back through the garden.",
+  "dur": 6.792
+ },
+ "q02": {
+  "txt": "Four coworkers started a diet together. One of them already quit. Who?",
+  "dur": 4.605
+ },
+ "r02": {
+  "txt": "A. Salad in his hand, and donut sugar all over his mustache. The salad is a prop.",
+  "dur": 5.384
+ },
+ "q03": {
+  "txt": "Three tourists just lost their wallets. The pickpocket is still here. Who?",
+  "dur": 4.688
+ },
+ "r03": {
+  "txt": "D. Nobody needs three wallets. Remember the red sunglasses, and that haircut.",
+  "dur": 5.036
+ },
+ "q04": {
+  "txt": "All four say they just came from the gym. One of them never went in. Who?",
+  "dur": 4.608
+ },
+ "r04": {
+  "txt": "B. Three people are sweating. He's dry, and his gym bag is full of french fries.",
+  "dur": 5.782
+ },
+ "q05": {
+  "txt": "Four kids came home at three o'clock. One of them was never at school. Who?",
+  "dur": 5.102
+ },
+ "r05": {
+  "txt": "A. 3D glasses on his head, and popcorn on his sweater. I hope the movie was good.",
+  "dur": 5.576
+ },
+ "q06": {
+  "txt": "Her strawberry milkshake is gone. One of these four drank it. Who?",
+  "dur": 4.143
+ },
+ "r06": {
+  "txt": "D. He's got a pink mustache, and he kept the straw. Not even a napkin.",
+  "dur": 4.718
+ },
+ "q07": {
+  "txt": "Four friends went fishing. One of them fell in, and won't admit it. Who?",
+  "dur": 4.35
+ },
+ "r07": {
+  "txt": "B. Soaking wet, a lily pad on his head, and a frog on his shoulder. He says it was raining.",
+  "dur": 6.188
+ },
+ "q08": {
+  "txt": "The kitchen is full of smoke. One of these four was cooking. Who?",
+  "dur": 3.99
+ },
+ "r08": {
+  "txt": "C. Soot on his face, and the oven mitts are still smoking. So, pizza tonight?",
+  "dur": 4.733
+ },
+ "q09": {
+  "txt": "Someone painted the school wall green. Two of them did it together. Which two?",
+  "dur": 4.73
+ },
+ "r09": {
+  "txt": "B and D. A and C have matching caps, but clean hands. The green hands are B and D.",
+  "dur": 6.373
+ },
+ "q10": {
+  "txt": "Everyone got a perfect score. One of them cheated. Who?",
+  "dur": 3.576
+ },
+ "r10": {
+  "txt": "A. The whole textbook is on his arm. Writing all of that took longer than studying.",
+  "dur": 5.161
+ },
+ "q11": {
+  "txt": "The class hamster is missing. One of these kids has it. Who?",
+  "dur": 3.699
+ },
+ "r11": {
+  "txt": "D. Look at the front pocket. It has ears, and it's looking at you.",
+  "dur": 3.943
+ },
+ "q12": {
+  "txt": "Four adults want to buy a ticket. One of them isn't an adult. Who?",
+  "dur": 4.316
+ },
+ "r12": {
+  "txt": "C. There's a second face between the buttons. That's two kids, one coat, and a very bad mustache.",
+  "dur": 5.903
+ },
+ "q13": {
+  "txt": "The report cards came today. One of these kids is hiding his. Who?",
+  "dur": 4.696
+ },
+ "r13": {
+  "txt": "B. Three kids are showing it, and one is sweating. It's under his cap, folded in four.",
+  "dur": 5.429
+ },
+ "q14": {
+  "txt": "Grandpa's attic is off limits. Someone went up there anyway. Who?",
+  "dur": 4.298
+ },
+ "r14": {
+  "txt": "A. Cobwebs in her hair, dust everywhere, and an old key. She also brought back a spider.",
+  "dur": 5.738
+ },
+ "q15": {
+  "txt": "A food fight in the cafeteria. But who threw the first pie?",
+  "dur": 3.736
+ },
+ "r15": {
+  "txt": "D. Everybody got hit, except one person. He's clean, and the pie plate is empty. The first throw is always a surprise.",
+  "dur": 8.791
+ },
+ "q16": {
+  "txt": "The elevator is broken, so they all climbed twenty floors. One of them is lying. Who?",
+  "dur": 5.603
+ },
+ "r16": {
+  "txt": "C. Twenty floors, not one drop of sweat, and not one drop of coffee missing. The elevator works fine.",
+  "dur": 7.261
+ },
+ "q17": {
+  "txt": "A snowball just hit the teacher. All four say it wasn't them. Who threw it?",
+  "dur": 4.692
+ },
+ "r17": {
+  "txt": "D. Snowy mittens, and another snowball behind his back. He's not sorry. He's reloading.",
+  "dur": 5.996
+ },
+ "q18": {
+  "txt": "Four marble statues. One of them is a thief waiting for closing time. Who?",
+  "dur": 5.144
+ },
+ "r18": {
+  "txt": "B. White paint, a nice pose, and red sneakers. The ancient Greeks didn't have those. Or a digital watch.",
+  "dur": 7.574
+ },
+ "d18": {
+  "txt": "Look from head to toe.",
+  "dur": 1.355
+ },
+ "q19": {
+  "txt": "Her diary was locked. Now it's open. One of these four read it. Who?",
+  "dur": 4.444
+ },
+ "r19": {
+  "txt": "A. Pink glitter on his fingers, and on his nose. He read it from very, very close.",
+  "dur": 5.466
+ },
+ "d19": {
+  "txt": "Look at the diary cover.",
+  "dur": 1.47
+ },
+ "q20": {
+  "txt": "The new sidewalk is ruined. Somebody walked right across it. Who?",
+  "dur": 4.342
+ },
+ "r20": {
+  "txt": "D. She's still looking at her phone. She hasn't even noticed that her shoes are turning into stone.",
+  "dur": 5.83
+ },
+ "d20": {
+  "txt": "Look at the shoes.",
+  "dur": 1.089
+ },
+ "q21": {
+  "txt": "The museum alarm didn't ring last night. One of the staff switched it off. Who?",
+  "dur": 5.066
+ },
+ "r21": {
+  "txt": "B. There's a plug hanging out of his pocket, and wire cutters on his belt. No wonder it was so quiet.",
+  "dur": 6.528
+ },
+ "d21": {
+  "txt": "Check the pockets.",
+  "dur": 1.127
+ },
+ "q22": {
+  "txt": "They took one photo together last night. One of these four was holding the camera. Who?",
+  "dur": 5.585
+ },
+ "r22": {
+  "txt": "C. Count the faces in the photo. Three. The fourth person is always behind the camera.",
+  "dur": 6.183
+ },
+ "d22": {
+  "txt": "Count the faces.",
+  "dur": 1.082
+ },
+ "q23": {
+  "txt": "One of these peppers was the hottest in the world. Who got it?",
+  "dur": 3.717
+ },
+ "r23": {
+  "txt": "A. He says it wasn't that hot. His ears disagree, and so does the jug of milk.",
+  "dur": 5.307
+ },
+ "d23": {
+  "txt": "Ignore the smile.",
+  "dur": 1.159
+ },
+ "q24": {
+  "txt": "Book club night. All four say they loved the ending. One of them never opened the book. Who?",
+  "dur": 5.802
+ },
+ "r24": {
+  "txt": "B. Bookmarks, folded pages, reading glasses, and a book still wrapped in plastic. The ending was amazing, right?",
+  "dur": 7.943
+ },
+ "d24": {
+  "txt": "Look at the books.",
+  "dur": 1.06
+ },
+ "q25": {
+  "txt": "Final case. The queen's crown is gone. One of these museum visitors has it. Who?",
+  "dur": 5.447
+ },
+ "r25": {
+  "txt": "C. It's the pickpocket from case three. New clothes, same red sunglasses, and she's wearing the crown on top of her hat.",
+  "dur": 8.208
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. The lies are getting better.",
+  "dur": 3.058
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Only one percent catch all of these.",
+  "dur": 3.611
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember the red sunglasses?",
+  "dur": 2.872
+ },
+ "fim0": {
+  "txt": "So, how many liars did you catch?",
+  "dur": 2.042
+ },
+ "fim1": {
+  "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Write your score in the comments, and the liar who fooled you. The next lineup is waiting right here.",
+  "dur": 16.292
+ }
+}

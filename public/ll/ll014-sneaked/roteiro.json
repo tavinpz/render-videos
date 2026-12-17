@@ -1,0 +1,1106 @@
+{
+ "id": "ll014-sneaked",
+ "titulo": "Who Sneaked Out? 25 Riddles, 10 Seconds Each",
+ "intro": [
+  {
+   "txt": "Twenty-five liars. Ten seconds each.",
+   "tela": "25 LIARS"
+  },
+  {
+   "txt": "And one of them is going to lie to you twice.",
+   "tela": "10 SECONDS EACH"
+  }
+ ],
+ "intro_sub": "ONE OF THEM LIES TWICE",
+ "resp_extra": 0.45,
+ "corte_meio": true,
+ "estilo": "Generate an image. Colorful 2D cartoon illustration for a detective riddle video, clean bold black outlines, soft cel shading, warm detailed background with texture, bright saturated colors, 16:9 widescreen. The four numbered people stand in one row facing the camera, evenly spaced, full body visible from head to shoes, nobody overlapping, some background space above their heads. Exactly the people described and nobody else. The special details described must be large and clearly visible. Absolutely no text, letters, numbers or labels in the image. Scene: ",
+ "casos": [
+  {
+   "n": 1,
+   "nivel": "EASY",
+   "q": "WHO",
+   "kw": "SNEAKED OUT?",
+   "resp": "C",
+   "fala_q": "Somebody sneaked out of the house last night. Who was it?",
+   "cena": "A hallway of a house in the morning. Four teenage siblings in pajamas side by side, full body visible. 1st: girl, fluffy slippers. 2nd: boy, socks. 3rd: boy in pajamas but wearing very MUDDY SNEAKERS, green leaves stuck in his hair, nervous smile. 4th: girl, barefoot with a teddy bear. A trail of muddy shoe prints on the floor leads to the 3rd.",
+   "pista": "Muddy sneakers under his pajamas.",
+   "fala_r": "C. Pajamas on top, muddy sneakers below, and leaves in his hair. He came back through the garden.",
+   "carimbo": "BUSTED",
+   "pos": [
+    [
+     0.225,
+     0.055
+    ],
+    [
+     0.417,
+     0.055
+    ],
+    [
+     0.594,
+     0.055
+    ],
+    [
+     0.783,
+     0.167
+    ]
+   ],
+   "img": 1,
+   "foco": [
+    0.5896226415094339,
+    0.895
+   ],
+   "zoomf": 1.8,
+   "raio": 170,
+   "zoom": [
+    0.5896226415094339,
+    0.895
+   ]
+  },
+  {
+   "n": 2,
+   "nivel": "EASY",
+   "q": "WHO IS CHEATING ON THE",
+   "kw": "DIET?",
+   "resp": "A",
+   "fala_q": "Four coworkers started a diet together. One of them already quit. Who?",
+   "cena": "An office kitchen. Four coworkers side by side, each holding a bowl of green salad. 1st: a chubby man with a thick mustache covered in white powdered sugar and pink donut crumbs on his tie, smiling. 2nd, 3rd and 4th: clean clothes and faces.",
+   "pista": "Donut sugar in his mustache.",
+   "fala_r": "A. Salad in his hand, and donut sugar all over his mustache. The salad is a prop.",
+   "carimbo": "DONUT",
+   "pos": [
+    [
+     0.225,
+     0.059
+    ],
+    [
+     0.412,
+     0.089
+    ],
+    [
+     0.629,
+     0.055
+    ],
+    [
+     0.849,
+     0.101
+    ]
+   ],
+   "img": 2,
+   "foco": [
+    0.21540880503144652,
+    0.275
+   ],
+   "zoomf": 2.2,
+   "raio": 120,
+   "zoom": [
+    0.21540880503144652,
+    0.275
+   ]
+  },
+  {
+   "n": 3,
+   "nivel": "EASY",
+   "q": "WHO IS THE",
+   "kw": "PICKPOCKET?",
+   "resp": "D",
+   "fala_q": "Three tourists just lost their wallets. The pickpocket is still here. Who?",
+   "cena": "A busy old town square with a fountain. Four people side by side. 1st: man with empty pockets turned inside out, sad. 2nd: woman searching in her open handbag. 3rd: old man with empty pockets turned inside out. 4th: a woman with a short platinum blonde bob haircut, big round red sunglasses and a bright yellow raincoat, three wallets poking out of her coat pocket, calm smile.",
+   "pista": "Three wallets in one pocket.",
+   "fala_r": "D. Nobody needs three wallets. Remember the red sunglasses, and that haircut.",
+   "carimbo": "THIEF",
+   "pos": [
+    [
+     0.186,
+     0.055
+    ],
+    [
+     0.421,
+     0.107
+    ],
+    [
+     0.621,
+     0.107
+    ],
+    [
+     0.822,
+     0.055
+    ]
+   ],
+   "img": 3,
+   "foco": [
+    0.841194968553459,
+    0.533
+   ],
+   "zoomf": 1.9,
+   "raio": 150,
+   "zoom": [
+    0.841194968553459,
+    0.533
+   ],
+   "rosto": [
+    0.8223270440251572,
+    0.23743016759776536
+   ]
+  },
+  {
+   "n": 4,
+   "nivel": "EASY",
+   "q": "WHO SKIPPED THE",
+   "kw": "GYM?",
+   "resp": "B",
+   "fala_q": "All four say they just came from the gym. One of them never went in. Who?",
+   "cena": "In front of a gym entrance. Four people in sportswear side by side. 1st, 3rd and 4th: sweaty, red faces, wet hair, towels on their necks. 2nd: perfectly dry styled hair, clean clothes, an open gym bag full of french fries and a burger.",
+   "pista": "Dry hair and a bag full of fries.",
+   "fala_r": "B. Three people are sweating. He's dry, and his gym bag is full of french fries.",
+   "carimbo": "SKIPPED IT",
+   "pos": [
+    [
+     0.197,
+     0.114
+    ],
+    [
+     0.412,
+     0.055
+    ],
+    [
+     0.632,
+     0.059
+    ],
+    [
+     0.83,
+     0.119
+    ]
+   ],
+   "img": 4,
+   "foco": [
+    0.42452830188679247,
+    0.504
+   ],
+   "zoomf": 1.8,
+   "raio": 180,
+   "zoom": [
+    0.42452830188679247,
+    0.504
+   ]
+  },
+  {
+   "n": 5,
+   "nivel": "EASY",
+   "q": "WHO SKIPPED",
+   "kw": "SCHOOL?",
+   "resp": "A",
+   "fala_q": "Four kids came home at three o'clock. One of them was never at school. Who?",
+   "cena": "A sunny sidewalk in front of a house. Four kids with backpacks side by side. 1st: red and blue 3D movie glasses pushed up on his forehead, popcorn pieces stuck on his sweater, holding a big soda cup. 2nd: holds a school book. 3rd: holds a drawing. 4th: holds a lunch box.",
+   "pista": "3D glasses and popcorn.",
+   "fala_r": "A. 3D glasses on his head, and popcorn on his sweater. I hope the movie was good.",
+   "carimbo": "MOVIES",
+   "pos": [
+    [
+     0.197,
+     0.101
+    ],
+    [
+     0.396,
+     0.125
+    ],
+    [
+     0.597,
+     0.107
+    ],
+    [
+     0.825,
+     0.125
+    ]
+   ],
+   "img": 5,
+   "foco": [
+    0.19654088050314464,
+    0.222
+   ],
+   "zoomf": 1.9,
+   "raio": 160,
+   "zoom": [
+    0.19654088050314464,
+    0.222
+   ]
+  },
+  {
+   "n": 6,
+   "nivel": "EASY",
+   "q": "WHO DRANK THE",
+   "kw": "MILKSHAKE?",
+   "resp": "D",
+   "fala_q": "Her strawberry milkshake is gone. One of these four drank it. Who?",
+   "cena": "A retro diner. On the far left a sad little girl holds an EMPTY milkshake glass with pink traces. Four adults side by side. 1st: holds a newspaper. 2nd: holds a coffee cup. 3rd: holds a menu. 4th: a man with a thick PINK milk mustache on his upper lip and a striped straw behind his ear, whistling.",
+   "pista": "A pink milk mustache.",
+   "fala_r": "D. He's got a pink mustache, and he kept the straw. Not even a napkin.",
+   "carimbo": "PINK",
+   "pos": [
+    [
+     0.291,
+     0.074
+    ],
+    [
+     0.445,
+     0.116
+    ],
+    [
+     0.601,
+     0.069
+    ],
+    [
+     0.77,
+     0.059
+    ]
+   ],
+   "img": 6,
+   "foco": [
+    0.7735849056603773,
+    0.266
+   ],
+   "zoomf": 2.0,
+   "raio": 130,
+   "zoom": [
+    0.7735849056603773,
+    0.266
+   ]
+  },
+  {
+   "n": 7,
+   "nivel": "EASY",
+   "q": "WHO FELL IN THE",
+   "kw": "LAKE?",
+   "resp": "B",
+   "fala_q": "Four friends went fishing. One of them fell in, and won't admit it. Who?",
+   "cena": "A lake with a wooden pier. Four friends with fishing rods side by side. 1st, 3rd and 4th: dry clothes. 2nd: soaking wet clothes dripping water, a green lily pad on his head, a small frog sitting on his shoulder, pretending nothing happened.",
+   "pista": "Dripping wet, with a frog.",
+   "fala_r": "B. Soaking wet, a lily pad on his head, and a frog on his shoulder. He says it was raining.",
+   "carimbo": "SPLASH",
+   "pos": [
+    [
+     0.252,
+     0.084
+    ],
+    [
+     0.436,
+     0.078
+    ],
+    [
+     0.586,
+     0.114
+    ],
+    [
+     0.755,
+     0.084
+    ]
+   ],
+   "img": 7,
+   "foco": [
+    0.44811320754716977,
+    0.236
+   ],
+   "zoomf": 1.8,
+   "raio": 170,
+   "zoom": [
+    0.44811320754716977,
+    0.236
+   ]
+  },
+  {
+   "n": 8,
+   "nivel": "EASY",
+   "q": "WHO BURNED",
+   "kw": "DINNER?",
+   "resp": "C",
+   "fala_q": "The kitchen is full of smoke. One of these four was cooking. Who?",
+   "cena": "A home kitchen with light grey smoke coming out of an oven. Four adults side by side. 1st: holds a book. 2nd: holds a TV remote. 3rd: a man with black soot on his face, hair standing up, wearing charred oven mitts, holding a tray with a black burnt chicken. 4th: holds a phone.",
+   "pista": "Soot on his face and burnt mitts.",
+   "fala_r": "C. Soot on his face, and the oven mitts are still smoking. So, pizza tonight?",
+   "carimbo": "BURNED",
+   "pos": [
+    [
+     0.201,
+     0.059
+    ],
+    [
+     0.409,
+     0.055
+    ],
+    [
+     0.613,
+     0.055
+    ],
+    [
+     0.794,
+     0.055
+    ]
+   ],
+   "img": 8,
+   "foco": [
+    0.6132075471698113,
+    0.236
+   ],
+   "zoomf": 1.8,
+   "raio": 180,
+   "zoom": [
+    0.6132075471698113,
+    0.236
+   ]
+  },
+  {
+   "n": 9,
+   "nivel": "HARD",
+   "q": "WHICH TWO PAINTED THE",
+   "kw": "WALL?",
+   "resp": "B",
+   "fala_q": "Someone painted the school wall green. Two of them did it together. Which two?",
+   "cena": "A school yard with a white wall covered in messy GREEN paint. Four teenagers side by side showing their hands. 1st: red cap, clean hands, whispering to the 3rd. 2nd: both hands covered in GREEN paint. 3rd: identical red cap, clean hands. 4th: GREEN paint on both hands and a green splash on the shoe.",
+   "pista": "Green paint on their hands.",
+   "fala_r": "B and D. A and C have matching caps, but clean hands. The green hands are B and D.",
+   "carimbo": "PAINTERS",
+   "pos": [
+    [
+     0.22,
+     0.119
+    ],
+    [
+     0.417,
+     0.143
+    ],
+    [
+     0.59,
+     0.114
+    ],
+    [
+     0.802,
+     0.131
+    ]
+   ],
+   "resp2": "D",
+   "img": 9,
+   "foco": [
+    0.41666666666666663,
+    0.414
+   ],
+   "zoomf": 1.15,
+   "raio": 170,
+   "foco2": [
+    0.7940251572327043,
+    0.414
+   ],
+   "zoom": [
+    0.6053459119496855,
+    0.5
+   ]
+  },
+  {
+   "n": 10,
+   "nivel": "HARD",
+   "q": "WHO CHEATED ON THE",
+   "kw": "TEST?",
+   "resp": "A",
+   "fala_q": "Everyone got a perfect score. One of them cheated. Who?",
+   "cena": "A classroom. Four students side by side, each holding a paper with a gold star. 1st: his sleeve is rolled up and his whole forearm is covered with tiny ink scribbles and math drawings, nervous. 2nd, 3rd and 4th: clean bare arms, happy.",
+   "pista": "The answers are on his arm.",
+   "fala_r": "A. The whole textbook is on his arm. Writing all of that took longer than studying.",
+   "carimbo": "CHEATER",
+   "pos": [
+    [
+     0.181,
+     0.055
+    ],
+    [
+     0.385,
+     0.084
+    ],
+    [
+     0.605,
+     0.059
+    ],
+    [
+     0.802,
+     0.055
+    ]
+   ],
+   "img": 10,
+   "foco": [
+    0.25157232704402516,
+    0.571
+   ],
+   "zoomf": 1.9,
+   "raio": 130,
+   "zoom": [
+    0.25157232704402516,
+    0.571
+   ]
+  },
+  {
+   "n": 11,
+   "nivel": "HARD",
+   "q": "WHO HAS THE",
+   "kw": "HAMSTER?",
+   "resp": "D",
+   "fala_q": "The class hamster is missing. One of these kids has it. Who?",
+   "cena": "A classroom. On the far left an empty open hamster cage. Four kids side by side. 1st: holds a pencil case. 2nd: hands on hips. 3rd: holds a ball. 4th: hoodie with a big round bulge in the front pocket, a small hamster head peeking out of the pocket.",
+   "pista": "The pocket has ears.",
+   "fala_r": "D. Look at the front pocket. It has ears, and it's looking at you.",
+   "carimbo": "HAMSTER",
+   "pos": [
+    [
+     0.322,
+     0.178
+    ],
+    [
+     0.506,
+     0.167
+    ],
+    [
+     0.676,
+     0.167
+    ],
+    [
+     0.833,
+     0.167
+    ]
+   ],
+   "img": 11,
+   "foco": [
+    0.841194968553459,
+    0.577
+   ],
+   "zoomf": 2.0,
+   "raio": 130,
+   "zoom": [
+    0.841194968553459,
+    0.577
+   ]
+  },
+  {
+   "n": 12,
+   "nivel": "HARD",
+   "q": "WHO IS NOT AN",
+   "kw": "ADULT?",
+   "resp": "C",
+   "fala_q": "Four adults want to buy a ticket. One of them isn't an adult. Who?",
+   "cena": "A cinema ticket counter. Four people side by side. 1st: businessman. 2nd: woman with a scarf. 3rd: a very tall strange figure in a long beige trench coat, with a child's face and a crooked fake mustache on top, a second child's face peeking out between the coat buttons at belly height, and small kid sneakers at the bottom. 4th: old man with a cane.",
+   "pista": "Two kids in one coat.",
+   "fala_r": "C. There's a second face between the buttons. That's two kids, one coat, and a very bad mustache.",
+   "carimbo": "TWO KIDS",
+   "pos": [
+    [
+     0.259,
+     0.084
+    ],
+    [
+     0.425,
+     0.114
+    ],
+    [
+     0.621,
+     0.055
+    ],
+    [
+     0.833,
+     0.137
+    ]
+   ],
+   "img": 12,
+   "foco": [
+    0.6053459119496856,
+    0.563
+   ],
+   "zoomf": 1.7,
+   "raio": 200,
+   "zoom": [
+    0.6053459119496856,
+    0.563
+   ]
+  },
+  {
+   "n": 13,
+   "nivel": "HARD",
+   "q": "WHO HID THE REPORT",
+   "kw": "CARD?",
+   "resp": "B",
+   "fala_q": "The report cards came today. One of these kids is hiding his. Who?",
+   "cena": "A living room. Four kids side by side. 1st: proudly shows a paper with a gold star. 2nd: sweating, a folded paper with a big red mark sticking out from under his baseball cap. 3rd: proudly shows a paper with a gold star. 4th: proudly shows a paper with a gold star.",
+   "pista": "There's paper under his cap.",
+   "fala_r": "B. Three kids are showing it, and one is sweating. It's under his cap, folded in four.",
+   "carimbo": "HIDDEN",
+   "pos": [
+    [
+     0.182,
+     0.074
+    ],
+    [
+     0.405,
+     0.068
+    ],
+    [
+     0.604,
+     0.055
+    ],
+    [
+     0.824,
+     0.068
+    ]
+   ],
+   "img": 13,
+   "foco": [
+    0.4532967032967033,
+    0.28
+   ],
+   "zoomf": 2.0,
+   "raio": 140,
+   "zoom": [
+    0.4532967032967033,
+    0.28
+   ]
+  },
+  {
+   "n": 14,
+   "nivel": "HARD",
+   "q": "WHO WAS IN THE",
+   "kw": "ATTIC?",
+   "resp": "A",
+   "fala_q": "Grandpa's attic is off limits. Someone went up there anyway. Who?",
+   "cena": "A hallway with an attic ladder hanging from the ceiling at far right. Four kids side by side. 1st: covered in grey dust, big cobwebs on her hair and shoulders, a small spider hanging from her ear, holding an old rusty key. 2nd, 3rd and 4th: perfectly clean.",
+   "pista": "Cobwebs in her hair.",
+   "fala_r": "A. Cobwebs in her hair, dust everywhere, and an old key. She also brought back a spider.",
+   "carimbo": "ATTIC",
+   "pos": [
+    [
+     0.22,
+     0.185
+    ],
+    [
+     0.422,
+     0.185
+    ],
+    [
+     0.594,
+     0.21
+    ],
+    [
+     0.769,
+     0.185
+    ]
+   ],
+   "img": 14,
+   "foco": [
+    0.22664835164835165,
+    0.358
+   ],
+   "zoomf": 1.8,
+   "raio": 200,
+   "zoom": [
+    0.22664835164835165,
+    0.358
+   ]
+  },
+  {
+   "n": 15,
+   "nivel": "HARD",
+   "q": "WHO STARTED THE FOOD",
+   "kw": "FIGHT?",
+   "resp": "D",
+   "fala_q": "A food fight in the cafeteria. But who threw the first pie?",
+   "cena": "A messy school cafeteria. Four students side by side. 1st, 2nd and 3rd: covered from head to toe in ketchup, cream and spaghetti, shocked. 4th: perfectly clean clothes, holding an EMPTY pie plate with cream traces, tiny innocent smile.",
+   "pista": "The only clean one.",
+   "fala_r": "D. Everybody got hit, except one person. He's clean, and the pie plate is empty. The first throw is always a surprise.",
+   "carimbo": "STARTED IT",
+   "pos": [
+    [
+     0.168,
+     0.055
+    ],
+    [
+     0.388,
+     0.055
+    ],
+    [
+     0.618,
+     0.055
+    ],
+    [
+     0.841,
+     0.055
+    ]
+   ],
+   "img": 15,
+   "foco": [
+    0.8104395604395604,
+    0.54
+   ],
+   "zoomf": 1.8,
+   "raio": 180,
+   "zoom": [
+    0.8104395604395604,
+    0.54
+   ]
+  },
+  {
+   "n": 16,
+   "nivel": "HARD",
+   "q": "WHO TOOK THE",
+   "kw": "ELEVATOR?",
+   "resp": "C",
+   "fala_q": "The elevator is broken, so they all climbed twenty floors. One of them is lying. Who?",
+   "cena": "The top floor landing of a staircase. Four office workers side by side. 1st, 2nd and 4th: exhausted, sweating, bent over, red faces, loose ties. 3rd: perfectly fresh, hair in place, calmly holding a full cup of hot coffee.",
+   "pista": "Fresh, dry, and the coffee is full.",
+   "fala_r": "C. Twenty floors, not one drop of sweat, and not one drop of coffee missing. The elevator works fine.",
+   "carimbo": "LIAR",
+   "pos": [
+    [
+     0.23,
+     0.152
+    ],
+    [
+     0.416,
+     0.119
+    ],
+    [
+     0.604,
+     0.055
+    ],
+    [
+     0.793,
+     0.113
+    ]
+   ],
+   "img": 16,
+   "foco": [
+    0.5494505494505495,
+    0.358
+   ],
+   "zoomf": 1.7,
+   "raio": 200,
+   "zoom": [
+    0.5494505494505495,
+    0.358
+   ]
+  },
+  {
+   "n": 17,
+   "nivel": "HARD",
+   "q": "WHO THREW THE",
+   "kw": "SNOWBALL?",
+   "resp": "D",
+   "fala_q": "A snowball just hit the teacher. All four say it wasn't them. Who threw it?",
+   "cena": "A snowy school yard. On the far left a teacher with a snowball splattered on his hat, angry. Four kids in winter clothes side by side. 1st: clean blue gloves. 2nd: clean red gloves. 3rd: hands in pockets. 4th: green mittens completely covered with SNOW, a second snowball badly hidden behind his back, visible to us.",
+   "pista": "Snow all over his mittens.",
+   "fala_r": "D. Snowy mittens, and another snowball behind his back. He's not sorry. He's reloading.",
+   "carimbo": "SNOWBALL",
+   "pos": [
+    [
+     0.36,
+     0.24
+    ],
+    [
+     0.53,
+     0.235
+    ],
+    [
+     0.687,
+     0.251
+    ],
+    [
+     0.88,
+     0.251
+    ]
+   ],
+   "img": 24,
+   "foco": [
+    0.9306318681318682,
+    0.721
+   ],
+   "zoomf": 1.8,
+   "raio": 130,
+   "zoom": [
+    0.9306318681318682,
+    0.721
+   ]
+  },
+  {
+   "n": 18,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE FAKE",
+   "kw": "STATUE?",
+   "resp": "B",
+   "fala_q": "Four marble statues. One of them is a thief waiting for closing time. Who?",
+   "cena": "A museum hall. Four white marble Greek statues in togas standing side by side on pedestals, all white stone. The 2nd statue wears a black digital wristwatch and has bright red sneakers on his feet, one eye looking sideways, a drop of sweat. The others are plain white stone with bare feet.",
+   "pista": "Ancient Greeks didn't wear sneakers.",
+   "fala_r": "B. White paint, a nice pose, and red sneakers. The ancient Greeks didn't have those. Or a digital watch.",
+   "carimbo": "NOT STONE",
+   "pos": [
+    [
+     0.168,
+     0.068
+    ],
+    [
+     0.388,
+     0.068
+    ],
+    [
+     0.611,
+     0.087
+    ],
+    [
+     0.831,
+     0.074
+    ]
+   ],
+   "dica": "Look from head to toe.",
+   "img": 17,
+   "foco": [
+    0.385989010989011,
+    0.754
+   ],
+   "zoomf": 1.8,
+   "raio": 160,
+   "zoom": [
+    0.385989010989011,
+    0.754
+   ]
+  },
+  {
+   "n": 19,
+   "nivel": "GENIUS",
+   "q": "WHO READ HER",
+   "kw": "DIARY?",
+   "resp": "A",
+   "fala_q": "Her diary was locked. Now it's open. One of these four read it. Who?",
+   "cena": "A teenage girl's bedroom. On the far left a desk with an open diary with a PINK GLITTER cover, glitter spilled around it. Four siblings side by side. 1st: PINK GLITTER sparkling all over his fingertips and on his nose, looking away. 2nd: holds a guitar. 3rd: holds headphones. 4th: holds a laundry basket.",
+   "pista": "Pink glitter on his fingers and nose.",
+   "fala_r": "A. Pink glitter on his fingers, and on his nose. He read it from very, very close.",
+   "carimbo": "GLITTER",
+   "pos": [
+    [
+     0.402,
+     0.093
+    ],
+    [
+     0.573,
+     0.1
+    ],
+    [
+     0.731,
+     0.123
+    ],
+    [
+     0.889,
+     0.123
+    ]
+   ],
+   "dica": "Look at the diary cover.",
+   "img": 18,
+   "foco": [
+    0.3983516483516483,
+    0.371
+   ],
+   "zoomf": 1.8,
+   "raio": 200,
+   "zoom": [
+    0.3983516483516483,
+    0.371
+   ]
+  },
+  {
+   "n": 20,
+   "nivel": "GENIUS",
+   "q": "WHO WALKED ON THE WET",
+   "kw": "CEMENT?",
+   "resp": "D",
+   "fala_q": "The new sidewalk is ruined. Somebody walked right across it. Who?",
+   "cena": "A street with a construction barrier and a freshly poured grey cement sidewalk with footprints in it. Four people side by side, full body with shoes visible. 1st: clean black shoes. 2nd: clean white sneakers. 3rd: clean brown boots. 4th: elegant lady reading her phone, her shoes and ankles covered in thick wet GREY cement.",
+   "pista": "Cement all over her shoes.",
+   "fala_r": "D. She's still looking at her phone. She hasn't even noticed that her shoes are turning into stone.",
+   "carimbo": "CEMENT",
+   "pos": [
+    [
+     0.253,
+     0.055
+    ],
+    [
+     0.421,
+     0.055
+    ],
+    [
+     0.587,
+     0.055
+    ],
+    [
+     0.786,
+     0.055
+    ]
+   ],
+   "dica": "Look at the shoes.",
+   "img": 19,
+   "foco": [
+    0.782967032967033,
+    0.877
+   ],
+   "zoomf": 1.8,
+   "raio": 160,
+   "zoom": [
+    0.782967032967033,
+    0.877
+   ]
+  },
+  {
+   "n": 21,
+   "nivel": "GENIUS",
+   "q": "WHO TURNED OFF THE",
+   "kw": "ALARM?",
+   "resp": "B",
+   "fala_q": "The museum alarm didn't ring last night. One of the staff switched it off. Who?",
+   "cena": "A museum corridor. Four museum workers in identical blue uniforms side by side. 1st: holds a flashlight. 2nd: an electric plug with a cut black cable hanging out of his back pocket, clearly visible, and small wire cutters on his belt. 3rd: holds keys. 4th: holds a mop.",
+   "pista": "The alarm cable is in his pocket.",
+   "fala_r": "B. There's a plug hanging out of his pocket, and wire cutters on his belt. No wonder it was so quiet.",
+   "carimbo": "INSIDE JOB",
+   "pos": [
+    [
+     0.174,
+     0.055
+    ],
+    [
+     0.412,
+     0.062
+    ],
+    [
+     0.611,
+     0.081
+    ],
+    [
+     0.848,
+     0.055
+    ]
+   ],
+   "dica": "Check the pockets.",
+   "img": 20,
+   "foco": [
+    0.3743131868131868,
+    0.618
+   ],
+   "zoomf": 2.0,
+   "raio": 170,
+   "zoom": [
+    0.3743131868131868,
+    0.618
+   ]
+  },
+  {
+   "n": 22,
+   "nivel": "GENIUS",
+   "q": "WHO TOOK THE",
+   "kw": "PHOTO?",
+   "resp": "C",
+   "fala_q": "They took one photo together last night. One of these four was holding the camera. Who?",
+   "cena": "A cozy room. At the far left a big framed photo on the wall clearly shows exactly THREE smiling people: a man with a red beard, a woman with blue hair, and a bald man with glasses. In the room four people stand side by side. 1st: the man with the red beard. 2nd: the woman with blue hair. 3rd: a young woman with a long blonde braid and a green sweater. 4th: the bald man with glasses.",
+   "pista": "She's the only one not in it.",
+   "fala_r": "C. Count the faces in the photo. Three. The fourth person is always behind the camera.",
+   "carimbo": "CAMERA",
+   "pos": [
+    [
+     0.44,
+     0.078
+    ],
+    [
+     0.58,
+     0.133
+    ],
+    [
+     0.718,
+     0.139
+    ],
+    [
+     0.855,
+     0.103
+    ]
+   ],
+   "dica": "Count the faces.",
+   "img": 21,
+   "foco": [
+    0.7177197802197802,
+    0.397
+   ],
+   "zoomf": 1.6,
+   "raio": 230,
+   "zoom": [
+    0.7177197802197802,
+    0.397
+   ]
+  },
+  {
+   "n": 23,
+   "nivel": "GENIUS",
+   "q": "WHO ATE THE GHOST",
+   "kw": "PEPPER?",
+   "resp": "A",
+   "fala_q": "One of these peppers was the hottest in the world. Who got it?",
+   "cena": "A Mexican restaurant. Four friends side by side, each holding a small plate with a pepper stem. 1st: smiling stiffly, but his face is bright red, steam is coming out of his ears, tears in his eyes, and he holds a big jug of milk behind his back, visible to us. 2nd, 3rd and 4th: relaxed normal faces.",
+   "pista": "Steam, tears and a jug of milk.",
+   "fala_r": "A. He says it wasn't that hot. His ears disagree, and so does the jug of milk.",
+   "carimbo": "TOO HOT",
+   "pos": [
+    [
+     0.26,
+     0.078
+    ],
+    [
+     0.433,
+     0.098
+    ],
+    [
+     0.601,
+     0.064
+    ],
+    [
+     0.769,
+     0.098
+    ]
+   ],
+   "dica": "Ignore the smile.",
+   "img": 22,
+   "foco": [
+    0.260989010989011,
+    0.306
+   ],
+   "zoomf": 1.8,
+   "raio": 180,
+   "zoom": [
+    0.260989010989011,
+    0.306
+   ]
+  },
+  {
+   "n": 24,
+   "nivel": "GENIUS",
+   "q": "WHO NEVER READ THE",
+   "kw": "BOOK?",
+   "resp": "B",
+   "fala_q": "Book club night. All four say they loved the ending. One of them never opened the book. Who?",
+   "cena": "A cozy library with armchairs. Four people standing side by side, each holding the same thick GREEN book. 1st: book with many colorful bookmarks. 2nd: book still sealed in shiny transparent PLASTIC WRAP with a gift ribbon, nervous smile, holding it upside down. 3rd: old worn book with folded pages. 4th: open book, reading glasses.",
+   "pista": "The book is still in its plastic.",
+   "fala_r": "B. Bookmarks, folded pages, reading glasses, and a book still wrapped in plastic. The ending was amazing, right?",
+   "carimbo": "LIAR",
+   "pos": [
+    [
+     0.172,
+     0.058
+    ],
+    [
+     0.395,
+     0.055
+    ],
+    [
+     0.608,
+     0.055
+    ],
+    [
+     0.834,
+     0.055
+    ]
+   ],
+   "dica": "Look at the books.",
+   "img": 25,
+   "foco": [
+    0.3983516483516483,
+    0.436
+   ],
+   "zoomf": 1.9,
+   "raio": 170,
+   "zoom": [
+    0.3983516483516483,
+    0.436
+   ]
+  },
+  {
+   "n": 25,
+   "nivel": "FINAL",
+   "q": "WHO STOLE THE",
+   "kw": "CROWN?",
+   "resp": "C",
+   "fala_q": "Final case. The queen's crown is gone. One of these museum visitors has it. Who?",
+   "cena": "A museum hall. On the far left an empty broken glass display case with a purple cushion. Four visitors side by side. 1st: old man with a guidebook. 2nd: schoolgirl with a backpack. 3rd: a woman with a short platinum blonde bob haircut, big round red sunglasses and an elegant black dress, wearing a large floppy hat with the points of a GOLDEN CROWN poking out from under the hat. 4th: man with a camera.",
+   "pista": "The pickpocket from case 3. Crown on her hat.",
+   "fala_r": "C. It's the pickpocket from case three. New clothes, same red sunglasses, and she's wearing the crown on top of her hat.",
+   "carimbo": "THIEF",
+   "pos": [
+    [
+     0.445,
+     0.165
+    ],
+    [
+     0.584,
+     0.25
+    ],
+    [
+     0.711,
+     0.1
+    ],
+    [
+     0.852,
+     0.152
+    ]
+   ],
+   "img": 23,
+   "callback": 3,
+   "foco": [
+    0.7108516483516484,
+    0.254
+   ],
+   "zoomf": 1.9,
+   "raio": 170,
+   "zoom": [
+    0.7108516483516484,
+    0.254
+   ],
+   "rosto": [
+    0.7108516483516484,
+    0.31135531135531136
+   ]
+  }
+ ],
+ "intro_cenas": [
+  1,
+  9,
+  19,
+  6,
+  22,
+  12
+ ],
+ "ranks": [
+  [
+   "0 - 9",
+   "ROOKIE"
+  ],
+  [
+   "10 - 17",
+   "DETECTIVE"
+  ],
+  [
+   "18 - 24",
+   "INSPECTOR"
+  ],
+  [
+   "25/25",
+   "LEGEND"
+  ]
+ ],
+ "fim": [
+  {
+   "txt": "So, how many liars did you catch?",
+   "tela": "HOW MANY DID YOU CATCH?"
+  },
+  {
+   "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Write your score in the comments, and the liar who fooled you. The next lineup is waiting right here."
+  }
+ ],
+ "niveis": {
+  "HARD": "Hard cases now. The lies are getting better.",
+  "GENIUS": "Genius level. Only one percent catch all of these.",
+  "FINAL": "Final case. Remember the red sunglasses?"
+ }
+}
