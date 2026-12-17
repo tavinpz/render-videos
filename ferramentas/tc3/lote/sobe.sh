@@ -1,0 +1,4 @@
+set -e; cd /home/claude/envio-wt; P=$(python3 -c "import sys;sys.path.insert(0,'/home/claude');from meta import V;print(V['$1']['pid'])")
+python3 -c "import sys;sys.path.insert(0,'/home/claude');from meta import *;open('/home/claude/envio-wt/envio/two-childhoods/$P-descricao.txt','w').write(descricao('$1'))"
+git add envio/two-childhoods; git commit -qm "two-childhoods: $P"; for i in 1 2 3; do git push -q origin envio-videos 2>&1 | tail -2; git fetch -q --filter=blob:none origin envio-videos; [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/envio-videos)" ] && break; git rebase -q origin/envio-videos; done; git status -sb | head -1
+for a in "$P.mp4" "$P.en.srt"; do curl -sI "https://raw.githubusercontent.com/tavinpz/tavindigial/envio-videos/envio/two-childhoods/$a" | grep -iE "^HTTP|content-length" | tr '\r\n' ' '; done; echo

@@ -1,0 +1,1 @@
+cd /home/claude; python3 render-videos/ferramentas/tc3/formula_viral.py nota --canal two-childhoods --titulo "$2" --capa "$3" --roteiro tc/build/$1/roteiro.txt --words tc/build/$1/words.json --video saida/$1/$1.mp4 --hospedeiro "$4" 2>&1 | grep -E "Nota|FALHA|AVISO|Pontos"
