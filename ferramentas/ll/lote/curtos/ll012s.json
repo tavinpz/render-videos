@@ -1,0 +1,29 @@
+{
+ "id": "ll012s",
+ "casos": [
+  7,
+  19,
+  1
+ ],
+ "trilha": 2,
+ "perguntas": [
+  "Who has a newborn? You've got five seconds.",
+  "Who is secretly pregnant?",
+  "Which two are sisters?"
+ ],
+ "respostas": [
+  "A. Milk on his shoulder, and a tiny sock on his jacket.",
+  "B. Everyone's drinking wine. She's drinking orange juice."
+ ],
+ "fim": "Comment your answer. It's in the full video, with twenty-four more.",
+ "tela_fim": "Answer + 24 more riddles in the full video",
+ "ajuste": {
+  "7": {
+   "foco": [
+    0.21,
+    0.4
+   ],
+   "raio": 190
+  }
+ }
+}

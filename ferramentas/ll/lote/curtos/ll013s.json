@@ -1,0 +1,30 @@
+{
+ "id": "ll013s",
+ "casos": [
+  2,
+  22,
+  1
+ ],
+ "trilha": 615,
+ "perguntas": [
+  "Who is cheating? You've got five seconds.",
+  "Who is the runaway bride?",
+  "Who is her real husband?"
+ ],
+ "respostas": [
+  "A. There's a lipstick kiss on his shirt.",
+  "B. Running shoes, a backpack, and a bus ticket."
+ ],
+ "fim": "Comment your answer. It's in the full video, with twenty-four more.",
+ "tela_fim": "Answer + 24 more riddles in the full video",
+ "ajuste": {
+  "2": {
+   "raio": 140,
+   "foco": [
+    0.303,
+    0.383
+   ]
+  }
+ },
+ "mus_db": -3.5
+}
