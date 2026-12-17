@@ -358,9 +358,9 @@ export const TC3Video: React.FC<{ pasta: string; tempos: TemposTC3 }> = ({ tempo
           <rect x={0} y={0} width={W} height={H} fill="#FFFFFF" />
           <defs><pattern id="fimDots" width="80" height="80" patternUnits="userSpaceOnUse" patternTransform={`translate(${(g * 1.5) % 80} ${(g * 0.8) % 80})`}><circle cx="20" cy="20" r="9" fill="#E9E4F2" /><circle cx="60" cy="60" r="9" fill="#F6E3D8" /></pattern></defs>
           <rect x={0} y={0} width={W} height={H} fill="url(#fimDots)" />
-          <text x={960} y={150} textAnchor="middle" fontFamily={ANTON} fontSize={110} fill={INK}>WATCH <tspan fill="#D7261E">NEXT</tspan></text>
-          <rect x={150} y={250} width={760} height={428} rx={24} fill="#F1F1F1" stroke={INK} strokeWidth={6} strokeDasharray="22 14" />
-          <rect x={1010} y={250} width={760} height={428} rx={24} fill="#F1F1F1" stroke={INK} strokeWidth={6} strokeDasharray="22 14" />
+          <text x={960} y={128} textAnchor="middle" fontFamily={ANTON} fontSize={100} fill={INK}>WATCH <tspan fill="#D7261E">NEXT</tspan></text>
+          <rect x={150} y={172} width={740} height={416} rx={24} fill="#F1F1F1" stroke={INK} strokeWidth={6} strokeDasharray="22 14" />
+          <rect x={1030} y={172} width={740} height={416} rx={24} fill="#F1F1F1" stroke={INK} strokeWidth={6} strokeDasharray="22 14" />
           {(tempos.fim?.looks || ['spy', 'sgt', 'tiger', 'silent', 'food', 'warm']).map((lk: string, n: number) => <g key={n} transform={`translate(0 ${-Math.abs(Math.sin(g / 9 + n)) * 26})`}><Pessoa a={{ r: 'P', look: lk, x: 360 + n * 240, hu: 'feliz', br: (Math.floor(g / 20) + n) % 2 ? 'festa' : 'baixo', id: n }} g={g} base={1080} esc={0.6} /></g>)}
         </g>}
       </svg>
