@@ -22,7 +22,7 @@ N={
 "A broom under her coat.","B. A broom under her coat, a cat in her bag, and a frog on her shoulder. At least she saves money on gas.","WITCH"),
 ("A","WHICH PORTRAIT IS","ALIVE?","Four old portraits in the hallway. One of them is watching you. Which one?",
 "A dark mansion hallway with green wallpaper, no people. Four large golden framed oil portraits of noble people hang on the wall side by side, large and clear. 1st portrait: a man looking sideways with wide awake eyes, a drop of sweat, and his real HAND sticks out of the frame holding a cookie, crumbs on the floor below. 2nd, 3rd and 4th portraits: old stiff painted faces with small cracks in the paint.",
-"His hand is out of the frame.","A. He's sweating, his hand is out of the frame, and he took a cookie. Paintings don't get hungry.","ALIVE","Look at the frames.")],
+"Sweat, a cookie, and crumbs on the floor.","A. He's sweating, he's holding a cookie, and there are crumbs on the carpet. Paintings don't get hungry.","ALIVE","Look at the frames.")],
 "LL016":[("C","WHO LOST","EVERYTHING?","Four people walk out of the casino. One of them lost everything tonight. Who?",
 "In front of a bright casino at night. Four people side by side. 1st: man in a tuxedo. 2nd: woman in a silver dress. 3rd: sad man wearing only a WOODEN BARREL held by two straps, socks and a bow tie. 4th: woman with a fur coat.",
 "He's wearing a barrel.","C. He lost the car, the house, and the suit. They let him keep the socks.","LOST IT ALL"),

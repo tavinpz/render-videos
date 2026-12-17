@@ -94,5 +94,29 @@
   "ig_status": "pendente",
   "yt_etapa": "revisao",
   "publicar_em": "2026-12-25T17:00:00-03:00"
+ },
+ {
+  "id": "ll016s-mansion",
+  "canal": "liar-lineup",
+  "numero": 16,
+  "titulo": "Short: Who Owns the Mansion? (LL016)",
+  "arquivo": "ll016s-mansion.mp4",
+  "video_url": "https://raw.githubusercontent.com/tavinpz/tavindigial/envio-videos/envio/liar-lineup/ll016s-mansion.mp4",
+  "capa_url": "https://vvlzverpxojrecxysmhm.supabase.co/storage/v1/object/public/videos/liar-lineup/ll016s-mansion.jpg",
+  "capas": [
+   {
+    "url": "https://vvlzverpxojrecxysmhm.supabase.co/storage/v1/object/public/videos/liar-lineup/ll016s-mansion.jpg"
+   }
+  ],
+  "duracao": 31.5,
+  "yt_titulo": "Who Owns the Mansion? 3 Money Riddles #shorts",
+  "yt_descricao": "3 riddles, 5 seconds each. A, B, C or D?\n\nThe last answer + 24 more riddles: full video on the channel\n\n#riddles #brainteasers #detectiveriddles #shorts",
+  "yt_tags": "riddles, who is secretly rich, money riddles, secret celebrity, picture riddles, brain teasers, quiz",
+  "notas": "Short do LL016 (casos 6, 11 e 1; o último fica em aberto). Motor ferramentas/ll/curto.py. Vídeo relacionado = Who Is Secretly Rich? 25 Riddles. Régua: 0% parado, sem buraco de som, -14 LUFS. Sai no dia seguinte ao longo (ritmo longo/Short alternado, pedido do Tavin em 17/12).",
+  "comentario_fixado": "Who is secretly rich? A, B, C or D? The answer is case 1 in the full video.",
+  "yt_status": "pendente",
+  "ig_status": "pendente",
+  "yt_etapa": "revisao",
+  "publicar_em": "2026-12-27T17:00:00-03:00"
  }
 ]
