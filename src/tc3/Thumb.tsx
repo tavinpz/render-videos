@@ -1,6 +1,6 @@
 import React from 'react';
 import { AbsoluteFill } from 'remotion';
-import { ANTON, Celular, Cenario, INK, Nota, Pessoa, Raios, Gota } from './Video';
+import { ANTON, Arvore, Celular, Cenario, Coracao, Grito, INK, Nota, Pessoa, Prancheta, Raios, Gota } from './Video';
 import { CHAO } from '../tc/lib';
 import '@fontsource/anton/400.css';
 
@@ -31,7 +31,46 @@ const Fileira: React.FC<{ tipos: { nome: string; look: string; br?: string; hu?:
   );
 };
 
+// ---- 17/12/2026 (tc014–tc018): no máximo 4 personagens GRANDES, texto de 1 a 3 palavras, canto inferior direito livre para a duração (doc 146) ----
+// Cena em coordenadas do vídeo (1920x1080); z = zoom, cx/cy = centro do quadro. Texto vermelho com contorno branco.
+const Cena: React.FC<{ s: string; n?: boolean; z?: number; cx?: number; cy?: number; lousa?: string; aberta?: boolean; children: React.ReactNode; fora?: React.ReactNode; txt: string; tx?: number; ty?: number; tam?: number; anchor?: string; cor?: string }> =
+  ({ s, n, z = 1.7, cx = 960, cy = 560, lousa, aberta, children, fora, txt, tx = 50, ty = 1010, tam = 250, anchor = 'start', cor = RED }) => (
+    <g transform="scale(0.6667)"><g transform={`translate(960 540) scale(${z}) translate(${-cx} ${-cy})`}><Cenario s={s} n={n} g={0} lousa={lousa} aberta={aberta} /><g filter="url(#ct)">{children}</g></g>{fora}
+      <text x={tx} y={ty} textAnchor={anchor as any} fontFamily={ANTON} fontSize={tam} fill={cor} stroke="#FFFFFF" strokeWidth={26} strokeLinejoin="round" paintOrder="stroke">{txt}</text></g>);
+const Quatro: React.FC<{ txt: string; tam?: number; r?: string; tipos: { nome: string; look: string; br?: string; hu?: string }[] }> = ({ txt, tam = 170, r = 'P', tipos }) => (
+  <g><rect width={1280} height={720} fill="#FFFFFF" />
+    {tipos.map((t, i) => { const x = 160 + i * 320, esc = 505 / ({ P: 440, S: 300, A: 405, Z: 410 } as any)[r]; return <g key={i}><g filter="url(#ct)"><Pessoa a={{ r, look: t.look, x, br: t.br || 'baixo', hu: t.hu || 'raiva', id: i }} g={0} base={i === 3 ? 780 : 780} esc={esc} /></g>
+      <rect x={x - 146} y={548} width={292} height={88} rx={8} fill={INK} /><text x={x} y={616} textAnchor="middle" fontFamily={ANTON} fontSize={Math.min(68, 262 / (t.nome.length * 0.5))} fill="#FFFFFF">{t.nome}</text></g>; })}
+    <Titulo txt={txt} y={152} tam={Math.min(150, tam)} /></g>);
+const Cao: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => <g transform={`translate(${x} ${y}) scale(${s})`}><rect x={-120} y={-130} width={240} height={250} rx={12} fill="#FFFFFF" stroke={INK} strokeWidth={9} /><rect x={-98} y={-108} width={196} height={180} fill="#BFE6A8" /><path d="M -62 -70 Q -100 -50 -86 10 Q -64 14 -52 -24 Z M 62 -70 Q 100 -50 86 10 Q 64 14 52 -24 Z" fill="#8A5A2B" stroke={INK} strokeWidth={6} /><ellipse cx={0} cy={-14} rx={62} ry={64} fill="#D79A55" stroke={INK} strokeWidth={6} /><ellipse cx={0} cy={14} rx={34} ry={28} fill="#F6E3C8" /><circle cx={-22} cy={-26} r={9} fill={INK} /><circle cx={22} cy={-26} r={9} fill={INK} /><ellipse cx={0} cy={0} rx={13} ry={9} fill={INK} /><path d="M -14 18 Q 0 32 14 18" stroke={INK} strokeWidth={5} fill="none" /><path d="M -8 24 q 8 26 16 0 z" fill="#E5533D" /><text x={0} y={108} textAnchor="middle" fontFamily={ANTON} fontSize={34} fill={INK}>BISCUIT</text></g>;
+
 const EPS: Record<string, Record<string, React.FC>> = {
+  yelling: {
+    a: () => <Quatro txt="WHO RAISED *YOU?" tipos={[{ nome: 'VOLCANO', look: 'volcano', hu: 'raiva' }, { nome: '6 PM', look: 'sixpm', hu: 'triste' }, { nome: 'SMILER', look: 'smiler', hu: 'riso' }, { nome: 'SIDELINE', look: 'sideline', hu: 'raiva' }]} />,
+    b: () => <Cena s="hall" aberta z={1.75} cx={930} cy={580} txt="WHO LEFT THIS?!" tam={235}><Pessoa a={{ r: 'P', look: 'volcano', x: 640, hu: 'raiva', br: 'aponta', olhao: true }} g={0} esc={1.15} /><Grito x={760} y={CHAO - 360} g={5} /><Pessoa a={{ r: 'K', x: 1260, hu: 'choque', br: 'medo', olhao: true, ol: [-0.7, -0.4] }} g={0} /></Cena>,
+    c: () => <Cena s="office" z={2.1} cx={960} cy={520} txt="AT 32?!" tam={330} fora={<g><rect x={1340} y={120} width={520} height={250} rx={30} fill="#FFFFFF" stroke={INK} strokeWidth={12} /><text x={1600} y={300} textAnchor="middle" fontFamily={ANTON} fontSize={170} fill={INK}>SLAM</text></g>}><Pessoa a={{ r: 'A', x: 820, hu: 'choque', olhao: true, br: 'medo', ol: [0.7, -0.2] }} g={0} /><Gota x={915} y={CHAO - 340} g={0} /></Cena>,
+  },
+  fakefriend: {
+    a: () => <Quatro r="Z" txt="WHO IS *FAKE?" tam={190} tipos={[{ nome: 'BORROWER', look: 'borrower', hu: 'riso' }, { nome: 'SCORE', look: 'score', hu: 'raiva' }, { nome: 'THE LEAK', look: 'leak', hu: 'riso' }, { nome: 'KIDDING', look: 'kidding', hu: 'riso' }]} />,
+    b: () => <Cena s="living" z={1.6} cx={960} cy={560} txt="ONLY HALF." tam={290} fora={<g>{[300, 740, 1180, 1620].map((x, i) => <g key={i}><circle cx={x} cy={120} r={84} fill={i < 2 ? '#2F9E5B' : RED} stroke="#FFFFFF" strokeWidth={14} />{i < 2 ? <path d={`M ${x - 38} 122 l 28 30 l 50 -62`} fill="none" stroke="#FFFFFF" strokeWidth={22} strokeLinecap="round" strokeLinejoin="round" /> : <path d={`M ${x - 32} 88 l 64 64 m 0 -64 l -64 64`} stroke="#FFFFFF" strokeWidth={22} strokeLinecap="round" />}</g>)}</g>}>{['c2', 'c1', 'score', 'leak'].map((l, i) => <Pessoa key={i} a={{ r: 'Z', look: l, x: 548 + i * 275, hu: i < 2 ? 'riso' : 'neutro', id: i }} g={0} esc={1.05} />)}</Cena>,
+    c: () => <Cena s="apart" n z={2.0} cx={900} cy={520} txt="NOT INVITED." tam={280} fora={<g transform="translate(1480 430) scale(2.9) rotate(5)"><rect x={-92} y={-130} width={184} height={236} rx={20} fill="#1F2630" stroke="#FFFFFF" strokeWidth={5} /><rect x={-80} y={-116} width={160} height={206} rx={8} fill="#F7CDB6" />{['c4', 'c1', 'c2', 'score'].map((l, i) => <g key={i}><Pessoa a={{ r: 'Z', look: l, x: -57 + i * 38, hu: 'riso', id: i }} g={0} base={78} esc={0.31} /></g>)}</g>}><Pessoa a={{ r: 'A', x: 760, hu: 'triste', lag: true, ol: [0.8, 0.1] }} g={0} /></Cena>,
+  },
+  canttell: {
+    a: () => <Quatro txt="WHICH IS *YOURS?" tipos={[{ nome: 'LAWYER', look: 'lawyer', hu: 'raiva' }, { nome: 'COLLAPSER', look: 'collapse', hu: 'triste' }, { nome: 'REPAIR', look: 'repair', hu: 'raiva' }, { nome: 'DETECTIVE', look: 'detective', hu: 'neutro' }]} />,
+    b: () => <Cena s="apart" n z={2.1} cx={920} cy={520} txt={"I'M FINE."} tam={320} fora={<g transform="translate(1500 420) scale(3.1) rotate(6)"><Celular x={0} y={0} txt="MOM" g={0} /><circle cx={-28} cy={64} r={18} fill="#E5533D" /><circle cx={28} cy={64} r={18} fill="#4DA56D" /></g>}><Pessoa a={{ r: 'A', x: 780, hu: 'feliz', lag: true, ol: [0.8, 0.1] }} g={0} /></Cena>,
+    c: () => <Cena s="dinner" z={1.75} cx={930} cy={570} txt="YOU TOLD ME." tam={260} fora={<g transform="translate(1030 330) scale(2.6) rotate(4)"><Prancheta x={0} y={0} /></g>}><Pessoa a={{ r: 'P', look: 'lawyer', x: 610, hu: 'raiva', br: 'aponta' }} g={0} esc={1.12} /><Pessoa a={{ r: 'K', x: 1290, hu: 'choque', br: 'medo', lag: true, ol: [-0.7, -0.3] }} g={0} esc={1.1} /></Cena>,
+  },
+  class: {
+    a: () => <Quatro r="S" txt="WHICH WERE *YOU?" tipos={[{ nome: 'POPULAR', look: 'popular', hu: 'riso' }, { nome: 'STRAIGHT A', look: 'straight', hu: 'neutro' }, { nome: 'CLOWN', look: 'clown', hu: 'riso' }, { nome: 'QUIET', look: 'quiet', hu: 'triste' }]} />,
+    b: () => <g><g transform="scale(0.6667)"><svg x={0} y={0} width={960} height={1080} viewBox="480 250 515 580" preserveAspectRatio="xMidYMid slice"><Cenario s="school" lousa=" " g={0} /><g filter="url(#ct)"><Pessoa a={{ r: 'S', look: 'popular', x: 735, hu: 'riso', br: 'festa' }} g={0} esc={1.25} /></g></svg><svg x={960} y={0} width={960} height={1080} viewBox="480 250 515 580" preserveAspectRatio="xMidYMid slice"><Cenario s="apart" n g={0} /><g filter="url(#ct)"><Pessoa a={{ r: 'Z', look: 'popular', x: 735, hu: 'triste', lag: true }} g={0} /></g></svg>
+      <rect x={948} y={0} width={24} height={1080} fill="#FFFFFF" /><text x={480} y={1020} textAnchor="middle" fontFamily={ANTON} fontSize={320} fill={INK} stroke="#FFFFFF" strokeWidth={26} strokeLinejoin="round" paintOrder="stroke">13</text><text x={1330} y={1020} textAnchor="middle" fontFamily={ANTON} fontSize={320} fill={RED} stroke="#FFFFFF" strokeWidth={26} strokeLinejoin="round" paintOrder="stroke">23</text></g></g>,
+    c: () => <Cena s="school" lousa=" " z={2.0} cx={900} cy={570} txt="THEY LIKED YOU." tam={240} fora={<g>{[[1180, 200, 3.4], [1480, 380, 4.4], [1740, 170, 3]].map(([x, y, k], i) => <Coracao key={i} x={x} y={y} s={k} />)}</g>}><Pessoa a={{ r: 'S', look: 'quiet', x: 730, hu: 'choque', olhao: true, ol: [0.8, -0.3] }} g={0} esc={1.35} /></Cena>,
+  },
+  lies: {
+    a: () => <Quatro txt="WHICH *LIE?" tam={200} tipos={[{ nome: "I'M LEAVING", look: 'threat', hu: 'raiva' }, { nome: 'NO MONEY', look: 'money', hu: 'neutro' }, { nome: 'THE FARM', look: 'farm', hu: 'riso' }, { nome: 'SANTA', look: 'santa', hu: 'riso' }]} />,
+    b: () => <Cena s="kitchen" z={2.0} cx={900} cy={530} txt="NO FARM." tam={320} fora={<g transform="rotate(6 1440 400)"><Cao x={1440} y={400} s={2.5} /></g>}><Pessoa a={{ r: 'A', x: 760, hu: 'triste', lag: true, olhao: true, ol: [0.8, 0] }} g={0} /></Cena>,
+    c: () => <Cena s="hall" aberta z={1.8} cx={1010} cy={590} txt="84%" tam={380} ty={420}><Pessoa a={{ r: 'P', look: 'threat', x: 1260, hu: 'neutro', br: 'mao' }} g={0} esc={1.1} /><Pessoa a={{ r: 'Y', x: 900, hu: 'triste', lag: true, br: 'medo', ol: [0.8, -0.6] }} g={0} esc={1.35} /></Cena>,
+  },
   strict: {
     a: () => <g><rect width={1280} height={720} fill="#FFFFFF" /><Titulo txt="WHICH WAS *YOURS?" y={160} tam={156} />
       <Fileira tipos={[{ nome: 'SPY', look: 'spy' }, { nome: 'SERGEANT', look: 'sgt' }, { nome: 'TIGER', look: 'tiger' }, { nome: 'SILENT', look: 'silent', hu: 'neutro' }, { nome: 'FOOD', look: 'food' }, { nome: 'BUBBLE', look: 'bubble', hu: 'choque' }]} y={690} alt={380} /></g>,

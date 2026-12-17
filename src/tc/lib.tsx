@@ -284,7 +284,7 @@ export const Papel: React.FC<{ x: number; y: number; nota: string; rot?: number;
   <g transform={`translate(${x} ${y}) rotate(${rot})`}>
     <rect x={-larg / 2 + 5} y={-larg * 0.64 + 7} width={larg} height={larg * 1.28} rx={6} fill="#000" opacity={0.18} />
     <rect x={-larg / 2} y={-larg * 0.64} width={larg} height={larg * 1.28} rx={6} fill="#FFFFFF" stroke={P.mar} strokeWidth={4} />
-    <text x={0} y={larg * 0.08} textAnchor="middle" fontFamily={SLAB} fontSize={larg * (nota.length > 2 ? 0.3 : 0.42)} fill={cor}>{nota}</text>
+    <text x={0} y={larg * 0.08} textAnchor="middle" fontFamily={SLAB} fontSize={Math.min(larg * (nota.length > 2 ? 0.3 : 0.42), (larg * 1.28) / nota.length)} fill={cor}>{nota}</text>
     <path d={`M ${-larg * 0.3} ${larg * 0.3} l ${larg * 0.6} 0 M ${-larg * 0.3} ${larg * 0.44} l ${larg * 0.4} 0`} stroke={P.mar} strokeWidth={4} strokeLinecap="round" opacity={0.35} />
   </g>
 );

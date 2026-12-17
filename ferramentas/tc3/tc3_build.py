@@ -11,6 +11,8 @@ import numpy as np, soundfile as sf
 SR = 24000
 VOZ, VEL = 'af_heart', 0.82
 KOK = None
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import som_real
 
 def kokoro():
     global KOK
@@ -113,9 +115,9 @@ def sfx(tipo):
     else: x = np.zeros(len(t))
     return x.astype(np.float32)
 
-def mixar(voz, eventos, total, saida_dir, id_):
+def mixar(voz, eventos, total, saida_dir, id_, climas=None):
     n = int(total * SR); v = np.zeros(n, np.float32); v[:len(voz)] = voz[:n]
-    m = trilha(total)
+    m = som_real.trilha(total, climas or [(0.0, 'casa')])
     win = int(0.05 * SR); nb = n // win
     rms = np.sqrt((v[:nb * win].reshape(nb, win) ** 2).mean(1) + 1e-9)
     ativo = rms > 0.035
@@ -134,7 +136,7 @@ def mixar(voz, eventos, total, saida_dir, id_):
     musica = mm * gan * ex
     fx = np.zeros(n, np.float32)
     for t, tipo in eventos:
-        s = int(t * SR); x = sfx(tipo); e = min(n, s + len(x))
+        x, pico = som_real.efeito(tipo); s = int(t * SR) - min(pico, int(0.12 * SR)); x = x[max(0, -s):]; s = max(0, s); e = min(n, s + len(x))
         if s < n: fx[s:e] += x[:e - s]
     mix = v * 1.0 + musica + fx
     mix = np.tanh(mix * 1.1) / 1.1
@@ -161,7 +163,7 @@ def construir(ep_mod, ate=None):
     out = f"/home/claude/tc/build/{META['id']}"; os.makedirs(out, exist_ok=True)
     t = 0.35; beats, secoes, words, eventos = [], [], [], []
     audio = [np.zeros(int(0.35 * SR), np.float32)]
-    prev = {}; prev_s = None; sec = None
+    prev = {}; prev_s = None; sec = None; climas = []
     for k, B in enumerate(BEATS):
         if 'sec' in B:  # marcador de seção
             if sec: sec['t1'] = round(t, 3); secoes.append(sec)
@@ -169,9 +171,9 @@ def construir(ep_mod, ate=None):
             eventos.append((t, 'whoosh'))
             continue
         txt = B['txt']; a = aparar(falar(txt)); d = len(a) / SR
-        v = {kk: vv for kk, vv in B.items() if kk not in ('txt', 'gap')}
+        v = {kk: vv for kk, vv in B.items() if kk not in ('txt', 'gap', 'som', 'clima')}
         if 's' not in v and 'lin' not in v and prev:  # herda cenário e elenco do beat anterior
-            for kk in ('s', 'a', 'n', 'tela', 'lousa', 'aberta'):
+            for kk in ('s', 'a', 'n', 'tela', 'lousa', 'aberta', 'natal', 'carteiras'):
                 if kk in prev and kk not in v: v[kk] = prev[kk]
         if 'lin' in v and 'desde' not in v['lin']:
             v['lin']['desde'] = prev['lin']['desde'] if prev.get('lin') and v['lin'].get('cont') else round(t, 3)
@@ -181,7 +183,9 @@ def construir(ep_mod, ate=None):
         if v.get('b'): eventos.append((t + 0.07, 'pop'))
         for p in v.get('pop', []):
             nm = p.split(':')[0]; dt = float(p.split('@')[1]) if '@' in p else 0.13
-            eventos.append((t + dt, {'stamp': 'thud', 'num': 'ding', 'idade': 'tick', 'fonte': None}.get(nm, 'pop')))
+            eventos.append((t + dt, som_real.DE_POP.get(nm, 'pop')))
+        for so in B.get('som', []): eventos.append((t + (float(so.split('@')[1]) if '@' in so else 0.0), so.split('@')[0]))
+        if B.get('clima'): climas.append((0.0 if not climas else round(t, 3), B['clima']))
         audio.append(a); gap = B.get('gap', 0.15)
         audio.append(np.zeros(int(gap * SR), np.float32)); t += d + gap
         prev = v; prev_s = v.get('s', 'lin' if v.get('lin') else None)
@@ -192,7 +196,7 @@ def construir(ep_mod, ate=None):
         total = round(t + E.FIM['dur'], 3)
     voz = np.concatenate(audio)
     sf.write(f'{out}/voz.wav', voz, SR)
-    mixar(voz, [e for e in eventos if e[1]], total, out, META['id'])
+    mixar(voz, [e for e in eventos if e[1]], total, out, META['id'], climas)
     tempos = dict(total=total, beats=beats, secoes=secoes)
     if not ate and getattr(E, 'FIM', None): tempos['fim'] = dict(t=round(t, 3), titulo=E.FIM.get('titulo', ''), looks=E.FIM.get('looks'))
     json.dump(tempos, open(f'{out}/tempos.json', 'w'), ensure_ascii=False)

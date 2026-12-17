@@ -23,6 +23,12 @@ export const LOOK: Record<string, { cor: string; ac?: string; coque?: boolean; o
   clown: { cor: '#F07B3F', ac: 'nariz' }, parent: { cor: '#6C5B7B', coque: true }, boss: { cor: '#2C3E50', ac: 'gravata' }, partner: { cor: '#4DA56D' },
   therapist: { cor: '#9B7653', oculos: true, velho: true }, kid: { cor: P.coral }, adult: { cor: P.coral }, old: { cor: '#7D8590', velho: true, oculos: true },
   sib: { cor: '#3F82C7' }, baby: { cor: '#F4B91E' }, c1: { cor: '#3F82C7' }, c2: { cor: '#4DA56D' }, c3: { cor: '#E6A23C' }, c4: { cor: '#D35D8C' }, c5: { cor: '#8E7CC3' }, c6: { cor: '#7D8590' },
+  // 17/12/2026 (tc014–tc018)
+  volcano: { cor: '#3B3B47', coque: true }, faraway: { cor: '#2F6FA8', ac: 'megafone' }, sixpm: { cor: '#7D8590', ac: 'gravata' }, smiler: { cor: '#D35D8C', coque: true, oculos: true }, sorry: { cor: '#8E7CC3' }, sideline: { cor: '#E6A23C', ac: 'bone' }, loop: { cor: '#3E9A78', coque: true },
+  borrower: { cor: '#4DA56D', ac: 'bone' }, score: { cor: '#E5B53A', ac: 'coroa' }, leak: { cor: '#D35D8C', ac: 'laco' }, kidding: { cor: '#F07B3F', ac: 'nariz' }, parttime: { cor: '#3F82C7', ac: 'fones' }, mainchar: { cor: '#8E3B8E', ac: 'estrela' }, faded: { cor: '#A9B4C2' },
+  lawyer: { cor: '#2C3E50', ac: 'gravata', oculos: true }, crier: { cor: '#D35D8C', ac: 'megafone', coque: true }, collapse: { cor: '#7FA7C9', coque: true }, mini: { cor: '#E6A23C' }, repair: { cor: '#5E6B2E', ac: 'capacete' }, detective: { cor: '#3A4A5E', ac: 'chapeu' }, warmth: { cor: '#3E9A78', coque: true },
+  popular: { cor: '#E5B53A', ac: 'coroa' }, straight: { cor: '#3F82C7', oculos: true }, bullied: { cor: '#7D8590', oculos: true }, quiet: { cor: '#8E7CC3', ac: 'fones' }, newkid: { cor: '#4DA56D', ac: 'bone' }, you: { cor: P.coral },
+  threat: { cor: '#7A2E2E', coque: true }, money: { cor: '#4DA56D', ac: 'gravata' }, farm: { cor: '#E6A23C', ac: 'avental', coque: true }, fine: { cor: '#7FA7C9', coque: true }, hero: { cor: '#2F6FA8', ac: 'bone' }, grown: { cor: P.coral }, santa: { cor: '#C0392B', ac: 'gorro' },
 };
 const ALT: Record<string, number> = { P: 440, K: 285, A: 405, Z: 410, B: 425, T: 395, S: 300, Y: 215, O: 400 };
 const TIPO: Record<string, any> = { P: 'pai', K: 'sam', A: 'sam', Z: 'filho', B: 'pai', T: 'pai', S: 'filho', Y: 'sam', O: 'pai' };
@@ -38,6 +44,13 @@ const Acessorio: React.FC<{ ac?: string; x: number; topo: number; rh: number; co
   if (ac === 'nariz') return <circle cx={cx} cy={cy + rh * 0.25} r={rh * 0.22} fill="#E5533D" stroke={INK} strokeWidth={3} />;
   if (ac === 'avental') return <path d={`M ${cx - rh * 0.6} ${topo + rh * 2.3} L ${cx + rh * 0.6} ${topo + rh * 2.3} L ${cx + rh * 0.9} ${topo + rh * 4.6} L ${cx - rh * 0.9} ${topo + rh * 4.6} Z`} fill="#FFFFFF" stroke={INK} strokeWidth={4} opacity={0.95} />;
   if (ac === 'gravata') return <path d={`M ${cx} ${topo + rh * 2.1} l ${-rh * 0.18} ${rh * 0.3} l ${rh * 0.18} ${rh * 1.3} l ${rh * 0.18} ${-rh * 1.3} Z`} fill="#C0392B" stroke={INK} strokeWidth={3} />;
+  if (ac === 'gorro') return <g><path d={`M ${cx - rh * 1.02} ${cy - rh * 0.5} Q ${cx - rh * 0.5} ${cy - rh * 1.9} ${cx + rh * 1.35} ${cy - rh * 1.35} Q ${cx + rh * 0.75} ${cy - rh * 1.2} ${cx + rh * 1.02} ${cy - rh * 0.5} Z`} fill="#D7261E" stroke={INK} strokeWidth={4} strokeLinejoin="round" /><rect x={cx - rh * 1.15} y={cy - rh * 0.72} width={rh * 2.3} height={rh * 0.4} rx={rh * 0.2} fill="#FFFFFF" stroke={INK} strokeWidth={4} /><circle cx={cx + rh * 1.4} cy={cy - rh * 1.3} r={rh * 0.24} fill="#FFFFFF" stroke={INK} strokeWidth={4} /></g>;
+  if (ac === 'bone') return <g><path d={`M ${cx - rh * 1.02} ${cy - rh * 0.42} Q ${cx} ${cy - rh * 1.75} ${cx + rh * 1.02} ${cy - rh * 0.42} Z`} fill="#D7261E" stroke={INK} strokeWidth={4} /><path d={`M ${cx + rh * 0.2} ${cy - rh * 0.44} Q ${cx + rh * 1.2} ${cy - rh * 0.62} ${cx + rh * 1.7} ${cy - rh * 0.28} Q ${cx + rh * 1} ${cy - rh * 0.22} ${cx + rh * 0.2} ${cy - rh * 0.34} Z`} fill="#A81B15" stroke={INK} strokeWidth={4} strokeLinejoin="round" /><circle cx={cx} cy={cy - rh * 1.1} r={rh * 0.09} fill="#A81B15" stroke={INK} strokeWidth={3} /></g>;
+  if (ac === 'laco') return <g transform={`translate(${cx + rh * 0.45} ${cy - rh * 0.95})`}><path d={`M 0 0 L ${-rh * 0.55} ${-rh * 0.34} L ${-rh * 0.55} ${rh * 0.34} Z M 0 0 L ${rh * 0.55} ${-rh * 0.34} L ${rh * 0.55} ${rh * 0.34} Z`} fill="#F4B91E" stroke={INK} strokeWidth={4} strokeLinejoin="round" /><circle r={rh * 0.15} fill="#F4B91E" stroke={INK} strokeWidth={4} /></g>;
+  if (ac === 'capuz') return <path d={`M ${cx - rh * 1.12} ${cy + rh * 0.75} Q ${cx - rh * 1.35} ${cy - rh * 1.25} ${cx} ${cy - rh * 1.25} Q ${cx + rh * 1.35} ${cy - rh * 1.25} ${cx + rh * 1.12} ${cy + rh * 0.75} Q ${cx + rh * 0.98} ${cy - rh * 0.55} ${cx} ${cy - rh * 0.6} Q ${cx - rh * 0.98} ${cy - rh * 0.55} ${cx - rh * 1.12} ${cy + rh * 0.75} Z`} fill={cor} stroke={INK} strokeWidth={4} strokeLinejoin="round" />;
+  if (ac === 'fones') return <g><path d={`M ${cx - rh * 1.02} ${cy} Q ${cx - rh * 1.05} ${cy - rh * 1.3} ${cx} ${cy - rh * 1.3} Q ${cx + rh * 1.05} ${cy - rh * 1.3} ${cx + rh * 1.02} ${cy}`} fill="none" stroke={INK} strokeWidth={rh * 0.2} /><rect x={cx - rh * 1.25} y={cy - rh * 0.3} width={rh * 0.4} height={rh * 0.75} rx={rh * 0.16} fill="#F4B91E" stroke={INK} strokeWidth={4} /><rect x={cx + rh * 0.85} y={cy - rh * 0.3} width={rh * 0.4} height={rh * 0.75} rx={rh * 0.16} fill="#F4B91E" stroke={INK} strokeWidth={4} /></g>;
+  if (ac === 'estrela') return <path transform={`translate(${cx} ${cy - rh * 1.45}) scale(${rh / 34})`} d="M 0 -26 L 7 -8 L 26 -8 L 11 4 L 17 23 L 0 12 L -17 23 L -11 4 L -26 -8 L -7 -8 Z" fill="#F4B91E" stroke={INK} strokeWidth={4} strokeLinejoin="round" />;
+  if (ac === 'megafone') return <g transform={`translate(${cx + rh * 0.95} ${cy + rh * 0.45}) rotate(-12)`}><path d={`M 0 ${-rh * 0.2} L ${rh * 1.1} ${-rh * 0.62} L ${rh * 1.1} ${rh * 0.62} L 0 ${rh * 0.2} Z`} fill="#FFFFFF" stroke={INK} strokeWidth={4} strokeLinejoin="round" /><rect x={rh * 1.02} y={-rh * 0.7} width={rh * 0.2} height={rh * 1.4} rx={rh * 0.08} fill="#E5533D" stroke={INK} strokeWidth={4} /><rect x={rh * 0.2} y={rh * 0.2} width={rh * 0.22} height={rh * 0.5} rx={rh * 0.08} fill="#E5533D" stroke={INK} strokeWidth={4} /></g>;
   return null;
 };
 
@@ -118,7 +131,7 @@ const Porta: React.FC<{ x: number; aberta?: boolean }> = ({ x, aberta }) => (
 );
 const Lousa: React.FC<{ x: number; txt?: string }> = ({ x, txt }) => (
   <g><rect x={x - 16} y={226} width={792} height={392} rx={16} fill={P.madeira} /><rect x={x} y={242} width={760} height={360} rx={6} fill="#2E5C46" />
-    <text x={x + 380} y={460} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={110} fill="#F4F1E8" opacity={0.92}>{txt || 'TEST'}</text></g>
+    <text x={x + 380} y={398} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={Math.min(96, 1060 / Math.max(1, (txt || 'TEST').length))} fill="#F4F1E8" opacity={0.92}>{txt || 'TEST'}</text></g>
 );
 
 const SETS: Record<string, { cor: string; cor2: string; chao?: string; chao2?: string }> = {
@@ -147,8 +160,11 @@ export const Celular: React.FC<{ x: number; y: number; txt?: string; pin?: boole
   <g transform={`translate(${x} ${y}) rotate(${Math.sin(g / 7) * 3})`}>
     <rect x={-70} y={-130} width={140} height={260} rx={22} fill="#1F2630" stroke={INK} strokeWidth={5} /><rect x={-58} y={-108} width={116} height={210} rx={8} fill={pin ? '#DDEBD5' : '#FFFFFF'} />
     {pin ? <><path d="M -58 -20 L 58 10 M -20 -108 L 10 102 M -58 60 L 58 40" stroke="#FFFFFF" strokeWidth={10} /><path d="M 0 -64 a 22 22 0 0 1 22 22 c 0 18 -22 40 -22 40 c 0 0 -22 -22 -22 -40 a 22 22 0 0 1 22 -22 Z" fill="#E5533D" stroke={INK} strokeWidth={3} /><circle cx={0} cy={-42} r={8} fill="#fff" /></>
-      : <><rect x={-48} y={-88} width={96} height={56} rx={12} fill="#E9EEF5" /><text x={0} y={-52} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={txt && txt.length > 9 ? 13 : 17} fill="#17304B">{txt || '...'}</text>
-        <rect x={-48} y={-20} width={70} height={30} rx={10} fill="#3F82C7" opacity={0.85} /></>}
+      : (() => { // texto grande, quebrado em até 4 linhas
+        const ws = (txt || '...').split(' '), ls: string[] = []; ws.forEach((w) => { if (ls.length && (ls[ls.length - 1] + ' ' + w).length <= 8) ls[ls.length - 1] += ' ' + w; else ls.push(w); });
+        const tam = Math.min(30, 156 / Math.max(3, ...ls.map((q) => q.length))), hb = ls.length * tam * 1.12 + 22;
+        return <><rect x={-52} y={-94} width={104} height={hb} rx={12} fill="#DCE8F7" />{ls.map((q, i) => <text key={i} x={0} y={-94 + 11 + tam * 0.86 + i * tam * 1.12} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={tam} fill="#17304B">{q}</text>)}
+          {hb < 130 && <rect x={-18} y={-94 + hb + 14} width={70} height={30} rx={10} fill="#3F82C7" opacity={0.85} />}</>; })()}
   </g>
 );
 export const Diario: React.FC<{ x: number; y: number; g: number }> = ({ x, y, g }) => (
@@ -157,10 +173,10 @@ export const Diario: React.FC<{ x: number; y: number; g: number }> = ({ x, y, g 
 export const Prancheta: React.FC<{ x: number; y: number; txt?: string }> = ({ x, y, txt }) => (
   <g transform={`translate(${x} ${y}) rotate(6)`}><rect x={-60} y={-80} width={120} height={160} rx={8} fill="#B07A45" stroke={INK} strokeWidth={5} /><rect x={-48} y={-64} width={96} height={134} fill="#FFFFFF" /><rect x={-22} y={-90} width={44} height={20} rx={6} fill="#8A8F99" stroke={INK} strokeWidth={3} />
     {[0, 1, 2, 3].map((i) => <g key={i}><rect x={-40} y={-50 + i * 28} width={14} height={14} fill="none" stroke={INK} strokeWidth={3} /><path d={`M -38 ${-44 + i * 28} l 5 6 l 9 -12`} stroke={i < 2 ? '#2F7D56' : '#E5533D'} strokeWidth={4} fill="none" /><path d={`M -18 ${-43 + i * 28} l 50 0`} stroke="#9AA5B1" strokeWidth={4} /></g>)}
-    {txt && <text x={0} y={100} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={22} fill={INK}>{txt}</text>}</g>
+    {txt && <text x={0} y={108} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={26} fill={INK} stroke="#FFFFFF" strokeWidth={7} paintOrder="stroke">{txt}</text>}</g>
 );
 export const Nota: React.FC<{ x: number; y: number; txt: string; g: number }> = ({ x, y, txt, g }) => (
-  <g><Papel x={x} y={y} nota={txt} rot={-6 + Math.sin(g / 10) * 2} larg={120} cor="#C0392B" /><ellipse cx={x} cy={y - 6} rx={70} ry={50} fill="none" stroke="#E5533D" strokeWidth={6} transform={`rotate(-10 ${x} ${y})`} /></g>
+  <g><Papel x={x} y={y} nota={txt} rot={-6 + Math.sin(g / 10) * 2} larg={Math.max(120, Math.min(190, txt.length * 20))} cor="#C0392B" /><ellipse cx={x} cy={y - 6} rx={Math.max(70, Math.min(100, txt.length * 11))} ry={46} fill="none" stroke="#E5533D" strokeWidth={6} transform={`rotate(-10 ${x} ${y})`} /></g>
 );
 export const Prato: React.FC<{ x: number; y: number; cheio?: boolean }> = ({ x, y, cheio = true }) => (
   <g><ellipse cx={x} cy={y} rx={90} ry={24} fill="#FFFFFF" stroke={INK} strokeWidth={4} />{cheio && <><circle cx={x - 20} cy={y - 10} r={16} fill="#3E8E4E" /><circle cx={x + 4} cy={y - 14} r={18} fill="#4DA56D" /><circle cx={x + 26} cy={y - 8} r={14} fill="#3E8E4E" /></>}</g>
@@ -171,7 +187,7 @@ export const Pote: React.FC<{ x: number; y: number; n: number }> = ({ x, y, n })
     <text x={x} y={y + 40} textAnchor="middle" fontFamily={SANS} fontWeight={900} fontSize={22} fill={INK}>{n} LEFT</text></g>
 );
 export const Relogio: React.FC<{ x: number; y: number; txt: string }> = ({ x, y, txt }) => (
-  <g><rect x={x - 110} y={y - 46} width={220} height={92} rx={18} fill="#1F2630" stroke={INK} strokeWidth={5} /><text x={x} y={y + 22} textAnchor="middle" fontFamily='"JetBrains Mono", monospace' fontWeight={700} fontSize={58} fill="#FF5A4E">{txt}</text></g>
+  <g><rect x={x - Math.max(110, txt.length * 18 + 34)} y={y - 46} width={Math.max(220, txt.length * 36 + 68)} height={92} rx={18} fill="#1F2630" stroke="#FFFFFF" strokeWidth={5} /><text x={x} y={y + 22} textAnchor="middle" fontFamily='"JetBrains Mono", monospace' fontWeight={700} fontSize={58} fill="#FF5A4E">{txt}</text></g>
 );
 export const Coracao: React.FC<{ x: number; y: number; s?: number; cor?: string }> = ({ x, y, s = 1, cor = '#E5533D' }) => (
   <path transform={`translate(${x} ${y}) scale(${s})`} d="M 0 30 C -60 -10 -40 -60 0 -30 C 40 -60 60 -10 0 30 Z" fill={cor} stroke={INK} strokeWidth={4} />
@@ -183,6 +199,16 @@ export const Carimbo2: React.FC<{ x: number; y: number; txt: string; cor?: strin
 export const Interroga: React.FC<{ x: number; y: number; g: number }> = ({ x, y, g }) => <text x={x} y={y + Math.sin(g / 6) * 6} textAnchor="middle" fontFamily={ANTON} fontSize={120} fill="#E5533D" stroke={INK} strokeWidth={4}>?</text>;
 export const Gota: React.FC<{ x: number; y: number; g: number }> = ({ x, y, g }) => <path transform={`translate(${x} ${y + ((g * 2) % 30)})`} d="M 0 -26 Q 18 0 0 14 Q -18 0 0 -26 Z" fill="#7CC8F5" stroke={INK} strokeWidth={3} />;
 export const Raios: React.FC<{ x: number; y: number; g: number }> = ({ x, y, g }) => <g>{[0, 1, 2].map((i) => <path key={i} d={`M ${x + i * 26 - 26} ${y} l 8 -30`} stroke="#E5533D" strokeWidth={8} strokeLinecap="round" opacity={0.5 + 0.5 * Math.sin(g / 3 + i)} />)}</g>;
+
+// ---- 17/12/2026: grito, presente, moedas, cadeado, árvore e carteiras ----
+export const Grito: React.FC<{ x: number; y: number; g: number; dir?: number }> = ({ x, y, g, dir = 1 }) => <g>{[0, 1, 2].map((i) => { const k = ((g / 9 + i / 3) % 1), R = 40 + k * 170; return <path key={i} d={`M ${x + dir * R * 0.8} ${y - R * 0.6} Q ${x + dir * R * 1.35} ${y} ${x + dir * R * 0.8} ${y + R * 0.6}`} fill="none" stroke="#E5533D" strokeWidth={15 - k * 8} strokeLinecap="round" opacity={1 - k} />; })}</g>;
+export const Presente: React.FC<{ x: number; y: number; s?: number; cor?: string }> = ({ x, y, s = 1, cor = '#D7261E' }) => <g transform={`translate(${x} ${y}) scale(${s})`}><rect x={-60} y={-80} width={120} height={80} rx={6} fill={cor} stroke={INK} strokeWidth={5} /><rect x={-68} y={-104} width={136} height={30} rx={6} fill={cor} stroke={INK} strokeWidth={5} /><rect x={-12} y={-104} width={24} height={104} fill="#F4B91E" stroke={INK} strokeWidth={4} /><path d="M 0 -104 Q -46 -150 -50 -116 Q -44 -100 0 -104 Q 46 -150 50 -116 Q 44 -100 0 -104 Z" fill="#F4B91E" stroke={INK} strokeWidth={5} strokeLinejoin="round" /></g>;
+export const Moedas: React.FC<{ x: number; y: number; txt?: string }> = ({ x, y, txt }) => <g><rect x={x - 105} y={y - 60} width={210} height={104} rx={10} fill="#8FC79A" stroke={INK} strokeWidth={5} /><rect x={x - 90} y={y - 46} width={180} height={76} rx={6} fill="none" stroke="#2F7D56" strokeWidth={4} /><text x={x} y={y + 14} textAnchor="middle" fontFamily={ANTON} fontSize={Math.min(56, 300 / Math.max(3, (txt || '$').length) )} fill="#1F5B3C">{txt || '$'}</text></g>;
+export const Cadeado: React.FC<{ x: number; y: number }> = ({ x, y }) => <g><path d={`M ${x - 34} ${y - 10} l 0 -34 a 34 34 0 0 1 68 0 l 0 34`} fill="none" stroke={INK} strokeWidth={15} /><rect x={x - 56} y={y - 14} width={112} height={88} rx={14} fill="#F4B91E" stroke={INK} strokeWidth={5} /><circle cx={x} cy={y + 22} r={11} fill={INK} /><rect x={x - 5} y={y + 24} width={10} height={26} rx={4} fill={INK} /></g>;
+export const Arvore: React.FC<{ x: number; g: number }> = ({ x, g }) => <g><ellipse cx={x} cy={CHAO + 6} rx={150} ry={16} fill="#000" opacity={0.18} /><rect x={x - 20} y={CHAO - 60} width={40} height={60} fill={P.madeiraEsc} />{[[150, 50, 190], [120, 185, 170], [88, 305, 150]].map(([w, b, h], i) => <path key={i} d={`M ${x - w} ${CHAO - b} L ${x} ${CHAO - b - h} L ${x + w} ${CHAO - b} Z`} fill={i % 2 ? '#378055' : '#2F7D56'} stroke="#235F41" strokeWidth={4} strokeLinejoin="round" />)}
+  {[[-90, 80], [-30, 100], [50, 78], [100, 70], [-60, 210], [10, 220], [66, 206], [-30, 330], [34, 336]].map(([dx, dy], i) => <circle key={i} cx={x + dx} cy={CHAO - dy} r={12} fill={['#E5533D', '#F4B91E', '#3F82C7'][i % 3]} opacity={0.65 + 0.35 * Math.sin(g / 8 + i * 2)} />)}
+  <path transform={`translate(${x} ${CHAO - 470})`} d="M 0 -30 L 8 -9 L 30 -9 L 13 5 L 19 26 L 0 14 L -19 26 L -13 5 L -30 -9 L -8 -9 Z" fill="#F4B91E" stroke={INK} strokeWidth={4} strokeLinejoin="round" /><Presente x={x - 170} y={CHAO} s={0.8} /><Presente x={x + 165} y={CHAO} s={0.65} cor="#3F82C7" /></g>;
+const Carteiras: React.FC = () => <g>{[230, 960, 1690].map((x, i) => <g key={i}><rect x={x - 120} y={CHAO + 62} width={240} height={24} rx={8} fill={P.madeiraCla} stroke={P.madeiraEsc} strokeWidth={4} /><rect x={x - 100} y={CHAO + 86} width={16} height={130} fill="#6B7280" /><rect x={x + 84} y={CHAO + 86} width={16} height={130} fill="#6B7280" /><rect x={x - 46} y={CHAO + 44} width={84} height={18} rx={4} fill={['#E5533D', '#3F82C7', '#F4B91E'][i]} /></g>)}</g>;
 
 // ---------- quadro de quem é quem (abertura, recaps e fim) ----------
 const Lineup: React.FC<{ tipos: { nome: string; look: string }[]; on?: number; g: number; titulo?: string; desde: number }> = ({ tipos, on, g, titulo, desde }) => {
@@ -211,12 +237,12 @@ const Lineup: React.FC<{ tipos: { nome: string; look: string }[]; on?: number; g
 const Placa: React.FC<{ n: number; nome: string; g: number; t0: number }> = ({ n, nome, g, t0 }) => {
   const s = pop(g, t0, 8), grande = g - t0 < 70;
   if (s <= 0) return null;
-  const x = grande ? 960 : 40, y = grande ? 860 : 40, k = grande ? 1 : 0.55;
+  const x = grande ? 960 : 40, y = grande ? 860 : 40, k = grande ? 1 : 0.55, larg = Math.max(grande ? 840 : 420, nome.length * 37 + 70);
   return (
     <g transform={`translate(${x} ${y}) scale(${s * k})`}>
-      <rect x={grande ? -420 : 0} y={0} width={840} height={150} rx={14} fill={INK} />
-      <text x={grande ? -390 : 30} y={58} fontFamily={SANS} fontWeight={900} fontSize={34} fill="#F4B91E" letterSpacing={8}>TYPE {n}</text>
-      <text x={grande ? -390 : 30} y={128} fontFamily={ANTON} fontSize={72} fill="#FFFFFF" letterSpacing={2}>{nome.toUpperCase()}</text>
+      <rect x={grande ? -larg / 2 : 0} y={0} width={larg} height={150} rx={14} fill={INK} />
+      <text x={grande ? -larg / 2 + 30 : 30} y={58} fontFamily={SANS} fontWeight={900} fontSize={34} fill="#F4B91E" letterSpacing={8}>TYPE {n}</text>
+      <text x={grande ? -larg / 2 + 30 : 30} y={128} fontFamily={ANTON} fontSize={72} fill="#FFFFFF" letterSpacing={2}>{nome.toUpperCase()}</text>
     </g>
   );
 };
@@ -258,7 +284,9 @@ export const TC3Video: React.FC<{ pasta: string; tempos: TemposTC3 }> = ({ tempo
   else if (shot.alvo === 'w' || shot.alvo === 'v') { S = (shot.alvo === 'v' ? 1.28 : 1.1) + 0.12 * Math.min(1.6, desdeShot / 90); cx = 960 + (shot.alvo === 'v' ? Math.sin(ts * 3) * 120 : 0) + drift; cy = 560; }
   else {
     const a = atores[shot.alvo as number];
-    if (a) { const h = ALT[a.r] || 330; S = 1.6 + 0.14 * Math.min(1.6, desdeShot / 90); cx = (a.x ?? 960) + drift * 0.6; cy = CHAO - h * 0.6; }
+    const fala = v.b && typeof shot.alvo === 'number' && v.b.i !== shot.alvo ? atores[v.b.i] : null;
+    if (a && fala) { const x1 = a.x ?? 960, x2 = fala.x ?? 960; S = Math.min(1.5, 1500 / (Math.abs(x1 - x2) + 560)) + 0.1 * Math.min(1.6, desdeShot / 90); cx = (x1 + x2) / 2 + drift * 0.5; cy = CHAO - 230; }
+    else if (a) { const h = ALT[a.r] || 330; S = 1.6 + 0.14 * Math.min(1.6, desdeShot / 90); cx = (a.x ?? 960) + drift * 0.6; cy = CHAO - h * 0.6; const viz = atores.filter((q) => q !== a && Math.abs((q.x ?? 960) - cx) < 1000)[0]; if (viz) cx += Math.sign((viz.x ?? 960) - cx) * 90; }
   }
   const half = 960 / S; cx = Math.max(half - 200, Math.min(1920 - half + 200, cx));
   const camT = `translate(960 540) scale(${S}) translate(${-cx} ${-cy})`;
@@ -277,15 +305,19 @@ export const TC3Video: React.FC<{ pasta: string; tempos: TemposTC3 }> = ({ tempo
     else if (nome === 'diary') mundo.push(wrap((ref.x ?? 960) + 170, CHAO - 260, <Diario x={(ref.x ?? 960) + 170} y={CHAO - 260} g={g} />));
     else if (nome === 'clip') mundo.push(wrap((ref.x ?? 960) - 190, CHAO - 250, <Prancheta x={(ref.x ?? 960) - 190} y={CHAO - 250} txt={arg} />));
     else if (nome === 'nota') mundo.push(wrap((ref.x ?? 960) + 190, CHAO - 300, <Nota x={(ref.x ?? 960) + 190} y={CHAO - 300} txt={arg} g={g} />));
-    else if (nome === 'prato') mundo.push(wrap(ax, CHAO - 225, <Prato x={ax} y={CHAO - 225} cheio={arg !== 'vazio'} />));
+    else if (nome === 'prato') mundo.push(wrap(ax + 130, CHAO - 150, <Prato x={ax + 130} y={CHAO - 150} cheio={arg !== 'vazio'} />));
     else if (nome === 'pote') mundo.push(wrap(1500, CHAO - 214, <Pote x={1500} y={CHAO - 214} n={Number(arg || 3)} />));
-    else if (nome === 'relogio') mundo.push(wrap(960, 160, <Relogio x={960} y={160} txt={arg} />));
+    else if (nome === 'relogio') tela.push(wrap(960, 96, <Relogio x={960} y={96} txt={arg} />));
     else if (nome === 'trofeu') mundo.push(wrap(ax - 160, CHAO - 210, <g transform={`translate(${ax - 160} ${CHAO - 160}) scale(1.6)`}><Trofeu x={0} lado="a" /></g>));
     else if (nome === 'coracao') mundo.push(wrap(ax, CHAO - 460, <Coracao x={ax} y={CHAO - 460 + Math.sin(g / 6) * 8} s={1.4} />));
     else if (nome === 'interroga') mundo.push(<Interroga key={n} x={ax + 120} y={CHAO - 420} g={g} />);
     else if (nome === 'suor') mundo.push(<Gota key={n} x={ax + 70} y={CHAO - 330} g={g} />);
+    else if (nome === 'grito') { const d = arg === 'e' ? -1 : 1, h0 = ALT[ref.r] || 400; mundo.push(<Grito key={n} x={(ref.x ?? 960) + d * h0 * 0.16} y={CHAO - h0 * 0.74} g={g - t0} dir={d} />); }
+    else if (nome === 'presente') mundo.push(wrap(arg ? Number(arg) : ax - 190, CHAO, <Presente x={arg ? Number(arg) : ax - 190} y={CHAO} s={1.2} />));
+    else if (nome === 'moeda') mundo.push(wrap((ref.x ?? 960) + 230, CHAO - 250, <Moedas x={(ref.x ?? 960) + 230} y={CHAO - 250} txt={arg} />));
+    else if (nome === 'cadeado') mundo.push(wrap(ax + 150, CHAO - 330, <Cadeado x={ax + 150} y={CHAO - 330} />));
     else if (nome === 'raiva') mundo.push(<Raios key={n} x={(ref.x ?? 960) + 60} y={CHAO - 380} g={g} />);
-    else if (nome === 'stamp') tela.push(wrap(960, 560, <Carimbo2 x={960} y={560} txt={arg} cor={arg === 'OK' || arg === 'YES' ? '#2F7D56' : '#E5533D'} />));
+    else if (nome === 'stamp') tela.push(wrap(960, 830, <Carimbo2 x={960} y={830} txt={arg} cor={arg === 'OK' || arg === 'YES' ? '#2F7D56' : '#E5533D'} />));
     else if (nome === 'num') { const [a1, a2] = arg.split('|'); tela.push(<Chip key={n} txt={a1} sub={a2} g={g} t0={t0} />); }
     else if (nome === 'fonte') tela.push(<Fonte key={n} txt={arg} />);
     else if (nome === 'idade') tela.push(<Idade key={n} n={arg} g={g} t0={t0} />);
@@ -297,8 +329,11 @@ export const TC3Video: React.FC<{ pasta: string; tempos: TemposTC3 }> = ({ tempo
     if (a) {
       const h = ALT[a.r] || 330, [hx, hy] = scr(a.x ?? 960, CHAO - h + h * 0.18);
       const linhas: string[] = v.b.l, larg = Math.max(...linhas.map((s) => s.length)) * 44 * 0.635 + 64;
-      const bx = Math.max(larg / 2 + 30, Math.min(1890 - larg / 2, hx + (hx > 960 ? -larg * 0.35 : larg * 0.35)));
-      const by = Math.max(120, Math.min(hy - 140, 360));
+      const bx0 = Math.max(larg / 2 + 30, Math.min(1890 - larg / 2, hx + (hx > 960 ? -larg * 0.35 : larg * 0.35)));
+      const fimPlaca = 50 + 0.55 * Math.max(420, (sec?.nome.length || 0) * 37 + 70);
+      const topo = sec && sec.n > 0 && g - sec.t0 * 30 >= 70 && bx0 - larg / 2 < fimPlaca; // placa do tipo no canto: o balão nunca fica embaixo dela
+      const bx = topo && hx > 380 ? Math.max(bx0, fimPlaca + 12 + larg / 2) : bx0;
+      const by = Math.max(topo && hx <= 380 ? 215 : pops.some((p0) => /^relogio/.test(p0)) ? 215 : 120, Math.min(hy - 140, 360));
       const s = pop(g, b.t * 30 + 2, 8);
       balao = s > 0 ? <g transform={`translate(${bx} ${by}) scale(${s}) translate(${-bx} ${-by})`}><Balao x={bx} y={by} linhas={linhas} ponta={[hx, hy]} tam={44} pensa={v.b.pensa} dest={v.b.dest || []} /></g> : null;
     }
@@ -311,9 +346,10 @@ export const TC3Video: React.FC<{ pasta: string; tempos: TemposTC3 }> = ({ tempo
       <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
         {v.lin ? <g transform={`translate(960 540) scale(${S}) translate(-960 -540)`}><Lineup tipos={v.lin.tipos} on={v.lin.on} g={g} titulo={v.lin.titulo} desde={v.lin.desde !== undefined ? Math.round((v.lin.desde) * 30) : b.t * 30} />{v.b && <Balao x={960} y={300} linhas={v.b.l} ponta={[960, 500]} tam={44} />}</g>
           : <g transform={camT}>
-            <Cenario s={v.s || 'living'} n={v.n} g={g} tela={v.tela} lousa={v.lousa} aberta={v.aberta} />
+            <Cenario s={v.s || 'living'} n={v.n} g={g} tela={v.tela} lousa={(v.pop || []).some((q: string) => q.startsWith('num:')) ? ' ' : v.lousa} aberta={v.aberta} />
+            {v.natal && <Arvore x={v.natal === true ? 1420 : Number(v.natal)} g={g} />}
             {atores.map((a, n) => <Pessoa key={n} a={a} g={g} />)}
-            {mundo}
+            {mundo}{v.s === 'school' && v.carteiras && <Carteiras />}
           </g>}
         {balao}
         {tela}
