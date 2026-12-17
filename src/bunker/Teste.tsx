@@ -1,6 +1,7 @@
 import React, { createContext, useContext } from 'react';
 import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame } from 'remotion';
 import T from '../../public/bunker/tempos.json';
+import { Ort } from './Stadt';
 
 // Canal de sobrevivência simulada (alemão). Teste curto de 30 s: personagem, bunker e voz.
 const FPS = 30;
@@ -87,6 +88,15 @@ export const Defs: React.FC = () => (
 export const Sala: React.FC<{ luz?: number; frio?: number; frente?: React.ReactNode; children?: React.ReactNode }> = ({ luz = 1, frio = 0, frente, children }) => {
   const f = useCurrentFrame();
   const amb = useContext(AmbCtx);
+  if (/^(wohn|flur|ubahn|strasse)/.test(amb)) return (
+    <g>
+      <Ort amb={amb} f={f} luz={luz} />
+      {children}
+      <rect width={W} height={H} fill="#0a1830" opacity={Math.max(frio, (1 - luz) * 0.55)} style={{ mixBlendMode: 'multiply' }} />
+      {frente}
+      <rect width={W} height={H} fill="url(#vinheta)" />
+    </g>
+  );
   if (amb === 'auto') return (
     <g>
       <rect width={W} height={H} fill="#1a2532" />

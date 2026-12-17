@@ -66,7 +66,7 @@ export const Handy: React.FC<{ x: number; y: number; s?: number; val: string; se
     {sem && <g stroke="#ff4a36" strokeWidth={9} strokeLinecap="round"><line x1={-110} y1={-270} x2={-12} y2={-190} /><line x1={-12} y1={-270} x2={-110} y2={-190} /></g>}
     <rect x={20} y={-236} width={86} height={38} rx={8} fill="none" stroke="#e8eef0" strokeWidth={5} />
     <rect x={26} y={-230} width={30} height={26} rx={4} fill="#f2a53a" />
-    <text x={0} y={40} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={96} fill="#f3ead8">{val}</text>
+    <text x={0} y={40} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={Math.min(96, 330 / Math.max(1, val.length))} fill="#f3ead8">{val}</text>
     <text x={0} y={120} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={34} fill={sem ? '#ff4a36' : '#9fb0b4'} opacity={sem ? 0.6 + 0.4 * Math.sin(f / 4) : 1}>{sem ? 'KEIN NETZ' : 'AKKU'}</text>
   </g>
 );
@@ -75,7 +75,7 @@ export const Zahl: React.FC<{ x: number; y: number; s: number; val: string; sub?
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-360} y={-230} width={720} height={460} rx={26} fill="#10161a" stroke="#d63b2f" strokeWidth={10} />
     <text x={0} y={70} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={val.length > 5 ? 170 : 250} fill="#f3ead8">{val}</text>
-    {sub && <text x={0} y={170} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={sub.length > 16 ? Math.max(36, 60 * 16 / sub.length) : 60} fill="#ff6a5a" letterSpacing={4}>{sub}</text>}
+    {sub && <text x={0} y={170} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={Math.min(60, 830 / sub.length)} fill="#ff6a5a" letterSpacing={1}>{sub}</text>}
   </g>
 );
 
