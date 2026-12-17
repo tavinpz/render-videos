@@ -1,0 +1,258 @@
+{
+ "intro0": {
+  "txt": "Twenty-five mysteries. Ten seconds each.",
+  "dur": 2.59
+ },
+ "intro1": {
+  "txt": "And one of these suspects is coming back.",
+  "dur": 2.242
+ },
+ "q01": {
+  "txt": "Four explorers, frozen for a hundred years. One of them is still alive. Who?",
+  "dur": 5.319
+ },
+ "r01": {
+  "txt": "B. Look at the ice in front of his mouth. It's foggy. Frozen people don't breathe, so get a hair dryer.",
+  "dur": 6.825
+ },
+ "q02": {
+  "txt": "Four guests at the old hotel. One of them checked in a hundred years ago. Who's the ghost?",
+  "dur": 5.95
+ },
+ "r02": {
+  "txt": "D. Three guests have shadows, and feet. She's got neither. She's also the only one who never complains about the room.",
+  "dur": 7.788
+ },
+ "q03": {
+  "txt": "The soup turned green. One of these four cooks did it. Who?",
+  "dur": 3.51
+ },
+ "r03": {
+  "txt": "A. Chefs don't wear velvet gloves, and that bottle is the same green as the soup. Remember the white streak in her hair.",
+  "dur": 7.714
+ },
+ "q04": {
+  "txt": "It's noon, and one of these people is having a very bad day. Who's the vampire?",
+  "dur": 5.01
+ },
+ "r04": {
+  "txt": "C. Black umbrella, two fangs, and his hand is smoking. Sunscreen is not going to fix that.",
+  "dur": 6.421
+ },
+ "q05": {
+  "txt": "Four people at the bus stop. One of them climbed out of the ground this morning. Who?",
+  "dur": 5.259
+ },
+ "r05": {
+  "txt": "B. Green hands, one shoe, and there's grass growing on his shoulders. To be fair, half the bus looks like that on Mondays.",
+  "dur": 8.068
+ },
+ "q06": {
+  "txt": "Someone escaped from prison an hour ago. He's in this line. Who?",
+  "dur": 4.179
+ },
+ "r06": {
+  "txt": "D. The coat is nice. But the striped pants are from last season, and there's still a chain on his ankle.",
+  "dur": 7.0
+ },
+ "q07": {
+  "txt": "There was a robbery across the street. One of these neighbors saw it all. Who?",
+  "dur": 4.588
+ },
+ "r07": {
+  "txt": "A. Binoculars, a notebook, and a thermos. She's been watching that street since 1987.",
+  "dur": 7.16
+ },
+ "q08": {
+  "txt": "Last night was a full moon. One of these men doesn't remember it. Who's the werewolf?",
+  "dur": 5.489
+ },
+ "r08": {
+  "txt": "C. Ripped shirt, furry hands, and a feather in his mouth. Somebody should count the chickens.",
+  "dur": 5.942
+ },
+ "q09": {
+  "txt": "Two of them buried the treasure together. Which two?",
+  "dur": 2.856
+ },
+ "r09": {
+  "txt": "A and C. The matching raincoats are a coincidence. The mud from that hole is not.",
+  "dur": 5.476
+ },
+ "q10": {
+  "txt": "Two glasses were switched at dinner. Who did it?",
+  "dur": 2.715
+ },
+ "r10": {
+  "txt": "D. One hand behind her back, a glass in it, and blue drops on her glove. Don't drink anything she gives you.",
+  "dur": 6.725
+ },
+ "q11": {
+  "txt": "All four say they were never near the bank. One of them is lying. Who?",
+  "dur": 4.077
+ },
+ "r11": {
+  "txt": "B. He walked away so fast that he took the police tape with him.",
+  "dur": 3.913
+ },
+ "q12": {
+  "txt": "The letter was made with words cut out of magazines. Who made it?",
+  "dur": 3.885
+ },
+ "r12": {
+  "txt": "C. There are scissors in her pocket, and little pieces of paper all over her sweater.",
+  "dur": 5.23
+ },
+ "q13": {
+  "txt": "Four tough bikers. One of them is a cop. Who?",
+  "dur": 3.113
+ },
+ "r13": {
+  "txt": "A. Nice jacket, polished shoes, and a gold badge on his belt. He's going to have a difficult night.",
+  "dur": 6.672
+ },
+ "q14": {
+  "txt": "The getaway car won't start. One of the gang did it on purpose. Who?",
+  "dur": 4.556
+ },
+ "r14": {
+  "txt": "D. Elegant coat, greasy hands, and a wrench in her purse. She was never planning to share the money.",
+  "dur": 6.512
+ },
+ "q15": {
+  "txt": "The old man's will was written yesterday. But he was asleep. Who forged it?",
+  "dur": 4.737
+ },
+ "r15": {
+  "txt": "B. Ink on his fingers, and the quill is still behind his ear. And guess who gets the house.",
+  "dur": 5.785
+ },
+ "q16": {
+  "txt": "There's a tunnel under the bank. One of these four dug it. Who?",
+  "dur": 3.57
+ },
+ "r16": {
+  "txt": "C. Nice suit. But he forgot to take off the headlamp, and there's a shovel in his briefcase.",
+  "dur": 5.636
+ },
+ "q17": {
+  "txt": "Four ladies at the market. One of them flew here. Who's the witch?",
+  "dur": 4.052
+ },
+ "r17": {
+  "txt": "B. A broom under her coat, a cat in her bag, and a frog on her shoulder. At least she saves money on gas.",
+  "dur": 7.282
+ },
+ "q18": {
+  "txt": "Four actors on the stage. Three are asleep, and one is only pretending. Who?",
+  "dur": 5.194
+ },
+ "r18": {
+  "txt": "A. Three mouths are open, and one is trying not to laugh. And that one eye has been watching you the whole time.",
+  "dur": 7.269
+ },
+ "d18": {
+  "txt": "Look at the eyes.",
+  "dur": 1.094
+ },
+ "q19": {
+  "txt": "Four survivors of a shipwreck. One of them was never on the boat. Who?",
+  "dur": 4.577
+ },
+ "r19": {
+  "txt": "D. Wet, wet, wet, and dry. His hair is perfect, and he's holding a car key. He drove here.",
+  "dur": 6.219
+ },
+ "d19": {
+  "txt": "Who is wet?",
+  "dur": 0.913
+ },
+ "q20": {
+  "txt": "Four neighbors at the barbecue. One of them isn't from this planet. Who?",
+  "dur": 4.432
+ },
+ "r20": {
+  "txt": "B. There's an antenna coming out of his cap, his neck is green, and he's drinking motor oil. Very polite, though.",
+  "dur": 7.261
+ },
+ "d20": {
+  "txt": "Look above his ears.",
+  "dur": 1.304
+ },
+ "q21": {
+  "txt": "The tea made everyone fall asleep. Well, almost everyone. Who did it?",
+  "dur": 4.573
+ },
+ "r21": {
+  "txt": "C. Three empty cups, and one full one. She knew exactly what was in the tea.",
+  "dur": 4.8
+ },
+ "d21": {
+  "txt": "Look at the cups.",
+  "dur": 1.049
+ },
+ "q22": {
+  "txt": "Lost in the desert for three days. One of them is lying. Who?",
+  "dur": 3.845
+ },
+ "r22": {
+  "txt": "A. Three days in the desert, and his ice cream hasn't melted. The hotel is right behind that dune.",
+  "dur": 6.837
+ },
+ "d22": {
+  "txt": "What is he holding?",
+  "dur": 1.197
+ },
+ "q23": {
+  "txt": "Four mummies, three thousand years old. Well, three of them. Which one is fake?",
+  "dur": 4.884
+ },
+ "r23": {
+  "txt": "D. Three thousand years old, and still chewing gum. And those bandages came from the bathroom.",
+  "dur": 6.07
+ },
+ "d23": {
+  "txt": "Look at the bandages.",
+  "dur": 1.338
+ },
+ "q24": {
+  "txt": "Four old portraits in the hallway. One of them is watching you. Which one?",
+  "dur": 4.577
+ },
+ "r24": {
+  "txt": "A. He's sweating, his hand is out of the frame, and he took a cookie. Paintings don't get hungry.",
+  "dur": 6.048
+ },
+ "d24": {
+  "txt": "Look at the frames.",
+  "dur": 1.117
+ },
+ "q25": {
+  "txt": "Final case. Someone wanted the Count gone, and tonight they came back to finish it. Who?",
+  "dur": 5.625
+ },
+ "r25": {
+  "txt": "C. It's the cook from case three. New uniform, same green gloves, same white streak, and she brought the bottle.",
+  "dur": 7.235
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. Don't trust anybody.",
+  "dur": 2.902
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Only one percent get all of these.",
+  "dur": 3.369
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember the green gloves?",
+  "dur": 2.56
+ },
+ "fim0": {
+  "txt": "So, did you survive?",
+  "dur": 1.349
+ },
+ "fim1": {
+  "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Write your score in the comments, and the case that got you. The next lineup is waiting right here.",
+  "dur": 16.095
+ }
+}
