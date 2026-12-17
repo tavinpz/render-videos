@@ -91,7 +91,7 @@ export const Pilz: React.FC<{ t: number; x?: number; y?: number; s?: number }> =
 
 // Cena: skyline inteira (com ou sem clarão, onda, nuvem, gás, neve). Ben pequeno na varanda se p.b
 export const SkyScene: React.FC<{ f: number; t0: number; boca: number; p: any; humor: Humor }> = ({ f, t0, boca, p, humor }) => {
-  const t = f - t0, ceu = p.ceu || 'tag';
+  const t = f - t0, aus = p.aus !== undefined && t > p.aus * 30, ceu = aus ? 'dunkel' : p.ceu || 'tag';
   const bl = p.blitz ? interpolate(t, [0, 3, 40, 130], [0, 1, 0.9, 0], cl) : 0;
   const onda = p.welle ? interpolate(t, [0, 120], [0, 1], cl) : 0;
   return (
