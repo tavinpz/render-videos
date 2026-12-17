@@ -1,0 +1,756 @@
+{
+ "id": "ll013-husband",
+ "titulo": "Who Is Her Real Husband? 23 Riddles, 10 Seconds Each",
+ "intro": [
+  {
+   "txt": "Twenty-three love riddles. Ten seconds each.",
+   "tela": "23 RIDDLES"
+  },
+  {
+   "txt": "And one of these men is going to fool you twice.",
+   "tela": "10 SECONDS EACH"
+  }
+ ],
+ "intro_sub": "ONE OF THEM FOOLS YOU TWICE",
+ "estilo": "Generate an image. Colorful 2D cartoon illustration for a detective riddle video, clean bold black outlines, soft cel shading, warm detailed background with texture, bright saturated colors, 16:9 widescreen. The four numbered people stand in one row facing the camera, evenly spaced, full body visible from head to shoes, nobody overlapping, some background space above their heads. Exactly the people described and nobody else. The special details described must be large and clearly visible. Absolutely no text, letters, numbers or labels in the image. Scene: ",
+ "casos": [
+  {
+   "n": 1,
+   "nivel": "EASY",
+   "q": "WHO IS HER REAL",
+   "kw": "HUSBAND?",
+   "resp": "C",
+   "fala_q": "She just landed. Four men say they're her husband. Only one is telling the truth. Who?",
+   "cena": "An airport arrivals hall. On the far left a woman with a yellow suitcase arrives, confused. Four men side by side, each holding a bouquet of flowers. 1st: grey suit. 2nd: red sweater. 3rd: green jacket, holding the leash of a happy corgi dog that is jumping toward the woman. 4th: leather jacket.",
+   "pista": "The dog knows her.",
+   "fala_r": "C. Anybody can buy flowers. But the dog is already jumping, because he knows exactly who she is.",
+   "carimbo": "HUSBAND",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "nivel": "EASY",
+   "q": "WHO IS",
+   "kw": "CHEATING?",
+   "resp": "A",
+   "fala_q": "Four husbands came home late from work. One of them wasn't at work. Who?",
+   "cena": "A house entrance hall at night. Four men in white shirts and ties side by side. 1st: a clear red lipstick kiss mark on his white shirt collar, nervous smile. 2nd: holds a laptop bag. 3rd: holds a stack of papers. 4th: holds a lunch box.",
+   "pista": "Lipstick on his collar.",
+   "fala_r": "A. There's a red lipstick kiss on his collar. That's not how meetings end.",
+   "carimbo": "BUSTED",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "nivel": "EASY",
+   "q": "WHO IS THE FAKE",
+   "kw": "CAPTAIN?",
+   "resp": "B",
+   "fala_q": "Four men at the marina. All of them say they own a yacht. Who's lying?",
+   "cena": "A marina with yachts. Four men side by side. 1st: tanned man with a coil of rope on his shoulder. 2nd: a man with a big bushy orange beard and a tiny gold hoop earring, a white captain hat with a price tag hanging from it, wearing an inflatable yellow duck swim ring around his waist. 3rd: man with deck shoes and boat keys. 4th: man holding a nautical map and compass.",
+   "pista": "A price tag and a duck float.",
+   "fala_r": "B. The hat still has the price tag, and captains don't usually wear a duck. Remember that orange beard.",
+   "carimbo": "FAKE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "nivel": "EASY",
+   "q": "WHO IS ABOUT TO",
+   "kw": "PROPOSE?",
+   "resp": "D",
+   "fala_q": "Dinner for two, four times. One of these men is about to propose. Who?",
+   "cena": "A romantic restaurant with candles. Four men in jackets side by side. 1st: reads a menu. 2nd: checks his phone. 3rd: drinks water. 4th: sweating heavily, hiding a small open ring box with a sparkling ring behind his back, the box visible to us.",
+   "pista": "A ring box behind his back.",
+   "fala_r": "D. He's sweating, his hands are shaking, and there's a ring box behind his back. Good luck, buddy.",
+   "carimbo": "PROPOSING",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "nivel": "EASY",
+   "q": "WHO SENT THE",
+   "kw": "ROSES?",
+   "resp": "B",
+   "fala_q": "Someone left roses on her desk, with no name. Who was it?",
+   "cena": "An office. On the far left a desk with a huge bouquet of red roses. Four office men side by side. 1st: holds a mug. 2nd: band-aids on his fingers, red rose petals stuck on his sleeve and shoulder, blushing. 3rd: holds a stapler. 4th: holds a notebook.",
+   "pista": "Petals on his sleeve, thorns in his fingers.",
+   "fala_r": "B. Petals on his sleeve, and band-aids on every finger. Roses fight back.",
+   "carimbo": "ROMANTIC",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "nivel": "EASY",
+   "q": "WHO FORGOT THE",
+   "kw": "ANNIVERSARY?",
+   "resp": "C",
+   "fala_q": "Four husbands, four anniversaries. One of them forgot. Who?",
+   "cena": "The front porch of a house. Four men side by side. 1st: holds red roses. 2nd: holds a heart-shaped chocolate box. 3rd: panicked face, holding a traffic cone with a ribbon bow tied around it as a gift. 4th: holds a wrapped present and balloons.",
+   "pista": "He's giving her a traffic cone.",
+   "fala_r": "C. Roses, chocolates, a present, and a traffic cone with a bow. He remembered four minutes ago.",
+   "carimbo": "FORGOT",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "nivel": "EASY",
+   "q": "WHO IS ON A FIRST",
+   "kw": "DATE?",
+   "resp": "A",
+   "fala_q": "Four guys at the cafe. One of them is on a first date. Who?",
+   "cena": "A cute cafe. Four young men side by side. 1st: brand new shirt with the store tag still hanging from the sleeve, hair shiny with too much gel, holding one flower, very nervous smile. 2nd: relaxed, old T-shirt, reading. 3rd: yawning in a hoodie. 4th: works on a laptop.",
+   "pista": "New shirt with the tag still on.",
+   "fala_r": "A. New shirt with the tag still on, half a jar of hair gel, and one flower. Somebody please tell him about the tag.",
+   "carimbo": "FIRST DATE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "nivel": "EASY",
+   "q": "WHO IS THE",
+   "kw": "GROOM?",
+   "resp": "D",
+   "fala_q": "Four men in black tie. Only one is getting married today. Who's the groom?",
+   "cena": "A wedding venue garden. On the far left a bride holds a bouquet of BLUE flowers. Four men in identical black tuxedos side by side. 1st, 2nd and 3rd: each has a small RED flower on his lapel. 4th: has a BLUE flower on his lapel, the same as the bride's bouquet.",
+   "pista": "Blue flower, like her bouquet.",
+   "fala_r": "D. Three red flowers, and one blue one. Her bouquet is blue too. That's the groom.",
+   "carimbo": "GROOM",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "nivel": "HARD",
+   "q": "WHICH TWO ARE A",
+   "kw": "COUPLE?",
+   "resp": "A",
+   "fala_q": "Four strangers at the bus stop. But two of them are secretly a couple. Which two?",
+   "cena": "A bus stop. Four young adults side by side, full body. 1st: a woman in a black coat wearing bright pink socks with big red hearts, pants rolled up so the socks are clearly visible. 2nd: a man with grey socks, standing close to the 3rd. 3rd: a man in a brown jacket wearing the same bright pink socks with big red hearts, clearly visible. 4th: a woman with white socks.",
+   "pista": "The same heart socks.",
+   "fala_r": "A and C. They're pretending they don't know each other. But nobody buys those socks alone.",
+   "carimbo": "COUPLE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "resp2": "C"
+  },
+  {
+   "n": 10,
+   "nivel": "HARD",
+   "q": "WHO SLEPT ON THE",
+   "kw": "COUCH?",
+   "resp": "B",
+   "fala_q": "Four husbands on the train to work. One had a fight and slept on the couch. Who?",
+   "cena": "Inside a commuter train. Four men in suits standing side by side. 1st, 3rd and 4th: neat ironed suits, fresh faces. 2nd: very wrinkled suit, hair sticking up, hand on his sore neck, a small sofa cushion still stuck under his arm.",
+   "pista": "Wrinkled suit, sore neck and a cushion.",
+   "fala_r": "B. Wrinkled suit, a sore neck, and he brought the cushion with him. He should say sorry.",
+   "carimbo": "THE COUCH",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "nivel": "HARD",
+   "q": "WHO IS THE",
+   "kw": "EX?",
+   "resp": "C",
+   "fala_q": "One of these wedding guests used to date the groom. Who?",
+   "cena": "An elegant wedding reception. Four women in party dresses side by side. 1st: green dress, smiling. 2nd: blue dress, smiling with champagne. 3rd: a woman in a white wedding-like dress, smeared mascara, holding a photo torn in two pieces. 4th: yellow dress, dancing.",
+   "pista": "White dress and a torn photo.",
+   "fala_r": "C. She wore white to somebody else's wedding, and she's holding a torn photo. Keep her away from the microphone.",
+   "carimbo": "THE EX",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "nivel": "HARD",
+   "q": "WHO IS HER SECRET",
+   "kw": "ADMIRER?",
+   "resp": "D",
+   "fala_q": "She found a love letter written in green ink. Who wrote it?",
+   "cena": "A school library. On the far left a girl holds an open letter with GREEN handwriting scribbles and a heart. Four boys side by side. 1st: blue pen behind his ear. 2nd: holds a red marker. 3rd: holds a pencil. 4th: fingers stained with GREEN ink, a leaking GREEN pen in his shirt pocket with a green stain.",
+   "pista": "Green ink on his fingers.",
+   "fala_r": "D. Green letter, green fingers, green pocket. He should have used a pencil.",
+   "carimbo": "ADMIRER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "nivel": "HARD",
+   "q": "WHO IS ALREADY",
+   "kw": "MARRIED?",
+   "resp": "A",
+   "fala_q": "Speed dating night. One of these men already has a wife. Who?",
+   "cena": "A bar with fairy lights. Four men sitting side by side on stools. 1st: charming smile, an open shirt collar showing a gold WEDDING RING hanging on a chain around his neck. 2nd: holds a cocktail. 3rd: bow tie. 4th: holds a rose.",
+   "pista": "A wedding ring on his necklace.",
+   "fala_r": "A. He took the ring off his finger and put it on a necklace. Not his smartest idea.",
+   "carimbo": "MARRIED",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "nivel": "HARD",
+   "q": "WHO IS THE WEDDING",
+   "kw": "CRASHER?",
+   "resp": "C",
+   "fala_q": "Four guests at the buffet. One of them was never invited. Who?",
+   "cena": "A wedding buffet with a big cake. Four guests side by side. 1st: elegant woman in a red dress. 2nd: man in a tuxedo. 3rd: man with a tuxedo jacket over swim shorts and flip-flops, stuffing food into a backpack full of shrimp and cake. 4th: elegant lady with a hat.",
+   "pista": "Swim shorts and a backpack full of shrimp.",
+   "fala_r": "C. Tuxedo on top, swim shorts below, and a backpack full of shrimp. He came from the beach next door.",
+   "carimbo": "CRASHER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "nivel": "HARD",
+   "q": "WHO JUST GOT",
+   "kw": "DUMPED?",
+   "resp": "B",
+   "fala_q": "Four people in the park. One of them just got dumped. Who?",
+   "cena": "A city park with autumn trees. Four young adults sitting side by side on a long bench. 1st: eats a sandwich. 2nd: red teary eyes, hugging a big tub of ice cream with a spoon, a cardboard box with a teddy bear and a plant next to the feet. 3rd: listens to music smiling. 4th: feeds a pigeon.",
+   "pista": "Ice cream, tears and a box of stuff.",
+   "fala_r": "B. A tub of ice cream, red eyes, and a box with a teddy bear inside. Somebody give this person a hug.",
+   "carimbo": "DUMPED",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "nivel": "HARD",
+   "q": "WHO SANG UNDER HER",
+   "kw": "WINDOW?",
+   "resp": "D",
+   "fala_q": "Someone was singing under her window at two in the morning. Who?",
+   "cena": "A street at night below a balcony with flower pots. Four men side by side. 1st: walks with a newspaper. 2nd: holds a bag of groceries. 3rd: holds a flashlight. 4th: soil and a broken flower pot piece on his head, a flower in his hair, holding a guitar with broken strings.",
+   "pista": "A flower pot landed on his head.",
+   "fala_r": "D. A guitar, and a flower pot on his head. I don't think she liked the song.",
+   "carimbo": "SINGER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE BEST",
+   "kw": "MAN?",
+   "resp": "B",
+   "fala_q": "The wedding starts in five minutes. Which of these four is the best man?",
+   "cena": "A church entrance. Four men in identical navy suits side by side. 1st: hands in pockets. 2nd: holds a small white pillow with two gold rings on it, and a crumpled paper speech sticks out of his jacket pocket. 3rd: checks his watch. 4th: fixes his tie.",
+   "pista": "He's holding the rings.",
+   "fala_r": "B. He's got the two rings on the pillow, and a speech in his pocket. The speech is too long.",
+   "carimbo": "BEST MAN",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "dica": "Look at their hands."
+  },
+  {
+   "n": 18,
+   "nivel": "GENIUS",
+   "q": "WHO IS MEETING HER",
+   "kw": "PARENTS?",
+   "resp": "A",
+   "fala_q": "One of these men is about to meet her parents for the first time. Who?",
+   "cena": "In front of a suburban house door. Four men side by side. 1st: overdressed, sweating, holding a homemade pie, with lots of tiny ink notes scribbled on the palm of his raised hand. 2nd: a delivery man with a box. 3rd: a jogger. 4th: a gardener with a rake.",
+   "pista": "Cheat notes on his hand.",
+   "fala_r": "A. He's brought a pie, and he wrote notes on his hand. Dad's name, mom's name, don't mention the motorcycle.",
+   "carimbo": "NERVOUS",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "dica": "Look at his hand."
+  },
+  {
+   "n": 19,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE REAL",
+   "kw": "WIFE?",
+   "resp": "C",
+   "fala_q": "The millionaire is missing, and four women say they're the wife in the painting. Who's real?",
+   "cena": "A mansion hall. Large oil painting on the wall at far left showing a woman with black hair, a red dress and a pair of big GREEN TRIANGLE emerald earrings. Four women side by side. 1st: blonde, blue dress, pearl earrings. 2nd: black hair, exactly the same red dress as the painting, but round golden earrings. 3rd: short grey hair, plain brown coat, wearing the same big GREEN TRIANGLE emerald earrings. 4th: black hair, purple dress, no earrings.",
+   "pista": "The earrings from the painting.",
+   "fala_r": "C. B copied the dress and the hair. But the painting is old, and hair turns gray. The emerald earrings are the real ones.",
+   "carimbo": "REAL WIFE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "dica": "Not the dress."
+  },
+  {
+   "n": 20,
+   "nivel": "GENIUS",
+   "q": "WHO KISSED",
+   "kw": "HIM?",
+   "resp": "D",
+   "fala_q": "He has a purple kiss on his cheek, and no idea who did it. Who was it?",
+   "cena": "A party with confetti. On the far left a confused man with a clear PURPLE lipstick kiss mark on his cheek. Four women side by side. 1st: red lipstick. 2nd: pink lipstick. 3rd: orange lipstick. 4th: no lipstick, looking away innocently, holding behind her back a tissue with a PURPLE lipstick stain, tissue visible to us.",
+   "pista": "Purple lipstick on the tissue.",
+   "fala_r": "D. She wiped it off. But the tissue behind her back is still purple.",
+   "carimbo": "KISSER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "dica": "Someone cleaned up."
+  },
+  {
+   "n": 21,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE RUNAWAY",
+   "kw": "BRIDE?",
+   "resp": "B",
+   "fala_q": "Four brides. One of them is going to run in the next ten minutes. Who?",
+   "cena": "A bridal dressing room. Four brides in long white dresses side by side, dresses lifted slightly so shoes are visible. 1st: white high heels. 2nd: bright red RUNNING SHOES under her dress, a backpack on her shoulder and a bus ticket in her hand. 3rd: white ballet flats. 4th: silver high heels.",
+   "pista": "Running shoes under the dress.",
+   "fala_r": "B. Running shoes, a backpack, and a bus ticket. Somebody should tell the groom.",
+   "carimbo": "RUNNING",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "dica": "Look at their feet."
+  },
+  {
+   "n": 22,
+   "nivel": "GENIUS",
+   "q": "WHO RUINED THE",
+   "kw": "DRESS?",
+   "resp": "A",
+   "fala_q": "There's red wine all over the wedding dress. Who spilled it?",
+   "cena": "A wedding party. On the far left a shocked bride with a big red wine stain on her white dress. Four guests side by side. 1st: a lady in white gloves with red wine splashes on the gloves, holding an EMPTY wine glass tilted, guilty face. 2nd: holds a full glass of red wine. 3rd: holds a full glass of red wine. 4th: holds a full glass of red wine.",
+   "pista": "Her glass is the only empty one.",
+   "fala_r": "A. Four glasses of red wine, and only one is empty. There are splashes on her gloves too.",
+   "carimbo": "SPILLED IT",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "dica": "Count the wine."
+  },
+  {
+   "n": 23,
+   "nivel": "FINAL",
+   "q": "WHO STOLE THE WEDDING",
+   "kw": "RINGS?",
+   "resp": "D",
+   "fala_q": "Final case. The wedding rings are gone. One of these waiters took them. Who?",
+   "cena": "A wedding hall. On the far left an empty white ring pillow on a table. Four waiters in identical black vests side by side. 1st: thin young man, clean-shaven. 2nd: woman with a ponytail. 3rd: older man with grey hair. 4th: a man with a big bushy orange beard and a tiny gold hoop earring, two gold wedding rings tangled in his orange beard, holding a silver tray, nervous.",
+   "pista": "The fake captain from case 3. Rings in his beard.",
+   "fala_r": "D. It's the fake captain from case three. New uniform, same orange beard, and the rings are hiding in it.",
+   "carimbo": "THIEF",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "callback": 3
+  }
+ ],
+ "intro_cenas": [
+  1,
+  9,
+  18,
+  6,
+  21,
+  12
+ ],
+ "ranks": [
+  [
+   "0 - 8",
+   "ROOKIE"
+  ],
+  [
+   "9 - 15",
+   "DETECTIVE"
+  ],
+  [
+   "16 - 22",
+   "INSPECTOR"
+  ],
+  [
+   "23/23",
+   "LEGEND"
+  ]
+ ],
+ "fim": [
+  {
+   "txt": "So, how many did you get?",
+   "tela": "HOW MANY DID YOU GET?"
+  },
+  {
+   "txt": "Zero to eight, rookie. Nine to fifteen, detective. Sixteen to twenty-two, inspector. And twenty-three out of twenty-three, you're a legend. Write your score in the comments, and the case where you picked the wrong husband. The next lineup is waiting right here."
+  }
+ ],
+ "niveis": {
+  "HARD": "Hard cases now. Love makes people do strange things.",
+  "GENIUS": "Genius level. Only one percent get all of these.",
+  "FINAL": "Final case. Remember the man with the duck?"
+ }
+}
