@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { createContext, useContext } from 'react';
 import { interpolate, random } from 'remotion';
 import { AB, W, H, CHAO, ip } from './Objetos';
 import { Ben, Humor } from './Teste';
@@ -21,21 +21,40 @@ const CEU: Record<string, Ceu> = {
   gas: { a: '#6a6a2c', b: '#c7bb55', pred: '#7b7638', pred2: '#5a5629', jan: '#8f893f' },
 };
 
+export const DorfCtx = createContext(false);
+// Cidade pequena: casas com telhado, igreja, morros
+const Dorf: React.FC<{ f: number; c: Ceu; y: number; licht: number; schnee: number; ceu: string }> = ({ f, c, y, licht, schnee, ceu }) => {
+  const hell = ceu === 'schnee' || ceu === 'tag';
+  return (
+    <g>
+      {[0, 1, 2, 3].map((i) => <path key={i} d={`M${-300 + i * 560} ${y + 40} Q${80 + i * 560} ${y - 250 - (i % 2) * 70} ${460 + i * 560} ${y + 40} Z`} fill={hell ? '#cfdae4' : c.pred} />)}
+      {Array.from({ length: 40 }).map((_, i) => { const x = i * 50 - 20, h = 50 + r(`tr${i}`) * 60; return <path key={i} d={`M${x - 20} ${y - 10} L${x} ${y - 10 - h} L${x + 20} ${y - 10} Z`} fill={hell ? '#6f8791' : c.pred2} />; })}
+      <g transform={`translate(1330 ${y + 30})`}><rect x={-36} y={-230} width={72} height={240} fill={hell ? '#b9a48c' : c.pred2} /><path d="M-48 -230 L0 -380 L48 -230 Z" fill={hell ? '#5c6f78' : c.pred} />{schnee > 0 && <path d="M-30 -286 L0 -380 L30 -286 Z" fill="#f4f8fb" opacity={0.9} />}<circle cx={0} cy={-180} r={18} fill={hell ? '#f3ead8' : c.pred} /></g>
+      {Array.from({ length: 10 }).map((_, i) => {
+        const x = i * 205 - 30 + r(`hx${i}`) * 40, w = 150 + r(`hw${i}`) * 34, h = 96 + r(`hh${i}`) * 34, yy = y + 62 + (i % 2) * 22, wand = hell ? ['#d9c7a8', '#c9b7b0', '#b9c4bd', '#d3b59a'][i % 4] : c.pred2;
+        return <g key={`h${i}`}><rect x={x} y={yy - h} width={w} height={h + 60} fill={wand} /><path d={`M${x - 16} ${yy - h} L${x + w / 2} ${yy - h - 84} L${x + w + 16} ${yy - h} Z`} fill={hell ? '#8c4a3a' : '#0b121d'} />{schnee > 0 && <path d={`M${x - 20} ${yy - h + 4} L${x + w / 2} ${yy - h - 94} L${x + w + 20} ${yy - h + 4} L${x + w - 8} ${yy - h - 12} L${x + w / 2} ${yy - h - 62} L${x + 8} ${yy - h - 12} Z`} fill="#f4f8fb" opacity={hell ? 1 : 0.8} />}
+          {[0.2, 0.6].map((q) => <rect key={q} x={x + w * q} y={yy - h + 28} width={32} height={36} fill={licht > 0 ? '#ffd98a' : hell ? '#5f7686' : '#0d1626'} opacity={licht > 0 ? 0.95 + 0.05 * Math.sin(f / 9 + i) : 0.9} />)}</g>;
+      })}
+    </g>
+  );
+};
+
 // Skyline própria: prédios genéricos, uma torre fina ao fundo
 export const Skyline: React.FC<{ f: number; ceu: string; y?: number; licht?: number; schnee?: number; nt?: boolean }> = ({ f, ceu, y = 700, licht = 1, schnee = 0, nt }) => {
-  const c = CEU[ceu] || CEU.tag;
+  const c = CEU[ceu] || CEU.tag; const dorf = useContext(DorfCtx);
   return (
     <g>
       <defs><linearGradient id={`ceu_${ceu}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={c.a} /><stop offset="1" stopColor={c.b} /></linearGradient></defs>
       <rect x={-200} y={-200} width={W + 400} height={H + 400} fill={`url(#ceu_${ceu})`} />
       {(ceu === 'nacht' || ceu === 'dunkel') && Array.from({ length: 60 }).map((_, i) => <circle key={i} cx={r(`st${i}`) * W} cy={r(`su${i}`) * 420} r={1.4 + r(`sr${i}`) * 1.8} fill="#fff" opacity={(ceu === 'dunkel' ? 0.9 : 0.45) * (0.6 + 0.4 * Math.sin(f / 20 + i))} />)}
       {ceu === 'tag' && [0, 1, 2].map((i) => <g key={i} transform={`translate(${((i * 760 + f * 0.5) % (W + 500)) - 250} ${120 + i * 70})`} opacity={0.8}><ellipse rx={150} ry={34} fill="#fff" /><ellipse cx={-50} cy={-24} rx={70} ry={38} fill="#fff" /><ellipse cx={40} cy={-30} rx={84} ry={44} fill="#fff" /></g>)}
-      {Array.from({ length: 22 }).map((_, i) => {
+      {dorf && <Dorf f={f} c={c} y={y} licht={licht} schnee={schnee} ceu={ceu} />}
+      {!dorf && Array.from({ length: 22 }).map((_, i) => {
         const w = 70 + r(`aw${i}`) * 70, h = 120 + r(`ah${i}`) * 190, x = i * 92 - 40;
         return <g key={`a${i}`}><rect x={x} y={y - h} width={w} height={h + 400} fill={c.pred} />{schnee > 0 && <rect x={x - 4} y={y - h - 14 * schnee} width={w + 8} height={16 * schnee} rx={7} fill="#f4f8fb" />}</g>;
       })}
-      {!nt && <g><rect x={1356} y={y - 520} width={12} height={540} fill={c.pred} /><circle cx={1362} cy={y - 380} r={28} fill={c.pred} /><rect x={1359} y={y - 640} width={6} height={130} fill={c.pred} />{ceu === 'nacht' && licht > 0 && <circle cx={1362} cy={y - 636} r={6} fill="#ff4a36" opacity={0.5 + 0.5 * Math.sin(f / 8)} />}</g>}
-      {Array.from({ length: 13 }).map((_, i) => {
+      {!nt && !dorf && <g><rect x={1356} y={y - 520} width={12} height={540} fill={c.pred} /><circle cx={1362} cy={y - 380} r={28} fill={c.pred} /><rect x={1359} y={y - 640} width={6} height={130} fill={c.pred} />{ceu === 'nacht' && licht > 0 && <circle cx={1362} cy={y - 636} r={6} fill="#ff4a36" opacity={0.5 + 0.5 * Math.sin(f / 8)} />}</g>}
+      {!dorf && Array.from({ length: 13 }).map((_, i) => {
         const w = 130 + r(`bw${i}`) * 60, h = 70 + r(`bh${i}`) * 170, x = i * 158 - 60;
         return (
           <g key={`b${i}`}>

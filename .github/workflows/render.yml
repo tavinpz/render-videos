@@ -70,7 +70,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 20, cache: npm }
       - run: npm ci --no-audit --no-fund
-      - run: npx remotion browser ensure
+      - run: for i in 1 2 3 4 5; do npx remotion browser ensure && exit 0; echo "tentativa $i falhou"; sleep 20; done; exit 1
       - name: render ${{ matrix.parte.ini }}-${{ matrix.parte.fim }}
         run: |
           npx remotion render src/index.ts ${{ needs.plano.outputs.comp }} saida.mp4 --props='${{ needs.plano.outputs.props }}' \

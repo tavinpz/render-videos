@@ -4,8 +4,9 @@ import './fontes';
 import { Ben, Sala, Defs, Lata, Humor, KaltCtx, AmbCtx } from './Teste';
 import { Bahn, AutoFront, Auspuff, Tank, Neve } from './Auto';
 import { Thermo, Grill, Handy, Zahl, Blut } from './Kalt';
+import { DINGE } from './Dinge';
 import { Fig, Menge, Wagen } from './Leute';
-import { SkyScene, Karte, Bruch } from './Stadt';
+import { SkyScene, Karte, Bruch, DorfCtx } from './Stadt';
 import { Kurve, Schichten, Jod, Haus, Warn } from './Atom';
 import {
   W, H, CHAO, AB, GIZ, ip, pop, Etq, Nao, ISol, Prateleira, Barris, Caixote, Kurbel, Lousa, Quadro, Certo, Visor, Cama,
@@ -105,7 +106,7 @@ export const Obj: React.FC<{ o?: string; f: number; t0: number; p: any }> = ({ o
     case 'haus': return <G y={700}><Haus x={X} y={600} s={0.78} f={f} staub={p.staub ?? 0} /></G>;
     case 'tank': return <G y={460}><Tank x={X} y={480} s={1.2} pct={p.pct ?? 0.5} val={p.val} /></G>;
     case 'warn': return <G y={460}><Warn x={X} y={470} s={0.95} f={f} t1={p.w1} t2={p.w2} /></G>;
-    default: return null;
+    default: return o && DINGE[o] ? <G>{DINGE[o](f, p)}</G> : null;
   }
 };
 
@@ -128,7 +129,7 @@ const CENAS: Record<string, (c: Ctx) => React.ReactNode> = {
     const qs: number[] | undefined = p.q;
     return (
       <Sala>
-        <Quadro x={1180} y={430} w={900} h={170 + it.length * 112} titulo={p.tt} s={pop(f, tc + 2, 12)}>
+        <Quadro x={1180} y={p.selo ? 485 : 430} w={900} h={170 + it.length * 112} titulo={p.tt} s={pop(f, tc + 2, 12)}>
           {it.map((t, i) => {
             const s = qs ? (k > 0 ? 1 : pop(f, q(qs[i] ?? 1))) : i <= k ? pop(f, i === 0 ? t0 + 10 : -99) : 0;
             const sim = t.startsWith('+'), nao = t.startsWith('-');
@@ -260,7 +261,7 @@ const CENAS: Record<string, (c: Ctx) => React.ReactNode> = {
   sky: ({ f, t0, boca, p }) => <g><SkyScene f={f} t0={t0} boca={boca} p={p} humor={HUM[p.h] || 'medo'} /><Rot x={p.tx ?? 1320} y={p.ty ?? 250} t={p.t} tc={p.tc} s={pop(f, t0 + 12)} /></g>,
   // Ben + figurantes. p.w = [[tipo, x, humor, braço?, fala?], ...]; p.menge = multidão ao fundo; p.lauf = correndo com o carrinho
   duo: ({ f, t0, boca, p }) => {
-    const [luz, frio] = luzDe(p.n); const anda = p.lauf ? f * 0.5 : undefined; const bx = p.x ?? 560;
+    const [luz, frio] = luzDe(p.n); const anda = p.lauf ? f * 0.5 : p.lauf2 ? f * 0.36 : undefined; const bx = p.x ?? 560;
     const cena = <g>{p.menge && <Menge n={p.menge} h={p.mh} kalt={!!p.mk} />}
       {(p.wer || []).map((w: any[], i: number) => <Fig key={i} typ={w[0]} x={w[1]} y={910 + (w[5] ?? 0)} k={1.06 * (p.kk ?? 1)} h={w[2]} arm={w[3] ?? 0} ol={w[1] > bx ? -0.8 : 0.8} fala={w[4] ? boca : 0} sitzt={w[6] === 1} kalt={!!p.mk} seed={i + 3} />)}
       {p.lauf && <g transform={`translate(0 ${Math.sin(f * 0.9) * 5})`}><Fig typ="omav" x={bx + 330} y={830} k={0.95} h="m" sitzt ol={0.6} /><Wagen x={bx + 320} y={915} f={f} k={1.1} /></g>}
@@ -382,7 +383,7 @@ export const BunkerEp: React.FC<{ tempos: any }> = ({ tempos }) => {
       <AbsoluteFill style={{ opacity: entra * sai }}>
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
           <Defs />
-          <AmbCtx.Provider value={amb}><KaltCtx.Provider value={kalt}><g transform={`translate(${foco[0] + dx} ${foco[1] + dy}) scale(${z}) translate(${-foco[0]} ${-foco[1]})`}>{cena({ f, t0, tc: tCorte, k: li - di, q, boca, p: dose || tmp ? { ...p, selo: 1 } : p })}</g></KaltCtx.Provider></AmbCtx.Provider>
+          <DorfCtx.Provider value={!!tempos.dorf}><AmbCtx.Provider value={amb}><KaltCtx.Provider value={kalt}><g transform={`translate(${foco[0] + dx} ${foco[1] + dy}) scale(${z}) translate(${-foco[0]} ${-foco[1]})`}>{cena({ f, t0, tc: tCorte, k: li - di, q, boca, p: dose || tmp ? { ...p, selo: 1 } : p })}</g></KaltCtx.Provider></AmbCtx.Provider></DorfCtx.Provider>
         </svg>
       </AbsoluteFill>
       <AbsoluteFill style={{ opacity: sai }}><svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}><Placa n={dia} rot={rot} />{dose && <Dose t={dose} />}{tmp && <Temp t={tmp} />}</svg></AbsoluteFill>

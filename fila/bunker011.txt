@@ -1,4 +1,4 @@
 20
 BunkerEp bunker/v11
 hq 600
-# Ben ep11 Atombombe Berlin 12 km (17/12/2026)
+# Ben ep11 Atombombe Berlin 12 km (17/12/2026) r2
