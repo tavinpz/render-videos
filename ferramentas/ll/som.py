@@ -1,6 +1,6 @@
 """Mixagem do Liar Lineup com som REAL (Mixkit, licença livre para YouTube). Os arquivos NÃO vão para o repositório (público):
 ficam em $LL_SONS (padrão /home/claude/sons) como sfx_<id>.wav|mp3 e mus_<id>.mp3. Só a mixagem pronta (mix.m4a) sobe.
-Faixas: 2 Comical, 595 Secret Garden, 9 Kidding Around, 613 Sicilian Coffee, 644 Upbeat Jazz, 615 Tapis, 188 Echoes."""
+Faixas limpas no Content ID (testado em 17/12): 2 Comical, 615 Tapis, 188 Echoes. NÃO usar 595 Secret Garden (reivindicada por "You Called Me", Pepi/RouteNote). Sem teste: 9, 613, 644."""
 import os, glob, subprocess, numpy as np, soundfile as sf
 SR = 48000; DIR = os.environ.get("LL_SONS", "/home/claude/sons"); _c = {}
 def carrega(nome):
@@ -26,7 +26,7 @@ def mixar(d, R, tl, voz, dur, wav_load):
         a = wav_load(f"{d}/voz/{k}.wav"); i = int(t * SR); j = min(N, i + len(a)); V[i:j] += a[: j - i] * 0.95
     vr = float(np.sqrt(np.mean(V[np.abs(V) > 0.02] ** 2)))
     # trilha por nível, com cruzamento de 1,2 s; cada faixa nivelada pela própria RMS
-    mus = R.get("trilha", {"EASY": 2, "HARD": 595, "GENIUS": 615, "FINAL": 188}); bl = []
+    mus = R.get("trilha", {"EASY": 2, "HARD": 615, "GENIUS": 188, "FINAL": 615}); bl = []
     for s in tl:
         nv = s.get("nivel") or ({c["n"]: c["nivel"] for c in R["casos"]}.get(s.get("n")) if s["tipo"] == "caso" else ("EASY" if s["tipo"] == "intro" else "FIM"))
         if nv == "FIM": nv = "EASY"
