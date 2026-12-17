@@ -88,7 +88,7 @@ export const Defs: React.FC = () => (
 export const Sala: React.FC<{ luz?: number; frio?: number; frente?: React.ReactNode; children?: React.ReactNode }> = ({ luz = 1, frio = 0, frente, children }) => {
   const f = useCurrentFrame();
   const amb = useContext(AmbCtx);
-  if (/^(wohn|flur|ubahn|strasse)/.test(amb)) return (
+  if (/^(wohn|flur|ubahn|strasse|tunnel|stollen)/.test(amb)) return (
     <g>
       <Ort amb={amb} f={f} luz={luz} />
       {children}

@@ -16,12 +16,12 @@ export const Neve: React.FC<{ f: number; n?: number; vel?: number; op?: number }
 );
 
 // Céu noturno, faixa da autobahn, montes de neve, fila de carros e caminhões parados
-export const Bahn: React.FC<{ f: number; noite?: number; luzes?: number; quer?: boolean; helfer?: boolean; raeum?: number }> = ({ f, noite = 1, luzes = 1, quer, helfer, raeum = 0 }) => (
+export const Bahn: React.FC<{ f: number; noite?: number; luzes?: number; quer?: boolean; helfer?: boolean; raeum?: number; trocken?: boolean }> = ({ f, noite = 1, luzes = 1, quer, helfer, raeum = 0, trocken }) => (
   <g>
     <rect width={W} height={H} fill={noite ? '#0d1626' : '#8fa6bd'} />
-    <rect y={380} width={W} height={H - 380} fill={noite ? '#c9d4e0' : '#eef3f7'} />
+    <rect y={380} width={W} height={H - 380} fill={trocken ? (noite ? '#22302a' : '#7f9a6a') : noite ? '#c9d4e0' : '#eef3f7'} />
     {[0, 1, 2].map((i) => <path key={i} d={`M${-200 + i * 700} 400 Q${150 + i * 700} ${300 - i * 20} ${500 + i * 700} 400 Z`} fill={noite ? '#1a2638' : '#b9c8d6'} />)}
-    <path d={`M0 560 L${W} 470 L${W} 760 L0 980 Z`} fill={noite ? '#8e9aa8' : '#cfd8e1'} />
+    <path d={`M0 560 L${W} 470 L${W} 760 L0 980 Z`} fill={trocken ? (noite ? '#2c3236' : '#6b7377') : noite ? '#8e9aa8' : '#cfd8e1'} />
     <path d={`M0 760 L${W} 600`} stroke="#ffffff" strokeWidth={8} strokeDasharray="60 50" opacity={0.5} />
     {Array.from({ length: 7 }).map((_, i) => {
       const x = 1750 - i * 270, y = 520 + i * 42, s = 0.55 + i * 0.09;
@@ -30,9 +30,9 @@ export const Bahn: React.FC<{ f: number; noite?: number; luzes?: number; quer?: 
         <g key={i} transform={`translate(${x} ${y}) scale(${s})`}>
           {lkw ? <g><rect x={-260} y={-260} width={420} height={210} rx={10} fill="#d7dde3" stroke="#6b7884" strokeWidth={6} /><rect x={170} y={-200} width={120} height={150} rx={14} fill="#c2453a" /><rect x={200} y={-185} width={70} height={55} fill="#1d2a38" /></g>
             : <g><path d="M-170 -60 Q-160 -150 -60 -160 L80 -160 Q150 -150 170 -60 Z" fill={['#3b78c2', '#7a2f2f', '#4b5563', '#2f6f4f'][i % 4]} /><rect x={-190} y={-70} width={380} height={70} rx={18} fill={['#2f63a3', '#6a2626', '#3c444f', '#275d42'][i % 4]} /><rect x={-110} y={-150} width={190} height={70} rx={10} fill="#1d2a38" /></g>}
-          <path d={`M${lkw ? -270 : -190} ${lkw ? -258 : -150} Q0 ${lkw ? -300 : -200} ${lkw ? 300 : 190} ${lkw ? -258 : -150}`} fill="#f4f8fb" />
+          {!trocken && <path d={`M${lkw ? -270 : -190} ${lkw ? -258 : -150} Q0 ${lkw ? -300 : -200} ${lkw ? 300 : 190} ${lkw ? -258 : -150}`} fill="#f4f8fb" />}
           {[-120, 110].map((wx) => <circle key={wx} cx={wx} cy={0} r={34} fill="#1b1f24" />)}
-          <rect x={-200} y={-10} width={400} height={40} fill="#e7eef4" />
+          {!trocken && <rect x={-200} y={-10} width={400} height={40} fill="#e7eef4" />}
           {luzes > 0 && <g opacity={0.9 * luzes * (lkw ? 1 : 0.8 + 0.2 * Math.sin(f / 7 + i))}><circle cx={-180} cy={-40} r={12} fill="#ff3a2a" /><circle cx={170} cy={-40} r={12} fill="#ff3a2a" /></g>}
         </g>
       );
@@ -40,7 +40,7 @@ export const Bahn: React.FC<{ f: number; noite?: number; luzes?: number; quer?: 
     {quer && <g transform="translate(330 640) rotate(-18) scale(0.95)"><rect x={-320} y={-220} width={520} height={220} rx={10} fill="#e9edf1" stroke="#6b7884" strokeWidth={6} /><rect x={200} y={-170} width={140} height={170} rx={16} fill="#2f5fa3" /><text x={-60} y={-90} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={60} fill="#9aa6b2">SPEDITION</text></g>}
     {raeum > 0 && <g transform={`translate(${W + 300 - raeum * 900} 470)`}><rect x={-200} y={-200} width={360} height={200} rx={12} fill="#f08a1c" /><rect x={60} y={-170} width={90} height={70} fill="#1d2a38" /><path d="M-260 -10 L-200 -120 L-200 0 Z" fill="#c9cfd5" /><circle cx={-110} cy={0} r={40} fill="#1b1f24" /><circle cx={90} cy={0} r={40} fill="#1b1f24" />{f % 16 < 8 && <circle cx={0} cy={-215} r={20} fill="#ffb020" />}</g>}
     {helfer && <g transform="translate(980 760)"><circle cx={0} cy={-190} r={34} fill="#e2a877" /><rect x={-40} y={-156} width={80} height={130} rx={18} fill="#d63b2f" /><rect x={-40} y={-120} width={80} height={14} fill="#f4f4f4" /><rect x={50} y={-140} width={60} height={70} rx={8} fill="#c9a26a" /></g>}
-    <Neve f={f} n={110} />
+    {!trocken && <Neve f={f} n={110} />}
   </g>
 );
 

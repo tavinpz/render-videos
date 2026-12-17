@@ -89,6 +89,21 @@ export const Pilz: React.FC<{ t: number; x?: number; y?: number; s?: number }> =
   );
 };
 
+// Campo de neve sem fim: tudo enterrado, só a ponta da igreja e o tubo de ar aparecem
+const Weite: React.FC<{ f: number; c: Ceu; nacht?: boolean; sol?: boolean }> = ({ f, c, nacht, sol }) => (
+  <g>
+    <rect x={-200} y={-200} width={W + 400} height={H + 400} fill={c.b} /><rect x={-200} y={-200} width={W + 400} height={460} fill={c.a} opacity={0.6} />
+    {nacht && Array.from({ length: 70 }).map((_, i) => <circle key={i} cx={r(`wa${i}`) * W} cy={r(`wb${i}`) * 520} r={1.5 + r(`wc${i}`) * 2} fill="#fff" opacity={0.5 + 0.4 * Math.sin(f / 18 + i)} />)}
+    {sol && <g><circle cx={1480} cy={190} r={190} fill="#fff3b0" opacity={0.5} filter="url(#brilho)" /><circle cx={1480} cy={190} r={74} fill="#ffe27a" /></g>}
+    <path d={`M-100 640 Q400 520 900 620 T${W + 100} 590 L${W + 100} ${H} L-100 ${H} Z`} fill={nacht ? '#7d93b3' : '#dfe9f1'} />
+    <g transform="translate(1180 640)"><path d="M-34 10 L0 -110 L34 10 Z" fill="#5c6f78" /><line x1={0} y1={-110} x2={0} y2={-160} stroke="#3a4a52" strokeWidth={7} /><line x1={-16} y1={-142} x2={16} y2={-142} stroke="#3a4a52" strokeWidth={7} /></g>
+    <path d={`M-100 720 Q520 620 1080 700 T${W + 100} 690 L${W + 100} ${H} L-100 ${H} Z`} fill={nacht ? '#94a9c6' : '#eef4f8'} />
+    <g transform="translate(1660 740)"><rect x={-16} y={-120} width={32} height={130} fill="#59666c" />{[0, 1, 2].map((i) => { const k = ((f + i * 25) % 75) / 75; return <ellipse key={i} cx={k * 50} cy={-140 - k * 110} rx={18 + k * 34} ry={12 + k * 20} fill="#fff" opacity={(1 - k) * 0.7} />; })}</g>
+    <path d={`M-100 830 Q600 760 1200 820 T${W + 100} 800 L${W + 100} ${H} L-100 ${H} Z`} fill={nacht ? '#a9bbd3' : '#fbfdff'} />
+    {!nacht && !sol && <Neve f={f} n={110} vel={1.3} />}
+  </g>
+);
+
 // Cena: skyline inteira (com ou sem clarão, onda, nuvem, gás, neve). Ben pequeno na varanda se p.b
 export const SkyScene: React.FC<{ f: number; t0: number; boca: number; p: any; humor: Humor }> = ({ f, t0, boca, p, humor }) => {
   const t = f - t0, aus = p.aus !== undefined && t > p.aus * 30, ceu = aus ? 'dunkel' : p.ceu || 'tag';
@@ -96,7 +111,7 @@ export const SkyScene: React.FC<{ f: number; t0: number; boca: number; p: any; h
   const onda = p.welle ? interpolate(t, [0, 120], [0, 1], cl) : 0;
   return (
     <g>
-      <Skyline f={f} ceu={ceu} licht={p.li ?? (ceu === 'dunkel' ? 0 : 1)} schnee={p.sn ?? (ceu === 'schnee' ? 1 : 0)} nt={!!p.meteor} />
+      {p.weit ? <Weite f={f} c={CEU[ceu] || CEU.tag} sol={ceu === 'tag'} /> : <Skyline f={f} ceu={ceu} licht={p.li ?? (ceu === 'dunkel' ? 0 : 1)} schnee={p.sn ?? (ceu === 'schnee' ? 1 : 0)} nt={!!p.meteor} />}
       {p.pilz !== undefined && <Pilz t={t + (p.pilz || 0)} s={p.ps ?? 1.55} y={760} />}
       {p.meteor && (() => { const m = t % 170, mx = 200 + m * 9, my = 90 + m * 2.1; return <g opacity={interpolate(m, [0, 8, 140, 168], [0, 1, 1, 0], cl)}><line x1={mx} y1={my} x2={mx - 720} y2={my - 168} stroke="#fff" strokeWidth={22} opacity={0.85} filter="url(#suave2)" /><circle cx={mx} cy={my} r={60} fill="#ffe9a8" opacity={0.6} filter="url(#suave2)" /><circle cx={mx} cy={my} r={28} fill="#fffdf0" /></g>; })()}
       {p.feuer && <g><ellipse cx={560} cy={860} rx={760} ry={190} fill="#ff7a1a" opacity={0.5 + 0.06 * Math.sin(f / 4)} filter="url(#brilho)" />
@@ -104,13 +119,14 @@ export const SkyScene: React.FC<{ f: number; t0: number; boca: number; p: any; h
       {p.rauch && Array.from({ length: 10 }).map((_, i) => { const c = ((f * 0.35 + i * 31) % 300) / 300; return <ellipse key={i} cx={(p.rx ?? 420) + c * 620 + i * 12} cy={640 - c * 420} rx={60 + c * 190} ry={40 + c * 110} fill={ceu === 'gas' ? '#b5a83a' : '#3c3838'} opacity={(1 - c) * 0.6} filter="url(#suave2)" />; })}
       {p.wolke && <g opacity={0.82}>{Array.from({ length: 16 }).map((_, i) => <ellipse key={i} cx={-500 + i * 130 + Math.min(1500, t * (p.wv ?? 2.2)) - 500} cy={640 + Math.sin(f / 30 + i) * 16 - (i % 3) * 60} rx={190} ry={120} fill={i % 2 ? '#c3b545' : '#a79a35'} filter="url(#suave2)" />)}</g>}
       {onda > 0 && onda < 1 && <g opacity={1 - onda * 0.5}><ellipse cx={560} cy={720} rx={60 + onda * 1700} ry={20 + onda * 360} fill="none" stroke="#fff" strokeWidth={26} opacity={0.7} filter="url(#suave2)" /></g>}
-      <rect y={860} width={W} height={H} fill={ceu === 'schnee' ? '#eef3f7' : '#20262b'} />
+      {!p.weit && <rect y={860} width={W} height={H} fill={ceu === 'schnee' ? '#eef3f7' : '#20262b'} />}
       {p.b && (
         <g>
           <rect y={905} width={W} height={18} fill="#8b979c" />{Array.from({ length: 30 }).map((_, i) => <rect key={i} x={i * 68} y={905} width={10} height={200} fill="#6b777c" />)}
           <Ben x={1500} y={1290} k={1.7} humor={humor} olhar={-0.9} gesto={p.g ?? 0} maoCabeca={!!p.m} fala={boca} />
         </g>
       )}
+      {p.drohne && (() => { const m = (t * 1.6) % 2300, x = -180 + m, y = 250 + 40 * Math.sin(f / 40); return <g transform={`translate(${x} ${y})`}><path d="M-70 0 L70 -6 L92 0 L70 6 Z" fill="#05070a" /><path d="M-40 0 L-86 -54 L-58 -54 L26 -2 Z M-40 0 L-86 54 L-58 54 L26 2 Z" fill="#0b0f14" /><circle cx={-74} cy={0} r={7} fill="#ff4a36" opacity={f % 24 < 12 ? 1 : 0.2} /></g>; })()}
       {(ceu === 'schnee' || p.neve) && <Neve f={f} n={160} vel={p.sv ?? 1.2} />}
       {ceu === 'asche' && Array.from({ length: 80 }).map((_, i) => <circle key={i} cx={(r(`qx${i}`) * W + Math.sin((f + i * 9) / 28) * 24)} cy={(r(`qy${i}`) * H + f * (1.2 + r(`qv${i}`))) % H} r={3 + r(`qr${i}`) * 4} fill="#d6cfbf" opacity={0.8} />)}
       {bl > 0 && <rect width={W} height={H} fill="#fffdf2" opacity={bl} />}
@@ -152,7 +168,7 @@ const Fenster: React.FC<{ f: number; x: number; y: number; w: number; h: number;
         <g transform={`translate(${x - 120} ${y - 60}) scale(0.62)`}><Skyline f={f} ceu={ceu} y={780} licht={est === 'dunkel' || est === 'xdunkel' || bruch ? 0 : 1} schnee={ceu === 'schnee' || est.startsWith('x') ? 1 : 0} /></g>
         {(ceu === 'schnee' || est.startsWith('x')) && <g transform={`translate(${x} ${y}) scale(${w / W})`}><Neve f={f} n={70} /></g>}
         {est === 'gas' && <rect x={x} y={y} width={w} height={h} fill="#b9ab3a" opacity={0.45 + 0.12 * Math.sin(f / 22)} />}
-        {est === 'zu' && <g><rect x={x} y={y + h * 0.16} width={w} height={h} fill="#e9eff5" /><path d={`M${x} ${y + h * 0.2} Q${x + w / 2} ${y + h * 0.08} ${x + w} ${y + h * 0.2}`} stroke="#fff" strokeWidth={16} fill="none" /></g>}
+        {est === 'zu' && <g><rect x={x} y={y} width={w} height={h} fill="#6f8ba6" /><rect x={x} y={y + h * 0.16} width={w} height={h} fill="#7f9bb5" /><path d={`M${x} ${y + h * 0.2} Q${x + w / 2} ${y + h * 0.08} ${x + w} ${y + h * 0.2}`} stroke="#a9c2d6" strokeWidth={12} fill="none" /></g>}
         {est === 'plane' && <g><rect x={x} y={y} width={w} height={h} fill="#cfd8dc" opacity={0.62} />{[0.2, 0.45, 0.7].map((q) => <path key={q} d={`M${x + w * q} ${y} q${20 * Math.sin(f / 14 + q * 9)} ${h / 2} 0 ${h}`} stroke="#fff" strokeWidth={5} fill="none" opacity={0.5} />)}</g>}
       </g>
       {!bruch && <g opacity={0.25}><path d={`M${x + 30} ${y + h} L${x + 150} ${y} L${x + 210} ${y} L${x + 90} ${y + h} Z`} fill="#fff" /></g>}
@@ -214,6 +230,35 @@ export const Ort: React.FC<{ amb: string; f: number; luz: number }> = ({ amb, f,
       <ellipse cx={960} cy={30} rx={900} ry={240} fill="#fff3c9" opacity={0.3 * luz} filter="url(#brilho)" />
     </g>
   );
+  if (ort === 'keller') return (
+    <g>
+      <rect width={W} height={CHAO} fill="#6b6459" />
+      {Array.from({ length: 9 }).map((_, j) => Array.from({ length: 15 }).map((__, i) => <rect key={`${i}_${j}`} x={i * 140 - (j % 2) * 70} y={j * 92} width={134} height={86} rx={4} fill={(i * 5 + j * 3) % 4 === 0 ? '#766e62' : '#7f776a'} />))}
+      <rect y={60} width={W} height={30} fill="#8d989c" /><rect y={110} width={W} height={18} fill="#b5573a" />
+      <rect x={1560} y={300} width={250} height={CHAO - 300} fill="#4a5a52" stroke="#2c3832" strokeWidth={10} /><rect x={1600} y={340} width={170} height={56} rx={6} fill="#3f9b5a" /><text x={1685} y={382} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={34} fill="#fff">AUSGANG</text><circle cx={1770} cy={560} r={14} fill="#e2b84a" />
+      <g><rect x={60} y={420} width={330} height={CHAO - 420} fill="#8a5a32" stroke="#4f3520" strokeWidth={8} />{[500, 600, 700].map((y) => <g key={y}><rect x={60} y={y} width={330} height={14} fill="#4f3520" />{[0, 1, 2, 3].map((i) => <rect key={i} x={84 + i * 76} y={y - 66} width={46} height={66} rx={10} fill={['#d8453b', '#e0a52e', '#6f9a4a', '#b4532f'][(i + y / 100) % 4 | 0]} />)}</g>)}</g>
+      <rect y={CHAO} width={W} height={H - CHAO} fill="#5b554b" />
+      <line x1={960} y1={0} x2={960} y2={120} stroke="#22262a" strokeWidth={8} /><circle cx={960} cy={140} r={26} fill={est === 'dunkel' ? '#5b5440' : '#ffe9a8'} />
+      {est !== 'dunkel' && <ellipse cx={960} cy={170} rx={640} ry={330} fill="#ffe2a0" opacity={0.26 * luz} filter="url(#brilho)" />}
+    </g>
+  );
+  if (ort === 'tunnel') return (
+    <g>
+      <rect width={W} height={H} fill="#4f6f8c" />
+      {[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M${140 + i * 120} ${H} L${140 + i * 120} ${430 + i * 50} Q960 ${-140 + i * 130} ${1780 - i * 120} ${430 + i * 50} L${1780 - i * 120} ${H} Z`} fill={['#86a8c4', '#7397b5', '#5f84a3', '#4a6c8a', '#2b4358'][i]} />)}
+      <path d={`M0 ${H} L0 ${CHAO + 30} Q960 ${CHAO - 30} ${W} ${CHAO + 30} L${W} ${H} Z`} fill={est === 'nass' ? '#4d86ad' : '#a9c4d8'} />
+      {[[330, 420], [1590, 420]].map(([x, y]) => <g key={x}><ellipse cx={x} cy={y} rx={190} ry={170} fill="#ffcf6a" opacity={0.35 + 0.05 * Math.sin(f / 5 + x)} filter="url(#brilho)" /><rect x={x - 12} y={y} width={24} height={44} rx={6} fill="#f3ead8" /><path d={`M${x} ${y - 34} Q${x + 12} ${y - 12} ${x} ${y} Q${x - 12} ${y - 12} ${x} ${y - 34} Z`} fill="#ffb02e" /></g>)}
+      {est === 'nass' && Array.from({ length: 26 }).map((_, i) => <line key={i} x1={r(`nx${i}`) * W} y1={(r(`ny${i}`) * 900 + f * 16) % 900} x2={r(`nx${i}`) * W} y2={(r(`ny${i}`) * 900 + f * 16) % 900 + 26} stroke="#dff2fa" strokeWidth={5} strokeLinecap="round" opacity={0.8} />)}
+    </g>
+  );
+  if (ort === 'stollen') return (
+    <g>
+      <Ort amb="wohn:zu" f={f} luz={luz} />
+      {[90, 470, 840, 1270, 1660].map((x, i) => <g key={x}><rect x={x} y={70} width={44} height={CHAO - 20} fill={i % 2 ? '#8a5a32' : '#a06c3e'} stroke="#4f3520" strokeWidth={5} /><rect x={x - 60} y={CHAO + 30} width={164} height={24} fill="#6e4724" /><rect x={x - 70} y={50} width={184} height={30} fill="#6e4724" /></g>)}
+      <rect y={14} width={W} height={48} fill="#7a4a28" stroke="#4f3520" strokeWidth={5} /><path d="M930 14 l22 18 l-14 12 l24 18" stroke="#2a1a0e" strokeWidth={7} fill="none" />
+    </g>
+  );
+  if (ort === 'strasse' && est.startsWith('weit')) return <Weite f={f} c={CEU[est === 'weitnacht' ? 'nacht' : 'schnee']} nacht={est === 'weitnacht'} />;
   if (ort === 'strasse') {
     const c = est || 'tag';
     return (
@@ -245,6 +290,71 @@ export const Bruch: React.FC<{ f: number; t0: number; tq: number; boca: number; 
       })}
       {ja && t < 8 && <rect width={W} height={H} fill="#fff" opacity={0.7 * (1 - t / 8)} />}
       {(p.flur || ja) && Array.from({ length: 40 }).map((_, i) => <circle key={`s${i}`} cx={r(`ux${i}`) * W} cy={(r(`uy${i}`) * H + f * 2) % H} r={3 + r(`ur${i}`) * 6} fill="#e8dfcc" opacity={0.5 * Math.min(1, Math.max(0, t / 20))} />)}
+    </g>
+  );
+};
+
+// Corte da casa sendo enterrada: p.hoch = metros de neve; schacht (tubo de ar), tunnel, sonne, wasser (0..1 do vale)
+export const Schnitt: React.FC<{ f: number; t0: number; p: any }> = ({ f, t0, p }) => {
+  const m = p.hoch ?? 1, M = 44, G0 = 890, hs = ip(f, t0, t0 + 45, Math.max(0, m - Math.min(1.2, m * 0.3)), m) * M, yS = G0 - hs;
+  const hx = 700, hw = 330, wand = 150, dach = 130, topo = G0 - wand - dach;
+  const ceu = p.sonne ? 'tag' : 'schnee', c = CEU[ceu];
+  const onda = (x: number) => yS + Math.sin(x / 160) * Math.min(14, hs * 0.2) - (hs < topo ? 0 : 0);
+  const path = Array.from({ length: 41 }).map((_, i) => `${i ? 'L' : 'M'}${i * 50 - 40} ${onda(i * 50 - 40)}`).join(' ') + ` L2000 ${G0} L-40 ${G0} Z`;
+  return (
+    <g>
+      <defs><linearGradient id="schneeT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#ffffff" /><stop offset="1" stopColor="#8fb0cb" /></linearGradient><linearGradient id="ceuS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={c.a} /><stop offset="1" stopColor={c.b} /></linearGradient></defs>
+      <rect x={-200} y={-200} width={W + 400} height={H + 400} fill="url(#ceuS)" />
+      {p.sonne && <g><circle cx={1500} cy={120} r={150} fill="#fff3b0" opacity={0.5} filter="url(#brilho)" /><circle cx={1500} cy={120} r={62} fill="#ffe27a" /></g>}
+      <g transform={`translate(1480 ${G0})`}><rect x={-60} y={-520} width={120} height={520} fill="#b9a48c" /><path d="M-76 -520 L0 -740 L76 -520 Z" fill="#5c6f78" /><line x1={0} y1={-740} x2={0} y2={-790} stroke="#3a4a52" strokeWidth={8} /><line x1={-18} y1={-770} x2={18} y2={-770} stroke="#3a4a52" strokeWidth={8} /></g>
+      <path d={path} fill="url(#schneeT)" opacity={0.94} />
+      {[4, 8, 12].map((q) => q * M < hs - 20 && <path key={q} d={`M-40 ${G0 - q * M} Q480 ${G0 - q * M - 14} 960 ${G0 - q * M} T1960 ${G0 - q * M}`} stroke="#a9c2d6" strokeWidth={4} strokeDasharray="26 22" fill="none" opacity={0.7} />)}
+      <rect x={-200} y={G0} width={W + 400} height={400} fill="#5b4a3a" /><rect x={-200} y={G0} width={W + 400} height={14} fill="#463829" />
+      {p.tunnel && <g><path d={`M${hx + hw} ${G0} L${hx + hw} ${G0 - 70} Q${hx + hw + 250} ${G0 - 110} 1420 ${G0 - 70} L1420 ${G0} Z`} fill="#33475a" />{[1080, 1200, 1320].map((x) => <circle key={x} cx={x} cy={G0 - 62} r={9} fill="#ffcf6a" opacity={0.7 + 0.3 * Math.sin(f / 5 + x)} />)}</g>}
+      {p.schacht && <g><rect x={hx + 226} y={yS - 46} width={34} height={topo + 60 - yS + 46} fill="#22323f" stroke="#9aa4a8" strokeWidth={6} />{[0, 1, 2].map((i) => { const k = ((f * 1.5 + i * 60) % 180) / 180; return <circle key={i} cx={hx + 243} cy={yS + k * (topo - yS + 40)} r={7} fill="#bfe3fa" opacity={0.9 * (1 - k)} />; })}</g>}
+      <g transform={`translate(${hx} ${G0})`}><rect x={0} y={-wand} width={hw} height={wand} fill="#e0cfae" stroke="#5b4a3a" strokeWidth={7} /><path d={`M-24 ${-wand} L${hw / 2} ${-wand - dach} L${hw + 24} ${-wand} Z`} fill="#9a4b38" stroke="#5b2b1d" strokeWidth={7} /><rect x={18} y={-wand + 16} width={hw - 36} height={wand - 22} fill="#3a2f26" /><ellipse cx={hw / 2} cy={-70} rx={130} ry={64} fill="#ffcf6a" opacity={0.42 + 0.05 * Math.sin(f / 5)} />
+        {[70, 135, 195, 250].map((x, i) => <g key={x} transform={`translate(${x} 0)`}><circle cx={0} cy={-64 + (i === 1 ? 14 : 0)} r={17} fill={['#f0b98c', '#dba57a', '#c98d62', '#eec3a0'][i]} /><rect x={-17} y={-48 + (i === 1 ? 14 : 0)} width={34} height={i === 1 ? 30 : 44} rx={10} fill={['#e2733a', '#3f9b5a', '#b5483f', '#7a4f86'][i]} /></g>)}</g>
+      {p.wasser && <path d={`M-200 ${G0 - 260 * p.wasser + Math.sin(f / 12) * 5} Q480 ${G0 - 260 * p.wasser - 16} 960 ${G0 - 260 * p.wasser + Math.sin(f / 14) * 6} T2100 ${G0 - 260 * p.wasser} L2100 ${G0 + 30} L-200 ${G0 + 30} Z`} fill="#2f7fb8" opacity={0.72} />}
+      <g transform="translate(250 0)"><line x1={0} y1={G0} x2={0} y2={G0 - 17 * M} stroke="#22303a" strokeWidth={8} />{[0, 4, 8, 12, 16].map((q) => <g key={q}><line x1={-18} y1={G0 - q * M} x2={18} y2={G0 - q * M} stroke="#22303a" strokeWidth={8} /><text x={-34} y={G0 - q * M + 14} textAnchor="end" fontFamily={AB} fontWeight={900} fontSize={38} fill="#22303a">{q}</text></g>)}
+        <g transform={`translate(20 ${yS})`}><path d="M0 0 L40 -44 L330 -44 L330 44 L40 44 Z" fill="#d63b2f" stroke="#7d1f1a" strokeWidth={6} /><text x={186} y={24} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={64} fill="#fff">{String(m < 1 ? Math.round(m * 10) / 10 : Math.round(m)).replace('.', ',')} M</text></g></g>
+      {!p.sonne && <Neve f={f} n={130} vel={1.3} />}
+    </g>
+  );
+};
+
+// Coluna militar passando (caminhões verdes) com espera de carros; p.wer = criança acenando
+export const Kolonne: React.FC<{ f: number; t0: number }> = ({ f, t0 }) => {
+  const d = (f - t0) * 7;
+  return (
+    <g>
+      <Ort amb="strasse:abend" f={f} luz={1} />
+      {Array.from({ length: 9 }).map((_, i) => { const x = ((d + i * 720) % 6480) - 700; return (
+        <g key={i} transform={`translate(${x} ${CHAO + 10 + 3 * Math.sin(f / 2 + i)})`}>
+          <ellipse cx={0} cy={6} rx={310} ry={20} fill="#000" opacity={0.3} />
+          <path d="M-290 -70 L-290 -300 Q-290 -330 -260 -330 L90 -330 L90 -70 Z" fill="#55633f" stroke="#2f3823" strokeWidth={8} />{[-230, -150, -70, 10].map((q) => <path key={q} d={`M${q} -326 L${q} -76`} stroke="#465235" strokeWidth={8} />)}
+          <path d="M104 -70 L104 -270 L200 -270 L262 -170 L290 -160 L290 -70 Z" fill="#616f48" stroke="#2f3823" strokeWidth={8} /><path d="M130 -246 L190 -246 L232 -170 L130 -170 Z" fill="#a9c4d8" />
+          <circle cx={284} cy={-110} r={14} fill="#ffe9a8" /><rect x={-300} y={-78} width={600} height={24} fill="#2f3823" />
+          {[-210, -110, 200].map((q) => <g key={q} transform={`translate(${q} -42) rotate(${f * 9})`}><circle r={46} fill="#1c1f20" /><circle r={20} fill="#6b777c" /><rect x={-4} y={-18} width={8} height={36} fill="#3a4448" /></g>)}
+        </g>); })}
+    </g>
+  );
+};
+
+// Bairro visto de cima: nuvem saindo do trem e andando com o vento. p.q0/q1 = avanço 0..1; p.wind = graus; p.stau = carros parados
+export const Plume: React.FC<{ f: number; t0: number; tf: number; p: any }> = ({ f, t0, tf, p }) => {
+  const q = ip(f, t0, tf, p.q0 ?? 0, p.q1 ?? 1), a0 = p.w0 ?? p.wind ?? -12, a = ip(f, t0, tf, a0, p.wind ?? -12), gx = 330, gy = 640, L = 1500;
+  const hx = 1300, hy = 430;
+  return (
+    <g>
+      <rect width={W} height={H} fill="#243036" />
+      {Array.from({ length: 9 }).map((_, j) => Array.from({ length: 15 }).map((__, i) => { const s = `${i}_${j}`; return r(`pa${s}`) < 0.86 && <rect key={s} x={20 + i * 130 + r(`pb${s}`) * 16} y={14 + j * 122 + r(`pc${s}`) * 14} width={74 + r(`pd${s}`) * 26} height={66 + r(`pe${s}`) * 24} rx={6} fill={r(`pf${s}`) < 0.14 ? '#3d5a3c' : ['#4a5a62', '#53646d', '#445259'][(i + j) % 3]} />; }))}
+      <path d={`M-40 ${gy + 130} L520 ${gy - 60} L760 ${H + 40}`} stroke="#161d21" strokeWidth={34} fill="none" /><path d={`M-40 ${gy + 130} L520 ${gy - 60} L760 ${H + 40}`} stroke="#8d989c" strokeWidth={10} strokeDasharray="8 14" fill="none" />
+      <g transform={`rotate(${a} ${gx} ${gy})`}>{Array.from({ length: 34 }).map((_, i) => { const k = i / 33; return k <= q && <ellipse key={i} cx={gx + k * L} cy={gy + Math.sin(i * 1.9 + f / 26) * (12 + k * 70)} rx={60 + k * 130} ry={40 + k * 120} fill={i % 2 ? '#d1c24a' : '#b3a43a'} opacity={0.5 - k * 0.22} filter="url(#suave2)" />; })}</g>
+      {p.stau && Array.from({ length: 9 }).map((_, i) => <rect key={i} x={900 + i * 74} y={590 - i * 8} width={52} height={28} rx={8} fill={['#d8453b', '#e7ebee', '#3b78c2', '#22262a'][i % 4]} stroke="#fff" strokeWidth={3} />)}
+      <circle cx={gx} cy={gy} r={30 + 6 * Math.sin(f / 4)} fill="#ff6a3a" stroke="#fff" strokeWidth={6} /><text x={gx} y={gy + 92} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={46} fill="#fff" stroke="#161d21" strokeWidth={10} paintOrder="stroke">ZUG</text>
+      <circle cx={hx} cy={hy} r={26} fill="#f28a1d" stroke="#fff" strokeWidth={7} /><text x={hx} y={hy - 44} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={50} fill="#fff" stroke="#161d21" strokeWidth={10} paintOrder="stroke">ICH</text>
+      <g transform={`translate(1700 900) rotate(${a})`}><path d="M-110 -14 L50 -14 L50 -46 L120 0 L50 46 L50 14 L-110 14 Z" fill="#f3ead8" stroke="#161d21" strokeWidth={6} /></g><text x={1690} y={1020} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={44} fill="#f3ead8">WIND</text>
+      {p.t && <g><rect x={560} y={40} width={800} height={104} rx={12} fill="#22303a" opacity={0.95} /><text x={960} y={112} textAnchor="middle" fontFamily={AB} fontWeight={900} fontSize={60} fill={p.tc === 'r' ? '#ff6a4a' : '#f4c64d'}>{p.t}</text></g>}
     </g>
   );
 };

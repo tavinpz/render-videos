@@ -6,7 +6,7 @@ import { Bahn, AutoFront, Auspuff, Tank, Neve } from './Auto';
 import { Thermo, Grill, Handy, Zahl, Blut } from './Kalt';
 import { DINGE } from './Dinge';
 import { Fig, Menge, Wagen } from './Leute';
-import { SkyScene, Karte, Bruch, DorfCtx } from './Stadt';
+import { SkyScene, Karte, Bruch, DorfCtx, Schnitt, Kolonne, Plume } from './Stadt';
 import { Kurve, Schichten, Jod, Haus, Warn } from './Atom';
 import {
   W, H, CHAO, AB, GIZ, ip, pop, Etq, Nao, ISol, Prateleira, Barris, Caixote, Kurbel, Lousa, Quadro, Certo, Visor, Cama,
@@ -268,10 +268,13 @@ const CENAS: Record<string, (c: Ctx) => React.ReactNode> = {
       {!p.ohne && <Ben x={bx} y={910} k={1.08} humor={HUM[p.h] || 'neutro'} olhar={p.ol ?? 0.8} apontar={p.lauf ? 0.45 : p.a ?? 0} gesto={p.g ?? 0} maoCabeca={!!p.m} anda={anda} fala={(p.wer || []).some((w: any[]) => w[4]) ? 0 : boca} />}</g>;
     return <g><Sala luz={luz} frio={frio} frente={p.n ? cena : undefined}>{p.n ? null : cena}</Sala><Rot x={p.tx ?? 1200} y={p.ty ?? 220} t={p.t} tc={p.tc} s={pop(f, t0 + 12)} /></g>;
   },
+  schnitt: ({ f, t0, p }) => <Schnitt f={f} t0={t0} p={p} />,
   karte: ({ f, t0, q, p }) => <Karte f={f} t0={t0} tf={q(1)} p={p} />,
   bruch: ({ f, t0, q, boca, p }) => <Bruch f={f} t0={t0} tq={q(p.q ?? 0.1)} boca={boca} p={p} humor={HUM[p.h] || 'medo'} />,
   auto: ({ f, boca, p }) => <AutoFront f={f} boca={boca} humor={HUM[p.h] || 'neutro'} schnee={p.sn ?? 0.3} licht={p.li ?? 0.5} motor={!!p.mo} dampf={!!p.da} gesto={p.g ?? 0} apontar={p.a ?? 0} maoCabeca={!!p.m} olhar={p.ol ?? 0} />,
-  bahn: ({ f, t0, p }) => <g><Bahn f={f} noite={p.dia ? 0 : 1} luzes={p.lz ?? 1} quer={!!p.quer} helfer={!!p.helfer} raeum={p.raeum ? interpolate(f, [t0, t0 + 200], [0, 1], cl) : 0} /><Rot x={1500} y={240} t={p.t} tc={p.tc} s={pop(f, t0 + 12)} /></g>,
+  kolonne: ({ f, t0, boca, p }) => <g><Kolonne f={f} t0={t0} />{p.wer ? <g transform="translate(1180 0)"><Fig typ="kind" x={300} y={1010} h="s" arm={0.6 + 0.4 * Math.sin(f / 4)} /></g> : <Ben x={300} y={1040} k={1.15} humor={HUM[p.h] || 'preocupado'} olhar={0.9} fala={boca} />}</g>,
+  plume: ({ f, t0, q, p }) => <Plume f={f} t0={t0} tf={q(1)} p={p} />,
+  bahn: ({ f, t0, p }) => <g><Bahn f={f} trocken={!!p.trocken} noite={p.dia ? 0 : 1} luzes={p.lz ?? 1} quer={!!p.quer} helfer={!!p.helfer} raeum={p.raeum ? interpolate(f, [t0, t0 + 200], [0, 1], cl) : 0} /><Rot x={1500} y={240} t={p.t} tc={p.tc} s={pop(f, t0 + 12)} /></g>,
   weiss: ({ f, t0, boca, p }) => (
     <g>
       <rect width={W} height={H} fill="#e9eff4" />
