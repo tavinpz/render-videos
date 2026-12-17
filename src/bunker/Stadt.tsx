@@ -126,6 +126,7 @@ export const SkyScene: React.FC<{ f: number; t0: number; boca: number; p: any; h
           <Ben x={1500} y={1290} k={1.7} humor={humor} olhar={-0.9} gesto={p.g ?? 0} maoCabeca={!!p.m} fala={boca} />
         </g>
       )}
+      {p.regen && Array.from({ length: 150 }).map((_, i) => { const x = (r(`rg${i}`) * (W + 400) - 200 + f * 2.2) % (W + 400), y = (r(`rh${i}`) * H + f * (26 + r(`rv${i}`) * 16)) % H; return <line key={i} x1={x} y1={y} x2={x - 9} y2={y + 46} stroke="#cfe0ea" strokeWidth={3} opacity={0.5} />; })}
       {p.drohne && (() => { const m = (t * 1.6) % 2300, x = -180 + m, y = 250 + 40 * Math.sin(f / 40); return <g transform={`translate(${x} ${y})`}><path d="M-70 0 L70 -6 L92 0 L70 6 Z" fill="#05070a" /><path d="M-40 0 L-86 -54 L-58 -54 L26 -2 Z M-40 0 L-86 54 L-58 54 L26 2 Z" fill="#0b0f14" /><circle cx={-74} cy={0} r={7} fill="#ff4a36" opacity={f % 24 < 12 ? 1 : 0.2} /></g>; })()}
       {(ceu === 'schnee' || p.neve) && <Neve f={f} n={160} vel={p.sv ?? 1.2} />}
       {ceu === 'asche' && Array.from({ length: 80 }).map((_, i) => <circle key={i} cx={(r(`qx${i}`) * W + Math.sin((f + i * 9) / 28) * 24)} cy={(r(`qy${i}`) * H + f * (1.2 + r(`qv${i}`))) % H} r={3 + r(`qr${i}`) * 4} fill="#d6cfbf" opacity={0.8} />)}
