@@ -337,8 +337,10 @@ class Motor:
             if r2:
                 gx, gy = c.get("foco2", [pos["ABCD".index(r2)][0], 0.5]); X2 = PX0 + (gx - box[0]) / box[2] * PW; Y2 = PY0 + (gy - box[1]) / box[3] * PH
                 circulo(im, X2, Y2, c.get("raio", 150) * (1 + 0.05 * math.sin(a * 4) * (a > 1)), (a - 0.6) / 0.45)
-                carimbo(im, (X + X2) / 2, (Y + Y2) / 2 + 170, c.get("carimbo", "BOTH"), (a - 0.62) / 0.5)
-            else: carimbo(im, X + c.get("cdx", 150), Y + c.get("cdy", 150), c.get("carimbo", "FAKE"), (a - 0.62) / 0.5)
+                carimbo(im, (X + X2) / 2, (Y + Y2) / 2 + (170 if (Y + Y2) / 2 < PY1 - 400 else -230), c.get("carimbo", "BOTH"), (a - 0.62) / 0.5)
+            else:   # carimbo nunca embaixo da legenda nem fora da tela
+                cdy = c.get("cdy", 150 if Y + 150 < PY1 - 230 else -c.get("raio", 190) - 60)
+                carimbo(im, min(X + c.get("cdx", 150), PX1 - 260), Y + cdy, c.get("carimbo", "FAKE"), (a - 0.62) / 0.5)
             legenda(im, c["pista"], (a - 1.0) / 0.4)
             faixa(im, GREEN, c["nivel"], n, self.total, [("ANSWER:", (255, 255, 255)), (c["resp"] + (" & " + r2 if r2 else ""), YEL)])
             if c.get("callback"): self.callback(im, c, a - (s["t1"] - s["tt"]) + 6.5)
