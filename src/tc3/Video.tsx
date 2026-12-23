@@ -28,6 +28,9 @@ export const LOOK: Record<string, { cor: string; ac?: string; coque?: boolean; o
   borrower: { cor: '#4DA56D', ac: 'bone' }, score: { cor: '#E5B53A', ac: 'coroa' }, leak: { cor: '#D35D8C', ac: 'laco' }, kidding: { cor: '#F07B3F', ac: 'nariz' }, parttime: { cor: '#3F82C7', ac: 'fones' }, mainchar: { cor: '#8E3B8E', ac: 'estrela' }, faded: { cor: '#A9B4C2' },
   lawyer: { cor: '#2C3E50', ac: 'gravata', oculos: true }, crier: { cor: '#D35D8C', ac: 'megafone', coque: true }, collapse: { cor: '#7FA7C9', coque: true }, mini: { cor: '#E6A23C' }, repair: { cor: '#5E6B2E', ac: 'capacete' }, detective: { cor: '#3A4A5E', ac: 'chapeu' }, warmth: { cor: '#3E9A78', coque: true },
   popular: { cor: '#E5B53A', ac: 'coroa' }, straight: { cor: '#3F82C7', oculos: true }, bullied: { cor: '#7D8590', oculos: true }, quiet: { cor: '#8E7CC3', ac: 'fones' }, newkid: { cor: '#4DA56D', ac: 'bone' }, you: { cor: P.coral },
+  // 23/12/2026 (tc019, tc020)
+  amnesiac: { cor: '#A9B4C2', coque: true }, martyr: { cor: '#7FA7C9', coque: true }, gifter: { cor: '#E6A23C', ac: 'laco' }, calendar: { cor: '#2C3E50', ac: 'gravata', oculos: true }, press: { cor: '#D35D8C', ac: 'megafone', coque: true }, diagnosis: { cor: '#3E9A8F', oculos: true }, owner: { cor: '#2F6FA8' },
+  audition: { cor: '#E5B53A', ac: 'estrela' }, weather: { cor: '#3B3B47', ac: 'laco' }, empty: { cor: '#7D8590', ac: 'capuz' }, nurse: { cor: '#3E9A78', ac: 'avental', coque: true }, warroom: { cor: '#7A2E2E', coque: true }, goodkid: { cor: '#8E7CC3', ac: 'laco' }, calm: { cor: '#4DA56D' },
   threat: { cor: '#7A2E2E', coque: true }, money: { cor: '#4DA56D', ac: 'gravata' }, farm: { cor: '#E6A23C', ac: 'avental', coque: true }, fine: { cor: '#7FA7C9', coque: true }, hero: { cor: '#2F6FA8', ac: 'bone' }, grown: { cor: P.coral }, santa: { cor: '#C0392B', ac: 'gorro' },
 };
 const ALT: Record<string, number> = { P: 440, K: 285, A: 405, Z: 410, B: 425, T: 395, S: 300, Y: 215, O: 400 };

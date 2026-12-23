@@ -39,7 +39,7 @@ const Cena: React.FC<{ s: string; n?: boolean; z?: number; cx?: number; cy?: num
       <text x={tx} y={ty} textAnchor={anchor as any} fontFamily={ANTON} fontSize={tam} fill={cor} stroke="#FFFFFF" strokeWidth={26} strokeLinejoin="round" paintOrder="stroke">{txt}</text></g>);
 const Quatro: React.FC<{ txt: string; tam?: number; r?: string; tipos: { nome: string; look: string; br?: string; hu?: string }[] }> = ({ txt, tam = 170, r = 'P', tipos }) => (
   <g><rect width={1280} height={720} fill="#FFFFFF" />
-    {tipos.map((t, i) => { const x = 160 + i * 320, esc = 505 / ({ P: 440, S: 300, A: 405, Z: 410 } as any)[r]; return <g key={i}><g filter="url(#ct)"><Pessoa a={{ r, look: t.look, x, br: t.br || 'baixo', hu: t.hu || 'raiva', id: i }} g={0} base={i === 3 ? 780 : 780} esc={esc} /></g>
+    {tipos.map((t, i) => { const x = 160 + i * 320, esc = 505 / ({ P: 440, S: 300, A: 405, Z: 410, O: 400 } as any)[r]; return <g key={i}><g filter="url(#ct)"><Pessoa a={{ r, look: t.look, x, br: t.br || 'baixo', hu: t.hu || 'raiva', id: i }} g={0} base={i === 3 ? 780 : 780} esc={esc} /></g>
       <rect x={x - 146} y={548} width={292} height={88} rx={8} fill={INK} /><text x={x} y={616} textAnchor="middle" fontFamily={ANTON} fontSize={Math.min(68, 262 / (t.nome.length * 0.5))} fill="#FFFFFF">{t.nome}</text></g>; })}
     <Titulo txt={txt} y={152} tam={Math.min(150, tam)} /></g>);
 const Cao: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => <g transform={`translate(${x} ${y}) scale(${s})`}><rect x={-120} y={-130} width={240} height={250} rx={12} fill="#FFFFFF" stroke={INK} strokeWidth={9} /><rect x={-98} y={-108} width={196} height={180} fill="#BFE6A8" /><path d="M -62 -70 Q -100 -50 -86 10 Q -64 14 -52 -24 Z M 62 -70 Q 100 -50 86 10 Q 64 14 52 -24 Z" fill="#8A5A2B" stroke={INK} strokeWidth={6} /><ellipse cx={0} cy={-14} rx={62} ry={64} fill="#D79A55" stroke={INK} strokeWidth={6} /><ellipse cx={0} cy={14} rx={34} ry={28} fill="#F6E3C8" /><circle cx={-22} cy={-26} r={9} fill={INK} /><circle cx={22} cy={-26} r={9} fill={INK} /><ellipse cx={0} cy={0} rx={13} ry={9} fill={INK} /><path d="M -14 18 Q 0 32 14 18" stroke={INK} strokeWidth={5} fill="none" /><path d="M -8 24 q 8 26 16 0 z" fill="#E5533D" /><text x={0} y={108} textAnchor="middle" fontFamily={ANTON} fontSize={34} fill={INK}>BISCUIT</text></g>;
@@ -70,6 +70,16 @@ const EPS: Record<string, Record<string, React.FC>> = {
     a: () => <Quatro txt="WHICH *LIE?" tam={200} tipos={[{ nome: "I'M LEAVING", look: 'threat', hu: 'raiva' }, { nome: 'NO MONEY', look: 'money', hu: 'neutro' }, { nome: 'THE FARM', look: 'farm', hu: 'riso' }, { nome: 'SANTA', look: 'santa', hu: 'riso' }]} />,
     b: () => <Cena s="kitchen" z={2.0} cx={900} cy={530} txt="NO FARM." tam={320} fora={<g transform="rotate(6 1440 400)"><Cao x={1440} y={400} s={2.5} /></g>}><Pessoa a={{ r: 'A', x: 760, hu: 'triste', lag: true, olhao: true, ol: [0.8, 0] }} g={0} /></Cena>,
     c: () => <Cena s="hall" aberta z={1.8} cx={1010} cy={590} txt="84%" tam={380} ty={420}><Pessoa a={{ r: 'P', look: 'threat', x: 1260, hu: 'neutro', br: 'mao' }} g={0} esc={1.1} /><Pessoa a={{ r: 'Y', x: 900, hu: 'triste', lag: true, br: 'medo', ol: [0.8, -0.6] }} g={0} esc={1.35} /></Cena>,
+  },
+  nothing: {
+    a: () => <Quatro r="O" txt="WHICH IS *YOURS?" tipos={[{ nome: 'AMNESIAC', look: 'amnesiac', hu: 'choque' }, { nome: 'MARTYR', look: 'martyr', hu: 'triste' }, { nome: 'GIFT SHOP', look: 'gifter', hu: 'riso' }, { nome: 'EXPIRED', look: 'calendar', hu: 'raiva' }]} />,
+    b: () => <Cena s="kitchen" z={1.75} cx={960} cy={570} txt="WANT EGGS?" tam={280}><Pessoa a={{ r: 'P', look: 'martyr', x: 690, hu: 'riso', br: 'mao' }} g={0} esc={1.12} /><Pessoa a={{ r: 'K', x: 1240, hu: 'choque', olhao: true, br: 'medo', ol: [-0.7, -0.3] }} g={0} esc={1.15} /></Cena>,
+    c: () => <Cena s="dinner" z={1.85} cx={960} cy={550} txt="LET IT GO." tam={290}><Pessoa a={{ r: 'O', look: 'calendar', x: 720, hu: 'raiva', br: 'mao' }} g={0} esc={1.1} /><Pessoa a={{ r: 'A', x: 1220, hu: 'triste', lag: true, ol: [-0.7, -0.1] }} g={0} /></Cena>,
+  },
+  love: {
+    a: () => <Quatro r="Z" txt="WHO DO YOU *PICK?" tam={165} tipos={[{ nome: 'WINNER', look: 'golden', hu: 'riso' }, { nome: 'STORM', look: 'weather', hu: 'raiva' }, { nome: 'NURSE', look: 'nurse', hu: 'triste' }, { nome: 'QUIET', look: 'goodkid', hu: 'neutro' }]} />,
+    b: () => <Cena s="apart" n z={2.1} cx={920} cy={520} txt="5 HOURS." tam={320} fora={<g transform="translate(1500 420) scale(3.1) rotate(6)"><Celular x={0} y={0} txt="SEEN" g={0} /></g>}><Pessoa a={{ r: 'A', x: 780, hu: 'choque', olhao: true, br: 'medo', ol: [0.8, 0.1] }} g={0} /></Cena>,
+    c: () => <Cena s="dinner" z={1.8} cx={960} cy={560} txt="NO SPARK?" tam={290} fora={<Coracao x={1000} y={210} s={4} />}><Pessoa a={{ r: 'Z', look: 'calm', x: 700, hu: 'feliz', br: 'mao' }} g={0} esc={1.05} /><Pessoa a={{ r: 'A', x: 1230, hu: 'neutro', ol: [0.8, -0.2] }} g={0} esc={1.05} /></Cena>,
   },
   strict: {
     a: () => <g><rect width={1280} height={720} fill="#FFFFFF" /><Titulo txt="WHICH WAS *YOURS?" y={160} tam={156} />
