@@ -24,7 +24,7 @@ LL017=[
 "A blue hand print on the alarm.","B. The alarm has a blue hand print, and so far I count one blue hand.","ALARM"),
 ("D","WHO SANK THE","BOAT?","The boat went down in five minutes. One of the passengers made the hole. Who?",
 "A small tropical beach with a half sunken wooden boat behind. Four shipwrecked people side by side. 1st: a man with torn clothes. 2nd: a woman with wet hair. 3rd: a sailor with a life ring. 4th: a man in a dry striped shirt holding a big hand DRILL behind his back, wood shavings all over his trousers.",
-"A drill, and wood shavings.","D. Three people brought a towel. He brought a drill. And there are wood shavings all over his trousers.","SANK IT"),
+"A drill, and wood shavings.","D. Everybody else lost everything. He saved his drill. And there are wood shavings all over his trousers.","SANK IT"),
 ("A","WHO TIED UP THE","SHERIFF?","The sheriff was found tied to a chair. One of these cowboys did it. Who?",
 "A wild west town street. On the far right a sheriff tied to a chair with a bright YELLOW rope. Four cowboys side by side. 1st: a cowboy with the rest of the same bright YELLOW rope hanging from his belt, the end is cut. 2nd: a cowboy with a brown rope. 3rd: a cowgirl with a guitar. 4th: a cowboy with a cactus flower.",
 "The same yellow rope.","A. Two of them carry a rope, but only one is yellow, and it has a fresh cut at the end.","ROPE"),

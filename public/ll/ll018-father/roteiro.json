@@ -1,0 +1,1330 @@
+{
+ "id": "ll018-father",
+ "titulo": "Who Is Her Real Father? 40 Family Riddles, 10 Seconds Each",
+ "intro": [
+  {
+   "txt": "Forty family riddles. Ten seconds each.",
+   "tela": "40 RIDDLES"
+  },
+  {
+   "txt": "And one of these people isn't family at all.",
+   "tela": "10 SECONDS EACH"
+  }
+ ],
+ "intro_sub": "ONE OF THEM IS NOT FAMILY",
+ "resp_extra": 0.45,
+ "corte_meio": true,
+ "casos": [
+  {
+   "n": 1,
+   "nivel": "EASY",
+   "q": "WHO IS HER REAL",
+   "kw": "FATHER?",
+   "resp": "C",
+   "fala_q": "She's never met her dad. One of these men is him. Who?",
+   "cena": "An airport arrivals hall. On the far left a young woman with bright COPPER RED hair and a big GAP between her two front teeth, smiling, holding a flower. Four middle aged men side by side. 1st: black hair, closed mouth. 2nd: blond hair, smiling with normal teeth. 3rd: COPPER RED hair and beard, smiling with the same big GAP between his front teeth. 4th: red baseball cap, brown hair.",
+   "pista": "The same gap in the teeth.",
+   "fala_r": "C. The red cap is just a cap. Same copper hair, and exactly the same gap when they smile.",
+   "carimbo": "DAD",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 1
+  },
+  {
+   "n": 2,
+   "nivel": "EASY",
+   "q": "WHO IS THE",
+   "kw": "STEPMOM?",
+   "resp": "B",
+   "fala_q": "Three aunts and one new stepmom at the birthday party. Who's the stepmom?",
+   "cena": "A kids birthday party in a garden. Four women side by side. 1st: relaxed, holding a balloon. 2nd: a nervous woman holding a thick open book about children with many bookmarks, a homemade burnt cake in the other hand, a first aid kit on her belt. 3rd: relaxed with juice. 4th: relaxed with a party hat.",
+   "pista": "She brought the manual.",
+   "fala_r": "B. A manual, a first aid kit, and a cake that lost a fight with the oven. She's trying so hard. Give her a chance.",
+   "carimbo": "STEPMOM",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 2
+  },
+  {
+   "n": 3,
+   "nivel": "EASY",
+   "q": "WHO ISN'T THE REAL",
+   "kw": "UNCLE?",
+   "resp": "D",
+   "fala_q": "Four uncles at the family dinner. One of them is nobody's uncle. Who?",
+   "cena": "A dining room with a big family photo on the wall showing three men with big noses. Four men side by side. 1st, 2nd and 3rd: brothers with the same very BIG round nose and brown hair. 4th: a man with a tiny nose, a thick BLACK ponytail, a golden earring and a TURQUOISE velvet jacket, holding three chicken legs in one hand.",
+   "pista": "The wrong nose, and three chicken legs.",
+   "fala_r": "D. Three big noses, and one big appetite. Remember the ponytail and the turquoise jacket.",
+   "carimbo": "NOT UNCLE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 3
+  },
+  {
+   "n": 4,
+   "nivel": "EASY",
+   "q": "WHO IS GRANDMA'S NEW",
+   "kw": "BOYFRIEND?",
+   "resp": "A",
+   "fala_q": "Grandma has a boyfriend. He's in this room. Who is it?",
+   "cena": "A dance hall for seniors. On the far right a grandmother in a dress with big POLKA DOTS in red and white, blushing. Four old men side by side. 1st: an old man with a bow tie in the same red and white POLKA DOTS, hair combed with gel, holding a rose. 2nd: old man sleeping. 3rd: old man with a newspaper. 4th: old man with checkers board.",
+   "pista": "Matching polka dots.",
+   "fala_r": "A. They bought the same polka dots. That's not a coincidence, that's a couple.",
+   "carimbo": "BOYFRIEND",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 4
+  },
+  {
+   "n": 5,
+   "nivel": "EASY",
+   "q": "WHOSE BABY IS",
+   "kw": "IT?",
+   "resp": "C",
+   "fala_q": "The nurse mixed up the name tags. Who is this baby's mother?",
+   "cena": "A bright hospital room. On the far left a baby in a crib with a big curly tuft of BLOND hair standing straight up and dark skin. Four women in hospital gowns side by side. 1st: light skin, straight brown hair. 2nd: dark skin, straight black hair. 3rd: dark skin and a big curly BLOND tuft of hair standing straight up. 4th: light skin, straight blonde hair.",
+   "pista": "The same blond curl.",
+   "fala_r": "C. Nobody can comb that hair. She's been trying for thirty years.",
+   "carimbo": "MOM",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 5
+  },
+  {
+   "n": 6,
+   "nivel": "EASY",
+   "q": "WHO IS THE",
+   "kw": "BABY OF THE FAMILY?",
+   "resp": "B",
+   "fala_q": "Four grown up siblings. One of them is still treated like the baby. Who?",
+   "cena": "A family dining table with four adult siblings side by side. 1st: a woman with a normal plate. 2nd: a tall bearded man wearing a tiny BIB, his food cut into small star shapes, a plastic cup with a straw, proud smile. 3rd: a man with a normal plate. 4th: a woman with a normal plate.",
+   "pista": "His food is cut into stars.",
+   "fala_r": "B. He's thirty four. He has a mortgage. And mom still cuts his toast into stars.",
+   "carimbo": "THE BABY",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 6
+  },
+  {
+   "n": 7,
+   "nivel": "EASY",
+   "q": "WHO JUST BECAME A",
+   "kw": "GRANDPA?",
+   "resp": "D",
+   "fala_q": "The phone rang five minutes ago. One of these men is a grandpa now. Who?",
+   "cena": "A bowling alley. Four older men side by side with bowling shirts. 1st: holding a bowling ball. 2nd: holding a drink. 3rd: tying his shoe. 4th: a man crying with joy, holding a phone and a tiny pair of knitted BABY SHOES, a pink balloon tied to his bowling ball.",
+   "pista": "Tiny shoes, big tears.",
+   "fala_r": "D. He's crying, and he hasn't even bowled yet. Look at those tiny shoes.",
+   "carimbo": "GRANDPA",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 7
+  },
+  {
+   "n": 8,
+   "nivel": "EASY",
+   "q": "WHO IS THE",
+   "kw": "TOOTH FAIRY?",
+   "resp": "A",
+   "fala_q": "The tooth is gone and there's a coin under the pillow. Which family member did it?",
+   "cena": "A child's bedroom at night with a sleeping child in bed. Four family members side by side in pajamas. 1st: a big dad with small glitter WINGS badly hidden behind his back and a tiny tooth between his fingers, tiptoeing. 2nd: mom with a glass of water. 3rd: big sister yawning. 4th: grandpa with a candle.",
+   "pista": "Dad has wings.",
+   "fala_r": "A. Big feet, small wings. He's been practicing that tiptoe for seven years.",
+   "carimbo": "TOOTH FAIRY",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 8
+  },
+  {
+   "n": 9,
+   "nivel": "EASY",
+   "q": "WHICH TWO ARE",
+   "kw": "BROTHERS?",
+   "resp": "B",
+   "fala_q": "Four men at the bus stop. Two of them are brothers. Which two?",
+   "cena": "A bus stop on a sunny street. Four men side by side. 1st: green jacket, small ears. 2nd: blue shirt, very large pointed EARS that stick out, and thick black eyebrows joined in the middle. 3rd: the same green jacket as the first, small ears. 4th: orange sweater, very large pointed EARS that stick out, and thick black eyebrows joined in the middle.",
+   "pista": "The same ears, the same eyebrow.",
+   "fala_r": "B and D. Two people can buy the same jacket. You can't buy those ears.",
+   "carimbo": "BROTHERS",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 9,
+   "resp2": "D"
+  },
+  {
+   "n": 10,
+   "nivel": "EASY",
+   "q": "WHO IS THE FAVORITE",
+   "kw": "AUNT?",
+   "resp": "C",
+   "fala_q": "The kids have one favorite aunt. It isn't hard to see why. Who?",
+   "cena": "A front yard, three happy small children run towards the right. Four women side by side. 1st: holds a book of rules. 2nd: holds a broccoli. 3rd: a woman with stickers all over her face, a water balloon in each hand, candy falling out of her pockets, painted butterfly on her cheek. 4th: holds a vacuum cleaner.",
+   "pista": "Candy, stickers and water balloons.",
+   "fala_r": "C. Broccoli, rules, a vacuum cleaner, and an aunt with candy in every pocket. The jury didn't need long.",
+   "carimbo": "FAVORITE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 10
+  },
+  {
+   "n": 11,
+   "nivel": "EASY",
+   "q": "WHO TAUGHT HIM TO",
+   "kw": "DRIVE?",
+   "resp": "B",
+   "fala_q": "He just learned to drive. One of these relatives was his teacher. Who?",
+   "cena": "A driveway with a dented small red car and a knocked over mailbox. Four adults side by side. 1st: a woman with sunglasses, relaxed. 2nd: a dad with hair standing straight up, wide eyes, a neck brace and a torn off car door handle still in his hand. 3rd: a man with a coffee. 4th: an old woman knitting.",
+   "pista": "He's still holding the door handle.",
+   "fala_r": "B. A neck brace, wild hair, and he still won't let go of that handle. Lesson one went well.",
+   "carimbo": "TEACHER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 11
+  },
+  {
+   "n": 12,
+   "nivel": "EASY",
+   "q": "WHO DIDN'T WANT A",
+   "kw": "CAT?",
+   "resp": "D",
+   "fala_q": "Dad said no pets. Absolutely no pets. Which one of these men is dad?",
+   "cena": "A living room with cat toys. Four men side by side. 1st: a man with a fishing rod. 2nd: a man with a toolbox. 3rd: a man with a book. 4th: a big serious man with a fluffy CAT asleep on his shoulders like a scarf, wearing a sweater with the same cat's face knitted on it, cat hair everywhere.",
+   "pista": "The cat is wearing him.",
+   "fala_r": "D. He said no cat. That was in March. Now they have matching sweaters.",
+   "carimbo": "NO PETS",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 12
+  },
+  {
+   "n": 13,
+   "nivel": "HARD",
+   "q": "WHO IS THE",
+   "kw": "BIRTHDAY TWIN?",
+   "resp": "A",
+   "fala_q": "Two sisters share the same birthday. One's blowing out candles. Who's her twin?",
+   "cena": "A birthday party. On the far right a woman blows out candles on HALF of a cake, the cake is cut exactly in half. Four women side by side. 1st: a woman holding the OTHER HALF of the same pink cake with candles. 2nd: holds a balloon. 3rd: holds a present. 4th: holds a cup.",
+   "pista": "She has the other half.",
+   "fala_r": "A. Half a cake here, half a cake there. They've been sharing it since day one.",
+   "carimbo": "TWIN",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 13
+  },
+  {
+   "n": 14,
+   "nivel": "HARD",
+   "q": "WHO RAISED THE",
+   "kw": "KIDS ALONE?",
+   "resp": "C",
+   "fala_q": "Four parents at school pickup. One of them does two jobs. Who?",
+   "cena": "A school gate. Four parents side by side. 1st: a woman with a yoga mat. 2nd: a man with a tennis racket. 3rd: a man wearing half a chef's uniform, with a security guard jacket over it, a pink hair tie on his wrist and a perfect tiny hair braid practice doll sticking out of his bag, tired but smiling. 4th: a woman with a shopping bag.",
+   "pista": "Two uniforms, and a hair tie.",
+   "fala_r": "C. Two uniforms, one hair tie, and a doll for practicing braids. That man deserves a nap.",
+   "carimbo": "SUPER DAD",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 14
+  },
+  {
+   "n": 15,
+   "nivel": "HARD",
+   "q": "WHO CAME BACK AFTER",
+   "kw": "TWENTY YEARS?",
+   "resp": "B",
+   "fala_q": "Their brother left twenty years ago. He's back tonight. Which one is he?",
+   "cena": "A family living room. On the wall an old photo of a boy with a big round MOLE on his chin and one BLUE and one BROWN eye. Four men side by side. 1st: two brown eyes. 2nd: a man with a long beard, one BLUE eye and one BROWN eye, holding an old teddy bear. 3rd: two blue eyes. 4th: two green eyes.",
+   "pista": "One blue eye, one brown eye.",
+   "fala_r": "B. He grew a beard, and you can't see the mole. But nobody else has one blue eye and one brown.",
+   "carimbo": "HE'S BACK",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 15
+  },
+  {
+   "n": 16,
+   "nivel": "HARD",
+   "q": "WHO IS THE",
+   "kw": "GODMOTHER?",
+   "resp": "D",
+   "fala_q": "One of these women promised to look after the baby. Who's the godmother?",
+   "cena": "A church with colored windows, on the far left a baby in a white dress with a big GOLDEN MOON necklace. Four women side by side. 1st: holds a prayer book. 2nd: holds a camera. 3rd: holds a candle. 4th: a woman with a big GOLDEN MOON necklace, holding a tiny silver spoon in a box.",
+   "pista": "The same golden moon.",
+   "fala_r": "D. The baby has a golden moon around her neck. So does D. She bought two.",
+   "carimbo": "GODMOTHER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 16
+  },
+  {
+   "n": 17,
+   "nivel": "HARD",
+   "q": "WHO IS WEARING DAD'S",
+   "kw": "CLOTHES?",
+   "resp": "A",
+   "fala_q": "Dad's favorite shirt is missing. One of the kids has it on. Who?",
+   "cena": "A hallway. On the far right a dad in his undershirt with a giant round BELLY and arms crossed. Four teenagers side by side. 1st: a skinny boy in a HUGE Hawaiian shirt that hangs to his knees with a giant round stretched belly shape, sleeves covering his hands. 2nd: a hoodie. 3rd: a striped T-shirt. 4th: a denim jacket.",
+   "pista": "The shirt still remembers dad.",
+   "fala_r": "A. That shirt has room for three more teenagers, and it still has dad's shape.",
+   "carimbo": "DAD'S SHIRT",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 17
+  },
+  {
+   "n": 18,
+   "nivel": "HARD",
+   "q": "WHO IS MARRIED TO THE",
+   "kw": "CHEF?",
+   "resp": "C",
+   "fala_q": "The chef's wife is having dinner in his restaurant. Which guest is she?",
+   "cena": "A restaurant with a chef waving from the kitchen window at the far right. Four women sitting side by side behind one long table. 1st: a plate with a normal small salad. 2nd: a plate with normal soup. 3rd: a woman whose plate has a huge dessert tower with a carrot cut into a HEART shape and heart shaped potatoes. 4th: a plate with a normal fish.",
+   "pista": "Heart shaped potatoes.",
+   "fala_r": "C. Soup, salad, fish. And potatoes cut into tiny hearts. Nobody tips that well.",
+   "carimbo": "HIS WIFE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 18
+  },
+  {
+   "n": 19,
+   "nivel": "HARD",
+   "q": "WHO IS THE",
+   "kw": "IMPOSTOR?",
+   "resp": "B",
+   "fala_q": "The rich grandfather is looking for his lost grandson. Three are honest, one is acting. Who?",
+   "cena": "A luxurious living room with a grandfather in a wheelchair at the far left. Four young men side by side. 1st: calm, holding a childhood photo. 2nd: a man with fake tears from a small BOTTLE of water drops held near his eye, a script of papers rolled in his back pocket. 3rd: calm, holding an old toy car. 4th: calm, holding a letter.",
+   "pista": "The tears come from a bottle.",
+   "fala_r": "B. Real tears don't come with a dropper. And he brought the script.",
+   "carimbo": "IMPOSTOR",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 19
+  },
+  {
+   "n": 20,
+   "nivel": "HARD",
+   "q": "WHOSE WEDDING WAS",
+   "kw": "YESTERDAY?",
+   "resp": "D",
+   "fala_q": "Four people at breakfast. One of them got married yesterday. Who?",
+   "cena": "A hotel breakfast room. Four people side by side with breakfast trays. 1st: a man in a tracksuit. 2nd: a woman in a business suit. 3rd: a man in shorts. 4th: a woman in a bathrobe with grains of white RICE and colorful confetti in her fancy pinned up hair, a bouquet used as a breakfast table flower on her tray.",
+   "pista": "Rice and confetti in her hair.",
+   "fala_r": "D. The dress is off, but the hair is still at the party. There's rice in it.",
+   "carimbo": "BRIDE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 20
+  },
+  {
+   "n": 21,
+   "nivel": "HARD",
+   "q": "WHO IS THE",
+   "kw": "MIDDLE CHILD?",
+   "resp": "A",
+   "fala_q": "Four siblings and one cake. One of them is used to being forgotten. Who?",
+   "cena": "A family photo corner with balloons. Four siblings side by side. 1st: a girl wearing an old sweater with patches, holding a birthday cake that shows a small photo of a different boy, forced smile, half hidden behind a plant. 2nd: a boy with a big trophy. 3rd: a baby with many presents. 4th: a boy with a gold medal.",
+   "pista": "It's her cake, with someone else's photo.",
+   "fala_r": "A. Hand me down sweater, standing behind the plant, and her own cake has her brother on it.",
+   "carimbo": "FORGOTTEN",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 21
+  },
+  {
+   "n": 22,
+   "nivel": "HARD",
+   "q": "WHO CALLED HER",
+   "kw": "MOM?",
+   "resp": "C",
+   "fala_q": "A phone rings in the park. A mother answers. Which of these kids called?",
+   "cena": "A park. On the far right a mother holds a phone to her ear. Four kids side by side. 1st: a boy with a ball. 2nd: a girl with a kite. 3rd: a boy stuck with his head through the bars of a small fence, a phone in his hand, embarrassed smile. 4th: a girl with a bike.",
+   "pista": "His head is stuck.",
+   "fala_r": "C. Hi mom. Don't be mad. Remember the fence you told me about?",
+   "carimbo": "STUCK",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 22
+  },
+  {
+   "n": 23,
+   "nivel": "HARD",
+   "q": "WHO IS THE FAMILY",
+   "kw": "DOCTOR?",
+   "resp": "B",
+   "fala_q": "Uncle Joe fainted at the party. One of the cousins is a real doctor. Who?",
+   "cena": "A backyard party. Four cousins in party clothes side by side. 1st: a man in panic with arms up. 2nd: a calm woman in a party dress, with hospital CLOGS on her feet, a pager on her belt and a pen light in her hand. 3rd: a man filming with a phone. 4th: a woman crying.",
+   "pista": "Hospital clogs at a party.",
+   "fala_r": "B. Everybody's screaming. She's calm, and she came straight from work. Look at the shoes.",
+   "carimbo": "DOCTOR",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 23,
+   "dica": "Look at the shoes."
+  },
+  {
+   "n": 24,
+   "nivel": "HARD",
+   "q": "WHO IS THE",
+   "kw": "TWINS' SISTER?",
+   "resp": "D",
+   "fala_q": "The twins have one more sister. She's in this line. Who is she?",
+   "cena": "A carnival. On the far left identical twin girls with FRECKLES shaped like a triangle on the nose and one dimple. Four girls side by side in different colors. 1st: twin braids like the twins, no freckles. 2nd: same striped socks as the twins, no freckles. 3rd: same red bow as the twins, no freckles. 4th: short black hair, FRECKLES shaped like a triangle on the nose and one dimple.",
+   "pista": "The same freckles.",
+   "fala_r": "D. The braids, the socks and the bow are from a store. The freckles are from grandma.",
+   "carimbo": "SISTER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 24,
+   "dica": "Ignore the clothes."
+  },
+  {
+   "n": 25,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE",
+   "kw": "SECRET BROTHER?",
+   "resp": "A",
+   "fala_q": "The will says there's a fifth brother nobody knew about. He's in this room. Who?",
+   "cena": "A lawyer's office with an old painting of a father who holds his chin with his hand, with his LITTLE FINGER sticking out in a strange curved way. Four men sitting side by side in chairs. 1st: a waiter with a coffee tray whose LITTLE FINGER sticks out in the same strange curved way. 2nd: a man in a suit, normal hands. 3rd: a man with glasses, normal hands. 4th: a man with a hat, normal hands.",
+   "pista": "Dad's little finger.",
+   "fala_r": "A. It's the waiter. Look at the painting, and then look at how he holds that tray.",
+   "carimbo": "BROTHER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 25,
+   "dica": "Look at the hands."
+  },
+  {
+   "n": 26,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE REAL",
+   "kw": "MOTHER?",
+   "resp": "C",
+   "fala_q": "Two of them pull, one waits, and one lets go. Whose child is it really?",
+   "cena": "A palace room with a wise old king on the far right. A small child stands in the middle front. Four women side by side. 1st: pulls the child's sleeve, angry. 2nd: pulls the child's other sleeve, angry. 3rd: a woman kneeling with open arms, crying, NOT touching the child, a small knitted toy in her hand identical to the child's toy. 4th: a woman looking at her fingernails, bored.",
+   "pista": "She let go, so he wouldn't get hurt.",
+   "fala_r": "C. She let go first, because it was hurting him. And they have the same toy. It's a very old riddle, and it still works.",
+   "carimbo": "MOTHER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 26,
+   "dica": "Who doesn't want to hurt him?"
+  },
+  {
+   "n": 27,
+   "nivel": "GENIUS",
+   "q": "WHO ISN'T",
+   "kw": "MARRIED?",
+   "resp": "B",
+   "fala_q": "Three of them are married. One is only pretending. Who?",
+   "cena": "A cafe terrace in summer. Four people side by side showing the back of one hand with a gold ring. 1st: a tanned hand with a pale line beside the ring. 2nd: a man with a tanned hand whose gold ring is a shiny CURTAIN RING far too big, with a small hook on it. 3rd: a tanned hand with a normal ring. 4th: a tanned hand with a normal ring.",
+   "pista": "That's a curtain ring.",
+   "fala_r": "B. Three wedding rings, and one ring that came from the living room. It still has the hook.",
+   "carimbo": "SINGLE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 27,
+   "dica": "Look very closely at the rings."
+  },
+  {
+   "n": 28,
+   "nivel": "GENIUS",
+   "q": "WHO IS HER",
+   "kw": "BIOLOGICAL SISTER?",
+   "resp": "D",
+   "fala_q": "She was adopted as a baby. One of these women is her sister. Who?",
+   "cena": "A cozy cafe. On the far left a woman SNEEZING into a tissue with a cat beside her and red nose, a small HEART shaped birthmark on her neck. Four women side by side. 1st: petting a cat happily. 2nd: heart shaped earrings. 3rd: a heart printed on her T-shirt. 4th: a woman SNEEZING with a red nose, hair tied up, a small HEART shaped birthmark on her neck.",
+   "pista": "The birthmark on her neck.",
+   "fala_r": "D. Hearts everywhere, but only one of them is skin. And they're both allergic to the cat.",
+   "carimbo": "SISTER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 28,
+   "dica": "Not every heart counts."
+  },
+  {
+   "n": 29,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE",
+   "kw": "OLDEST?",
+   "resp": "A",
+   "fala_q": "Four sisters who never tell their age. But the photo does. Who's the oldest?",
+   "cena": "A living room. On the wall a big old photo of four little girls in a row by height: the TALLEST one has a big YELLOW flower in her hair. Four elderly sisters side by side. 1st: the shortest old lady, with a big YELLOW flower in her white hair. 2nd: a tall old lady with a blue scarf. 3rd: a tall old lady with a red hat. 4th: a medium old lady with a green shawl.",
+   "pista": "The yellow flower from the photo.",
+   "fala_r": "A. She's the smallest now. But look at the photo. The tallest girl was wearing that flower.",
+   "carimbo": "OLDEST",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 29,
+   "dica": "Look at the old photo."
+  },
+  {
+   "n": 30,
+   "nivel": "GENIUS",
+   "q": "WHO RAISED THIS",
+   "kw": "PARROT?",
+   "resp": "C",
+   "fala_q": "The parrot was lost for a year. One of these four is his family. Who?",
+   "cena": "A pet shop. On the far left a green parrot on a stand wearing a tiny EYE PATCH and holding a small wooden spoon in its claw. Four people side by side. 1st: a woman with birdseed. 2nd: a man with a bird cage. 3rd: an old lady with an EYE PATCH and an apron with a wooden spoon in the pocket. 4th: a boy with a feather.",
+   "pista": "The same eye patch, the same spoon.",
+   "fala_r": "C. Birdseed, a cage, a feather. Nice try. The parrot dresses like his mother.",
+   "carimbo": "FAMILY",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 30,
+   "dica": "Look at the parrot."
+  },
+  {
+   "n": 31,
+   "nivel": "GENIUS",
+   "q": "WHO IS NOT TELLING THE",
+   "kw": "TRUTH?",
+   "resp": "B",
+   "fala_q": "All four cousins say they grew up on grandpa's farm. One never saw a cow. Who?",
+   "cena": "A farm with a brown cow in the back. Four adults side by side. 1st: calm with a hay stalk in the mouth and muddy boots. 2nd: a man in shiny white sneakers holding an UMBRELLA against the cow, a clothes peg on his nose, scared. 3rd: calm in muddy boots with a bucket. 4th: calm in muddy boots petting a goat.",
+   "pista": "A clothes peg on his nose.",
+   "fala_r": "B. White sneakers, a clothes peg on his nose, and he's afraid of the cow. He grew up on the fourteenth floor.",
+   "carimbo": "CITY BOY",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 31,
+   "dica": "Watch how they stand."
+  },
+  {
+   "n": 32,
+   "nivel": "GENIUS",
+   "q": "WHO SENT THE",
+   "kw": "ANONYMOUS GIFT?",
+   "resp": "D",
+   "fala_q": "Every year, a gift comes without a name. One of these relatives sends it. Who?",
+   "cena": "A living room with one gift box on a table wrapped in paper with small BLUE WHALES and tied with a silver string. Four people side by side holding wrapped gifts in plain paper. 1st: red plain paper. 2nd: green plain paper. 3rd: yellow plain paper. 4th: an old man with yellow plain paper gift, and a sock with small BLUE WHALES and a silver string sticking out of his pocket.",
+   "pista": "A silver string in his pocket.",
+   "fala_r": "D. His gift is wrapped in yellow, but the string from the mystery box is still hanging from his pocket. And yes, he also has whales on his socks.",
+   "carimbo": "IT'S HIM",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 32,
+   "dica": "Look below the gifts."
+  },
+  {
+   "n": 33,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE FAKE",
+   "kw": "PREGNANT?",
+   "resp": "A",
+   "fala_q": "Four pregnant women on the bus. One of them just wanted a seat. Who?",
+   "cena": "Inside a city bus. Four pregnant women side by side. 1st: a woman whose belly has a SQUARE corner and a bit of pillow case with feathers sticking out from under her shirt. 2nd: a round belly, hand on back. 3rd: a round belly, holding baby socks. 4th: a round belly, holding water.",
+   "pista": "Babies don't have corners.",
+   "fala_r": "A. Round, round, round, and square. There are feathers coming out. Congratulations, it's a pillow.",
+   "carimbo": "PILLOW",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 33,
+   "dica": "Look at the shapes."
+  },
+  {
+   "n": 34,
+   "nivel": "GENIUS",
+   "q": "WHO CAN'T BE HIS",
+   "kw": "SON?",
+   "resp": "C",
+   "fala_q": "He says all four boys are his. But one of them can't be. Who?",
+   "cena": "A backyard. On the far right a proud father with GREEN overalls. Four sons side by side from small to big. 1st: a boy about six. 2nd: a boy about ten. 3rd: a man with a long GREY beard and wrinkles, wearing shorts and a propeller cap, holding a lollipop. 4th: a boy about sixteen.",
+   "pista": "He's older than dad.",
+   "fala_r": "C. Nice cap. Nice lollipop. But that boy is about twenty years older than his father.",
+   "carimbo": "NOT HIS SON",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 34,
+   "dica": "Count the years."
+  },
+  {
+   "n": 35,
+   "nivel": "MASTER",
+   "q": "WHO LIVES",
+   "kw": "ALONE?",
+   "resp": "B",
+   "fala_q": "Four neighbors say they live with a big family. One of them is alone. Who?",
+   "cena": "A supermarket checkout. Four people side by side, each with a shopping basket. 1st: a basket full with many milk bottles and diapers. 2nd: a man with a basket with ONE small fish, ONE egg, ONE tomato, ONE tiny pot. 3rd: a basket full with ten breads and toys. 4th: a basket full with many apples and cereal boxes.",
+   "pista": "One of everything.",
+   "fala_r": "B. One egg, one tomato, one fish. That's not a family dinner. Somebody invite him over.",
+   "carimbo": "ALONE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 35,
+   "dica": "Count what they're buying."
+  },
+  {
+   "n": 36,
+   "nivel": "MASTER",
+   "q": "WHO IS THE",
+   "kw": "YOUNGEST BROTHER?",
+   "resp": "D",
+   "fala_q": "Four brothers, and four jackets from the same wardrobe. Who's the youngest?",
+   "cena": "A family hallway. Four adult brothers side by side, all wearing the same model of BLUE jacket. 1st: a brand new bright blue jacket. 2nd: a slightly faded blue jacket with one patch. 3rd: a faded blue jacket with three patches. 4th: a very faded almost white blue jacket with many patches, short sleeves and missing buttons.",
+   "pista": "The jacket has had four owners.",
+   "fala_r": "D. New, used, very used, and four owners later. The youngest always gets it last.",
+   "carimbo": "YOUNGEST",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 36,
+   "dica": "Follow the jacket."
+  },
+  {
+   "n": 37,
+   "nivel": "MASTER",
+   "q": "WHO KNOWS THE FAMILY",
+   "kw": "RECIPE?",
+   "resp": "A",
+   "fala_q": "Grandma gave the secret recipe to only one of them. Who has it?",
+   "cena": "A kitchen with a big pot. On the far right a grandmother winking. Four grandchildren side by side holding spoons. 1st: a girl calmly holding a finger to her lips, with a small RED CHILI and a cinnamon stick poking out of her closed fist. 2nd: a boy with a cookbook. 3rd: a girl with a tablet. 4th: a boy scratching his head.",
+   "pista": "Chili and cinnamon in her fist.",
+   "fala_r": "A. A cookbook, a tablet, and a guess. She's the only one who knows it's chili and cinnamon. Shh.",
+   "carimbo": "SECRET",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 37,
+   "dica": "Who isn't looking anything up?"
+  },
+  {
+   "n": 38,
+   "nivel": "MASTER",
+   "q": "WHO WAS ADOPTED BY A",
+   "kw": "WOLF?",
+   "resp": "C",
+   "fala_q": "An old story says one of them grew up in the forest. Which one?",
+   "cena": "A village market. Four people side by side. 1st: a man in a fur coat. 2nd: a woman with a wolf printed on her T-shirt. 3rd: a woman in a nice dress, BAREFOOT with very dirty strong feet, SCRATCHING behind her ear, and three stray dogs sitting politely in front of her. 4th: a man with long hair and boots.",
+   "pista": "The dogs are listening to her.",
+   "fala_r": "C. The fur is from a shop, and so is the T-shirt. The dogs know who's in charge.",
+   "carimbo": "WILD",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 38,
+   "dica": "Watch the dogs."
+  },
+  {
+   "n": 39,
+   "nivel": "MASTER",
+   "q": "WHO IS THE KING'S",
+   "kw": "SON?",
+   "resp": "B",
+   "fala_q": "The prince was raised by a baker, and nobody told him. Which one is he?",
+   "cena": "A medieval bakery. On the wall hangs a painting of a king with a GOLDEN beard and a scar shaped like a STAR on his forehead. Four young bakers covered in flour side by side. 1st: a paper crown on his head. 2nd: a baker with GOLDEN hair, pushing his hair back so a small scar shaped like a STAR is visible on his forehead. 3rd: a golden bread in his hands. 4th: a red cape made from a towel.",
+   "pista": "The star on his forehead.",
+   "fala_r": "B. A paper crown, a golden loaf, and a towel. He's the only one who brought the royal scar.",
+   "carimbo": "PRINCE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 39,
+   "dica": "A crown is easy to make."
+  },
+  {
+   "n": 40,
+   "nivel": "FINAL",
+   "q": "WHO STOLE THE FAMILY",
+   "kw": "FORTUNE?",
+   "resp": "D",
+   "fala_q": "Final case. The family fortune is gone from the safe. One of the guests took it. Who?",
+   "cena": "A grand living room with an open empty safe in the wall. Four guests in evening clothes side by side. 1st: an old woman with pearls. 2nd: a man with a very BIG round nose and brown hair. 3rd: a woman with a fan. 4th: a man with a tiny nose, a thick BLACK ponytail and a golden earring, wearing a black tuxedo with a TURQUOISE velvet scarf, gold bars sticking out of his trouser pockets, a chicken leg in his hand.",
+   "pista": "The fake uncle from case 3.",
+   "fala_r": "D. New tuxedo, same ponytail, and he's still eating chicken. He's nobody's uncle. And now he's nobody's guest.",
+   "carimbo": "FAKE UNCLE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 40,
+   "callback": 3
+  }
+ ],
+ "intro_cenas": [
+  1,
+  9,
+  19,
+  6,
+  22,
+  12
+ ],
+ "trilha": {
+  "EASY": 2,
+  "HARD": 615,
+  "GENIUS": 188,
+  "MASTER": 615,
+  "FINAL": 188
+ },
+ "ranks": [
+  [
+   "0 - 15",
+   "ROOKIE"
+  ],
+  [
+   "16 - 25",
+   "DETECTIVE"
+  ],
+  [
+   "26 - 35",
+   "INSPECTOR"
+  ],
+  [
+   "36 - 39",
+   "CHIEF"
+  ],
+  [
+   "40/40",
+   "LEGEND"
+  ]
+ ],
+ "fim": [
+  {
+   "txt": "So, who won in your house?",
+   "tela": "WHO WON IN YOUR HOUSE?"
+  },
+  {
+   "txt": "Zero to fifteen, rookie. Sixteen to twenty-five, detective. Twenty-six to thirty-five, inspector. Thirty-six to thirty-nine, chief. And forty out of forty, you're a legend. Write everyone's score in the comments, and the case that started a fight. The next lineup is waiting right here."
+  }
+ ],
+ "niveis": {
+  "HARD": "Hard cases now. This is where families start arguing.",
+  "GENIUS": "Genius level. Most people drop below half from here.",
+  "MASTER": "Master level. Even grandma gets these wrong.",
+  "FINAL": "Final case. Remember the ponytail?"
+ }
+}

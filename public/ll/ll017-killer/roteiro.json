@@ -1,0 +1,1453 @@
+{
+ "id": "ll017-killer",
+ "titulo": "Who Is the Killer? 40 Detective Riddles, 10 Seconds Each",
+ "intro": [
+  {
+   "txt": "Forty detective riddles. Ten seconds each.",
+   "tela": "40 RIDDLES"
+  },
+  {
+   "txt": "And one of these suspects gets away with it. Until the very end.",
+   "tela": "10 SECONDS EACH"
+  }
+ ],
+ "intro_sub": "ONE OF THEM COMES BACK",
+ "resp_extra": 0.45,
+ "corte_meio": true,
+ "casos": [
+  {
+   "n": 1,
+   "nivel": "EASY",
+   "q": "WHO IS THE",
+   "kw": "KILLER?",
+   "resp": "C",
+   "fala_q": "The old lord was hit with a candlestick. One of these four did it. Who?",
+   "cena": "An old mansion library with bookshelves and a fireplace. Four people side by side. 1st: a cook with a white hat holding a wooden spoon. 2nd: a maid holding a feather duster. 3rd: a butler with a nervous smile, holding a big BENT golden candlestick badly hidden behind his back, sticking out clearly on one side. 4th: a gardener holding a watering can.",
+   "pista": "A bent candlestick behind his back.",
+   "fala_r": "C. A spoon, a duster, a watering can, and a candlestick with a big bend in it. The butler did it. Sometimes it really is the butler.",
+   "carimbo": "KILLER",
+   "pos": [
+    [
+     0.16483516483516483,
+     0.055
+    ],
+    [
+     0.3949175824175824,
+     0.1
+    ],
+    [
+     0.6078296703296703,
+     0.074
+    ],
+    [
+     0.8207417582417582,
+     0.087
+    ]
+   ],
+   "img": 1,
+   "foco": [
+    0.6902472527472527,
+    0.579
+   ],
+   "zoomf": 2.0,
+   "raio": 130,
+   "zoom": [
+    0.6902472527472527,
+    0.579
+   ]
+  },
+  {
+   "n": 2,
+   "nivel": "EASY",
+   "q": "WHO CUT THE",
+   "kw": "BRAKES?",
+   "resp": "A",
+   "fala_q": "Somebody cut the brakes on the detective's car. Who?",
+   "cena": "A garage with an old blue car. Four people side by side. 1st: a man in a clean suit with black oil stains on both hands, big wire cutters sticking out of his jacket pocket. 2nd: a woman holding a car magazine. 3rd: a man holding a coffee cup. 4th: a woman holding a small dog.",
+   "pista": "Oil on his hands, cutters in his pocket.",
+   "fala_r": "A. Nobody wears a suit to fix a car. Oil on his hands, and wire cutters in his pocket.",
+   "carimbo": "BRAKES",
+   "pos": [
+    [
+     0.19917582417582416,
+     0.055
+    ],
+    [
+     0.40865384615384615,
+     0.094
+    ],
+    [
+     0.6146978021978022,
+     0.055
+    ],
+    [
+     0.8207417582417582,
+     0.106
+    ]
+   ],
+   "img": 2,
+   "foco": [
+    0.2129120879120879,
+    0.54
+   ],
+   "zoomf": 1.6,
+   "raio": 220,
+   "zoom": [
+    0.2129120879120879,
+    0.54
+   ]
+  },
+  {
+   "n": 3,
+   "nivel": "EASY",
+   "q": "WHO STOLE THE",
+   "kw": "MASK?",
+   "resp": "D",
+   "fala_q": "The museum's golden mask is gone. One of these visitors has it. Who?",
+   "cena": "A museum hall with an empty glass display case. Four visitors side by side. 1st: a student with a notebook. 2nd: an old lady with a map. 3rd: a man with a camera. 4th: a tall thin man with a long curly ORANGE moustache, a GREEN bowler hat and a purple scarf, a shiny golden mask poking out of his shoulder bag.",
+   "pista": "There's gold in his bag.",
+   "fala_r": "D. That mask is three thousand years old, and it's sticking out of his bag. Remember the orange moustache and the green hat.",
+   "carimbo": "THIEF",
+   "pos": [
+    [
+     0.1820054945054945,
+     0.132
+    ],
+    [
+     0.364010989010989,
+     0.193
+    ],
+    [
+     0.6421703296703297,
+     0.126
+    ],
+    [
+     0.8207417582417582,
+     0.055
+    ]
+   ],
+   "img": 3,
+   "foco": [
+    0.885989010989011,
+    0.611
+   ],
+   "zoomf": 2.0,
+   "raio": 120,
+   "zoom": [
+    0.885989010989011,
+    0.611
+   ]
+  },
+  {
+   "n": 4,
+   "nivel": "EASY",
+   "q": "WHO BROKE INTO THE",
+   "kw": "HOUSE?",
+   "resp": "B",
+   "fala_q": "Someone climbed in through the window last night. Who?",
+   "cena": "A living room with a broken window and glass pieces on the floor. Four people side by side. 1st: a man in clean pajamas. 2nd: a man with small shiny pieces of GLASS stuck in his hair and on his sweater, and a white bandage on his hand. 3rd: a woman in a bathrobe. 4th: a teenager with headphones.",
+   "pista": "Broken glass in his hair.",
+   "fala_r": "B. There's glass on the floor, and there's glass in his hair. He came in with the window.",
+   "carimbo": "BROKE IN",
+   "pos": [
+    [
+     0.1717032967032967,
+     0.055
+    ],
+    [
+     0.3949175824175824,
+     0.058
+    ],
+    [
+     0.6318681318681318,
+     0.074
+    ],
+    [
+     0.8413461538461539,
+     0.106
+    ]
+   ],
+   "img": 4,
+   "foco": [
+    0.3914835164835165,
+    0.216
+   ],
+   "zoomf": 1.8,
+   "raio": 170,
+   "zoom": [
+    0.3914835164835165,
+    0.216
+   ]
+  },
+  {
+   "n": 5,
+   "nivel": "EASY",
+   "q": "WHO KIDNAPPED THE",
+   "kw": "GNOME?",
+   "resp": "A",
+   "fala_q": "Mrs. Miller's garden gnome is missing. One of her neighbors took it. Who?",
+   "cena": "A sunny suburban front garden with flowers. Four neighbors side by side. 1st: a woman pushing a baby stroller, but inside the stroller sits a GARDEN GNOME with a red pointy hat, wearing a baby blanket. 2nd: a man holding a rake. 3rd: a woman holding letters. 4th: a man holding a garden hose.",
+   "pista": "That baby has a beard.",
+   "fala_r": "A. Cute baby. Very old for his age. And that beard is made of concrete.",
+   "carimbo": "GNOME",
+   "pos": [
+    [
+     0.13392857142857142,
+     0.1
+    ],
+    [
+     0.41208791208791207,
+     0.068
+    ],
+    [
+     0.6284340659340659,
+     0.106
+    ],
+    [
+     0.8516483516483516,
+     0.068
+    ]
+   ],
+   "img": 5,
+   "foco": [
+    0.22664835164835165,
+    0.656
+   ],
+   "zoomf": 1.8,
+   "raio": 170,
+   "zoom": [
+    0.22664835164835165,
+    0.656
+   ]
+  },
+  {
+   "n": 6,
+   "nivel": "EASY",
+   "q": "WHO IS HIDING IN THE",
+   "kw": "WAX MUSEUM?",
+   "resp": "C",
+   "fala_q": "The guard is looking for a thief. One of these wax figures is breathing. Which one?",
+   "cena": "A wax museum hall with red ropes. Four historical wax figures standing side by side on low round platforms: 1st: a knight in armor, stiff. 2nd: a Roman emperor, stiff. 3rd: a pirate holding a melting ICE CREAM cone with pink drops on his boots, eyes looking sideways, a drop of sweat. 4th: an old queen, stiff.",
+   "pista": "Wax figures don't eat ice cream.",
+   "fala_r": "C. Wax and sunshine don't mix, and neither do pirates and strawberry ice cream. He's real, and he's very nervous.",
+   "carimbo": "REAL",
+   "pos": [
+    [
+     0.14766483516483517,
+     0.055
+    ],
+    [
+     0.37774725274725274,
+     0.061
+    ],
+    [
+     0.6112637362637363,
+     0.068
+    ],
+    [
+     0.8516483516483516,
+     0.074
+    ]
+   ],
+   "img": 6,
+   "foco": [
+    0.5254120879120879,
+    0.384
+   ],
+   "zoomf": 2.0,
+   "raio": 130,
+   "zoom": [
+    0.5254120879120879,
+    0.384
+   ]
+  },
+  {
+   "n": 7,
+   "nivel": "EASY",
+   "q": "WHO SET OFF THE",
+   "kw": "FIRE ALARM?",
+   "resp": "B",
+   "fala_q": "The whole school is outside. One student pulled the alarm. Who?",
+   "cena": "A school yard with a red fire truck behind. Four students side by side. 1st: a boy holding a book. 2nd: a girl whose right hand is completely covered in bright BLUE paint, hiding it badly, next to a red alarm box on the wall with a BLUE hand print on it. 3rd: a boy with a football. 4th: a girl with a lunch box.",
+   "pista": "A blue hand print on the alarm.",
+   "fala_r": "B. The alarm has a blue hand print, and so far I count one blue hand.",
+   "carimbo": "ALARM",
+   "pos": [
+    [
+     0.2129120879120879,
+     0.139
+    ],
+    [
+     0.3949175824175824,
+     0.149
+    ],
+    [
+     0.676510989010989,
+     0.11
+    ],
+    [
+     0.8413461538461539,
+     0.171
+    ]
+   ],
+   "img": 7,
+   "foco": [
+    0.32967032967032966,
+    0.656
+   ],
+   "zoomf": 1.7,
+   "raio": 130,
+   "zoom": [
+    0.32967032967032966,
+    0.656
+   ]
+  },
+  {
+   "n": 8,
+   "nivel": "EASY",
+   "q": "WHO SANK THE",
+   "kw": "BOAT?",
+   "resp": "D",
+   "fala_q": "The boat went down in five minutes. One of the passengers made the hole. Who?",
+   "cena": "A small tropical beach with a half sunken wooden boat behind. Four shipwrecked people side by side. 1st: a man with torn clothes. 2nd: a woman with wet hair. 3rd: a sailor with a life ring. 4th: a man in a dry striped shirt holding a big hand DRILL behind his back, wood shavings all over his trousers.",
+   "pista": "A drill, and wood shavings.",
+   "fala_r": "D. Everybody else lost everything. He saved his drill. And there are wood shavings all over his trousers.",
+   "carimbo": "SANK IT",
+   "pos": [
+    [
+     0.17513736263736263,
+     0.055
+    ],
+    [
+     0.38804945054945056,
+     0.084
+    ],
+    [
+     0.6043956043956044,
+     0.055
+    ],
+    [
+     0.8207417582417582,
+     0.055
+    ]
+   ],
+   "img": 8,
+   "foco": [
+    0.9100274725274725,
+    0.566
+   ],
+   "zoomf": 1.9,
+   "raio": 150,
+   "zoom": [
+    0.9100274725274725,
+    0.566
+   ]
+  },
+  {
+   "n": 9,
+   "nivel": "EASY",
+   "q": "WHO TIED UP THE",
+   "kw": "SHERIFF?",
+   "resp": "A",
+   "fala_q": "The sheriff was found tied to a chair. One of these cowboys did it. Who?",
+   "cena": "A wild west town street. On the far right a sheriff tied to a chair with a bright YELLOW rope. Four cowboys side by side. 1st: a cowboy with the rest of the same bright YELLOW rope hanging from his belt, the end is cut. 2nd: a cowboy with a brown rope. 3rd: a cowgirl with a guitar. 4th: a cowboy with a cactus flower.",
+   "pista": "The same yellow rope.",
+   "fala_r": "A. Two of them carry a rope, but only one is yellow, and it has a fresh cut at the end.",
+   "carimbo": "ROPE",
+   "pos": [
+    [
+     0.1462912087912088,
+     0.119
+    ],
+    [
+     0.3228021978021978,
+     0.1
+    ],
+    [
+     0.5,
+     0.139
+    ],
+    [
+     0.6744505494505495,
+     0.094
+    ]
+   ],
+   "img": 9,
+   "foco": [
+    0.18887362637362637,
+    0.669
+   ],
+   "zoomf": 2.0,
+   "raio": 130,
+   "zoom": [
+    0.18887362637362637,
+    0.669
+   ]
+  },
+  {
+   "n": 10,
+   "nivel": "EASY",
+   "q": "WHO LET THE LION",
+   "kw": "OUT?",
+   "resp": "C",
+   "fala_q": "The lion cage is open. One of the circus people opened it. Who?",
+   "cena": "A colorful circus tent with an open empty lion cage. Four circus people side by side. 1st: a clown with balloons. 2nd: an acrobat in a blue costume. 3rd: a man in a red coat with a huge ring of keys on his finger, his coat sleeve torn with claw marks, scared smile. 4th: a juggler with three balls.",
+   "pista": "The keys, and a torn sleeve.",
+   "fala_r": "C. He's got the keys, and the lion already said thank you to his sleeve.",
+   "carimbo": "OPENED IT",
+   "pos": [
+    [
+     0.20123626373626374,
+     0.275
+    ],
+    [
+     0.38461538461538464,
+     0.23
+    ],
+    [
+     0.5892857142857143,
+     0.178
+    ],
+    [
+     0.8722527472527473,
+     0.249
+    ]
+   ],
+   "img": 10,
+   "foco": [
+    0.47733516483516486,
+    0.585
+   ],
+   "zoomf": 1.8,
+   "raio": 140,
+   "zoom": [
+    0.47733516483516486,
+    0.585
+   ]
+  },
+  {
+   "n": 11,
+   "nivel": "EASY",
+   "q": "WHICH TWO ARE THE",
+   "kw": "ROBBERS?",
+   "resp": "B",
+   "fala_q": "Two robbers ran out of the jewelry store and changed clothes. Which two?",
+   "cena": "A street in front of a jewelry store with a broken shop window. Four people side by side. 1st: a woman with a yellow umbrella. 2nd: a man in a sports jacket, with a red pressed line all around his face from a tight MASK, and one white glove in his pocket. 3rd: a woman in a dress, with the same red pressed line all around her face, and one white glove sticking out of her handbag. 4th: a man with a yellow raincoat.",
+   "pista": "The same mask marks, and one glove each.",
+   "fala_r": "B and C. A and D match, but only because it's raining. B and C have the same mask marks on their faces, and they're sharing one pair of gloves.",
+   "carimbo": "ROBBERS",
+   "pos": [
+    [
+     0.21153846153846154,
+     0.178
+    ],
+    [
+     0.39697802197802196,
+     0.175
+    ],
+    [
+     0.6098901098901099,
+     0.223
+    ],
+    [
+     0.8104395604395604,
+     0.18
+    ]
+   ],
+   "img": 11,
+   "resp2": "C",
+   "foco": [
+    0.39697802197802196,
+    0.332
+   ],
+   "zoomf": 1.12,
+   "raio": 110,
+   "foco2": [
+    0.6098901098901099,
+    0.371
+   ],
+   "zoom": [
+    0.5034340659340659,
+    0.5
+   ]
+  },
+  {
+   "n": 12,
+   "nivel": "EASY",
+   "q": "WHO WROTE THE",
+   "kw": "THREAT?",
+   "resp": "B",
+   "fala_q": "Somebody sprayed a threat on the detective's door. Who?",
+   "cena": "An office corridor with a door smeared with bright PINK spray paint scribbles. Four people side by side. 1st: a man with a briefcase. 2nd: a man with PINK paint dots all over his glasses and nose, a spray can bulge in his sock. 3rd: a woman with a phone. 4th: a janitor with a mop.",
+   "pista": "Pink dots on his glasses.",
+   "fala_r": "B. He held the can the wrong way first. Pink dots on his glasses, and the can is in his sock.",
+   "carimbo": "PINK",
+   "pos": [
+    [
+     0.21978021978021978,
+     0.074
+    ],
+    [
+     0.3983516483516483,
+     0.078
+    ],
+    [
+     0.6057692307692307,
+     0.116
+    ],
+    [
+     0.7747252747252747,
+     0.09
+    ]
+   ],
+   "img": 12,
+   "foco": [
+    0.3983516483516483,
+    0.235
+   ],
+   "zoomf": 2.0,
+   "raio": 130,
+   "zoom": [
+    0.3983516483516483,
+    0.235
+   ]
+  },
+  {
+   "n": 13,
+   "nivel": "HARD",
+   "q": "WHO WASN'T IN THE",
+   "kw": "KITCHEN?",
+   "resp": "D",
+   "fala_q": "All four cooks say they were chopping onions when it happened. One is lying. Who?",
+   "cena": "A big restaurant kitchen with onions on the table. Four cooks in white uniforms side by side. 1st, 2nd and 3rd: red crying eyes with big tears running down their cheeks, holding onions. 4th: completely dry happy eyes, no tears, holding a whole unpeeled onion.",
+   "pista": "No tears.",
+   "fala_r": "D. Three people are crying over onions. He's the only one having a nice day, and his onion still has its jacket on.",
+   "carimbo": "LIAR",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 13
+  },
+  {
+   "n": 14,
+   "nivel": "HARD",
+   "q": "WHO RODE THE",
+   "kw": "MOTORCYCLE?",
+   "resp": "A",
+   "fala_q": "The killer got away on a motorcycle. One of these four was riding it. Who?",
+   "cena": "A roadside diner parking lot. Four people side by side. 1st: a woman in an elegant dress with flat pressed hair, small bugs stuck on her front teeth and forehead, and clean circles around her eyes from goggles on a dusty face. 2nd: a man in a leather jacket, clean face. 3rd: a man with a helmet-shaped hat, clean face. 4th: a woman with a scarf, clean face.",
+   "pista": "Goggle marks, and bugs in her teeth.",
+   "fala_r": "A. Forget the leather jacket. Look at her face. Dust everywhere except around the eyes, and there's a fly in her smile.",
+   "carimbo": "RIDER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 14
+  },
+  {
+   "n": 15,
+   "nivel": "HARD",
+   "q": "WHO WAS ON THE",
+   "kw": "PHONE?",
+   "resp": "C",
+   "fala_q": "The killer called the victim at noon, from the only phone booth in town. Who made the call?",
+   "cena": "A town street with a phone booth that was just painted GREEN, a paint bucket beside it. Four people side by side. 1st: a man with a newspaper. 2nd: a woman with a shopping bag. 3rd: a man with a round GREEN paint mark on his ear and a green stripe on his shoulder. 4th: a boy with a skateboard.",
+   "pista": "A green ear.",
+   "fala_r": "C. The phone booth was painted this morning. And somebody still pressed his ear against it.",
+   "carimbo": "CALLER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 15
+  },
+  {
+   "n": 16,
+   "nivel": "HARD",
+   "q": "WHO WAS IN THE",
+   "kw": "CORNFIELD?",
+   "resp": "B",
+   "fala_q": "The money was buried in the cornfield. One of these farmers went to get it. Who?",
+   "cena": "A farm with a red barn and a corn field. Four farmers side by side. 1st: a man holding an egg basket. 2nd: a woman with yellow corn silk and corn leaves in her hair, dirt on her knees, a shovel leaning on her shoulder. 3rd: a man with a milk can. 4th: an old man with a chicken under his arm.",
+   "pista": "Corn leaves in her hair.",
+   "fala_r": "B. Corn in her hair, dirt on her knees, and a shovel. That's not farming. That's a withdrawal.",
+   "carimbo": "DIGGER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 16
+  },
+  {
+   "n": 17,
+   "nivel": "HARD",
+   "q": "WHO IS THE",
+   "kw": "GETAWAY DRIVER?",
+   "resp": "D",
+   "fala_q": "Four people at the traffic light. One of them is waiting for bank robbers. Who?",
+   "cena": "A street corner near a bank. Four people sitting side by side in four small open cars seen from the front, faces clear. 1st: an old lady with a cat. 2nd: a man eating a sandwich. 3rd: a mother with a baby seat. 4th: a man wearing black gloves and sunglasses, very sweaty, gripping the wheel with both hands, an empty money sack on the seat beside him.",
+   "pista": "Gloves, sweat and an empty sack.",
+   "fala_r": "D. Driving gloves, dark glasses, and an empty bag that's hoping to be full. He's not waiting for the light.",
+   "carimbo": "DRIVER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 17
+  },
+  {
+   "n": 18,
+   "nivel": "HARD",
+   "q": "WHO BROKE THE",
+   "kw": "CODE?",
+   "resp": "A",
+   "fala_q": "The safe has a nine number code. One of these four found it out. Who?",
+   "cena": "An office with a big closed safe. Four people side by side. 1st: a cleaning lady wearing a doctor's STETHOSCOPE around her neck, hidden badly under her apron, one ear piece still in her ear. 2nd: a secretary with folders. 3rd: a guard with a sandwich. 4th: a businessman with a cigar box.",
+   "pista": "A stethoscope isn't for cleaning.",
+   "fala_r": "A. She doesn't need a doctor's stethoscope to dust the shelves. She was listening to the safe.",
+   "carimbo": "SAFE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 18
+  },
+  {
+   "n": 19,
+   "nivel": "HARD",
+   "q": "WHO CAME THROUGH THE",
+   "kw": "CHIMNEY?",
+   "resp": "C",
+   "fala_q": "All the doors were locked. The thief came down the chimney. Who is it?",
+   "cena": "A living room with a big stone fireplace, black soot spread on the carpet in front. Four people side by side. 1st: a man in a grey sweater. 2nd: a woman in a black dress. 3rd: a man in a white shirt whose shirt is clean in front, but his ears, eyebrows and shoes are full of black SOOT. 4th: a man in a brown coat.",
+   "pista": "Soot in his ears.",
+   "fala_r": "C. He changed his shirt. He forgot his ears.",
+   "carimbo": "CHIMNEY",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 19
+  },
+  {
+   "n": 20,
+   "nivel": "HARD",
+   "q": "WHO IS THE FAKE",
+   "kw": "BLIND MAN?",
+   "resp": "B",
+   "fala_q": "Four witnesses with dark glasses. One of them can see perfectly. Who?",
+   "cena": "A park bench area. Four men with dark glasses and white canes side by side. 1st: calm, with a guide dog. 2nd: looking down at a WRISTWATCH he holds up in front of his face, with a comic book under his arm. 3rd: calm, holding a cane. 4th: calm, hand on a friend's rail.",
+   "pista": "He's checking the time.",
+   "fala_r": "B. He's reading his watch. And then he's got a comic book for the bus.",
+   "carimbo": "HE SEES",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 20
+  },
+  {
+   "n": 21,
+   "nivel": "HARD",
+   "q": "WHO WAS IN THE",
+   "kw": "FREEZER?",
+   "resp": "D",
+   "fala_q": "The diamonds were hidden in the ice cream freezer. Someone just took them out. Who?",
+   "cena": "An ice cream factory. Four workers side by side. 1st: a woman with a clipboard. 2nd: a man with a box of cones. 3rd: a man with a broom. 4th: a man with white FROST on his eyebrows and moustache, blue lips, shivering, small icicles on his cap.",
+   "pista": "Frost on his eyebrows.",
+   "fala_r": "D. It's August. Nobody has icicles in August, unless they've been standing in the freezer for an hour.",
+   "carimbo": "FROZEN",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 21
+  },
+  {
+   "n": 22,
+   "nivel": "HARD",
+   "q": "WHO THREW AWAY THE",
+   "kw": "KEY?",
+   "resp": "A",
+   "fala_q": "The key is at the bottom of the fountain. One of them threw it in. Who?",
+   "cena": "A town square with a stone fountain. Four people side by side in dry clothes. 1st: a woman with one long glove soaking WET up to the elbow, dripping, her other glove dry. 2nd: a man with an ice cream. 3rd: a woman with a red balloon. 4th: a man with a bag of bread, with pigeons.",
+   "pista": "One wet glove.",
+   "fala_r": "A. One glove is dry, and one is dripping. She threw it in, changed her mind, and couldn't reach it.",
+   "carimbo": "WET",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 22,
+   "dica": "Look at their hands."
+  },
+  {
+   "n": 23,
+   "nivel": "HARD",
+   "q": "WHO ISN'T A REAL",
+   "kw": "COP?",
+   "resp": "C",
+   "fala_q": "Four police officers arrived. Somebody called three. Who's the fake?",
+   "cena": "A police station. Four police officers in blue uniforms with gold star badges side by side. 1st: normal officer. 2nd: normal officer with a notebook. 3rd: officer whose badge is a round chocolate COOKIE, a water pistol in bright green plastic in his holster, and rubber rain boots. 4th: normal officer with a radio.",
+   "pista": "His badge is a cookie.",
+   "fala_r": "C. The gun is a water pistol, and somebody has taken a bite out of the badge.",
+   "carimbo": "FAKE COP",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 23
+  },
+  {
+   "n": 24,
+   "nivel": "HARD",
+   "q": "WHO FOLLOWED THE",
+   "kw": "DETECTIVE?",
+   "resp": "B",
+   "fala_q": "Somebody has been following the detective all day. Who?",
+   "cena": "A busy train station. On the far left a detective in a trench coat looks at a map. Four people side by side. 1st: a woman with a suitcase. 2nd: a man holding a newspaper upside down with two big EYE HOLES cut in it, his eyes looking through the holes. 3rd: a man with a guitar case. 4th: a woman with flowers.",
+   "pista": "Two holes in his newspaper.",
+   "fala_r": "B. It's a great newspaper. Full of holes. And he's holding it upside down.",
+   "carimbo": "SPY",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 24
+  },
+  {
+   "n": 25,
+   "nivel": "GENIUS",
+   "q": "WHO WAS IN THE",
+   "kw": "DARK ROOM?",
+   "resp": "D",
+   "fala_q": "The lights went out for ten minutes. One of them wasn't in the dark. Who?",
+   "cena": "An elegant dining room with candles. Four guests side by side. 1st: a woman with very big wide dark PUPILS in her eyes. 2nd: a man with very big wide dark PUPILS. 3rd: a woman with very big wide dark PUPILS. 4th: a man with TINY pinpoint pupils, squinting, holding a small flashlight in his pocket that is still glowing yellow.",
+   "pista": "His flashlight is still on.",
+   "fala_r": "D. Everybody's eyes got used to the dark. His didn't. And there's a flashlight still glowing in his pocket.",
+   "carimbo": "LIGHT",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 25,
+   "dica": "Look at the eyes, then the pockets."
+  },
+  {
+   "n": 26,
+   "nivel": "GENIUS",
+   "q": "WHO WASN'T",
+   "kw": "SLEEPING?",
+   "resp": "A",
+   "fala_q": "It's six in the morning. All four say they just got out of bed. One is lying. Who?",
+   "cena": "A hotel corridor early in the morning. Four guests in pajamas side by side. 1st: a man with perfectly combed hair, pajamas on, but a tight shiny black BOW TIE around his neck and polished black shoes. 2nd: messy hair, pillow lines on the cheek. 3rd: messy hair, pillow lines on the cheek, slippers. 4th: messy hair, eye mask on forehead, slippers.",
+   "pista": "He sleeps in a bow tie.",
+   "fala_r": "A. Messy hair, messy hair, messy hair. And a man who sleeps in polished shoes and a bow tie.",
+   "carimbo": "AWAKE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 26,
+   "dica": "Look from head to toe."
+  },
+  {
+   "n": 27,
+   "nivel": "GENIUS",
+   "q": "WHO POISONED THE",
+   "kw": "PLANTS?",
+   "resp": "C",
+   "fala_q": "The prize roses died overnight. One of the judges did it. Who?",
+   "cena": "A greenhouse with rows of brown dead roses in pots. Four people side by side. 1st: a man with a rose pin on his jacket. 2nd: a woman with a big sun hat. 3rd: a woman holding a watering can, and the grass exactly around her feet and under the can is brown and DEAD while all other grass is bright green. 4th: a man with garden gloves.",
+   "pista": "The grass under her can is dead.",
+   "fala_r": "C. Everybody's grass is green, except hers. Whatever is in that watering can, it isn't water.",
+   "carimbo": "POISON",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 27,
+   "dica": "Look at the ground."
+  },
+  {
+   "n": 28,
+   "nivel": "GENIUS",
+   "q": "WHO WENT OUT IN THE",
+   "kw": "SNOW?",
+   "resp": "B",
+   "fala_q": "It snowed at midnight. All four say they stayed inside. Who went out?",
+   "cena": "A cozy mountain cabin with a window showing snow at night. Four people side by side on a wooden floor. 1st: slippers, dry floor. 2nd: a woman in warm slippers, but with a PUDDLE of water around her feet and a half melted snowball shape on her wool hat. 3rd: socks, dry floor. 4th: boots, completely dry floor.",
+   "pista": "She's standing in a puddle.",
+   "fala_r": "B. D has the boots, but his floor is dry. She changed her shoes, and forgot the snow on her hat.",
+   "carimbo": "SNOW",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 28,
+   "dica": "Look at the floor."
+  },
+  {
+   "n": 29,
+   "nivel": "GENIUS",
+   "q": "WHO KILLED THE",
+   "kw": "CHESS MASTER?",
+   "resp": "D",
+   "fala_q": "The chess master wrote down his last move, and fell. One of his rivals was playing with him. Who?",
+   "cena": "A quiet room with a chess table on the far left, a chess board where the WHITE QUEEN is missing. Four people in suits side by side. 1st: holding a black chess knight. 2nd: holding a chess book. 3rd: holding a chess clock. 4th: a woman with a WHITE QUEEN chess piece used as a hair pin in her hair bun, clearly visible.",
+   "pista": "The white queen is in her hair.",
+   "fala_r": "D. One piece is missing from the board. Don't look at the hands. Look at her hair.",
+   "carimbo": "CHECKMATE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 29,
+   "dica": "One piece is missing from the board."
+  },
+  {
+   "n": 30,
+   "nivel": "GENIUS",
+   "q": "WHO HAS A",
+   "kw": "TWIN?",
+   "resp": "A",
+   "fala_q": "The killer has an alibi. He was seen in two places at once. Who has a secret twin?",
+   "cena": "A police station lineup wall. Four men side by side. Behind the 1st man there is a window, and in the window outside stands a man with exactly the SAME face, same red hair and same round glasses, waving. 1st: a man with red hair and round glasses, sweating. 2nd: a bald man. 3rd: a man with a black beard. 4th: a man with blond hair.",
+   "pista": "Look out of the window.",
+   "fala_r": "A. He told us he was at the opera and at the bank. Now look at the window behind him. His brother says hi.",
+   "carimbo": "TWIN",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 30,
+   "dica": "Look behind them."
+  },
+  {
+   "n": 31,
+   "nivel": "GENIUS",
+   "q": "WHO MOVED THE",
+   "kw": "PAINTING?",
+   "resp": "C",
+   "fala_q": "The painting hides a secret door. One of them just opened it. Who?",
+   "cena": "An old mansion room with a large crooked portrait on the wall with thick grey DUST on its frame. Four people side by side wearing dark clothes. 1st: clean black gloves. 2nd: clean dark sleeves. 3rd: a man with a thick straight line of grey DUST across the front of his dark jacket and grey dusty finger tips. 4th: clean dark coat.",
+   "pista": "A straight line of dust.",
+   "fala_r": "C. That frame hasn't been touched in twenty years. And now the dust is on his jacket.",
+   "carimbo": "SECRET DOOR",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 31,
+   "dica": "Look at the frame."
+  },
+  {
+   "n": 32,
+   "nivel": "GENIUS",
+   "q": "WHO WASN'T AT THE",
+   "kw": "CONCERT?",
+   "resp": "B",
+   "fala_q": "All four say they were at the rock concert. One of them was at the victim's house. Who?",
+   "cena": "A street at night outside a concert arena. Four young people in rock T-shirts side by side. 1st: a neon wristband on the wrist and messy hair. 2nd: a woman with a bare wrist, perfect hair and a brand new T-shirt with fold lines and a sticker, no wristband. 3rd: a neon wristband on the wrist and earplugs. 4th: a neon wristband on the wrist, sweaty.",
+   "pista": "No wristband.",
+   "fala_r": "B. Everybody who went in got a neon wristband. She got a shirt with the fold lines still in it.",
+   "carimbo": "NOT THERE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 32,
+   "dica": "Look at the wrists."
+  },
+  {
+   "n": 33,
+   "nivel": "GENIUS",
+   "q": "WHO TOUCHED THE",
+   "kw": "CAKE?",
+   "resp": "D",
+   "fala_q": "The cake was poisoned with a finger. One of them left a print. Who?",
+   "cena": "A birthday party with a big white cake with one finger swipe in the icing. Four people side by side, each holding up a clean plate. 1st: holds a fork. 2nd: holds a fork. 3rd: holds a fork. 4th: a man holding a fork, with one finger wrapped in a big fresh white BANDAGE that has pink icing on its tip.",
+   "pista": "Icing on the bandage.",
+   "fala_r": "D. Clean hands, clean plates, clean forks. And one bandage with frosting on the end.",
+   "carimbo": "FROSTING",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 33,
+   "dica": "Look at the fingers."
+  },
+  {
+   "n": 34,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE REAL",
+   "kw": "DETECTIVE?",
+   "resp": "A",
+   "fala_q": "Four detectives came to the door. Only one is real. Which one?",
+   "cena": "A front door of a mansion at night in the rain. Four people in trench coats and hats side by side. 1st: a woman in a wet coat, with a magnifying glass, looking DOWN carefully at a trail of muddy footprints on the floor. 2nd: a man posing with a huge pipe blowing soap BUBBLES. 3rd: a man with a price tag on his hat. 4th: a man with a magnifying glass held backwards, taking a selfie.",
+   "pista": "She's the only one looking for clues.",
+   "fala_r": "A. A bubble pipe, a price tag, and a selfie. She's the only one who noticed there are footprints on the floor.",
+   "carimbo": "REAL ONE",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 34,
+   "dica": "Who is actually working?"
+  },
+  {
+   "n": 35,
+   "nivel": "MASTER",
+   "q": "WHO CAME BY",
+   "kw": "TRAIN?",
+   "resp": "C",
+   "fala_q": "The killer arrived on the night train, not by car. All four say they drove. Who's lying?",
+   "cena": "A hotel entrance with four people side by side, each with a suitcase. 1st: holds car keys. 2nd: holds car keys. 3rd: holds car keys, but a small orange punched TICKET is tucked in his hat band and his suitcase has a big train shaped sticker. 4th: holds car keys.",
+   "pista": "There's a ticket in his hat.",
+   "fala_r": "C. Everybody's holding car keys. Only one of them has a train ticket in his hat.",
+   "carimbo": "TRAIN",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 35,
+   "dica": "Car keys are easy to borrow."
+  },
+  {
+   "n": 36,
+   "nivel": "MASTER",
+   "q": "WHO IS",
+   "kw": "LEFT-HANDED?",
+   "resp": "B",
+   "fala_q": "The killer is left-handed. All four are holding something in the right hand. But who's lying?",
+   "cena": "A sunny cafe terrace. Four people side by side, each holding a cup in the hand. 1st: wristwatch on one wrist, clean hands. 2nd: a man whose OTHER free hand, not holding the cup, has thick blue INK smeared all along the side of the hand and little finger, with a pen behind the ear on that same side. 3rd: clean hands. 4th: clean hands.",
+   "pista": "Ink on the wrong hand.",
+   "fala_r": "B. He's holding the cup with one hand, but the ink is on the other. Left-handed writers drag their hand through the words.",
+   "carimbo": "LEFTY",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 36,
+   "dica": "Don't look at the cups."
+  },
+  {
+   "n": 37,
+   "nivel": "MASTER",
+   "q": "WHO OPENED THE",
+   "kw": "WINDOW?",
+   "resp": "D",
+   "fala_q": "The room was locked from the inside. One of them opened the window, just for a moment. Who?",
+   "cena": "A bedroom in autumn, a closed window with colorful falling leaves outside. Four people side by side. 1st: a woman with a teacup. 2nd: a man with a book. 3rd: a man with a pipe. 4th: a woman with a neat hairstyle, one small ORANGE maple LEAF stuck on the back of her shoulder and her scarf blown over her shoulder.",
+   "pista": "A leaf, indoors.",
+   "fala_r": "D. The window's closed, and it's warm in here. So how did a maple leaf land on her shoulder?",
+   "carimbo": "WINDOW",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 37,
+   "dica": "Something here belongs outside."
+  },
+  {
+   "n": 38,
+   "nivel": "MASTER",
+   "q": "WHO WASN'T",
+   "kw": "READING?",
+   "resp": "A",
+   "fala_q": "The butler says all four were quietly reading at nine. One of them wasn't. Who?",
+   "cena": "A dark library lit by one lamp. Four people sitting side by side in armchairs with open books. 1st: a man reading a book that is upside DOWN, the picture on its cover shows an upside down ship. 2nd: a woman with a book, picture on the cover upright. 3rd: a man with a book, picture on the cover upright. 4th: a woman with a book, picture on the cover upright.",
+   "pista": "His ship is sailing upside down.",
+   "fala_r": "A. Look at the covers. Three ships are sailing, and one has already sunk.",
+   "carimbo": "UPSIDE DOWN",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 38,
+   "dica": "Look at the covers."
+  },
+  {
+   "n": 39,
+   "nivel": "MASTER",
+   "q": "WHO KNOWS TOO",
+   "kw": "MUCH?",
+   "resp": "C",
+   "fala_q": "The police never said how he died. But one of these four just gave it away. Who?",
+   "cena": "A police interview room. Four people side by side, each making a gesture with the hands. 1st: a woman shrugging. 2nd: a man with crossed arms. 3rd: a man acting out a SWIMMING drowning movement, holding his nose with one hand, wearing a small wet towel around his neck. 4th: a woman wiping a tear.",
+   "pista": "He's acting out how it happened.",
+   "fala_r": "C. Nobody told them he drowned. So why is he holding his nose?",
+   "carimbo": "HE KNOWS",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 39,
+   "dica": "Watch their hands."
+  },
+  {
+   "n": 40,
+   "nivel": "FINAL",
+   "q": "WHO KILLED THE",
+   "kw": "COLLECTOR?",
+   "resp": "B",
+   "fala_q": "Final case. The art collector is dead, and only one thing is missing. A golden mask. Who did it?",
+   "cena": "A luxurious art gallery at night with paintings, an empty wall hook. Four guests in evening clothes side by side. 1st: a woman in a red dress. 2nd: a tall thin man in a black tuxedo with a long curly ORANGE moustache, a GREEN bowler hat held against his chest, a shiny golden mask showing from inside his jacket. 3rd: an old man with a monocle. 4th: a woman with a fan.",
+   "pista": "The mask thief from case 3.",
+   "fala_r": "B. New suit, same orange moustache, same green hat. He stole the mask in case three, he sold it to the collector, and tonight he came to take it back.",
+   "carimbo": "KILLER",
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ],
+   "img": 40,
+   "callback": 3
+  }
+ ],
+ "intro_cenas": [
+  1,
+  9,
+  19,
+  6,
+  22,
+  12
+ ],
+ "trilha": {
+  "EASY": 2,
+  "HARD": 615,
+  "GENIUS": 188,
+  "MASTER": 615,
+  "FINAL": 188
+ },
+ "ranks": [
+  [
+   "0 - 15",
+   "ROOKIE"
+  ],
+  [
+   "16 - 25",
+   "DETECTIVE"
+  ],
+  [
+   "26 - 35",
+   "INSPECTOR"
+  ],
+  [
+   "36 - 39",
+   "CHIEF"
+  ],
+  [
+   "40/40",
+   "LEGEND"
+  ]
+ ],
+ "fim": [
+  {
+   "txt": "So, how many did you solve?",
+   "tela": "HOW MANY DID YOU SOLVE?"
+  },
+  {
+   "txt": "Zero to fifteen, rookie. Sixteen to twenty-five, detective. Twenty-six to thirty-five, inspector. Thirty-six to thirty-nine, chief. And forty out of forty, you're a legend. Write your score in the comments, and the case that fooled you. The next lineup is waiting right here."
+  }
+ ],
+ "niveis": {
+  "HARD": "Hard cases now. The suspects are getting smarter.",
+  "GENIUS": "Genius level. Most people drop below half from here.",
+  "MASTER": "Master level. These are the ones that fool real detectives.",
+  "FINAL": "Final case. Remember the orange moustache?"
+ }
+}
