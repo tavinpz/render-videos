@@ -551,8 +551,8 @@
    "resp": "A",
    "fala_q": "The killer got away on a motorcycle. One of these four was riding it. Who?",
    "cena": "A roadside diner parking lot. Four people side by side. 1st: a woman in an elegant dress with flat pressed hair, small bugs stuck on her front teeth and forehead, and clean circles around her eyes from goggles on a dusty face. 2nd: a man in a leather jacket, clean face. 3rd: a man with a helmet-shaped hat, clean face. 4th: a woman with a scarf, clean face.",
-   "pista": "Goggle marks, and bugs in her teeth.",
-   "fala_r": "A. Forget the leather jacket. Look at her face. Dust everywhere except around the eyes, and there's a fly in her smile.",
+   "pista": "Goggle marks, and bugs on her forehead.",
+   "fala_r": "A. Forget the leather jacket. Look at her face. Dust everywhere except around the eyes, and bugs on her forehead.",
    "carimbo": "RIDER",
    "pos": [
     [
@@ -863,7 +863,7 @@
    "fala_q": "Somebody has been following the detective all day. Who?",
    "cena": "A busy train station. On the far left a detective in a trench coat looks at a map. Four people side by side. 1st: a woman with a suitcase. 2nd: a man holding a newspaper upside down with two big EYE HOLES cut in it, his eyes looking through the holes. 3rd: a man with a guitar case. 4th: a woman with flowers.",
    "pista": "Two holes in his newspaper.",
-   "fala_r": "B. It's a great newspaper. Full of holes. And he's holding it upside down.",
+   "fala_r": "B. It's a great newspaper. Full of holes. Two of them, exactly where his eyes are.",
    "carimbo": "SPY",
    "pos": [
     [

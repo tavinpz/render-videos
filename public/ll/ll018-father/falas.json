@@ -1,0 +1,422 @@
+{
+ "intro0": {
+  "txt": "Forty family riddles. Ten seconds each.",
+  "dur": 2.791
+ },
+ "intro1": {
+  "txt": "And one of these people isn't family at all.",
+  "dur": 2.585
+ },
+ "q01": {
+  "txt": "She's never met her dad. One of these men is him. Who?",
+  "dur": 3.581
+ },
+ "r01": {
+  "txt": "C. The red cap is just a cap. Same copper hair, and exactly the same gap when they smile.",
+  "dur": 6.411
+ },
+ "q02": {
+  "txt": "Three aunts and one new stepmom at the birthday party. Who's the stepmom?",
+  "dur": 4.513
+ },
+ "r02": {
+  "txt": "B. A manual, a first aid kit, and a cake that lost a fight with the oven. She's trying so hard. Give her a chance.",
+  "dur": 8.093
+ },
+ "q03": {
+  "txt": "Four uncles at the family dinner. One of them is nobody's uncle. Who?",
+  "dur": 4.731
+ },
+ "r03": {
+  "txt": "D. Three big noses, and one big appetite. Remember the ponytail and the turquoise jacket.",
+  "dur": 6.228
+ },
+ "q04": {
+  "txt": "Grandma has a boyfriend. He's in this room. Who is it?",
+  "dur": 3.375
+ },
+ "r04": {
+  "txt": "A. They bought the same polka dots. That's not a coincidence, that's a couple.",
+  "dur": 4.88
+ },
+ "q05": {
+  "txt": "The nurse mixed up the name tags. Who is this baby's mother?",
+  "dur": 3.748
+ },
+ "r05": {
+  "txt": "C. Nobody can comb that hair. She's been trying for thirty years.",
+  "dur": 4.386
+ },
+ "q06": {
+  "txt": "Four grown up siblings. One of them is still treated like the baby. Who?",
+  "dur": 4.737
+ },
+ "r06": {
+  "txt": "B. He's thirty four. He has a mortgage. And mom still cuts his toast into stars.",
+  "dur": 5.549
+ },
+ "q07": {
+  "txt": "The phone rang five minutes ago. One of these men is a grandpa now. Who?",
+  "dur": 4.903
+ },
+ "r07": {
+  "txt": "D. He's crying, and he hasn't even bowled yet. Look at those tiny shoes.",
+  "dur": 4.969
+ },
+ "q08": {
+  "txt": "The tooth is gone and there's a coin under the pillow. Which family member did it?",
+  "dur": 4.673
+ },
+ "r08": {
+  "txt": "A. Big feet, small wings. He's been practicing that tiptoe for seven years.",
+  "dur": 5.191
+ },
+ "q09": {
+  "txt": "Four men at the bus stop. Two of them are brothers. Which two?",
+  "dur": 3.568
+ },
+ "r09": {
+  "txt": "B and D. Two people can buy the same jacket. You can't buy those ears.",
+  "dur": 5.118
+ },
+ "q10": {
+  "txt": "The kids have one favorite aunt. It isn't hard to see why. Who?",
+  "dur": 4.366
+ },
+ "r10": {
+  "txt": "C. Broccoli, rules, a vacuum cleaner, and an aunt with candy in every pocket. The jury didn't need long.",
+  "dur": 7.483
+ },
+ "q11": {
+  "txt": "He just learned to drive. One of these relatives was his teacher. Who?",
+  "dur": 4.55
+ },
+ "r11": {
+  "txt": "B. A neck brace, wild hair, and he still won't let go of that handle. Lesson one went well.",
+  "dur": 6.241
+ },
+ "q12": {
+  "txt": "Dad said no pets. Absolutely no pets. Which one of these men is dad?",
+  "dur": 4.955
+ },
+ "r12": {
+  "txt": "D. He said no cat. That was in March. Now they have matching sweaters.",
+  "dur": 4.786
+ },
+ "q13": {
+  "txt": "Two sisters share the same birthday. One's blowing out candles. Who's her twin?",
+  "dur": 5.246
+ },
+ "r13": {
+  "txt": "A. Half a cake here, half a cake there. They've been sharing it since day one.",
+  "dur": 4.344
+ },
+ "q14": {
+  "txt": "Four parents at school pickup. One of them does two jobs. Who?",
+  "dur": 4.007
+ },
+ "r14": {
+  "txt": "C. Two uniforms, one hair tie, and a doll for practicing braids. That man deserves a nap.",
+  "dur": 6.6
+ },
+ "q15": {
+  "txt": "Their brother left twenty years ago. He's back tonight. Which one is he?",
+  "dur": 4.133
+ },
+ "r15": {
+  "txt": "B. He grew a beard, and you can't see the mole. But nobody else has one blue eye and one brown.",
+  "dur": 6.241
+ },
+ "q16": {
+  "txt": "One of these women promised to look after the baby. Who's the godmother?",
+  "dur": 4.284
+ },
+ "r16": {
+  "txt": "D. The baby has a golden moon around her neck. So does D. She bought two.",
+  "dur": 5.127
+ },
+ "q17": {
+  "txt": "Dad's favorite shirt is missing. One of the kids has it on. Who?",
+  "dur": 4.144
+ },
+ "r17": {
+  "txt": "A. That shirt has room for three more teenagers, and it still has dad's shape.",
+  "dur": 4.848
+ },
+ "q18": {
+  "txt": "The chef's wife is having dinner in his restaurant. Which guest is she?",
+  "dur": 4.166
+ },
+ "r18": {
+  "txt": "C. Soup, salad, fish. And potatoes cut into tiny hearts. Nobody tips that well.",
+  "dur": 6.092
+ },
+ "q19": {
+  "txt": "The rich grandfather is looking for his lost grandson. Three are honest, one is acting. Who?",
+  "dur": 6.073
+ },
+ "r19": {
+  "txt": "B. Real tears don't come with a dropper. And he brought the script.",
+  "dur": 4.142
+ },
+ "q20": {
+  "txt": "Four people at breakfast. One of them got married yesterday. Who?",
+  "dur": 4.237
+ },
+ "r20": {
+  "txt": "D. The dress is off, but the hair is still at the party. There's rice in it.",
+  "dur": 4.43
+ },
+ "q21": {
+  "txt": "Four siblings and one cake. One of them is used to being forgotten. Who?",
+  "dur": 4.902
+ },
+ "r21": {
+  "txt": "A. Hand me down sweater, standing behind the plant, and her own cake has her brother on it.",
+  "dur": 5.528
+ },
+ "q22": {
+  "txt": "A phone rings in the park. A mother answers. Which of these kids called?",
+  "dur": 4.722
+ },
+ "r22": {
+  "txt": "C. Hi mom. Don't be mad. Remember the fence you told me about?",
+  "dur": 4.236
+ },
+ "q23": {
+  "txt": "Uncle Joe fainted at the party. One of the cousins is a real doctor. Who?",
+  "dur": 5.168
+ },
+ "r23": {
+  "txt": "B. Everybody's screaming. She's calm, and she came straight from work. Look at the shoes.",
+  "dur": 5.786
+ },
+ "d23": {
+  "txt": "Look at the shoes.",
+  "dur": 1.089
+ },
+ "q24": {
+  "txt": "The twins have one more sister. She's in this line. Who is she?",
+  "dur": 3.966
+ },
+ "r24": {
+  "txt": "D. The braids, the socks and the bow are from a store. The freckles are from grandma.",
+  "dur": 5.437
+ },
+ "d24": {
+  "txt": "Ignore the clothes.",
+  "dur": 1.267
+ },
+ "q25": {
+  "txt": "The will says there's a fifth brother nobody knew about. He's in this room. Who?",
+  "dur": 4.866
+ },
+ "r25": {
+  "txt": "A. It's the waiter. Look at the painting, and then look at how he holds that tray.",
+  "dur": 4.718
+ },
+ "d25": {
+  "txt": "Look at the hands.",
+  "dur": 1.147
+ },
+ "q26": {
+  "txt": "Two of them pull, one waits, and one lets go. Whose child is it really?",
+  "dur": 4.728
+ },
+ "r26": {
+  "txt": "C. She let go first, because it was hurting him. And they have the same toy. It's a very old riddle, and it still works.",
+  "dur": 7.546
+ },
+ "d26": {
+  "txt": "Who doesn't want to hurt him?",
+  "dur": 1.418
+ },
+ "q27": {
+  "txt": "Three of them are married. One is only pretending. Who?",
+  "dur": 3.431
+ },
+ "r27": {
+  "txt": "B. Three wedding rings, and one ring that came from the living room. It still has the hook.",
+  "dur": 5.774
+ },
+ "d27": {
+  "txt": "Look very closely at the rings.",
+  "dur": 1.945
+ },
+ "q28": {
+  "txt": "She was adopted as a baby. One of these women is her sister. Who?",
+  "dur": 4.322
+ },
+ "r28": {
+  "txt": "D. Hearts everywhere, but only one of them is skin. And they're both allergic to the cat.",
+  "dur": 5.496
+ },
+ "d28": {
+  "txt": "Not every heart counts.",
+  "dur": 1.489
+ },
+ "q29": {
+  "txt": "Four sisters who never tell their age. But the photo does. Who's the oldest?",
+  "dur": 5.143
+ },
+ "r29": {
+  "txt": "A. She's the smallest now. But look at the photo. The tallest girl was wearing that flower.",
+  "dur": 5.942
+ },
+ "d29": {
+  "txt": "Look at the old photo.",
+  "dur": 1.424
+ },
+ "q30": {
+  "txt": "The parrot was lost for a year. One of these four is his family. Who?",
+  "dur": 4.541
+ },
+ "r30": {
+  "txt": "C. Birdseed, a cage, a feather. Nice try. The parrot dresses like his mother.",
+  "dur": 5.664
+ },
+ "d30": {
+  "txt": "Look at the parrot.",
+  "dur": 1.097
+ },
+ "q31": {
+  "txt": "All four cousins say they grew up on grandpa's farm. One never saw a cow. Who?",
+  "dur": 5.601
+ },
+ "r31": {
+  "txt": "B. White sneakers, a clothes peg on his nose, and he's afraid of the cow. He grew up on the fourteenth floor.",
+  "dur": 7.407
+ },
+ "d31": {
+  "txt": "Watch how they stand.",
+  "dur": 1.343
+ },
+ "q32": {
+  "txt": "Every year, a gift comes without a name. One of these relatives sends it. Who?",
+  "dur": 4.871
+ },
+ "r32": {
+  "txt": "D. His gift is wrapped in yellow, but the string from the mystery box is still hanging from his pocket. And yes, he also has whales on his socks.",
+  "dur": 10.069
+ },
+ "d32": {
+  "txt": "Look below the gifts.",
+  "dur": 1.344
+ },
+ "q33": {
+  "txt": "Four pregnant women on the bus. One of them just wanted a seat. Who?",
+  "dur": 4.605
+ },
+ "r33": {
+  "txt": "A. Round, round, round, and square. There are feathers coming out. Congratulations, it's a pillow.",
+  "dur": 6.492
+ },
+ "d33": {
+  "txt": "Look at the shapes.",
+  "dur": 1.045
+ },
+ "q34": {
+  "txt": "He says all four boys are his. But one of them can't be. Who?",
+  "dur": 4.174
+ },
+ "r34": {
+  "txt": "C. Nice cap. Nice lollipop. But that boy is about twenty years older than his father.",
+  "dur": 6.309
+ },
+ "d34": {
+  "txt": "Count the years.",
+  "dur": 1.036
+ },
+ "q35": {
+  "txt": "Four neighbors say they live with a big family. One of them is alone. Who?",
+  "dur": 4.705
+ },
+ "r35": {
+  "txt": "B. One egg, one tomato, one fish. That's not a family dinner. Somebody invite him over.",
+  "dur": 6.368
+ },
+ "d35": {
+  "txt": "Count what they're buying.",
+  "dur": 1.403
+ },
+ "q36": {
+  "txt": "Four brothers, and four jackets from the same wardrobe. Who's the youngest?",
+  "dur": 4.609
+ },
+ "r36": {
+  "txt": "D. New, used, very used, and four owners later. The youngest always gets it last.",
+  "dur": 5.884
+ },
+ "d36": {
+  "txt": "Follow the jacket.",
+  "dur": 1.132
+ },
+ "q37": {
+  "txt": "Grandma gave the secret recipe to only one of them. Who has it?",
+  "dur": 4.259
+ },
+ "r37": {
+  "txt": "A. A cookbook, a tablet, and a guess. She's the only one who knows it's chili and cinnamon. Shh.",
+  "dur": 6.809
+ },
+ "d37": {
+  "txt": "Who isn't looking anything up?",
+  "dur": 1.642
+ },
+ "q38": {
+  "txt": "An old story says one of them grew up in the forest. Which one?",
+  "dur": 3.91
+ },
+ "r38": {
+  "txt": "C. The fur is from a shop, and so is the T-shirt. The dogs know who's in charge.",
+  "dur": 5.587
+ },
+ "d38": {
+  "txt": "Watch the dogs.",
+  "dur": 1.184
+ },
+ "q39": {
+  "txt": "The prince was raised by a baker, and nobody told him. Which one is he?",
+  "dur": 4.615
+ },
+ "r39": {
+  "txt": "B. A paper crown, a golden loaf, and a towel. He's the only one who brought the royal scar.",
+  "dur": 6.577
+ },
+ "d39": {
+  "txt": "A crown is easy to make.",
+  "dur": 1.698
+ },
+ "q40": {
+  "txt": "Final case. The family fortune is gone from the safe. One of the guests took it. Who?",
+  "dur": 5.496
+ },
+ "r40": {
+  "txt": "D. New tuxedo, same ponytail, and he's still eating chicken. He's nobody's uncle. And now he's nobody's guest.",
+  "dur": 8.241
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. This is where families start arguing.",
+  "dur": 3.726
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Most people drop below half from here.",
+  "dur": 3.495
+ },
+ "nv_MASTER": {
+  "txt": "Master level. Even grandma gets these wrong.",
+  "dur": 3.074
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember the ponytail?",
+  "dur": 2.478
+ },
+ "fim0": {
+  "txt": "So, who won in your house?",
+  "dur": 1.459
+ },
+ "fim1": {
+  "txt": "Zero to fifteen, rookie. Sixteen to twenty-five, detective. Twenty-six to thirty-five, inspector. Thirty-six to thirty-nine, chief. And forty out of forty, you're a legend. Write everyone's score in the comments, and the case that started a fight. The next lineup is waiting right here.",
+  "dur": 19.523
+ }
+}

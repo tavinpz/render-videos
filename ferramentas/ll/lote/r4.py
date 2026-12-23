@@ -43,7 +43,7 @@ LL017=[
 "No tears.","D. Three people are crying over onions. He's the only one having a nice day, and his onion still has its jacket on.","LIAR"),
 ("A","WHO RODE THE","MOTORCYCLE?","The killer got away on a motorcycle. One of these four was riding it. Who?",
 "A roadside diner parking lot. Four people side by side. 1st: a woman in an elegant dress with flat pressed hair, small bugs stuck on her front teeth and forehead, and clean circles around her eyes from goggles on a dusty face. 2nd: a man in a leather jacket, clean face. 3rd: a man with a helmet-shaped hat, clean face. 4th: a woman with a scarf, clean face.",
-"Goggle marks, and bugs in her teeth.","A. Forget the leather jacket. Look at her face. Dust everywhere except around the eyes, and there's a fly in her smile.","RIDER"),
+"Goggle marks, and bugs on her forehead.","A. Forget the leather jacket. Look at her face. Dust everywhere except around the eyes, and bugs on her forehead.","RIDER"),
 ("C","WHO WAS ON THE","PHONE?","The killer called the victim at noon, from the only phone booth in town. Who made the call?",
 "A town street with a phone booth that was just painted GREEN, a paint bucket beside it. Four people side by side. 1st: a man with a newspaper. 2nd: a woman with a shopping bag. 3rd: a man with a round GREEN paint mark on his ear and a green stripe on his shoulder. 4th: a boy with a skateboard.",
 "A green ear.","C. The phone booth was painted this morning. And somebody still pressed his ear against it.","CALLER"),
@@ -73,7 +73,7 @@ LL017=[
 "His badge is a cookie.","C. The gun is a water pistol, and somebody has taken a bite out of the badge.","FAKE COP"),
 ("B","WHO FOLLOWED THE","DETECTIVE?","Somebody has been following the detective all day. Who?",
 "A busy train station. On the far left a detective in a trench coat looks at a map. Four people side by side. 1st: a woman with a suitcase. 2nd: a man holding a newspaper upside down with two big EYE HOLES cut in it, his eyes looking through the holes. 3rd: a man with a guitar case. 4th: a woman with flowers.",
-"Two holes in his newspaper.","B. It's a great newspaper. Full of holes. And he's holding it upside down.","SPY"),
+"Two holes in his newspaper.","B. It's a great newspaper. Full of holes. Two of them, exactly where his eyes are.","SPY"),
 # GENIUS
 ("D","WHO WAS IN THE","DARK ROOM?","The lights went out for ten minutes. One of them wasn't in the dark. Who?",
 "An elegant dining room with candles. Four guests side by side. 1st: a woman with very big wide dark PUPILS in her eyes. 2nd: a man with very big wide dark PUPILS. 3rd: a woman with very big wide dark PUPILS. 4th: a man with TINY pinpoint pupils, squinting, holding a small flashlight in his pocket that is still glowing yellow.",

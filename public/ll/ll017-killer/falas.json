@@ -1,0 +1,418 @@
+{
+ "intro0": {
+  "txt": "Forty detective riddles. Ten seconds each.",
+  "dur": 2.905
+ },
+ "intro1": {
+  "txt": "And one of these suspects gets away with it. Until the very end.",
+  "dur": 3.986
+ },
+ "q01": {
+  "txt": "The old lord was hit with a candlestick. One of these four did it. Who?",
+  "dur": 4.524
+ },
+ "r01": {
+  "txt": "C. A spoon, a duster, a watering can, and a candlestick with a big bend in it. The butler did it. Sometimes it really is the butler.",
+  "dur": 9.287
+ },
+ "q02": {
+  "txt": "Somebody cut the brakes on the detective's car. Who?",
+  "dur": 3.251
+ },
+ "r02": {
+  "txt": "A. Nobody wears a suit to fix a car. Oil on his hands, and wire cutters in his pocket.",
+  "dur": 5.952
+ },
+ "q03": {
+  "txt": "The museum's golden mask is gone. One of these visitors has it. Who?",
+  "dur": 4.73
+ },
+ "r03": {
+  "txt": "D. That mask is three thousand years old, and it's sticking out of his bag. Remember the orange moustache and the green hat.",
+  "dur": 7.881
+ },
+ "q04": {
+  "txt": "Someone climbed in through the window last night. Who?",
+  "dur": 3.04
+ },
+ "r04": {
+  "txt": "B. There's glass on the floor, and there's glass in his hair. He came in with the window.",
+  "dur": 5.089
+ },
+ "q05": {
+  "txt": "Mrs. Miller's garden gnome is missing. One of her neighbors took it. Who?",
+  "dur": 4.457
+ },
+ "r05": {
+  "txt": "A. Cute baby. Very old for his age. And that beard is made of concrete.",
+  "dur": 5.182
+ },
+ "q06": {
+  "txt": "The guard is looking for a thief. One of these wax figures is breathing. Which one?",
+  "dur": 5.141
+ },
+ "r06": {
+  "txt": "C. Wax and sunshine don't mix, and neither do pirates and strawberry ice cream. He's real, and he's very nervous.",
+  "dur": 8.008
+ },
+ "q07": {
+  "txt": "The whole school is outside. One student pulled the alarm. Who?",
+  "dur": 3.991
+ },
+ "r07": {
+  "txt": "B. The alarm has a blue hand print, and so far I count one blue hand.",
+  "dur": 5.202
+ },
+ "q08": {
+  "txt": "The boat went down in five minutes. One of the passengers made the hole. Who?",
+  "dur": 5.116
+ },
+ "r08": {
+  "txt": "D. Everybody else lost everything. He saved his drill. And there are wood shavings all over his trousers.",
+  "dur": 7.114
+ },
+ "q09": {
+  "txt": "The sheriff was found tied to a chair. One of these cowboys did it. Who?",
+  "dur": 4.748
+ },
+ "r09": {
+  "txt": "A. Two of them carry a rope, but only one is yellow, and it has a fresh cut at the end.",
+  "dur": 5.245
+ },
+ "q10": {
+  "txt": "The lion cage is open. One of the circus people opened it. Who?",
+  "dur": 4.521
+ },
+ "r10": {
+  "txt": "C. He's got the keys, and the lion already said thank you to his sleeve.",
+  "dur": 4.758
+ },
+ "q11": {
+  "txt": "Two robbers ran out of the jewelry store and changed clothes. Which two?",
+  "dur": 4.497
+ },
+ "r11": {
+  "txt": "B and C. A and D match, but only because it's raining. B and C have the same mask marks on their faces, and they're sharing one pair of gloves.",
+  "dur": 10.227
+ },
+ "q12": {
+  "txt": "Somebody sprayed a threat on the detective's door. Who?",
+  "dur": 3.341
+ },
+ "r12": {
+  "txt": "B. He held the can the wrong way first. Pink dots on his glasses, and the can is in his sock.",
+  "dur": 6.592
+ },
+ "q13": {
+  "txt": "All four cooks say they were chopping onions when it happened. One is lying. Who?",
+  "dur": 5.131
+ },
+ "r13": {
+  "txt": "D. Three people are crying over onions. He's the only one having a nice day, and his onion still has its jacket on.",
+  "dur": 8.394
+ },
+ "q14": {
+  "txt": "The killer got away on a motorcycle. One of these four was riding it. Who?",
+  "dur": 4.791
+ },
+ "r14": {
+  "txt": "A. Forget the leather jacket. Look at her face. Dust everywhere except around the eyes, and bugs on her forehead.",
+  "dur": 7.362
+ },
+ "q15": {
+  "txt": "The killer called the victim at noon, from the only phone booth in town. Who made the call?",
+  "dur": 5.898
+ },
+ "r15": {
+  "txt": "C. The phone booth was painted this morning. And somebody still pressed his ear against it.",
+  "dur": 5.468
+ },
+ "q16": {
+  "txt": "The money was buried in the cornfield. One of these farmers went to get it. Who?",
+  "dur": 4.965
+ },
+ "r16": {
+  "txt": "B. Corn in her hair, dirt on her knees, and a shovel. That's not farming. That's a withdrawal.",
+  "dur": 5.869
+ },
+ "q17": {
+  "txt": "Four people at the traffic light. One of them is waiting for bank robbers. Who?",
+  "dur": 5.037
+ },
+ "r17": {
+  "txt": "D. Driving gloves, dark glasses, and an empty bag that's hoping to be full. He's not waiting for the light.",
+  "dur": 7.135
+ },
+ "q18": {
+  "txt": "The safe has a nine number code. One of these four found it out. Who?",
+  "dur": 4.691
+ },
+ "r18": {
+  "txt": "A. She doesn't need a doctor's stethoscope to dust the shelves. She was listening to the safe.",
+  "dur": 5.638
+ },
+ "q19": {
+  "txt": "All the doors were locked. The thief came down the chimney. Who is it?",
+  "dur": 4.068
+ },
+ "r19": {
+  "txt": "C. He changed his shirt. He forgot his ears.",
+  "dur": 3.073
+ },
+ "q20": {
+  "txt": "Four witnesses with dark glasses. One of them can see perfectly. Who?",
+  "dur": 4.83
+ },
+ "r20": {
+  "txt": "B. He's reading his watch. And then he's got a comic book for the bus.",
+  "dur": 4.479
+ },
+ "q21": {
+  "txt": "The diamonds were hidden in the ice cream freezer. Someone just took them out. Who?",
+  "dur": 5.073
+ },
+ "r21": {
+  "txt": "D. It's August. Nobody has icicles in August, unless they've been standing in the freezer for an hour.",
+  "dur": 7.21
+ },
+ "q22": {
+  "txt": "The key is at the bottom of the fountain. One of them threw it in. Who?",
+  "dur": 4.334
+ },
+ "r22": {
+  "txt": "A. One glove is dry, and one is dripping. She threw it in, changed her mind, and couldn't reach it.",
+  "dur": 6.135
+ },
+ "d22": {
+  "txt": "Look at their hands.",
+  "dur": 1.197
+ },
+ "q23": {
+  "txt": "Four police officers arrived. Somebody called three. Who's the fake?",
+  "dur": 4.576
+ },
+ "r23": {
+  "txt": "C. The gun is a water pistol, and somebody has taken a bite out of the badge.",
+  "dur": 5.023
+ },
+ "q24": {
+  "txt": "Somebody has been following the detective all day. Who?",
+  "dur": 3.513
+ },
+ "r24": {
+  "txt": "B. It's a great newspaper. Full of holes. Two of them, exactly where his eyes are.",
+  "dur": 5.451
+ },
+ "q25": {
+  "txt": "The lights went out for ten minutes. One of them wasn't in the dark. Who?",
+  "dur": 4.331
+ },
+ "r25": {
+  "txt": "D. Everybody's eyes got used to the dark. His didn't. And there's a flashlight still glowing in his pocket.",
+  "dur": 7.33
+ },
+ "d25": {
+  "txt": "Look at the eyes, then the pockets.",
+  "dur": 1.928
+ },
+ "q26": {
+  "txt": "It's six in the morning. All four say they just got out of bed. One is lying. Who?",
+  "dur": 5.031
+ },
+ "r26": {
+  "txt": "A. Messy hair, messy hair, messy hair. And a man who sleeps in polished shoes and a bow tie.",
+  "dur": 6.048
+ },
+ "d26": {
+  "txt": "Look from head to toe.",
+  "dur": 1.355
+ },
+ "q27": {
+  "txt": "The prize roses died overnight. One of the judges did it. Who?",
+  "dur": 4.416
+ },
+ "r27": {
+  "txt": "C. Everybody's grass is green, except hers. Whatever is in that watering can, it isn't water.",
+  "dur": 6.725
+ },
+ "d27": {
+  "txt": "Look at the ground.",
+  "dur": 1.112
+ },
+ "q28": {
+  "txt": "It snowed at midnight. All four say they stayed inside. Who went out?",
+  "dur": 4.137
+ },
+ "r28": {
+  "txt": "B. D has the boots, but his floor is dry. She changed her shoes, and forgot the snow on her hat.",
+  "dur": 6.456
+ },
+ "d28": {
+  "txt": "Look at the floor.",
+  "dur": 1.101
+ },
+ "q29": {
+  "txt": "The chess master wrote down his last move, and fell. One of his rivals was playing with him. Who?",
+  "dur": 6.316
+ },
+ "r29": {
+  "txt": "D. One piece is missing from the board. Don't look at the hands. Look at her hair.",
+  "dur": 4.922
+ },
+ "d29": {
+  "txt": "One piece is missing from the board.",
+  "dur": 2.231
+ },
+ "q30": {
+  "txt": "The killer has an alibi. He was seen in two places at once. Who has a secret twin?",
+  "dur": 5.604
+ },
+ "r30": {
+  "txt": "A. He told us he was at the opera and at the bank. Now look at the window behind him. His brother says hi.",
+  "dur": 6.994
+ },
+ "d30": {
+  "txt": "Look behind them.",
+  "dur": 1.134
+ },
+ "q31": {
+  "txt": "The painting hides a secret door. One of them just opened it. Who?",
+  "dur": 4.233
+ },
+ "r31": {
+  "txt": "C. That frame hasn't been touched in twenty years. And now the dust is on his jacket.",
+  "dur": 5.657
+ },
+ "d31": {
+  "txt": "Look at the frame.",
+  "dur": 1.156
+ },
+ "q32": {
+  "txt": "All four say they were at the rock concert. One of them was at the victim's house. Who?",
+  "dur": 5.516
+ },
+ "r32": {
+  "txt": "B. Everybody who went in got a neon wristband. She got a shirt with the fold lines still in it.",
+  "dur": 6.578
+ },
+ "d32": {
+  "txt": "Look at the wrists.",
+  "dur": 1.137
+ },
+ "q33": {
+  "txt": "The cake was poisoned with a finger. One of them left a print. Who?",
+  "dur": 4.162
+ },
+ "r33": {
+  "txt": "D. Clean hands, clean plates, clean forks. And one bandage with frosting on the end.",
+  "dur": 5.999
+ },
+ "d33": {
+  "txt": "Look at the fingers.",
+  "dur": 1.22
+ },
+ "q34": {
+  "txt": "Four detectives came to the door. Only one is real. Which one?",
+  "dur": 4.295
+ },
+ "r34": {
+  "txt": "A. A bubble pipe, a price tag, and a selfie. She's the only one who noticed there are footprints on the floor.",
+  "dur": 7.161
+ },
+ "d34": {
+  "txt": "Who is actually working?",
+  "dur": 1.391
+ },
+ "q35": {
+  "txt": "The killer arrived on the night train, not by car. All four say they drove. Who's lying?",
+  "dur": 5.866
+ },
+ "r35": {
+  "txt": "C. Everybody's holding car keys. Only one of them has a train ticket in his hat.",
+  "dur": 5.491
+ },
+ "d35": {
+  "txt": "Car keys are easy to borrow.",
+  "dur": 1.86
+ },
+ "q36": {
+  "txt": "The killer is left-handed. All four are holding something in the right hand. But who's lying?",
+  "dur": 5.89
+ },
+ "r36": {
+  "txt": "B. He's holding the cup with one hand, but the ink is on the other. Left-handed writers drag their hand through the words.",
+  "dur": 8.174
+ },
+ "d36": {
+  "txt": "Don't look at the cups.",
+  "dur": 1.239
+ },
+ "q37": {
+  "txt": "The room was locked from the inside. One of them opened the window, just for a moment. Who?",
+  "dur": 5.691
+ },
+ "r37": {
+  "txt": "D. The window's closed, and it's warm in here. So how did a maple leaf land on her shoulder?",
+  "dur": 5.895
+ },
+ "d37": {
+  "txt": "Something here belongs outside.",
+  "dur": 1.857
+ },
+ "q38": {
+  "txt": "The butler says all four were quietly reading at nine. One of them wasn't. Who?",
+  "dur": 5.116
+ },
+ "r38": {
+  "txt": "A. Look at the covers. Three ships are sailing, and one has already sunk.",
+  "dur": 4.351
+ },
+ "d38": {
+  "txt": "Look at the covers.",
+  "dur": 1.147
+ },
+ "q39": {
+  "txt": "The police never said how he died. But one of these four just gave it away. Who?",
+  "dur": 5.241
+ },
+ "r39": {
+  "txt": "C. Nobody told them he drowned. So why is he holding his nose?",
+  "dur": 4.439
+ },
+ "d39": {
+  "txt": "Watch their hands.",
+  "dur": 1.195
+ },
+ "q40": {
+  "txt": "Final case. The art collector is dead, and only one thing is missing. A golden mask. Who did it?",
+  "dur": 6.677
+ },
+ "r40": {
+  "txt": "B. New suit, same orange moustache, same green hat. He stole the mask in case three, he sold it to the collector, and tonight he came to take it back.",
+  "dur": 10.674
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. The suspects are getting smarter.",
+  "dur": 3.275
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Most people drop below half from here.",
+  "dur": 3.495
+ },
+ "nv_MASTER": {
+  "txt": "Master level. These are the ones that fool real detectives.",
+  "dur": 3.998
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember the orange moustache?",
+  "dur": 2.901
+ },
+ "fim0": {
+  "txt": "So, how many did you solve?",
+  "dur": 1.715
+ },
+ "fim1": {
+  "txt": "Zero to fifteen, rookie. Sixteen to twenty-five, detective. Twenty-six to thirty-five, inspector. Thirty-six to thirty-nine, chief. And forty out of forty, you're a legend. Write your score in the comments, and the case that fooled you. The next lineup is waiting right here.",
+  "dur": 18.8
+ }
+}
