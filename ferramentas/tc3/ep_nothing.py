@@ -1,15 +1,15 @@
-# Two Childhoods #19 — "Every Type of Parent Who Acts Like Nothing Happened" (sai 28/12/2026).
+# Two Childhoods #19 — "Every Parent Who Acts Like Nothing Happened" (sai 28/12/2026).
 # Hospedeiro (23/12): FamPsyche "Why Toxic Parents Act Innocent When Their Children Leave", 341.461 em 5 dias (4Yx9lv_H0n0).
 # Estudos conferidos em 23/12: Baumeister, Stillwell & Wotman 1990 (JPSP: quem fere conta um episódio fechado, quem foi ferido conta algo que continua); Okimoto, Wenzel & Hedrick 2013 (EJSP, 228 e 219 pessoas: recusar desculpa
 # aumenta autoestima e sensação de poder); Carr et al. 2015 (J. Family Communication, 898 pais e filhos, amostras não pareadas); Lewicki, Polin & Lount 2016 (NCMR, 755 pessoas: assumir a responsabilidade é o que mais pesa, pedir perdão o que menos).
 from base import *
-META = dict(id='tc019', pasta='tc/v19', titulo='Every Type of Parent Who Acts Like Nothing Happened')
+META = dict(id='tc019', pasta='tc/v19', titulo='Every Parent Who Acts Like Nothing Happened')
 L = fileira([('AMNESIAC', 'amnesiac'), ('MARTYR', 'martyr'), ('GIFT SHOP', 'gifter'), ('CALENDAR', 'calendar'), ('PRESS OFFICE', 'press'), ('DIAGNOSIS', 'diagnosis'), ('???', 'owner')], 'WHICH ONE IS YOURS?')
 BEATS = [
     # ---------- GANCHO ----------
     dict(clima='memoria', som=['fone'], txt="They said the worst thing anybody ever said to you. And the next morning, they asked if you wanted eggs.", s='kitchen', a=[P('martyr', 640, hu='feliz', br='mao'), K(1150, hu='choque', olhao=True)], b=bal(0, 'WANT EGGS?'), cam=[0, 1, 'w']),
-    dict(txt="Nobody mentioned it. There was toast. The radio was on. And you sat there, eleven years old, wondering if you'd made it up.", a=[P('martyr', 640, hu='feliz'), K(1150, hu='triste')], pop=['idade:11@3.2'], cam=['w', 1, 0]),
-    dict(txt="You didn't make it up. You grew up with a parent who acts like nothing happened. And there are six types.", lin=L(tit=True, cont=False)),
+    dict(txt="A parent who acts like nothing happened. There was toast. The radio was on. And you sat there, eleven years old, wondering if you'd made it up.", a=[P('martyr', 640, hu='feliz'), K(1150, hu='triste')], pop=['idade:11@3.2'], cam=['w', 1, 0]),
+    dict(txt="You didn't make it up. And there are six types of that parent.", lin=L(tit=True, cont=False)),
     dict(txt="And now you're thirty four. You've finally said it out loud. And the person on the other end of the phone sounds confused.", s='apart', n=True, a=[A(760, hu='triste')], b=bal(0, 'YOU REALLY', "DON'T REMEMBER?"), pop=['idade:34', 'phone:MOM|1150|430@1.6'], cam=['w', 0, 'v']),
     dict(txt="Not sorry. Not angry. Confused. As if you'd called to complain about the weather in another country.", a=[A(760, hu='choque')], cam=[0, 'v']),
     dict(txt="So is it an act? That's the question. And the honest answer is stranger than yes, and stranger than no.", s='hall', aberta=True, a=[O(560, hu='choque', look='amnesiac'), A(1100, hu='raiva')], pop=['interroga'], cam=['w', 1, 0]),
