@@ -15,4 +15,4 @@ for j,t in enumerate(T[:28]):
     subprocess.run(['ffmpeg','-v','error','-y','-ss',str(t),'-i','saida$N/full.mp4','-frames:v','1','-vf','scale=320:180','/tmp/q.png'],check=True); W.paste(Image.open('/tmp/q.png'),((j%7)*320,(j//7)*180))
 W.save('/home/claude/ll/qa_$N.jpg',quality=88)
 P
-W=/home/claude/envio-wt/envio/liar-lineup; cp saida$N/${I}_yt.mp4 $W/$I.mp4; for i in 1 2 3; do cp render-videos/public/ll/$I/capa$i.jpg $W/ll0$N-capa$i.jpg; done; python3 /home/claude/ll/ficha.py $I | tail -1
+W=/home/claude/envio-wt/envio/liar-lineup; cp saida$N/${I}_yt.mp4 $W/$I.mp4; for i in 1 2 3; do cp render-videos/public/ll/$I/capa$i.jpg $W/ll0$N-capa$i.jpg; done; python3 /home/claude/render-videos/ferramentas/ll/lote/ficha.py $I | tail -1
