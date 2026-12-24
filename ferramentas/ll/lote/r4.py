@@ -189,7 +189,7 @@ LL018=[
 "Rice and confetti in her hair.","D. The dress is off, but the hair is still at the party. There's rice in it.","BRIDE"),
 ("A","WHO IS THE","MIDDLE CHILD?","Four siblings and one cake. One of them is used to being forgotten. Who?",
 "A family photo corner with balloons. Four siblings side by side. 1st: a girl wearing an old sweater with patches, holding a birthday cake that shows a small photo of a different boy, forced smile, half hidden behind a plant. 2nd: a boy with a big trophy. 3rd: a baby with many presents. 4th: a boy with a gold medal.",
-"It's her cake, with someone else's photo.","A. Hand me down sweater, standing behind the plant, and her own cake has her brother on it.","FORGOTTEN"),
+"It's her cake, with someone else's photo.","A. Hand me down sweater, standing next to the plant, and her own cake has somebody else's face on it.","FORGOTTEN"),
 ("C","WHO CALLED HER","MOM?","A phone rings in the park. A mother answers. Which of these kids called?",
 "A park. On the far right a mother holds a phone to her ear. Four kids side by side. 1st: a boy with a ball. 2nd: a girl with a kite. 3rd: a boy stuck with his head through the bars of a small fence, a phone in his hand, embarrassed smile. 4th: a girl with a bike.",
 "His head is stuck.","C. Hi mom. Don't be mad. Remember the fence you told me about?","STUCK"),
