@@ -21,10 +21,10 @@ E={
 33:"The other three have a sore back, baby socks and a bottle of water. She has a pillowcase under her shirt.",
 34:"The other three are six, ten and sixteen. He remembers when phones had a cord.",
 27:"C and D have simple rings that fit. A even has a tan line next to it. B's ring is big enough for a window.",
-36:"Count the patches. None, one, three, and then nobody counts anymore. And look at those sleeves.",
+36:"Forget the tired face and count the patches. None, one, four, and then nobody counts anymore.",
 29:"B and C are taller today, and D isn't far behind. But that flower has been hers since the beginning.",
 30:"The other three brought things for a parrot. She brought the same wooden spoon. He learned that at home.",
-35:"Milk and diapers, ten breads, a mountain of cereal. Those are houses full of noise. His pot is the size of a cup.",
+35:"Milk and diapers, a pile of bread, a mountain of apples. Those are houses full of noise. His pot is the size of a cup.",
 40:"Look at his pockets. Those are gold bars. The pearls, the fan and the big nose all belong here. He never did."}
 ORDEM=list(E)
 LL018=[(c[:6]+(c[6]+" "+E[k],)+c[7:]) for k in ORDEM for c in [r4.LL018[k-1]]]

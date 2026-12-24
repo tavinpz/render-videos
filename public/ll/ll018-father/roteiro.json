@@ -724,7 +724,7 @@
   {
    "n": 18,
    "nivel": "GENIUS",
-   "q": "WHO IS THE FAKE",
+   "q": "WHO ISN'T",
    "kw": "PREGNANT?",
    "resp": "A",
    "fala_q": "Four pregnant women on the bus. One of them just wanted a seat. Who?",
@@ -776,24 +776,34 @@
    "carimbo": "NOT HIS SON",
    "pos": [
     [
-     0.15,
-     0.09
+     0.1510989010989011,
+     0.339
     ],
     [
-     0.38,
-     0.09
+     0.3125,
+     0.183
     ],
     [
-     0.62,
-     0.09
+     0.49793956043956045,
+     0.066
     ],
     [
-     0.85,
-     0.09
+     0.6717032967032966,
+     0.055
     ]
    ],
    "img": 19,
-   "dica": "Count the years."
+   "dica": "Count the years.",
+   "foco": [
+    0.49793956043956045,
+    0.332
+   ],
+   "zoomf": 1.8,
+   "raio": 140,
+   "zoom": [
+    0.49793956043956045,
+    0.332
+   ]
   },
   {
    "n": 20,
@@ -808,24 +818,34 @@
    "carimbo": "SINGLE",
    "pos": [
     [
-     0.15,
-     0.09
+     0.15796703296703296,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.3914835164835165,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.6181318681318682,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.8447802197802198,
+     0.055
     ]
    ],
    "img": 20,
-   "dica": "Look very closely at the rings."
+   "dica": "Look very closely at the rings.",
+   "foco": [
+    0.4642857142857143,
+    0.274
+   ],
+   "zoomf": 2.1,
+   "raio": 95,
+   "zoom": [
+    0.4642857142857143,
+    0.274
+   ]
   },
   {
    "n": 21,
@@ -836,28 +856,38 @@
    "fala_q": "Four brothers, and four jackets from the same wardrobe. Who's the youngest?",
    "cena": "A family hallway. Four adult brothers side by side, all wearing the same model of BLUE jacket. 1st: a brand new bright blue jacket. 2nd: a slightly faded blue jacket with one patch. 3rd: a faded blue jacket with three patches. 4th: a very faded almost white blue jacket with many patches, short sleeves and missing buttons.",
    "pista": "The jacket has had four owners.",
-   "fala_r": "D. New, used, very used, and four owners later. The youngest always gets it last. Count the patches. None, one, three, and then nobody counts anymore. And look at those sleeves.",
+   "fala_r": "D. New, used, very used, and four owners later. The youngest always gets it last. Forget the tired face and count the patches. None, one, four, and then nobody counts anymore.",
    "carimbo": "YOUNGEST",
    "pos": [
     [
-     0.15,
-     0.09
+     0.1620879120879121,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.3866758241758242,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.6126373626373627,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.8379120879120879,
+     0.055
     ]
    ],
    "img": 21,
-   "dica": "Follow the jacket."
+   "dica": "Follow the jacket.",
+   "foco": [
+    0.8482142857142857,
+    0.397
+   ],
+   "zoomf": 1.6,
+   "raio": 170,
+   "zoom": [
+    0.8482142857142857,
+    0.397
+   ]
   },
   {
    "n": 22,
@@ -872,24 +902,34 @@
    "carimbo": "OLDEST",
    "pos": [
     [
-     0.15,
-     0.09
+     0.2864010989010989,
+     0.313
     ],
     [
-     0.38,
-     0.09
+     0.42857142857142855,
+     0.224
     ],
     [
-     0.62,
-     0.09
+     0.5721153846153846,
+     0.217
     ],
     [
-     0.85,
-     0.09
+     0.7163461538461539,
+     0.279
     ]
    ],
    "img": 22,
-   "dica": "Look at the old photo."
+   "dica": "Look at the old photo.",
+   "foco": [
+    0.25618131868131866,
+    0.432
+   ],
+   "zoomf": 1.35,
+   "raio": 85,
+   "zoom": [
+    0.25618131868131866,
+    0.432
+   ]
   },
   {
    "n": 23,
@@ -904,24 +944,34 @@
    "carimbo": "FAMILY",
    "pos": [
     [
-     0.15,
-     0.09
+     0.3090659340659341,
+     0.082
     ],
     [
-     0.38,
-     0.09
+     0.49793956043956045,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.6833791208791209,
+     0.123
     ],
     [
-     0.85,
-     0.09
+     0.8598901098901099,
+     0.261
     ]
    ],
    "img": 23,
-   "dica": "Look at the parrot."
+   "dica": "Look at the parrot.",
+   "foco": [
+    0.6813186813186813,
+    0.313
+   ],
+   "zoomf": 1.7,
+   "raio": 110,
+   "zoom": [
+    0.6813186813186813,
+    0.313
+   ]
   },
   {
    "n": 24,
@@ -932,28 +982,38 @@
    "fala_q": "Four neighbors say they live with a big family. One of them is alone. Who?",
    "cena": "A supermarket checkout. Four people side by side, each with a shopping basket. 1st: a basket full with many milk bottles and diapers. 2nd: a man with a basket with ONE small fish, ONE egg, ONE tomato, ONE tiny pot. 3rd: a basket full with ten breads and toys. 4th: a basket full with many apples and cereal boxes.",
    "pista": "One of everything.",
-   "fala_r": "B. One egg, one tomato, one fish. That's not a family dinner. Somebody invite him over. Milk and diapers, ten breads, a mountain of cereal. Those are houses full of noise. His pot is the size of a cup.",
+   "fala_r": "B. One egg, one tomato, one fish. That's not a family dinner. Somebody invite him over. Milk and diapers, a pile of bread, a mountain of apples. Those are houses full of noise. His pot is the size of a cup.",
    "carimbo": "ALONE",
    "pos": [
     [
-     0.15,
-     0.09
+     0.14766483516483517,
+     0.082
     ],
     [
-     0.38,
-     0.09
+     0.38804945054945056,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.6181318681318682,
+     0.095
     ],
     [
-     0.85,
-     0.09
+     0.8585164835164835,
+     0.055
     ]
    ],
    "img": 24,
-   "dica": "Count what they're buying."
+   "dica": "Count what they're buying.",
+   "foco": [
+    0.3866758241758242,
+    0.695
+   ],
+   "zoomf": 1.7,
+   "raio": 150,
+   "zoom": [
+    0.3866758241758242,
+    0.695
+   ]
   },
   {
    "n": 25,
@@ -968,24 +1028,34 @@
    "carimbo": "FAKE UNCLE",
    "pos": [
     [
-     0.15,
+     0.19093406593406592,
+     0.129
+    ],
+    [
+     0.36195054945054944,
      0.09
     ],
     [
-     0.38,
-     0.09
+     0.6421703296703297,
+     0.105
     ],
     [
-     0.62,
-     0.09
-    ],
-    [
-     0.85,
-     0.09
+     0.8152472527472527,
+     0.082
     ]
    ],
    "img": 25,
-   "callback": 3
+   "callback": 3,
+   "foco": [
+    0.8138736263736264,
+    0.358
+   ],
+   "zoomf": 1.5,
+   "raio": 170,
+   "zoom": [
+    0.8138736263736264,
+    0.358
+   ]
   }
  ],
  "intro_cenas": [

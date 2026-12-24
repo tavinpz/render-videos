@@ -224,7 +224,7 @@ LL018=[
 ("D","WHO SENT THE","ANONYMOUS GIFT?","Every year, a gift comes without a name. One of these relatives sends it. Who?",
 "A living room with one gift box on a table wrapped in paper with small BLUE WHALES and tied with a silver string. Four people side by side holding wrapped gifts in plain paper. 1st: red plain paper. 2nd: green plain paper. 3rd: yellow plain paper. 4th: an old man with yellow plain paper gift, and a sock with small BLUE WHALES and a silver string sticking out of his pocket.",
 "A silver string in his pocket.","D. His gift is wrapped in yellow, but the string from the mystery box is still hanging from his pocket. And yes, he also has whales on his socks.","IT'S HIM","Look below the gifts."),
-("A","WHO IS THE FAKE","PREGNANT?","Four pregnant women on the bus. One of them just wanted a seat. Who?",
+("A","WHO ISN'T","PREGNANT?","Four pregnant women on the bus. One of them just wanted a seat. Who?",
 "Inside a city bus. Four pregnant women side by side. 1st: a woman whose belly has a SQUARE corner and a bit of pillow case with feathers sticking out from under her shirt. 2nd: a round belly, hand on back. 3rd: a round belly, holding baby socks. 4th: a round belly, holding water.",
 "Babies don't have corners.","A. Round, round, round, and square. There are feathers coming out. Congratulations, it's a pillow.","PILLOW","Look at the shapes."),
 ("C","WHO CAN'T BE HIS","SON?","He says all four boys are his. But one of them can't be. Who?",
