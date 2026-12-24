@@ -244,8 +244,8 @@
   "dur": 4.137
  },
  "r28": {
-  "txt": "B. D has the boots, but his floor is dry. She changed her shoes, and forgot the snow on her hat.",
-  "dur": 6.456
+  "txt": "B. D has the boots, but her floor is dry. B changed her shoes, and forgot the snow on her hat.",
+  "dur": 6.408
  },
  "d28": {
   "txt": "Look at the floor.",
@@ -336,12 +336,12 @@
   "dur": 1.86
  },
  "q36": {
-  "txt": "The killer is left-handed. All four are holding something in the right hand. But who's lying?",
-  "dur": 5.89
+  "txt": "The killer left a note. Blue ink, written with the left hand. Who wrote it?",
+  "dur": 4.393
  },
  "r36": {
-  "txt": "B. He's holding the cup with one hand, but the ink is on the other. Left-handed writers drag their hand through the words.",
-  "dur": 8.174
+  "txt": "B. C drinks with her left hand, but her fingers are clean. Left-handed writers drag their hand through the words, and his is covered in ink.",
+  "dur": 9.49
  },
  "d36": {
   "txt": "Don't look at the cups.",

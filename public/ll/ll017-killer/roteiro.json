@@ -1106,24 +1106,34 @@
    "carimbo": "POISON",
    "pos": [
     [
-     0.15,
-     0.09
+     0.22664835164835165,
+     0.079
     ],
     [
-     0.38,
-     0.09
+     0.4100274725274725,
+     0.119
     ],
     [
-     0.62,
-     0.09
+     0.5961538461538461,
+     0.139
     ],
     [
-     0.85,
-     0.09
+     0.7850274725274725,
+     0.082
     ]
    ],
    "img": 27,
-   "dica": "Look at the ground."
+   "dica": "Look at the ground.",
+   "foco": [
+    0.5961538461538461,
+    0.832
+   ],
+   "zoomf": 1.6,
+   "raio": 160,
+   "zoom": [
+    0.5961538461538461,
+    0.832
+   ]
   },
   {
    "n": 28,
@@ -1133,29 +1143,39 @@
    "resp": "B",
    "fala_q": "It snowed at midnight. All four say they stayed inside. Who went out?",
    "cena": "A cozy mountain cabin with a window showing snow at night. Four people side by side on a wooden floor. 1st: slippers, dry floor. 2nd: a woman in warm slippers, but with a PUDDLE of water around her feet and a half melted snowball shape on her wool hat. 3rd: socks, dry floor. 4th: boots, completely dry floor.",
-   "pista": "She's standing in a puddle.",
-   "fala_r": "B. D has the boots, but his floor is dry. She changed her shoes, and forgot the snow on her hat.",
+   "pista": "There's snow on her hat.",
+   "fala_r": "B. D has the boots, but her floor is dry. B changed her shoes, and forgot the snow on her hat.",
    "carimbo": "SNOW",
    "pos": [
     [
-     0.15,
-     0.09
+     0.19230769230769232,
+     0.095
     ],
     [
-     0.38,
-     0.09
+     0.39972527472527475,
+     0.103
     ],
     [
-     0.62,
-     0.09
+     0.6112637362637363,
+     0.105
     ],
     [
-     0.85,
-     0.09
+     0.8186813186813187,
+     0.139
     ]
    ],
    "img": 28,
-   "dica": "Look at the floor."
+   "dica": "Look at the floor.",
+   "foco": [
+    0.39972527472527475,
+    0.216
+   ],
+   "zoomf": 1.8,
+   "raio": 110,
+   "zoom": [
+    0.39972527472527475,
+    0.216
+   ]
   },
   {
    "n": 29,
@@ -1170,24 +1190,34 @@
    "carimbo": "CHECKMATE",
    "pos": [
     [
-     0.15,
-     0.09
+     0.30425824175824173,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.46153846153846156,
+     0.103
     ],
     [
-     0.62,
-     0.09
+     0.6057692307692307,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.7534340659340659,
+     0.068
     ]
    ],
    "img": 29,
-   "dica": "One piece is missing from the board."
+   "dica": "One piece is missing from the board.",
+   "foco": [
+    0.7657967032967034,
+    0.17
+   ],
+   "zoomf": 2.0,
+   "raio": 120,
+   "zoom": [
+    0.7657967032967034,
+    0.17
+   ]
   },
   {
    "n": 30,
@@ -1202,24 +1232,38 @@
    "carimbo": "TWIN",
    "pos": [
     [
-     0.15,
-     0.09
+     0.33653846153846156,
+     0.16
     ],
     [
-     0.38,
-     0.09
+     0.5061813186813187,
+     0.141
     ],
     [
-     0.62,
-     0.09
+     0.6696428571428571,
+     0.123
     ],
     [
-     0.85,
-     0.09
+     0.834478021978022,
+     0.129
     ]
    ],
    "img": 30,
-   "dica": "Look behind them."
+   "dica": "Look behind them.",
+   "foco": [
+    0.12706043956043955,
+    0.319
+   ],
+   "zoomf": 1.5,
+   "raio": 120,
+   "foco2": [
+    0.33516483516483514,
+    0.339
+   ],
+   "zoom": [
+    0.23111263736263735,
+    0.5
+   ]
   },
   {
    "n": 31,
@@ -1234,24 +1278,34 @@
    "carimbo": "SECRET DOOR",
    "pos": [
     [
-     0.15,
-     0.09
+     0.24725274725274726,
+     0.147
     ],
     [
-     0.38,
-     0.09
+     0.41277472527472525,
+     0.11
     ],
     [
-     0.62,
-     0.09
+     0.5892857142857143,
+     0.11
     ],
     [
-     0.85,
-     0.09
+     0.7568681318681318,
+     0.144
     ]
    ],
    "img": 31,
-   "dica": "Look at the frame."
+   "dica": "Look at the frame.",
+   "foco": [
+    0.5940934065934066,
+    0.442
+   ],
+   "zoomf": 1.8,
+   "raio": 130,
+   "zoom": [
+    0.5940934065934066,
+    0.442
+   ]
   },
   {
    "n": 32,
@@ -1266,24 +1320,34 @@
    "carimbo": "NOT THERE",
    "pos": [
     [
-     0.15,
-     0.09
+     0.17651098901098902,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.39629120879120877,
+     0.083
     ],
     [
-     0.62,
-     0.09
+     0.6146978021978022,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.8324175824175825,
+     0.058
     ]
    ],
    "img": 32,
-   "dica": "Look at the wrists."
+   "dica": "Look at the wrists.",
+   "foco": [
+    0.4532967032967033,
+    0.663
+   ],
+   "zoomf": 1.8,
+   "raio": 100,
+   "zoom": [
+    0.4532967032967033,
+    0.663
+   ]
   },
   {
    "n": 33,
@@ -1298,24 +1362,34 @@
    "carimbo": "FROSTING",
    "pos": [
     [
-     0.15,
-     0.09
+     0.16689560439560439,
+     0.117
     ],
     [
-     0.38,
-     0.09
+     0.4368131868131868,
+     0.064
     ],
     [
-     0.62,
-     0.09
+     0.6476648351648352,
+     0.083
     ],
     [
-     0.85,
-     0.09
+     0.8413461538461539,
+     0.055
     ]
    ],
    "img": 33,
-   "dica": "Look at the fingers."
+   "dica": "Look at the fingers.",
+   "foco": [
+    0.8756868131868132,
+    0.452
+   ],
+   "zoomf": 2.0,
+   "raio": 110,
+   "zoom": [
+    0.8756868131868132,
+    0.452
+   ]
   },
   {
    "n": 34,
@@ -1330,24 +1404,34 @@
    "carimbo": "REAL ONE",
    "pos": [
     [
-     0.15,
-     0.09
+     0.19436813186813187,
+     0.227
     ],
     [
-     0.38,
-     0.09
+     0.3942307692307692,
+     0.182
     ],
     [
-     0.62,
-     0.09
+     0.6215659340659341,
+     0.187
     ],
     [
-     0.85,
-     0.09
+     0.8104395604395604,
+     0.188
     ]
    ],
    "img": 34,
-   "dica": "Who is actually working?"
+   "dica": "Who is actually working?",
+   "foco": [
+    0.19574175824175824,
+    0.462
+   ],
+   "zoomf": 1.7,
+   "raio": 150,
+   "zoom": [
+    0.19574175824175824,
+    0.462
+   ]
   },
   {
    "n": 35,
@@ -1362,24 +1446,34 @@
    "carimbo": "TRAIN",
    "pos": [
     [
-     0.15,
-     0.09
+     0.21634615384615385,
+     0.21
     ],
     [
-     0.38,
-     0.09
+     0.4017857142857143,
+     0.169
     ],
     [
-     0.62,
-     0.09
+     0.6016483516483516,
+     0.158
     ],
     [
-     0.85,
-     0.09
+     0.7898351648351648,
+     0.214
     ]
    ],
    "img": 35,
-   "dica": "Car keys are easy to borrow."
+   "dica": "Car keys are easy to borrow.",
+   "foco": [
+    0.6263736263736264,
+    0.252
+   ],
+   "zoomf": 2.0,
+   "raio": 120,
+   "zoom": [
+    0.6263736263736264,
+    0.252
+   ]
   },
   {
    "n": 36,
@@ -1387,31 +1481,41 @@
    "q": "WHO IS",
    "kw": "LEFT-HANDED?",
    "resp": "B",
-   "fala_q": "The killer is left-handed. All four are holding something in the right hand. But who's lying?",
+   "fala_q": "The killer left a note. Blue ink, written with the left hand. Who wrote it?",
    "cena": "A sunny cafe terrace. Four people side by side, each holding a cup in the hand. 1st: wristwatch on one wrist, clean hands. 2nd: a man whose OTHER free hand, not holding the cup, has thick blue INK smeared all along the side of the hand and little finger, with a pen behind the ear on that same side. 3rd: clean hands. 4th: clean hands.",
-   "pista": "Ink on the wrong hand.",
-   "fala_r": "B. He's holding the cup with one hand, but the ink is on the other. Left-handed writers drag their hand through the words.",
+   "pista": "Ink on his left hand.",
+   "fala_r": "B. C drinks with her left hand, but her fingers are clean. Left-handed writers drag their hand through the words, and his is covered in ink.",
    "carimbo": "LEFTY",
    "pos": [
     [
-     0.15,
-     0.09
+     0.17651098901098902,
+     0.147
     ],
     [
-     0.38,
-     0.09
+     0.3983516483516483,
+     0.11
     ],
     [
-     0.62,
-     0.09
+     0.6181318681318682,
+     0.156
     ],
     [
-     0.85,
-     0.09
+     0.8262362637362637,
+     0.11
     ]
    ],
    "img": 36,
-   "dica": "Don't look at the cups."
+   "dica": "Don't look at the cups.",
+   "foco": [
+    0.47046703296703296,
+    0.43
+   ],
+   "zoomf": 1.9,
+   "raio": 130,
+   "zoom": [
+    0.47046703296703296,
+    0.43
+   ]
   },
   {
    "n": 37,
