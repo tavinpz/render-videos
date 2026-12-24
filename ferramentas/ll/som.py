@@ -3,6 +3,10 @@ ficam em $LL_SONS (padrão /home/claude/sons) como sfx_<id>.wav|mp3 e mus_<id>.m
 Faixas limpas no Content ID (testado em 17/12): 2 Comical, 615 Tapis, 188 Echoes. NÃO usar 595 Secret Garden (reivindicada por "You Called Me", Pepi/RouteNote). Sem teste: 9, 613, 644."""
 import os, glob, subprocess, numpy as np, soundfile as sf
 SR = 48000; DIR = os.environ.get("LL_SONS", "/home/claude/sons"); _c = {}
+def _apara(m, quedas=14):
+    """tira começo e fim mudos da faixa (blocos de 1 s mais de 14 dB abaixo da média), senão o loop fica em silêncio"""
+    n = len(m) // SR; e = 20 * np.log10(np.sqrt((m[:n * SR].reshape(n, -1) ** 2).mean(1)) + 1e-9); ok = np.where(e > 20 * np.log10(np.sqrt((m ** 2).mean()) + 1e-9) - quedas)[0]
+    return m[ok[0] * SR: (ok[-1] + 1) * SR]
 def carrega(nome):
     if nome not in _c:
         p = glob.glob(f"{DIR}/{nome}.*")[0]
@@ -33,7 +37,7 @@ def mixar(d, R, tl, voz, dur, wav_load):
         if bl and bl[-1][0] == nv: bl[-1][2] = s["t1"]
         else: bl.append([nv, s["t0"], s["t1"]])
     for nv, a, b in bl:
-        m = carrega(f"mus_{mus[nv]}"); m = m[int(np.argmax(np.abs(m).max(1) > 0.03)):]; m = m / (np.sqrt(np.mean(m ** 2)) + 1e-9)
+        m = carrega(f"mus_{mus[nv]}"); m = _apara(m); m = m / (np.sqrt(np.mean(m ** 2)) + 1e-9)
         x = 1.2; ini = max(0, a - x / 2); n = int((b - ini + x / 2) * SR); cf = int(2.0 * SR)
         faixa = m[: max(1, len(m) - int(3 * SR))].copy()   # tira a cauda; emenda com cruzamento de 2 s
         out = faixa.copy()
