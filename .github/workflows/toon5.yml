@@ -1,0 +1,51 @@
+# Pawslated v5 (toon5): renderiza episódios em paralelo. Dispara com push que mude toon5/fila.txt (ids separados por espaço) no ramo toon5.
+name: toon5
+on:
+  push:
+    branches: [toon5]
+    paths: ['toon5/fila.txt']
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs: { m: "${{ steps.p.outputs.m }}", eps: "${{ steps.p.outputs.eps }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - <<'P' >> $GITHUB_OUTPUT
+          import json,math
+          eps=open('toon5/fila.txt').read().split(); n=max(1,20//len(eps)); m=[]
+          for e in eps:
+              q=round(json.load(open(f'toon5/ep/{e}/tempos.json'))['total']*30); p=math.ceil(q/n)
+              m+=[dict(ep=e,k=i,ini=i*p,fim=min(q,(i+1)*p)) for i in range(n) if i*p<q]
+          print('m='+json.dumps(m)); print('eps='+json.dumps(eps))
+          P
+  render:
+    needs: plano
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { p: "${{ fromJson(needs.plano.outputs.m) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: cd toon5 && npm i --no-audit --no-fund
+      - run: |
+          cd toon5; I=${{ matrix.p.ini }}; F=${{ matrix.p.fim }}; N=3; S=$(( (F-I+N-1)/N )); pids=""
+          for j in 0 1 2; do a=$((I+j*S)); b=$((a+S)); [ $b -gt $F ] && b=$F; [ $a -ge $b ] && continue
+            node render.mjs ${{ matrix.p.ep }} video ${{ matrix.p.ep }}_$(printf %02d ${{ matrix.p.k }})_$j.mp4 $a $b & pids="$pids $!"; done
+          for p in $pids; do wait $p || exit 1; done; ls -la *.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "p-${{ matrix.p.ep }}-${{ matrix.p.k }}", path: "toon5/*_*_*.mp4", retention-days: 3 }
+  juntar:
+    needs: [plano, render]
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'p-*', merge-multiple: true, path: partes }
+      - run: |
+          mkdir pub; for e in $(echo '${{ needs.plano.outputs.eps }}' | tr -d '[]",'); do ls partes/${e}_*.mp4 | sort | sed "s/^/file '/;s/$/'/" > l.txt; ffmpeg -v error -y -f concat -safe 0 -i l.txt -c copy pub/$e.mp4; ls -la pub/$e.mp4; done
+          cd pub && git init -q -b saida-toon5 && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com && git add -A && git commit -qm "toon5 $(date -u +%FT%TZ)" && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" saida-toon5

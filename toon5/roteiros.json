@@ -1,0 +1,589 @@
+{
+ "pw063": {
+  "frases": [
+   [
+    "hook",
+    "In 1966, somebody stole the World Cup.",
+    "In nineteen sixty-six, somebody stole the World Cup.",
+    1.12,
+    0.12
+   ],
+   [
+    "hook2",
+    "And all of England couldn't find it.",
+    null,
+    1.12,
+    0.22
+   ],
+   [
+    "glass",
+    "It vanished from a glass case, in broad daylight.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "yard",
+    "Scotland Yard sent its best detectives.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "ransom",
+    "A ransom note showed up.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "arrest",
+    "A man got arrested.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "nocup",
+    "Still no cup.",
+    null,
+    1.0,
+    0.3
+   ],
+   [
+    "week",
+    "One week later, a man named David takes his dog out for a walk.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "name",
+    "The dog's name is Pickles.",
+    null,
+    1.08,
+    0.18
+   ],
+   [
+    "bush",
+    "And Pickles will not leave this one hedge alone.",
+    null,
+    1.1,
+    0.2
+   ],
+   [
+    "parcel",
+    "Inside, there's a lump of old newspaper, tied with string.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "tear",
+    "David tears off a corner.",
+    null,
+    1.05,
+    0.3
+   ],
+   [
+    "gold",
+    "Gold.",
+    null,
+    0.95,
+    0.35
+   ],
+   [
+    "police",
+    "He runs to the police. And the police make David their number one suspect.",
+    null,
+    1.12,
+    0.25
+   ],
+   [
+    "star",
+    "But Pickles? Pickles becomes a star.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "medal",
+    "He gets a medal. A movie. Free dog food for a year.",
+    null,
+    1.1,
+    0.2
+   ],
+   [
+    "win",
+    "And when England actually wins that World Cup, guess who's invited to the party.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "plates",
+    "They let him lick the plates clean.",
+    null,
+    1.08,
+    0.3
+   ],
+   [
+    "end",
+    "The best detective in England just wanted to sniff a bush.",
+    null,
+    1.08,
+    0.5
+   ]
+  ]
+ },
+ "pw064": {
+  "frases": [
+   [
+    "hook",
+    "This dog walked two thousand five hundred miles, to find the family that lost him.",
+    null,
+    1.1,
+    0.25
+   ],
+   [
+    "drive",
+    "August, 1923. The Braziers drive from Oregon to Indiana, with their dog, Bobbie.",
+    "August, nineteen twenty-three. The Braziers drive from Oregon to Indiana, with their dog, Bobby.",
+    1.12,
+    0.12
+   ],
+   [
+    "gas",
+    "At a gas station, a pack of dogs chases him away.",
+    null,
+    1.12,
+    0.15
+   ],
+   [
+    "search",
+    "They honk. They call. They search for days.",
+    null,
+    1.05,
+    0.2
+   ],
+   [
+    "leave",
+    "Then they do the hardest thing. They drive home without him.",
+    null,
+    1.03,
+    0.4
+   ],
+   [
+    "nobody",
+    "But nobody told Bobbie it was over.",
+    "But nobody told Bobby it was over.",
+    1.05,
+    0.25
+   ],
+   [
+    "west",
+    "He starts walking. West.",
+    null,
+    1.05,
+    0.2
+   ],
+   [
+    "rivers",
+    "Across rivers. Across the plains.",
+    null,
+    1.08,
+    0.12
+   ],
+   [
+    "fed",
+    "Strangers feed him. He never stays.",
+    null,
+    1.08,
+    0.2
+   ],
+   [
+    "winter",
+    "Then comes winter, and the Rocky Mountains.",
+    null,
+    1.05,
+    0.35
+   ],
+   [
+    "six",
+    "Six months later, in Oregon, a girl stops on the sidewalk.",
+    null,
+    1.08,
+    0.15
+   ],
+   [
+    "isnt",
+    "Wait. Isn't that Bobbie?",
+    "Wait. Isn't that Bobby?",
+    1.02,
+    0.3
+   ],
+   [
+    "paws",
+    "He's skin and bones. His nails are worn down to nothing.",
+    null,
+    1.05,
+    0.2
+   ],
+   [
+    "bed",
+    "But he runs straight to the bed where Frank is sleeping.",
+    null,
+    1.08,
+    0.35
+   ],
+   [
+    "side",
+    "And he won't leave his side all day.",
+    null,
+    1.03,
+    0.35
+   ],
+   [
+    "end",
+    "They lost him once. He made sure it never happened again.",
+    null,
+    1.0,
+    0.7
+   ]
+  ]
+ },
+ "pw065": {
+  "frases": [
+   [
+    "hook",
+    "This dog ran fifty-five miles, and got a statue.",
+    null,
+    1.1,
+    0.12
+   ],
+   [
+    "hook2",
+    "This dog ran two hundred and sixty. And almost nobody knew his name.",
+    null,
+    1.1,
+    0.28
+   ],
+   [
+    "nome",
+    "Alaska, 1925. Children are getting sick, and the medicine is almost seven hundred miles away.",
+    "Alaska, nineteen twenty-five. Children are getting sick, and the medicine is almost seven hundred miles away.",
+    1.12,
+    0.12
+   ],
+   [
+    "planes",
+    "Planes can't fly in this. So they send dogs.",
+    null,
+    1.1,
+    0.2
+   ],
+   [
+    "worst",
+    "Twenty teams. And the worst part goes to Togo.",
+    null,
+    1.08,
+    0.12
+   ],
+   [
+    "old",
+    "He's twelve years old.",
+    null,
+    1.0,
+    0.3
+   ],
+   [
+    "sea",
+    "In front of him, a frozen sea. The wind feels like eighty-five below.",
+    null,
+    1.08,
+    0.18
+   ],
+   [
+    "blind",
+    "His driver can't see a thing. So he stops steering.",
+    null,
+    1.08,
+    0.12
+   ],
+   [
+    "trust",
+    "He just trusts the dog.",
+    null,
+    1.0,
+    0.3
+   ],
+   [
+    "way",
+    "And Togo finds the way.",
+    null,
+    1.02,
+    0.25
+   ],
+   [
+    "crack",
+    "Hours later, that ice breaks apart.",
+    null,
+    1.05,
+    0.35
+   ],
+   [
+    "balto",
+    "Then Balto's team runs the last stretch into town.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "fame",
+    "Cameras. Headlines. A statue in Central Park, that same year.",
+    null,
+    1.1,
+    0.2
+   ],
+   [
+    "togo76",
+    "Togo got his seventy-six years later.",
+    null,
+    1.0,
+    0.4
+   ],
+   [
+    "some",
+    "Somebody crosses the finish line. Somebody else makes it possible.",
+    null,
+    1.05,
+    0.25
+   ],
+   [
+    "end",
+    "Which one are you? Balto, or Togo?",
+    null,
+    1.03,
+    0.6
+   ]
+  ]
+ },
+ "pw066": {
+  "frases": [
+   [
+    "hook",
+    "What got stuck to this dog in 1941, ended up on the Moon.",
+    "What got stuck to this dog in nineteen forty-one, ended up on the Moon.",
+    1.08,
+    0.25
+   ],
+   [
+    "swiss",
+    "Switzerland. An engineer named George comes home from a hunt.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "burrs",
+    "And his dog is covered in burrs. Little spiky balls that won't let go.",
+    null,
+    1.1,
+    0.2
+   ],
+   [
+    "most",
+    "Most people would get mad, and throw them away.",
+    null,
+    1.1,
+    0.12
+   ],
+   [
+    "scope",
+    "George puts one under a microscope.",
+    null,
+    1.03,
+    0.3
+   ],
+   [
+    "hooks",
+    "And he sees hooks. Hundreds of tiny hooks, each one grabbing a loop of fur.",
+    null,
+    1.08,
+    0.2
+   ],
+   [
+    "idea",
+    "So he thinks, what if I could make that?",
+    null,
+    1.05,
+    0.25
+   ],
+   [
+    "laugh",
+    "People laugh at him.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "cotton",
+    "Cotton wears out. The machines can't cut the hooks.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "years",
+    "It takes him almost ten years.",
+    null,
+    1.0,
+    0.3
+   ],
+   [
+    "words",
+    "Then he takes two French words. Velours. Crochet.",
+    "Then he takes two French words. Velour. Crow-shay.",
+    1.0,
+    0.2
+   ],
+   [
+    "velcro",
+    "Velcro.",
+    null,
+    0.92,
+    0.35
+   ],
+   [
+    "today",
+    "Now it's on your shoes, your jacket, your kid's backpack.",
+    null,
+    1.1,
+    0.12
+   ],
+   [
+    "moon",
+    "And in 1969, it was all over Apollo 11.",
+    "And in nineteen sixty-nine, it was all over Apollo eleven.",
+    1.05,
+    0.35
+   ],
+   [
+    "end",
+    "Everybody else just saw a dirty dog.",
+    null,
+    1.0,
+    0.6
+   ]
+  ]
+ },
+ "pw067": {
+  "frases": [
+   [
+    "hook",
+    "The U.S. Army once had a sergeant who couldn't read, couldn't shoot, and peed on trees.",
+    null,
+    1.12,
+    0.25
+   ],
+   [
+    "stray",
+    "1917. A stray dog walks into an army camp. No collar. No home. Barely a tail.",
+    "Nineteen seventeen. A stray dog walks into an army camp. No collar. No home. Barely a tail.",
+    1.12,
+    0.12
+   ],
+   [
+    "name",
+    "So they call him Stubby.",
+    null,
+    1.05,
+    0.2
+   ],
+   [
+    "ship",
+    "When they sail to war, a soldier hides him on the ship.",
+    null,
+    1.1,
+    0.18
+   ],
+   [
+    "officer",
+    "In France, an officer finds him. Animals are forbidden.",
+    null,
+    1.08,
+    0.3
+   ],
+   [
+    "salute",
+    "So Stubby lifts one paw, and salutes.",
+    null,
+    1.0,
+    0.4
+   ],
+   [
+    "stays",
+    "He stays.",
+    null,
+    1.0,
+    0.3
+   ],
+   [
+    "gas",
+    "At the front, he learns to smell gas before any human can.",
+    null,
+    1.12,
+    0.12
+   ],
+   [
+    "sleep",
+    "One morning, everybody is asleep.",
+    null,
+    1.05,
+    0.2
+   ],
+   [
+    "runs",
+    "Stubby runs down the trench, barking and biting, until every man wakes up.",
+    null,
+    1.12,
+    0.25
+   ],
+   [
+    "spy",
+    "Then he finds an enemy soldier, drawing a map of their trenches.",
+    null,
+    1.08,
+    0.12
+   ],
+   [
+    "bite",
+    "And bites him in the pants.",
+    null,
+    1.03,
+    0.35
+   ],
+   [
+    "sarge",
+    "They make him a sergeant.",
+    null,
+    1.03,
+    0.2
+   ],
+   [
+    "battles",
+    "Seventeen battles. A coat full of medals.",
+    null,
+    1.05,
+    0.3
+   ],
+   [
+    "end",
+    "He walked in with no home. He walked out with an army.",
+    null,
+    1.0,
+    0.6
+   ]
+  ]
+ }
+}
