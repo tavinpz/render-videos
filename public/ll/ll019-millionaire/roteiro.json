@@ -868,22 +868,33 @@
    "img": 21,
    "pos": [
     [
-     0.15,
-     0.09
+     0.3228021978021978,
+     0.113
     ],
     [
-     0.38,
-     0.09
+     0.5,
+     0.106
     ],
     [
-     0.62,
-     0.09
+     0.6936813186813187,
+     0.061
     ],
     [
-     0.85,
-     0.09
+     0.8722527472527473,
+     0.113
     ]
-   ]
+   ],
+   "foco": [
+    0.7232142857142857,
+    0.151
+   ],
+   "zoomf": 1.5,
+   "raio": 115,
+   "zoom": [
+    0.7232142857142857,
+    0.151
+   ],
+   "cdy": 270
   },
   {
    "n": 22,
@@ -900,22 +911,33 @@
    "img": 22,
    "pos": [
     [
-     0.15,
-     0.09
+     0.19574175824175824,
+     0.068
     ],
     [
-     0.38,
-     0.09
+     0.41208791208791207,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.6215659340659341,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.8619505494505495,
+     0.068
     ]
-   ]
+   ],
+   "foco": [
+    0.7623626373626373,
+    0.125
+   ],
+   "zoomf": 1.5,
+   "raio": 110,
+   "zoom": [
+    0.7623626373626373,
+    0.125
+   ],
+   "cdy": 470
   },
   {
    "n": 23,
@@ -926,26 +948,36 @@
    "fala_q": "Four people waiting for the bus. One of them had a car until this morning. Who?",
    "cena": "A bus stop on a sunny morning. Four people side by side. 1st: woman with headphones. 2nd: man wearing leather DRIVING GLOVES, a car key ring with no key hanging from his finger, a rolled FOR SALE sign under his arm and a small stack of cash in his shirt pocket. 3rd: man with a backpack. 4th: old woman with a shopping cart.",
    "pista": "Driving gloves, and nothing to drive.",
-   "fala_r": "B. Driving gloves, an empty key ring, and a For Sale sign under his arm.",
+   "fala_r": "B. Driving gloves, an empty key ring, and a pocket full of cash. No car.",
    "carimbo": "SOLD",
    "img": 23,
    "pos": [
     [
-     0.15,
-     0.09
+     0.18887362637362637,
+     0.055
     ],
     [
-     0.38,
-     0.09
+     0.4842032967032967,
+     0.055
     ],
     [
-     0.62,
-     0.09
+     0.6284340659340659,
+     0.055
     ],
     [
-     0.85,
-     0.09
+     0.8207417582417582,
+     0.055
     ]
+   ],
+   "foco": [
+    0.38461538461538464,
+    0.183
+   ],
+   "zoomf": 1.35,
+   "raio": 190,
+   "zoom": [
+    0.38461538461538464,
+    0.183
    ]
   },
   {
