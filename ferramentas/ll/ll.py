@@ -200,19 +200,14 @@ def faixa(im, cor, nivel, n, total, partes, tim=None):
     return dr
 
 def timer(im, resto, total, t_local):
+    """relógio calmo: anel amarelo que esvazia em movimento contínuo e linha fina sob a faixa; nada pulsa"""
     dr = ImageDraw.Draw(im); cx, cy, r = W - 64, BAN_H // 2, 38
-    ult = resto <= 3
-    pulso = 1 + (0.24 if ult else 0.12) * math.exp(-((t_local % 1.0)) * 7)
-    rr = r * pulso
-    dr.ellipse([cx - rr, cy - rr, cx + rr, cy + rr], fill=(200, 20, 20) if ult else (20, 20, 20), outline=(255, 255, 255), width=4)
-    frac = max(0.0, resto / total)
-    dr.arc([cx - rr + 6, cy - rr + 6, cx + rr - 6, cy + rr - 6], -90, -90 + 360 * frac, fill=YEL, width=7)
-    txt_c(dr, (cx, cy + 2), str(max(1, math.ceil(resto))), F(ANTON, int(44 * pulso)), (255, 255, 255))
-    # barra que esvazia no pé do painel: verde, amarelo e vermelho nos 3 s finais
-    x0, x1, y1 = PX0 + 12, PX1 - 12, PY1 - 12; y0 = y1 - 20
-    dr.rounded_rectangle([x0 - 4, y0 - 4, x1 + 4, y1 + 4], 13, fill=(0, 0, 0))
-    cor = (230, 40, 40) if ult else (YEL if frac < 0.6 else (60, 200, 90))
-    if frac > 0.012: dr.rounded_rectangle([x0, y0, x0 + (x1 - x0) * frac, y1], 9, fill=cor)
+    frac = max(0.0, min(1.0, resto / total)); k = max(0.0, min(1.0, 3 - resto))   # 0 a 1 ao entrar nos 3 s finais
+    fundo = tuple(int(a + (b - a) * k) for a, b in zip((20, 20, 20), (200, 20, 20)))
+    dr.ellipse([cx - r, cy - r, cx + r, cy + r], fill=fundo, outline=(255, 255, 255), width=4)
+    if frac > 0: dr.arc([cx - r + 6, cy - r + 6, cx + r - 6, cy + r - 6], -90, -90 + 360 * frac, fill=YEL, width=7)
+    txt_c(dr, (cx, cy + 2), str(max(1, math.ceil(resto))), F(ANTON, 44), (255, 255, 255))
+    if frac > 0: dr.rectangle([0, BAN_H - 5, W * frac, BAN_H + 1], fill=YEL)
 
 def pontos(im, n, total, estado):
     dr = ImageDraw.Draw(im); x = 46; y0 = PY0 + 30; dy = (PY1 - PY0 - 60) / (total - 1); sc = 1.0 if total <= 20 else 0.6
@@ -229,7 +224,7 @@ def letras(im, pos, box, foco=None, sweep=None):
     for i, (px, py) in enumerate(pos):
         X = PX0 + (px - box[0]) / box[2] * PW; Y = PY0 + (py - box[1]) / box[3] * PH
         if not (PX0 - 40 < X < PX1 + 40): continue
-        s = 1.0 + (0.28 * sweep[i] if sweep else 0)
+        s = 1.0 + (0.12 * sweep[i] if sweep else 0)
         r = 30 * s
         fill = YEL if (sweep and sweep[i] > 0.5) else (255, 255, 255)
         dr.ellipse([X - r, Y - r, X + r, Y + r], fill=fill, outline=(0, 0, 0), width=4)
@@ -302,9 +297,8 @@ class Motor:
         if t < s["tt"]:
             # pergunta + contagem: push-in contínuo 1.00 -> 1.12 com leve deriva; pulso a cada segundo da contagem
             k = (t - s["t0"]) / (s["tt"] - s["t0"])
-            z = 1.0 + c.get("push", 0.14) * ease(k)
-            if t >= s["tq"]: z *= 1 + 0.045 * math.exp(-((t - s["tq"]) % 1.0) * 5)
-            cx = 0.5 + (0.06 if "push" not in c else -0.02) * math.sin(k * 3.0); cy = 0.5 - 0.03 * k
+            z = 1.0 + c.get("push", 0.05) * k   # aproximação lenta e reta (28/12: Tavin reprovou o pulso e a deriva)
+            cx = 0.5; cy = 0.5
             im, box = self.base(n, cx, cy, z)
             sweep = None
             if t >= s["tq"]:
@@ -318,7 +312,7 @@ class Motor:
             if bal: self.balao(im, pos, box, *bal)
             if t >= s["tq"] and (s["tt"] - t) <= 3:
                 # vinheta vermelha pulsando nos últimos 3 s
-                a = int(70 * (0.5 + 0.5 * math.sin((t - s["tq"]) * 2 * math.pi * 2)))
+                a = int(80 * min(1, (3 - (s["tt"] - t)) / 1.5))   # borda vermelha entra suave, sem piscar
                 ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
                 for i in range(6): od.rectangle([PX0 + i * 6, PY0 + i * 6, PX1 - i * 6, PY1 - i * 6], outline=(255, 0, 0, max(0, a - i * 10)), width=6)
                 im.paste(ov, (0, 0), ov)
@@ -327,22 +321,22 @@ class Motor:
             else: timer(im, tim, tim, 0.5)
             # entrada: faixa e cena chegam com flash curto
             if lt < 0.18:
-                ov = Image.new("RGB", (W, H), (255, 255, 255)); im = Image.blend(im, ov, 0.55 * (1 - lt / 0.18))
+                ov = Image.new("RGB", (W, H), (255, 255, 255)); im = Image.blend(im, ov, 0.2 * (1 - lt / 0.18))
         else:
             # resposta: zoom no culpado, círculo, carimbo, legenda
             a = t - s["tt"]; zx, zy = c.get("zoom", [pos[ri][0], 0.55])
             zf = c.get("zoomf", 1.9)
             if r2: zx, zy = c.get("zoom", [0.5, 0.5]); zf = c.get("zoomf", 1.12)
-            k = eout(a / 0.55); z = 1.12 + (zf - 1.12) * k
-            cx = 0.5 + (zx - 0.5) * k; cy = 0.48 + (zy - 0.48) * k
-            z *= 1 + 0.10 * min(1, a / 9)   # segue andando (sem plano morto na explicação)
-            cx += 0.025 * math.sin(a * 0.9); cy += 0.015 * math.cos(a * 0.7)
+            zf = min(zf, 1.7); z0 = 1.0 + c.get("push", 0.05)
+            k = ease(a / 0.9); z = z0 + (zf - z0) * k
+            cx = 0.5 + (zx - 0.5) * k; cy = 0.5 + (zy - 0.5) * k
+            z *= 1 + 0.03 * min(1, a / 9)   # quase parado depois de chegar
             im, box = self.base(n, cx, cy, z)
             fx, fy = c.get("foco", [zx, zy]); X = PX0 + (fx - box[0]) / box[2] * PW; Y = PY0 + (fy - box[1]) / box[3] * PH
-            circulo(im, X, Y, c.get("raio", 190) * (1 + 0.05 * math.sin(a * 4) * (a > 1)), (a - 0.45) / 0.45)
+            circulo(im, X, Y, c.get("raio", 190), (a - 0.45) / 0.45)
             if r2:
                 gx, gy = c.get("foco2", [pos["ABCD".index(r2)][0], 0.5]); X2 = PX0 + (gx - box[0]) / box[2] * PW; Y2 = PY0 + (gy - box[1]) / box[3] * PH
-                circulo(im, X2, Y2, c.get("raio", 150) * (1 + 0.05 * math.sin(a * 4) * (a > 1)), (a - 0.6) / 0.45)
+                circulo(im, X2, Y2, c.get("raio", 150), (a - 0.6) / 0.45)
                 carimbo(im, (X + X2) / 2, (Y + Y2) / 2 + (170 if (Y + Y2) / 2 < PY1 - 400 else -230), c.get("carimbo", "BOTH"), (a - 0.62) / 0.5)
             else:   # carimbo nunca embaixo da legenda nem fora da tela
                 cdy = c.get("cdy", 150 if Y + 150 < PY1 - 230 else -c.get("raio", 190) - 60)
@@ -350,7 +344,7 @@ class Motor:
             legenda(im, c["pista"], (a - 1.0) / 0.4, c.get("leg_topo", False))
             faixa(im, GREEN, c["nivel"], n, self.total, [("ANSWER:", (255, 255, 255)), (c["resp"] + (" & " + r2 if r2 else ""), YEL)])
             if c.get("callback"): self.callback(im, c, a - (s["t1"] - s["tt"]) + 6.5)
-            if a < 0.12: im = Image.blend(im, Image.new("RGB", (W, H), (255, 255, 255)), 0.5 * (1 - a / 0.12))
+            if a < 0.12: im = Image.blend(im, Image.new("RGB", (W, H), (255, 255, 255)), 0.2 * (1 - a / 0.12))
         pontos(im, n if t < s["tt"] else n + 1, self.total, None)
         return im
 
