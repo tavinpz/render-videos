@@ -230,7 +230,7 @@ def letras(im, pos, box, foco=None, sweep=None):
         dr.ellipse([X - r, Y - r, X + r, Y + r], fill=fill, outline=(0, 0, 0), width=4)
         txt_c(dr, (X, Y + 2), "ABCD"[i], F(ANTON, int(38 * s)), (0, 0, 0))
 
-def legenda(im, s, prog):
+def legenda(im, s, prog, topo=False):
     if prog <= 0: return
     dr = ImageDraw.Draw(im); fnt = F(POP, 34)
     # quebra em até 2 linhas
@@ -239,6 +239,7 @@ def legenda(im, s, prog):
         if dr.textlength(linhas[-1] + " " + p, font=fnt) > 1250: linhas.append(p)
         else: linhas[-1] = (linhas[-1] + " " + p).strip()
     hbox = 30 + 48 * len(linhas); y1 = PY1 - 26 + (1 - eout(prog)) * 220; y0 = y1 - hbox
+    if topo: y0 = PY0 + 26 - (1 - eout(prog)) * 220; y1 = y0 + hbox   # pista no alto quando a prova fica no pé da cena
     wmax = max(dr.textlength(l, font=fnt) for l in linhas) + 70
     dr.rounded_rectangle([W / 2 + PX0 / 2 - wmax / 2, y0, W / 2 + PX0 / 2 + wmax / 2, y1], 18, fill=(255, 255, 255), outline=(0, 0, 0), width=4)
     for i, l in enumerate(linhas): txt_c(dr, (W / 2 + PX0 / 2, y0 + 39 + 48 * i), l, fnt, (20, 20, 20))
@@ -341,7 +342,7 @@ class Motor:
             else:   # carimbo nunca embaixo da legenda nem fora da tela
                 cdy = c.get("cdy", 150 if Y + 150 < PY1 - 230 else -c.get("raio", 190) - 60)
                 carimbo(im, min(X + c.get("cdx", 150), PX1 - 260), Y + cdy, c.get("carimbo", "FAKE"), (a - 0.62) / 0.5)
-            legenda(im, c["pista"], (a - 1.0) / 0.4)
+            legenda(im, c["pista"], (a - 1.0) / 0.4, c.get("leg_topo", False))
             faixa(im, GREEN, c["nivel"], n, self.total, [("ANSWER:", (255, 255, 255)), (c["resp"] + (" & " + r2 if r2 else ""), YEL)])
             if c.get("callback"): self.callback(im, c, a - (s["t1"] - s["tt"]) + 6.5)
             if a < 0.12: im = Image.blend(im, Image.new("RGB", (W, H), (255, 255, 255)), 0.5 * (1 - a / 0.12))

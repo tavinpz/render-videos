@@ -1,0 +1,960 @@
+{
+ "id": "ll019-millionaire",
+ "titulo": "Who Is Secretly a Millionaire? 25 Riddles, 10 Seconds Each",
+ "intro": [
+  {
+   "txt": "Twenty-five money riddles. Ten seconds each.",
+   "tela": "25 RIDDLES"
+  },
+  {
+   "txt": "And careful. The first one is a trap.",
+   "tela": "10 SECONDS EACH"
+  }
+ ],
+ "intro_sub": "THE FIRST ONE IS A TRAP",
+ "resp_extra": 0.45,
+ "corte_meio": true,
+ "estilo": "Generate an image. Colorful 2D cartoon illustration for a detective riddle video, clean bold black outlines, soft cel shading, warm detailed background with texture, bright saturated colors, 16:9 widescreen. The four numbered people stand in one row facing the camera, evenly spaced, full body visible from head to shoes, nobody overlapping, some background space above their heads. Exactly the people described and nobody else. The special details described must be large and clearly visible. Absolutely no text, letters, numbers or labels in the image. Scene: ",
+ "casos": [
+  {
+   "n": 1,
+   "nivel": "EASY",
+   "q": "WHO IS SECRETLY",
+   "kw": "A MILLIONAIRE?",
+   "resp": "D",
+   "fala_q": "Four people in the rain. One of them is secretly a millionaire. Who?",
+   "cena": "A rainy city street at dusk outside a small laundromat. Four people in old worn-out clothes side by side. 1st: old woman in a patched shawl with a shopping trolley. 2nd: man in a torn old coat and beanie, proudly showing a big shiny GOLD WATCH on his wrist, but the gold paint is PEELING OFF showing grey plastic and the strap is a rubber band. 3rd: young woman with a broken umbrella and a grocery bag. 4th: a calm man about sixty with a short WHITE BEARD, in a worn GREY HOODIE and old brown boots, holding a paper coffee cup. On the far right, right behind the 4th, a CHAUFFEUR in a black cap and white gloves holds a large black umbrella over the 4th person's head.",
+   "pista": "A chauffeur is holding his umbrella.",
+   "fala_r": "D. Not the gold watch. That was the trap. A watch can be fake. A chauffeur holding your umbrella can't. Remember this man. He walks back in at case twenty-five.",
+   "carimbo": "MILLIONAIRE",
+   "img": 1,
+   "pos": [
+    [
+     0.23008241758241757,
+     0.23
+    ],
+    [
+     0.40315934065934067,
+     0.158
+    ],
+    [
+     0.5837912087912088,
+     0.113
+    ],
+    [
+     0.7623626373626373,
+     0.145
+    ]
+   ],
+   "foco": [
+    0.8001373626373627,
+    0.397
+   ],
+   "zoomf": 1.35,
+   "raio": 235,
+   "zoom": [
+    0.8001373626373627,
+    0.397
+   ],
+   "cdx": -150,
+   "cdy": 190
+  },
+  {
+   "n": 2,
+   "nivel": "EASY",
+   "q": "WHO BET HIS",
+   "kw": "CLOTHES?",
+   "resp": "A",
+   "fala_q": "Four people leaving the casino. One of them bet a little too much tonight. Who?",
+   "cena": "Outside a casino at night with neon lights. Four people side by side. 1st: a sad man wearing only a big wooden BARREL held by suspenders, with socks and a hat. 2nd: woman with a small purse. 3rd: man in a suit, yawning. 4th: woman with a cup of coffee.",
+   "pista": "He's wearing a barrel.",
+   "fala_r": "A. When a man walks out of a casino in a barrel, don't ask how his night went.",
+   "carimbo": "LOST IT ALL",
+   "img": 2,
+   "pos": [
+    [
+     0.23008241758241757,
+     0.081
+    ],
+    [
+     0.41552197802197804,
+     0.113
+    ],
+    [
+     0.6078296703296703,
+     0.068
+    ],
+    [
+     0.782967032967033,
+     0.119
+    ]
+   ],
+   "foco": [
+    0.23008241758241757,
+    0.605
+   ],
+   "zoomf": 1.35,
+   "raio": 200,
+   "zoom": [
+    0.23008241758241757,
+    0.605
+   ]
+  },
+  {
+   "n": 3,
+   "nivel": "EASY",
+   "q": "WHO IS SECRETLY",
+   "kw": "POOR?",
+   "resp": "C",
+   "fala_q": "A charity gala. All four look rich. One of them is completely broke. Who?",
+   "cena": "A luxury charity gala ballroom with chandeliers and a red carpet. Four elegant guests side by side. 1st: man in a white tuxedo with a LARGE WHITE PRICE TAG hanging from his sleeve, holding a thick wallet overflowing with banknotes. 2nd: woman in an emerald gown with a pearl necklace and a champagne glass. 3rd: a woman with short curly RED hair and round GREEN glasses, in a glittering gold evening gown, but under the hem two very WORN-OUT GREY SNEAKERS with a hole showing her toe, and a bread roll sticking out of her small purse. 4th: old man in a velvet jacket with a cane and a gold ring.",
+   "pista": "Sneakers with a hole, under a gold dress.",
+   "fala_r": "C. Look down. Sneakers with a hole, and a bread roll in her purse. And the price tag on A? He just forgot it. His wallet doesn't even close.",
+   "carimbo": "BROKE",
+   "img": 3,
+   "pos": [
+    [
+     0.2129120879120879,
+     0.055
+    ],
+    [
+     0.41208791208791207,
+     0.055
+    ],
+    [
+     0.5975274725274725,
+     0.068
+    ],
+    [
+     0.8035714285714286,
+     0.055
+    ]
+   ],
+   "foco": [
+    0.6009615384615384,
+    0.939
+   ],
+   "zoomf": 1.6,
+   "raio": 160,
+   "zoom": [
+    0.6009615384615384,
+    0.939
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 4,
+   "nivel": "EASY",
+   "q": "WHO SLEEPS AT THE",
+   "kw": "OFFICE?",
+   "resp": "B",
+   "fala_q": "Monday, eight a.m. Three of them just arrived. One of them never left. Who?",
+   "cena": "An office lobby by the elevators in the morning. Four office workers side by side. 1st: woman with a briefcase and a takeaway coffee. 2nd: man in striped PAJAMAS with a tie on, fluffy slippers, a pillow under his arm and a toothbrush in his mouth. 3rd: man with a bike helmet. 4th: woman with an umbrella and a laptop bag.",
+   "pista": "Pajamas, slippers and a pillow.",
+   "fala_r": "B. Pajamas, a pillow and a toothbrush. He saves a fortune on rent.",
+   "carimbo": "LIVES HERE",
+   "img": 4,
+   "pos": [
+    [
+     0.2026098901098901,
+     0.113
+    ],
+    [
+     0.4017857142857143,
+     0.1
+    ],
+    [
+     0.6009615384615384,
+     0.081
+    ],
+    [
+     0.8001373626373627,
+     0.123
+    ]
+   ],
+   "foco": [
+    0.4017857142857143,
+    0.579
+   ],
+   "zoomf": 1.3,
+   "raio": 240,
+   "zoom": [
+    0.4017857142857143,
+    0.579
+   ]
+  },
+  {
+   "n": 5,
+   "nivel": "HARD",
+   "q": "WHO SOLD HIS",
+   "kw": "WATCH?",
+   "resp": "C",
+   "fala_q": "Last week all four had a gold watch. One of them just sold his. Who?",
+   "cena": "A sunny street in front of a pawn shop, summer. Four tanned men in short sleeves side by side, each showing his left wrist. 1st: a gold watch on his wrist. 2nd: no watch, his wrist evenly tanned. 3rd: no watch, but a clear PALE WHITE STRIPE of untanned skin in the shape of a watch on his wrist, a few banknotes in his other hand. 4th: a gold watch on his wrist.",
+   "pista": "A white stripe where the watch used to be.",
+   "fala_r": "C. Look at the wrist. A white stripe where the watch used to be. B never had one. That's five cases. Five for five? You're on pace for legend.",
+   "carimbo": "SOLD IT",
+   "img": 5,
+   "pos": [
+    [
+     0.1717032967032967,
+     0.061
+    ],
+    [
+     0.3914835164835165,
+     0.058
+    ],
+    [
+     0.6078296703296703,
+     0.058
+    ],
+    [
+     0.8241758241758241,
+     0.064
+    ]
+   ],
+   "foco": [
+    0.6820054945054945,
+    0.345
+   ],
+   "zoomf": 2.0,
+   "raio": 70,
+   "zoom": [
+    0.6820054945054945,
+    0.345
+   ]
+  },
+  {
+   "n": 6,
+   "nivel": "HARD",
+   "q": "WHOSE BAG IS",
+   "kw": "FAKE?",
+   "resp": "D",
+   "fala_q": "Four women, four identical designer bags. One of them is a fake. Whose?",
+   "cena": "A fancy shopping street. Four elegant women side by side, each holding an identical red handbag with a big gold CROWN logo on the front. On the 1st, 2nd and 3rd bags the crown points up. On the 4th bag the gold crown is UPSIDE DOWN and one handle is fixed with a paper clip.",
+   "pista": "The crown is upside down.",
+   "fala_r": "D. Three crowns point up. Hers is upside down, and the handle is a paper clip.",
+   "carimbo": "FAKE",
+   "img": 6,
+   "pos": [
+    [
+     0.1771978021978022,
+     0.055
+    ],
+    [
+     0.39354395604395603,
+     0.055
+    ],
+    [
+     0.6043956043956044,
+     0.055
+    ],
+    [
+     0.8276098901098901,
+     0.058
+    ]
+   ],
+   "foco": [
+    0.8138736263736264,
+    0.676
+   ],
+   "zoomf": 1.9,
+   "raio": 140,
+   "zoom": [
+    0.8138736263736264,
+    0.676
+   ]
+  },
+  {
+   "n": 7,
+   "nivel": "HARD",
+   "q": "WHO IS CHEATING THE",
+   "kw": "SCALE?",
+   "resp": "A",
+   "fala_q": "Four sellers at the market. One of them is charging you extra. Who?",
+   "cena": "An outdoor fruit market. Four fruit sellers in aprons side by side, each behind a small scale with apples on it. 1st: smiling too much, his THUMB PRESSING DOWN on the scale tray, the needle far to the right. 2nd, 3rd and 4th: both hands in the air or on their hips, needles in the middle.",
+   "pista": "A thumb on the scale.",
+   "fala_r": "A. That's the most expensive thumb in the whole market.",
+   "carimbo": "CHEATER",
+   "img": 7,
+   "pos": [
+    [
+     0.1717032967032967,
+     0.139
+    ],
+    [
+     0.38804945054945056,
+     0.1
+    ],
+    [
+     0.6126373626373627,
+     0.126
+    ],
+    [
+     0.8434065934065934,
+     0.123
+    ]
+   ],
+   "foco": [
+    0.1565934065934066,
+    0.501
+   ],
+   "zoomf": 1.8,
+   "raio": 130,
+   "zoom": [
+    0.1565934065934066,
+    0.501
+   ]
+  },
+  {
+   "n": 8,
+   "nivel": "HARD",
+   "q": "WHICH TWO SPLIT THE",
+   "kw": "MONEY?",
+   "resp": "B",
+   "fala_q": "Two of these four are secret partners. Which two?",
+   "cena": "A city park. Four people side by side. 1st: woman holding a coin purse. 2nd: man holding the LEFT HALF of a torn green banknote with a zigzag edge. 3rd: man holding a closed wallet. 4th: woman holding the RIGHT HALF of the same torn green banknote, the zigzag edge matching perfectly.",
+   "pista": "Two halves of the same bill.",
+   "fala_r": "B and D. Two halves of the same bill. That's how partners say hello.",
+   "carimbo": "PARTNERS",
+   "resp2": "D",
+   "img": 8,
+   "pos": [
+    [
+     0.20123626373626374,
+     0.087
+    ],
+    [
+     0.4017857142857143,
+     0.061
+    ],
+    [
+     0.6043956043956044,
+     0.055
+    ],
+    [
+     0.8035714285714286,
+     0.081
+    ]
+   ],
+   "foco": [
+    0.38118131868131866,
+    0.468
+   ],
+   "zoomf": 1.12,
+   "raio": 115,
+   "foco2": [
+    0.8138736263736264,
+    0.462
+   ],
+   "zoom": [
+    0.5975274725274725,
+    0.5
+   ]
+  },
+  {
+   "n": 9,
+   "nivel": "HARD",
+   "q": "WHO NEVER WORKED A",
+   "kw": "DAY?",
+   "resp": "D",
+   "fala_q": "All four say they built this house. One of them has never worked a day. Who?",
+   "cena": "A construction site in front of a half built house. Four people in orange overalls and hard hats side by side. 1st, 2nd and 3rd: dirty overalls, dusty boots, bandaged fingers, sweat. 4th: spotless bright overalls with sharp FOLD LINES from the package, shiny clean boots, a hammer with the price sticker still on it, clean manicured hands.",
+   "pista": "Spotless overalls. Not a speck of dust.",
+   "fala_r": "D. Three of them are covered in dust. His overalls are spotless, his boots still shine, and that hammer has never met a nail.",
+   "carimbo": "NEVER WORKED",
+   "img": 9,
+   "pos": [
+    [
+     0.20123626373626374,
+     0.055
+    ],
+    [
+     0.42925824175824173,
+     0.081
+    ],
+    [
+     0.5837912087912088,
+     0.061
+    ],
+    [
+     0.8138736263736264,
+     0.055
+    ]
+   ],
+   "foco": [
+    0.8173076923076923,
+    0.527
+   ],
+   "zoomf": 1.3,
+   "raio": 250,
+   "zoom": [
+    0.8173076923076923,
+    0.527
+   ]
+  },
+  {
+   "n": 10,
+   "nivel": "HARD",
+   "q": "WHO BORROWED THE",
+   "kw": "SHOES?",
+   "resp": "A",
+   "fala_q": "Four guests at a fancy wedding. One of them borrowed his shoes. Who?",
+   "cena": "A wedding garden party. Four men in elegant suits side by side, full body visible. 1st: his black shoes are clearly THREE SIZES TOO BIG, like clown shoes, with crumpled newspaper sticking out around his ankles. 2nd, 3rd and 4th: shoes that fit perfectly.",
+   "pista": "Shoes three sizes too big.",
+   "fala_r": "A. Three sizes too big, and stuffed with newspaper. That's ten. Ten for ten? You're already a detective.",
+   "carimbo": "BORROWED",
+   "img": 10,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "nivel": "HARD",
+   "q": "WHO SPENT THE RENT",
+   "kw": "MONEY?",
+   "resp": "B",
+   "fala_q": "Rent is due today. Three roommates have it. One of them spent it. Who?",
+   "cena": "An apartment hallway. On the far left a landlord holds a paper that says RENT. Four roommates side by side. 1st, 3rd and 4th each hold a white envelope with cash. 2nd: empty pockets turned out, whistling, brand new shiny sneakers with the tags still on, and a GIANT new TV box behind him.",
+   "pista": "A giant new TV, and no envelope.",
+   "fala_r": "B. Three envelopes, and one brand new giant TV.",
+   "carimbo": "SPENT IT",
+   "img": 11,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "nivel": "HARD",
+   "q": "WHO FOUND THE",
+   "kw": "WALLET?",
+   "resp": "C",
+   "fala_q": "Someone lost a wallet in the park. One of these four found it and kept it. Who?",
+   "cena": "A park. On a tree at the far left a poster says LOST with a drawing of a RED wallet with a YELLOW STAR. Four people side by side. 1st: holds an ice cream. 2nd: holds a phone. 3rd: looks away whistling, a bulging RED wallet with a YELLOW STAR sticking out of his back pocket. 4th: holds a book.",
+   "pista": "A red wallet with a star in his pocket.",
+   "fala_r": "C. A red wallet with a yellow star, right there in his back pocket.",
+   "carimbo": "KEPT IT",
+   "img": 12,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "nivel": "HARD",
+   "q": "WHO DIDN'T",
+   "kw": "TIP?",
+   "resp": "A",
+   "fala_q": "Dinner is over. Three of them left a tip. One of them left something else. Who?",
+   "cena": "A restaurant. On the far right a waiter looks shocked. Four diners side by side, each holding a small silver plate. On the 2nd, 3rd and 4th plates there are banknotes. On the 1st plate there is only a single shirt BUTTON and a piece of chewing gum, and one button is missing from his shirt.",
+   "pista": "A button instead of a tip.",
+   "fala_r": "A. Three tips, and one shirt button. It's even his own.",
+   "carimbo": "NO TIP",
+   "img": 13,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "nivel": "GENIUS",
+   "q": "WHOSE GOLD CHAIN IS",
+   "kw": "PLASTIC?",
+   "resp": "B",
+   "fala_q": "Four gold chains at the pool party. One of them is plastic. Whose?",
+   "cena": "A sunny pool party. Four men standing chest deep in the pool water side by side, each wearing a thick gold chain. On the 1st, 3rd and 4th the chain hangs straight down heavy into the water. On the 2nd the chain FLOATS on the water surface around him like a pool toy.",
+   "pista": "His chain is floating.",
+   "fala_r": "B. Real gold sinks. His is floating like a pool noodle.",
+   "carimbo": "PLASTIC",
+   "dica": "Real gold is heavy.",
+   "img": 14,
+   "pos": [
+    [
+     0.16483516483516483,
+     0.18
+    ],
+    [
+     0.3914835164835165,
+     0.206
+    ],
+    [
+     0.6181318681318682,
+     0.171
+    ],
+    [
+     0.8447802197802198,
+     0.188
+    ]
+   ],
+   "foco": [
+    0.3914835164835165,
+    0.773
+   ],
+   "zoomf": 1.5,
+   "raio": 200,
+   "zoom": [
+    0.3914835164835165,
+    0.773
+   ]
+  },
+  {
+   "n": 15,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE",
+   "kw": "PICKPOCKET?",
+   "resp": "D",
+   "fala_q": "Three people on this subway just lost something. One of them took it. Who?",
+   "cena": "A subway platform. Four people side by side. 1st: checks his empty pocket, confused. 2nd: woman looking into her open empty purse. 3rd: man staring at his bare wrist. 4th: man in a long coat looking innocent, his sleeve pulled up a little showing FOUR different watches on one arm, and a woman's wallet peeking from his coat.",
+   "pista": "Four watches on one arm.",
+   "fala_r": "D. Four watches on one arm. Nobody is that worried about the time. That's fifteen. Three more and you're an inspector.",
+   "carimbo": "PICKPOCKET",
+   "img": 15,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "nivel": "GENIUS",
+   "q": "WHO WORKS TWO",
+   "kw": "JOBS?",
+   "resp": "A",
+   "fala_q": "Four people in suits on the way to the office. One of them has a second job at night. Who?",
+   "cena": "A bus stop in the morning. Four people in grey business suits side by side. 1st: dark circles under his eyes, under his suit jacket a RED PIZZA DELIVERY SHIRT collar is visible, a red delivery cap sticks out of his briefcase and a pizza slice sticker is on his shoe. 2nd, 3rd and 4th: normal white shirts, fresh faces.",
+   "pista": "A pizza uniform under the suit.",
+   "fala_r": "A. A suit on top, a pizza uniform underneath.",
+   "carimbo": "TWO JOBS",
+   "dica": "Look under the jacket.",
+   "img": 16,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "nivel": "GENIUS",
+   "q": "WHO LIED ABOUT THE",
+   "kw": "VACATION?",
+   "resp": "C",
+   "fala_q": "All four say they just spent two weeks on a tropical beach. One of them stayed home. Who?",
+   "cena": "An office kitchen. Four coworkers in summer shirts side by side, each holding a seashell. 1st, 2nd and 4th: deeply tanned with pale sunglasses marks around the eyes. 3rd: completely PALE white skin, no tan at all, and his seashell is still in a cardboard delivery box with a shipping label.",
+   "pista": "No tan, and a seashell from a delivery box.",
+   "fala_r": "C. Two weeks in the sun, and not one tan line. And his souvenir came in the mail.",
+   "carimbo": "STAYED HOME",
+   "img": 17,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "nivel": "GENIUS",
+   "q": "WHO SNEAKED INTO THE",
+   "kw": "V.I.P.?",
+   "resp": "B",
+   "fala_q": "Four guests in the V.I.P. area. One of them isn't supposed to be here. Who?",
+   "cena": "A V.I.P. lounge behind a velvet rope. Four guests side by side, each raising a wrist. 1st, 3rd and 4th: a shiny gold plastic wristband. 2nd: his 'wristband' is DRAWN on his skin with a yellow marker, smudged, and a yellow marker sticks out of his shirt pocket.",
+   "pista": "A wristband drawn with a marker.",
+   "fala_r": "B. Three wristbands, and one drawing. The marker is still in his pocket.",
+   "carimbo": "NOT V.I.P.",
+   "dica": "Look at the wrists.",
+   "img": 18,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "nivel": "GENIUS",
+   "q": "WHO RENTED THE",
+   "kw": "TUXEDO?",
+   "resp": "D",
+   "fala_q": "Four men in tuxedos. Three own theirs. One has to return his by Monday. Who?",
+   "cena": "A grand staircase at a ball. Four men in black tuxedos side by side, full body visible. 1st, 2nd and 3rd: perfectly fitted tuxedos. 4th: trousers clearly too short showing white socks, sleeves too long covering his hands, and a small ORANGE TAG pinned on his lapel.",
+   "pista": "Too short, too long, and an orange tag.",
+   "fala_r": "D. Pants too short, sleeves too long, and a rental tag on the lapel.",
+   "carimbo": "RENTED",
+   "img": 19,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "nivel": "GENIUS",
+   "q": "WHO CAN'T AFFORD THE",
+   "kw": "HOTEL?",
+   "resp": "A",
+   "fala_q": "Four guests at the five star hotel. One of them is not sleeping here tonight. Who?",
+   "cena": "A luxury hotel lobby. Four guests side by side, each with luggage. 1st: his suitcase is a CARDBOARD BOX painted brown and tied with rope, with a rolled sleeping bag on top and tent poles sticking out. 2nd, 3rd and 4th: elegant leather suitcases.",
+   "pista": "A cardboard suitcase and a tent.",
+   "fala_r": "A. A cardboard suitcase, a sleeping bag and tent poles. He's here for the free lobby coffee. That's twenty. Only five between you and legend.",
+   "carimbo": "CAMPING",
+   "img": 20,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "nivel": "GENIUS",
+   "q": "WHO BROKE THE PIGGY",
+   "kw": "BANK?",
+   "resp": "C",
+   "fala_q": "Mom found the piggy bank in pieces. One of these four kids did it. Who?",
+   "cena": "A living room. On the far left a mother holds the pieces of a broken PINK ceramic piggy bank. Four kids about eight years old side by side. 1st: holds a teddy bear. 2nd: holds a book. 3rd: cheeks full of candy, a small PINK ceramic piggy EAR stuck in his messy hair and coins falling from his pocket. 4th: holds a toy car.",
+   "pista": "A pink ceramic ear in his hair.",
+   "fala_r": "C. There's a little pink ear in his hair, and his cheeks are full of candy.",
+   "carimbo": "GUILTY",
+   "img": 21,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "nivel": "GENIUS",
+   "q": "WHOSE TICKET IS",
+   "kw": "FAKE?",
+   "resp": "D",
+   "fala_q": "Four fans at the concert gate. One of these tickets was made at home. Whose?",
+   "cena": "A concert entrance gate at night. Four fans side by side, each holding up a ticket. The 1st, 2nd and 3rd tickets are identical: blue with a silver star. The 4th ticket is drawn with BLUE CRAYON on lined notebook paper, the star crooked, and a blue crayon is behind his ear.",
+   "pista": "A ticket drawn with crayon.",
+   "fala_r": "D. Three printed tickets, and one made with a crayon. It's still behind his ear.",
+   "carimbo": "FAKE",
+   "dica": "Look at the paper.",
+   "img": 22,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "nivel": "GENIUS",
+   "q": "WHO SOLD THE",
+   "kw": "CAR?",
+   "resp": "B",
+   "fala_q": "Four people waiting for the bus. One of them had a car until this morning. Who?",
+   "cena": "A bus stop on a sunny morning. Four people side by side. 1st: woman with headphones. 2nd: man wearing leather DRIVING GLOVES, a car key ring with no key hanging from his finger, a rolled FOR SALE sign under his arm and a small stack of cash in his shirt pocket. 3rd: man with a backpack. 4th: old woman with a shopping cart.",
+   "pista": "Driving gloves, and nothing to drive.",
+   "fala_r": "B. Driving gloves, an empty key ring, and a For Sale sign under his arm.",
+   "carimbo": "SOLD",
+   "img": 23,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 24,
+   "nivel": "GENIUS",
+   "q": "WHO OWES EVERYBODY",
+   "kw": "MONEY?",
+   "resp": "C",
+   "fala_q": "Three of these people are waiting to get paid back. One of them owes all three. Who?",
+   "cena": "A street corner. Four people side by side. 1st, 2nd and 4th each hold a small paper note that says I.O.U. and look angrily at the 3rd. 3rd: man wearing a FAKE NOSE with glasses and a mustache as a disguise, collar up, tiptoeing.",
+   "pista": "A fake nose and a mustache.",
+   "fala_r": "C. Three angry notes, and one fake mustache. It's not working.",
+   "carimbo": "OWES ALL",
+   "dica": "Who is hiding?",
+   "img": 24,
+   "pos": [
+    [
+     0.15,
+     0.09
+    ],
+    [
+     0.38,
+     0.09
+    ],
+    [
+     0.62,
+     0.09
+    ],
+    [
+     0.85,
+     0.09
+    ]
+   ]
+  },
+  {
+   "n": 25,
+   "nivel": "FINAL",
+   "q": "WHO PAID FOR",
+   "kw": "EVERYONE?",
+   "resp": "B",
+   "fala_q": "Final case. Someone just paid for every table in this restaurant. Who?",
+   "cena": "A very fancy restaurant. On the far left a waiter bows deeply and holds a very long receipt that reaches the floor. Four guests side by side. 1st: woman in a diamond necklace and fur. 2nd: a calm man about sixty with a short WHITE BEARD, in a worn GREY HOODIE and old brown boots, holding a paper coffee cup, smiling quietly. 3rd: man in a gold suit with a cigar. 4th: woman in a sparkling red dress. Through the window on the far right, the same CHAUFFEUR in a black cap waits outside with a black umbrella.",
+   "pista": "The man from case 1. His chauffeur is outside.",
+   "fala_r": "B. Same hoodie, same old boots, and the same chauffeur waiting outside. The richest man in the room is the one nobody looked at.",
+   "carimbo": "HE PAID",
+   "callback": 1,
+   "img": 25,
+   "pos": [
+    [
+     0.27815934065934067,
+     0.158
+    ],
+    [
+     0.42925824175824173,
+     0.145
+    ],
+    [
+     0.5803571428571429,
+     0.136
+    ],
+    [
+     0.7177197802197802,
+     0.154
+    ]
+   ],
+   "foco": [
+    0.42925824175824173,
+    0.397
+   ],
+   "zoomf": 1.5,
+   "raio": 190,
+   "zoom": [
+    0.42925824175824173,
+    0.397
+   ]
+  }
+ ],
+ "intro_cenas": [
+  1,
+  7,
+  14,
+  4,
+  6,
+  9
+ ],
+ "ranks": [
+  [
+   "0 - 9",
+   "ROOKIE"
+  ],
+  [
+   "10 - 17",
+   "DETECTIVE"
+  ],
+  [
+   "18 - 24",
+   "INSPECTOR"
+  ],
+  [
+   "25/25",
+   "LEGEND"
+  ]
+ ],
+ "fim": [
+  {
+   "txt": "So, how many did you get?",
+   "tela": "HOW MANY DID YOU GET?"
+  },
+  {
+   "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Write your score in the comments. There's a new lineup every day, so subscribe, and tomorrow's case is yours. The next one is waiting right here."
+  }
+ ],
+ "niveis": {
+  "HARD": "Warm-up is over. Hard cases now.",
+  "GENIUS": "Genius level. Only one percent get all of these.",
+  "FINAL": "Final case. Remember the man in the rain?"
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "intro0": {
+  "txt": "Twenty-five money riddles. Ten seconds each.",
+  "dur": 2.882
+ },
+ "intro1": {
+  "txt": "And careful. The first one is a trap.",
+  "dur": 2.375
+ },
+ "q01": {
+  "txt": "Four people in the rain. One of them is secretly a millionaire. Who?",
+  "dur": 4.48
+ },
+ "r01": {
+  "txt": "D. Not the gold watch. That was the trap. A watch can be fake. A chauffeur holding your umbrella can't. Remember this man. He walks back in at case twenty-five.",
+  "dur": 11.258
+ },
+ "q02": {
+  "txt": "Four people leaving the casino. One of them bet a little too much tonight. Who?",
+  "dur": 4.946
+ },
+ "r02": {
+  "txt": "A. When a man walks out of a casino in a barrel, don't ask how his night went.",
+  "dur": 4.788
+ },
+ "q03": {
+  "txt": "A charity gala. All four look rich. One of them is completely broke. Who?",
+  "dur": 4.91
+ },
+ "r03": {
+  "txt": "C. Look down. Sneakers with a hole, and a bread roll in her purse. And the price tag on A? He just forgot it. His wallet doesn't even close.",
+  "dur": 9.741
+ },
+ "q04": {
+  "txt": "Monday, eight a.m. Three of them just arrived. One of them never left. Who?",
+  "dur": 4.585
+ },
+ "r04": {
+  "txt": "B. Pajamas, a pillow and a toothbrush. He saves a fortune on rent.",
+  "dur": 4.676
+ },
+ "q05": {
+  "txt": "Last week all four had a gold watch. One of them just sold his. Who?",
+  "dur": 4.88
+ },
+ "r05": {
+  "txt": "C. Look at the wrist. A white stripe where the watch used to be. B never had one. That's five cases. Five for five? You're on pace for legend.",
+  "dur": 9.516
+ },
+ "q06": {
+  "txt": "Four women, four identical designer bags. One of them is a fake. Whose?",
+  "dur": 5.261
+ },
+ "r06": {
+  "txt": "D. Three crowns point up. Hers is upside down, and the handle is a paper clip.",
+  "dur": 5.347
+ },
+ "q07": {
+  "txt": "Four sellers at the market. One of them is charging you extra. Who?",
+  "dur": 4.458
+ },
+ "r07": {
+  "txt": "A. That's the most expensive thumb in the whole market.",
+  "dur": 3.086
+ },
+ "q08": {
+  "txt": "Two of these four are secret partners. Which two?",
+  "dur": 3.156
+ },
+ "r08": {
+  "txt": "B and D. Two halves of the same bill. That's how partners say hello.",
+  "dur": 4.641
+ },
+ "q09": {
+  "txt": "All four say they built this house. One of them has never worked a day. Who?",
+  "dur": 4.628
+ },
+ "r09": {
+  "txt": "D. Three of them are covered in dust. His overalls are spotless, his boots still shine, and that hammer has never met a nail.",
+  "dur": 8.464
+ },
+ "q10": {
+  "txt": "Four guests at a fancy wedding. One of them borrowed his shoes. Who?",
+  "dur": 4.368
+ },
+ "r10": {
+  "txt": "A. Three sizes too big, and stuffed with newspaper. That's ten. Ten for ten? You're already a detective.",
+  "dur": 7.072
+ },
+ "q11": {
+  "txt": "Rent is due today. Three roommates have it. One of them spent it. Who?",
+  "dur": 4.16
+ },
+ "r11": {
+  "txt": "B. Three envelopes, and one brand new giant TV.",
+  "dur": 3.672
+ },
+ "q12": {
+  "txt": "Someone lost a wallet in the park. One of these four found it and kept it. Who?",
+  "dur": 5.058
+ },
+ "r12": {
+  "txt": "C. A red wallet with a yellow star, right there in his back pocket.",
+  "dur": 4.356
+ },
+ "q13": {
+  "txt": "Dinner is over. Three of them left a tip. One of them left something else. Who?",
+  "dur": 4.81
+ },
+ "r13": {
+  "txt": "A. Three tips, and one shirt button. It's even his own.",
+  "dur": 3.408
+ },
+ "q14": {
+  "txt": "Four gold chains at the pool party. One of them is plastic. Whose?",
+  "dur": 4.622
+ },
+ "r14": {
+  "txt": "B. Real gold sinks. His is floating like a pool noodle.",
+  "dur": 3.881
+ },
+ "d14": {
+  "txt": "Real gold is heavy.",
+  "dur": 1.4
+ },
+ "q15": {
+  "txt": "Three people on this subway just lost something. One of them took it. Who?",
+  "dur": 4.596
+ },
+ "r15": {
+  "txt": "D. Four watches on one arm. Nobody is that worried about the time. That's fifteen. Three more and you're an inspector.",
+  "dur": 8.248
+ },
+ "q16": {
+  "txt": "Four people in suits on the way to the office. One of them has a second job at night. Who?",
+  "dur": 5.944
+ },
+ "r16": {
+  "txt": "A. A suit on top, a pizza uniform underneath.",
+  "dur": 3.347
+ },
+ "d16": {
+  "txt": "Look under the jacket.",
+  "dur": 1.225
+ },
+ "q17": {
+  "txt": "All four say they just spent two weeks on a tropical beach. One of them stayed home. Who?",
+  "dur": 5.689
+ },
+ "r17": {
+  "txt": "C. Two weeks in the sun, and not one tan line. And his souvenir came in the mail.",
+  "dur": 5.536
+ },
+ "q18": {
+  "txt": "Four guests in the V.I.P. area. One of them isn't supposed to be here. Who?",
+  "dur": 5.143
+ },
+ "r18": {
+  "txt": "B. Three wristbands, and one drawing. The marker is still in his pocket.",
+  "dur": 4.762
+ },
+ "d18": {
+  "txt": "Look at the wrists.",
+  "dur": 1.137
+ },
+ "q19": {
+  "txt": "Four men in tuxedos. Three own theirs. One has to return his by Monday. Who?",
+  "dur": 5.571
+ },
+ "r19": {
+  "txt": "D. Pants too short, sleeves too long, and a rental tag on the lapel.",
+  "dur": 4.488
+ },
+ "q20": {
+  "txt": "Four guests at the five star hotel. One of them is not sleeping here tonight. Who?",
+  "dur": 5.494
+ },
+ "r20": {
+  "txt": "A. A cardboard suitcase, a sleeping bag and tent poles. He's here for the free lobby coffee. That's twenty. Only five between you and legend.",
+  "dur": 10.063
+ },
+ "q21": {
+  "txt": "Mom found the piggy bank in pieces. One of these four kids did it. Who?",
+  "dur": 4.733
+ },
+ "r21": {
+  "txt": "C. There's a little pink ear in his hair, and his cheeks are full of candy.",
+  "dur": 4.441
+ },
+ "q22": {
+  "txt": "Four fans at the concert gate. One of these tickets was made at home. Whose?",
+  "dur": 5.248
+ },
+ "r22": {
+  "txt": "D. Three printed tickets, and one made with a crayon. It's still behind his ear.",
+  "dur": 5.287
+ },
+ "d22": {
+  "txt": "Look at the paper.",
+  "dur": 1.05
+ },
+ "q23": {
+  "txt": "Four people waiting for the bus. One of them had a car until this morning. Who?",
+  "dur": 5.08
+ },
+ "r23": {
+  "txt": "B. Driving gloves, an empty key ring, and a For Sale sign under his arm.",
+  "dur": 4.981
+ },
+ "q24": {
+  "txt": "Three of these people are waiting to get paid back. One of them owes all three. Who?",
+  "dur": 5.136
+ },
+ "r24": {
+  "txt": "C. Three angry notes, and one fake mustache. It's not working.",
+  "dur": 4.161
+ },
+ "d24": {
+  "txt": "Who is hiding?",
+  "dur": 0.987
+ },
+ "q25": {
+  "txt": "Final case. Someone just paid for every table in this restaurant. Who?",
+  "dur": 4.604
+ },
+ "r25": {
+  "txt": "B. Same hoodie, same old boots, and the same chauffeur waiting outside. The richest man in the room is the one nobody looked at.",
+  "dur": 9.197
+ },
+ "nv_HARD": {
+  "txt": "Warm-up is over. Hard cases now.",
+  "dur": 2.538
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Only one percent get all of these.",
+  "dur": 3.369
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember the man in the rain?",
+  "dur": 2.743
+ },
+ "fim0": {
+  "txt": "So, how many did you get?",
+  "dur": 1.544
+ },
+ "fim1": {
+  "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Write your score in the comments. There's a new lineup every day, so subscribe, and tomorrow's case is yours. The next one is waiting right here.",
+  "dur": 19.531
+ }
+}
