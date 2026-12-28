@@ -202,12 +202,17 @@ def faixa(im, cor, nivel, n, total, partes, tim=None):
 def timer(im, resto, total, t_local):
     dr = ImageDraw.Draw(im); cx, cy, r = W - 64, BAN_H // 2, 38
     ult = resto <= 3
-    pulso = 1 + 0.12 * math.exp(-((t_local % 1.0)) * 7)
+    pulso = 1 + (0.24 if ult else 0.12) * math.exp(-((t_local % 1.0)) * 7)
     rr = r * pulso
     dr.ellipse([cx - rr, cy - rr, cx + rr, cy + rr], fill=(200, 20, 20) if ult else (20, 20, 20), outline=(255, 255, 255), width=4)
     frac = max(0.0, resto / total)
     dr.arc([cx - rr + 6, cy - rr + 6, cx + rr - 6, cy + rr - 6], -90, -90 + 360 * frac, fill=YEL, width=7)
     txt_c(dr, (cx, cy + 2), str(max(1, math.ceil(resto))), F(ANTON, int(44 * pulso)), (255, 255, 255))
+    # barra que esvazia no pé do painel: verde, amarelo e vermelho nos 3 s finais
+    x0, x1, y1 = PX0 + 12, PX1 - 12, PY1 - 12; y0 = y1 - 20
+    dr.rounded_rectangle([x0 - 4, y0 - 4, x1 + 4, y1 + 4], 13, fill=(0, 0, 0))
+    cor = (230, 40, 40) if ult else (YEL if frac < 0.6 else (60, 200, 90))
+    if frac > 0.012: dr.rounded_rectangle([x0, y0, x0 + (x1 - x0) * frac, y1], 9, fill=cor)
 
 def pontos(im, n, total, estado):
     dr = ImageDraw.Draw(im); x = 46; y0 = PY0 + 30; dy = (PY1 - PY0 - 60) / (total - 1); sc = 1.0 if total <= 20 else 0.6

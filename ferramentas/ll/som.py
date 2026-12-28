@@ -46,13 +46,17 @@ def mixar(d, R, tl, voz, dur, wav_load):
         out = out[:n]; f = int(x * SR); out[:f] *= np.linspace(0, 1, f)[:, None]; out[-f:] *= np.linspace(1, 0, f)[:, None]
         put(M, ini, out.astype(np.float32))
     M *= vr * 10 ** (-9 / 20)
-    tique, tiqf, ding, carimbo = sfx(1061, -13), sfx(1061, -7), sfx(2870, -9, 1.7), sfx(1143, -8, 0.9, 0.5)
+    tique, tiqf, ding = sfx(1061, -13), sfx(1061, -7), sfx(2870, -9, 1.7)
+    carimbo = sfx(1143, -8, 0.9, 0.5) if glob.glob(f"{DIR}/sfx_1143.*") else sfx(2364, -9, 0.5, 0.2)   # sem o 1143 (403 no Mixkit em 28/12): estalo curto
+    sobe, baque = sfx(790, -15), sfx(2908, -15, 1.3, 0.9)   # tensão que cresce até a resposta + baque grave por baixo do sino
     w = [sfx(1490, -12, 1.2), sfx(1492, -13, 1.1), sfx(166, -13)]; riser, hit, pop = sfx(790, -14), sfx(2908, -10, 2.2, 1.0), sfx(2364, -8)
     for q, s in enumerate(tl):
         if s["tipo"] == "caso":
             put(X, s["t0"] + 0.05, w[q % 3], True)
             nseg = int(round(s["tt"] - s["tq"]))
             for k in range(nseg): put(X, s["tq"] + k, tiqf if nseg - k <= 3 else tique)
+            for k in (2.5, 1.5, 0.5): put(X, s["tt"] - k, tique)   # contratempo: o relógio dobra nos 3 s finais
+            put(X, s["tt"] - 0.03, sobe, True); put(X, s["tt"], baque, True)
             put(X, s["tt"], ding); put(X, s["tt"] + 0.68, carimbo, True)
         elif s["tipo"] == "nivel": put(X, s["t0"] + 0.12, hit, True)
         elif s["tipo"] == "intro": put(X, 0.05, w[1])
