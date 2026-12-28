@@ -57,7 +57,7 @@ def mixar(d, R, tl, voz, dur, wav_load):
             r = np.linspace(0, 1, cf)[:, None]; mid = out[-cf:] * np.sqrt(1 - r) + faixa[:cf] * np.sqrt(r); out = np.concatenate([out[:-cf], mid, faixa[cf:]])
         out = out[:n]; f = int(x * SR); out[:f] *= np.linspace(0, 1, f)[:, None]; out[-f:] *= np.linspace(1, 0, f)[:, None]
         put(M, ini, out.astype(np.float32))
-    M *= vr * 10 ** (-9 / 20)
+    M *= vr * 10 ** (-12 / 20)   # 28/12: Tavin pediu a música mais baixa (era -9 dB)
     tique, tiqf, ding = sfx(1061, -18), sfx(1061, -13), sfx(2870, -10, 1.7)
     carimbo = sfx(1143, -8, 0.9, 0.5) if glob.glob(f"{DIR}/sfx_1143.*") else sfx(2364, -14, 0.5, 0.2)   # sem o 1143 (403 no Mixkit em 28/12): estalo curto
     sobe, baque = sfx(790, -15), sfx(2908, -15, 1.3, 0.9)   # tensão que cresce até a resposta + baque grave por baixo do sino
