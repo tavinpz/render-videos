@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td14_00",
+   "q": "n",
+   "txt": "Por que você chama palha de aço de Bombril?",
+   "ex": 0.65
+  },
+  {
+   "c": "td14_01",
+   "q": "n",
+   "txt": "Mil novecentos e quarenta e oito. Um empresário recebe uma máquina como pagamento de uma dívida. Ela fazia lã de aço.",
+   "ex": 0.55
+  },
+  {
+   "c": "td14_02",
+   "q": "n",
+   "txt": "No primeiro ano, vende quarenta e oito mil unidades. Limpava tudo: mil e uma utilidades.",
+   "ex": 0.6
+  },
+  {
+   "c": "td14_03",
+   "q": "n",
+   "txt": "Trinta anos depois, a marca faz a jogada que ninguém esquece. Coloca na TV um rapaz tímido, de terno, conversando com a dona de casa.",
+   "ex": 0.6
+  },
+  {
+   "c": "td14_04",
+   "q": "n",
+   "txt": "Eram pra ser quatro comerciais. Viraram mais de trezentos. O mesmo rosto, por vinte e seis anos. Foi parar no livro dos recordes.",
+   "ex": 0.6
+  },
+  {
+   "c": "td14_05",
+   "q": "n",
+   "txt": "A Bombril não ganhou com um vídeo genial. Ganhou aparecendo sempre, com a mesma cara.",
+   "ex": 0.6
+  },
+  {
+   "c": "td14_06",
+   "q": "n",
+   "txt": "É isso que a gente faz pelo seu negócio. Comenta: vídeo.",
+   "ex": 0.6
+  }
+ ]
+}
