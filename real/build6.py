@@ -17,7 +17,7 @@ CACHE = ROOT + '/pose6.json'; SOL = json.load(open(CACHE)) if os.path.exists(CAC
 sc = B.setup_render(W, H, SPP); col = sc.collection; vl = bpy.context.view_layer
 sc.render.fps = FPS; sc.cycles.max_bounces = 4; sc.cycles.diffuse_bounces = 2; sc.cycles.glossy_bounces = 2; sc.cycles.transmission_bounces = 2
 sc.cycles.use_adaptive_sampling = True; sc.cycles.adaptive_threshold = 0.04; sc.render.use_persistent_data = True; sc.cycles.use_animated_seed = True
-sc.render.use_motion_blur = os.environ.get('MB', '1') == '1'; sc.render.motion_blur_shutter = 0.4
+sc.render.use_motion_blur = os.environ.get('MB', '0') == '1'; sc.render.motion_blur_shutter = 0.4
 exec(open(ROOT + '/pecas.py').read())
 
 # ---------- tempos (s) ----------
@@ -590,12 +590,73 @@ before = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=ROOT + '/kitc
 for o in set(bpy.data.objects) - before:
     if o.type in ('LIGHT', 'CAMERA'): bpy.data.objects.remove(o); continue
     if o.parent is None: o.location.y += DY
-w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (0.9, 0.82, 0.7, 1); w.node_tree.nodes['Background'].inputs[1].default_value = 0.2
+w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (0.5, 0.62, 0.95, 1); w.node_tree.nodes['Background'].inputs[1].default_value = float(os.environ.get('MUNDO', '0.02'))
+# ---------- as "12 palavras" na cozinha: variacao de cor, relevo, rugosidade, vidro, vapor, lampada e janela acesas ----------
+def rico(m):
+    nt = m.node_tree; p = next((n for n in nt.nodes if n.type == 'BSDF_PRINCIPLED'), None)
+    if p is None or m.get('rico'): return
+    m['rico'] = 1; tc = nt.nodes.new('ShaderNodeTexCoord'); base = p.inputs['Base Color']; colr = tuple(base.default_value[:3]); lum = sum(colr) / 3; img = base.links[0].from_node if base.links else None
+    n1 = nt.nodes.new('ShaderNodeTexNoise'); n1.inputs['Scale'].default_value = 9; n1.inputs['Detail'].default_value = 6; nt.links.new(tc.outputs['Object'], n1.inputs['Vector'])
+    n2 = nt.nodes.new('ShaderNodeTexNoise'); n2.inputs['Scale'].default_value = 140; n2.inputs['Detail'].default_value = 3; nt.links.new(tc.outputs['Object'], n2.inputs['Vector'])
+    bp_ = nt.nodes.new('ShaderNodeBump'); bp_.inputs['Distance'].default_value = 0.002; rr = nt.nodes.new('ShaderNodeMapRange'); nt.links.new(n1.outputs['Fac'], rr.inputs[0]); nt.links.new(rr.outputs[0], p.inputs['Roughness'])
+    if img is not None:      # piso e azulejo com imagem: brilho de ceramica e relevo do rejunte
+        rr.inputs[3].default_value = 0.1; rr.inputs[4].default_value = 0.38; bw = nt.nodes.new('ShaderNodeRGBToBW'); nt.links.new(img.outputs[0], bw.inputs[0]); bp_.inputs['Strength'].default_value = 0.35; nt.links.new(bw.outputs[0], bp_.inputs['Height'])
+    else:
+        mx = nt.nodes.new('ShaderNodeMix'); mx.data_type = 'RGBA'; mx.blend_type = 'MULTIPLY'; mx.inputs[0].default_value = 1.0; mx.inputs[6].default_value = (*colr, 1)
+        cr = nt.nodes.new('ShaderNodeMapRange'); cr.inputs[3].default_value = 0.5 if lum > 0.3 else 0.8; cr.inputs[4].default_value = 0.82 if lum > 0.3 else 1.15; nt.links.new(n1.outputs['Fac'], cr.inputs[0]); nt.links.new(cr.outputs[0], mx.inputs[7]); nt.links.new(mx.outputs[2], base)
+        r0 = p.inputs['Roughness'].default_value; liso = lum > 0.75 or lum < 0.06    # geladeira, louca, fogao: mais polidos
+        rr.inputs[3].default_value = 0.14 if liso else max(0.25, r0 - 0.3); rr.inputs[4].default_value = 0.4 if liso else min(0.9, r0 + 0.05); bp_.inputs['Strength'].default_value = 0.08 if liso else 0.3; nt.links.new(n2.outputs['Fac'], bp_.inputs['Height'])
+    nt.links.new(bp_.outputs['Normal'], p.inputs['Normal'])
+
+
+def emite(name, colr, forca): m = pmat(name, (0, 0, 0), 0.5, **{'Emission Color': (*colr, 1), 'Emission Strength': forca}); return m
+KOB = [o for o in set(bpy.data.objects) - before if o.type == 'MESH']; nlamp = njan = 0
+for o in KOB:
+    bb = [o.matrix_world @ Vector(c) for c in o.bound_box]; mn = Vector([min(p_[i] for p_ in bb) for i in range(3)]); mxv = Vector([max(p_[i] for p_ in bb) for i in range(3)]); d_ = mxv - mn
+    if mn.z > 2.45 and d_.z < 0.1 and d_.x < 0.6: o.data.materials.clear(); o.data.materials.append(emite('lampada', (1, 0.78, 0.5), 8)); nlamp += 1; continue        # plafon aceso
+    if d_.x > 0.6 and d_.z > 0.4 and d_.y < 0.06 and 1.2 < mn.z < 1.4 and mn.y > 2.3: o.data.materials.clear(); o.data.materials.append(emite('janela', (0.1, 0.28, 1), 2.2)); njan += 1; continue   # fim de tarde la fora
+    for m in o.data.materials:
+        if m and m.use_nodes: rico(m)
+if not njan:
+    bpy.ops.mesh.primitive_plane_add(size=1); jn = vl.objects.active; jn.data.materials.append(emite('janela', (0.3, 0.5, 1), 2.2)); jn.matrix_world = Matrix.Translation((-0.5, 3.2 + DY, 1.6)) @ Matrix.Rotation(math.radians(90), 4, 'X') @ Matrix.Diagonal((0.92, 0.66, 1, 1))
+print('cozinha rica:', len(KOB), 'pecas, lampadas', nlamp, 'janelas', njan)
+vd = pmat('vidro', (0.9, 0.97, 1), 0.02, **{'Transmission Weight': 1.0, 'IOR': 1.45})
+for x_, h_ in ((-0.14, 0.12), (-0.24, 0.1), (0.52 - 0.9, 0.15)):
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.034, depth=h_, vertices=32, location=(x_, 2.84 + DY, 0.9 + h_ / 2)); cp = vl.objects.active; cp.data.materials.append(vd)
+    for p_ in cp.data.polygons: p_.use_smooth = True
+# vapor subindo da panela (plano transparente com ruido que sobe)
+vm = bpy.data.materials.new('vapor'); vm.use_nodes = True; nt = vm.node_tree; nt.nodes.clear(); out_ = nt.nodes.new('ShaderNodeOutputMaterial'); mxs = nt.nodes.new('ShaderNodeMixShader'); tr_ = nt.nodes.new('ShaderNodeBsdfTransparent'); em_ = nt.nodes.new('ShaderNodeEmission')
+em_.inputs['Color'].default_value = (1, 0.96, 0.9, 1); em_.inputs['Strength'].default_value = 1.6; tc = nt.nodes.new('ShaderNodeTexCoord'); mp_ = nt.nodes.new('ShaderNodeMapping'); nz_ = nt.nodes.new('ShaderNodeTexNoise'); nz_.inputs['Scale'].default_value = 7; nz_.inputs['Detail'].default_value = 5
+nt.links.new(tc.outputs['Object'], mp_.inputs['Vector']); nt.links.new(mp_.outputs['Vector'], nz_.inputs['Vector']); r1 = nt.nodes.new('ShaderNodeMapRange'); r1.inputs[1].default_value = 0.42; r1.inputs[2].default_value = 0.8; nt.links.new(nz_.outputs['Fac'], r1.inputs[0])
+sp_ = nt.nodes.new('ShaderNodeSeparateXYZ'); nt.links.new(tc.outputs['UV'], sp_.inputs[0])
+def mth(op, a_, b_=None):
+    n_ = nt.nodes.new('ShaderNodeMath'); n_.operation = op
+    for i_, v_ in enumerate((a_, b_)):
+        if v_ is None: continue
+        if isinstance(v_, (int, float)): n_.inputs[i_].default_value = v_
+        else: nt.links.new(v_, n_.inputs[i_])
+    return n_.outputs[0]
+ux = mth('MULTIPLY', mth('MULTIPLY', sp_.outputs[0], mth('SUBTRACT', 1.0, sp_.outputs[0])), 4.0); uy = mth('MULTIPLY', mth('SUBTRACT', 1.0, sp_.outputs[1]), mth('MINIMUM', mth('MULTIPLY', sp_.outputs[1], 5.0), 1.0))
+fac = mth('MULTIPLY', mth('MULTIPLY', mth('MULTIPLY', r1.outputs[0], ux), uy), float(os.environ.get('VAPOR', '0.85')))
+nt.links.new(fac, mxs.inputs[0]); nt.links.new(tr_.outputs[0], mxs.inputs[1]); nt.links.new(em_.outputs[0], mxs.inputs[2]); nt.links.new(mxs.outputs[0], out_.inputs['Surface'])
+for f_ in (1, NF): mp_.inputs['Location'].default_value = (0, 0, -0.32 * (f_ - 1) / FPS); mp_.inputs['Location'].keyframe_insert('default_value', frame=f_)
+for ang in (0, 55):
+    bpy.ops.mesh.primitive_plane_add(size=1); vp = vl.objects.active; vp.data.materials.append(vm); vp.visible_shadow = False
+    vp.matrix_world = Matrix.Translation((-0.76, 1.9 + DY, 1.62)) @ Matrix.Rotation(math.radians(ang), 4, 'Z') @ Matrix.Rotation(math.radians(90), 4, 'X') @ Matrix.Diagonal((0.5, 1.15, 1, 1))
+for x0, x1, y0, y1 in ((-0.03, 0.43, 2.99, 2.99), (-0.91, -0.91, 1.83, 3.2)):      # fita de luz quente embaixo dos armarios
+    bpy.ops.mesh.primitive_cube_add(size=1); ft = vl.objects.active; ft.data.materials.append(emite('fita', (1, 0.6, 0.28), 16))
+    ft.matrix_world = Matrix.Translation(((x0 + x1) / 2, (y0 + y1) / 2 + DY, 1.712)) @ Matrix.Diagonal((max(0.012, x1 - x0), max(0.012, y1 - y0), 0.008, 1))
+sc.cycles.use_fast_gi = True; sc.cycles.fast_gi_method = 'REPLACE'; sc.cycles.ao_bounces_render = 2; w.light_settings.distance = 1.0; w.light_settings.ao_factor = 1.0
+try: sc.view_settings.look = os.environ.get('LOOK', 'AgX - High Contrast')
+except Exception as e_: print('look', e_)
+sc.view_settings.exposure = float(os.environ.get('EXPO', '-0.2'))
 def area(name, loc, look, size, watts, color):
     d = bpy.data.lights.new(name, 'AREA'); d.size = size; d.energy = watts; d.color = color; o = bpy.data.objects.new(name, d); col.objects.link(o); o.location = loc
     o.rotation_euler = (Vector(look) - Vector(loc)).to_track_quat('-Z', 'Y').to_euler(); return o
-area('teto', (0.1, 1.7 + DY, 2.5), (0.1, 1.7 + DY, 0), 1.1, 60, (1, 0.86, 0.68)); area('frente', (-1.0, -1.0, 2.25), (0, 0, 1.3), 1.7, 74, (1, 0.92, 0.82)); area('janela', (-0.5, 3.0 + DY, 1.6), (0, 0, 1.3), 1.0, 52, (0.84, 0.92, 1)); area('enche', (0.9, -0.9, 1.3), (0, 0, 1.35), 1.2, 16, (1, 0.9, 0.8))
-pl = bpy.data.lights.new('cel', 'POINT'); pl.energy = 1.0; pl.shadow_soft_size = 0.06; po = bpy.data.objects.new('cel', pl); col.objects.link(po); po.location = (0.03, -0.8, 1.66)
+LZ = float(os.environ.get('LUZ', '1'))
+area('teto', (0.1, 1.7 + DY, 2.5), (0.1, 1.7 + DY, 0), 0.9, 6 * LZ, (1, 0.74, 0.5)); area('frente', (-0.75, -0.55, 1.95), (0, 0, 1.4), 0.6, float(os.environ.get('CHAVE', '21')) * LZ, (1, 0.87, 0.72))
+area('contorno', (-0.7, 1.5, 2.1), (0, 0, 1.45), 0.45, 270 * LZ, (0.55, 0.74, 1)); area('contorno2', (1.0, 1.2, 1.9), (0, 0, 1.4), 0.45, 85 * LZ, (1, 0.66, 0.38)); area('enche', (0.9, -0.9, 1.3), (0, 0, 1.35), 1.2, 1.2 * LZ, (0.75, 0.85, 1))
+pl = bpy.data.lights.new('cel', 'POINT'); pl.energy = 0.12; pl.shadow_soft_size = 0.06; po = bpy.data.objects.new('cel', pl); col.objects.link(po); po.location = (0.03, -0.8, 1.66)
 FY = 2.61 + DY - 0.004   # frente da geladeira: imas, recado e desenho
 for x_, z_, w_, h_, c_ in ((0.7, 1.52, 0.17, 0.22, (0.96, 0.95, 0.9)), (0.7, 1.645, 0.035, 0.035, (0.85, 0.1, 0.1)), (0.93, 1.6, 0.05, 0.05, (0.95, 0.75, 0.1)), (1.02, 1.48, 0.045, 0.06, (0.1, 0.5, 0.2)),
                            (0.95, 1.36, 0.11, 0.08, (0.98, 0.9, 0.45)), (1.12, 1.62, 0.04, 0.04, (0.1, 0.3, 0.75)), (0.66, 1.5, 0.05, 0.035, (0.2, 0.45, 0.85)), (0.74, 1.47, 0.045, 0.06, (0.9, 0.3, 0.2))):

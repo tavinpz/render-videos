@@ -213,7 +213,7 @@ SUBS = [(TT['m1'], TT['m1'] + 1.15, ['Vem cá, meu filho.'], WH), (TT['m1'] + 1.
         (TT['m5'], e('m5'), ['Mais um pouquinho...'], WH), (TT['m6'], e('m6'), ['Isso dói mais em mim', 'do que em você.'], WH), (TT['f4'], e('f4'), ['Duvido.'], YE)]
 FIM = [(END + 3.45, DUR, card(['FIM'], 150, WH, 900, 8, 'fim1')), (END + 4.0, DUR, card(['(de novo)'], 66, YE, 1050, 6, 'fim2'))]
 ins = ['-framerate', str(FPS), '-i', f'{FR}/%05d.jpg', '-i', f'{TMP}/mix.wav', '-i', hook]
-fc = ['[0:v]scale=1080:1920:flags=lanczos,format=gbrp,split[m0][g0]', '[g0]gblur=sigma=18[g1]', '[m0][g1]blend=all_mode=screen:all_opacity=0.13,unsharp=5:5:0.35,vignette=PI/6,format=yuv420p,'
+fc = ['[0:v]scale=1080:1920:flags=lanczos,format=gbrp,split[m0][g0]', '[g0]format=rgb24,lutrgb=r=clip((val-165)*2.8\\,0\\,255):g=clip((val-165)*2.8\\,0\\,255):b=clip((val-165)*2.8\\,0\\,255),gblur=sigma=26,format=gbrp[g1]', '[m0][g1]blend=all_mode=screen:all_opacity=0.6,format=yuv420p,colorbalance=rs=-0.03:bs=0.06:rh=0.05:bh=-0.05,eq=saturation=1.12:contrast=1.07,unsharp=5:5:0.4,vignette=PI/4.6,'
       f"tpad=stop_mode=clone:stop_duration={TAIL},eq=brightness=-0.3:saturation=0.4:enable='gte(t,{END:.2f})'[b0]", f"[b0][2:v]overlay=0:0:enable='lt(t,{TC - 0.06:.2f})'[b1]"]; last = 'b1'; k_in = 3
 for i, (a, b, lines, colr) in enumerate(SUBS):
     p = card(lines, 54, colr, SY + (55 if a < TC else 0), 7, f's{i}'); ins += ['-i', p]; fc.append(f"[{last}][{k_in}:v]overlay=0:0:enable='between(t,{a:.2f},{min(b, DUR):.2f})'[c{i}]"); last = f'c{i}'; k_in += 1
