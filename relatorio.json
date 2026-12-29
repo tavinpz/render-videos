@@ -1,0 +1,627 @@
+{
+ "info": {
+  "pt_br_arquivos": [
+   ".gitattributes",
+   "README.md",
+   "grapheme_mtl_merged_expanded_v1.json",
+   "s3gen_v3.pt",
+   "s3gen_v3.safetensors",
+   "t3_pt_br.safetensors"
+  ],
+  "modelo": "pt-br:t3_pt_br.safetensors",
+  "s3gen": "pack v3 (faltando 2, sobrando 0)"
+ },
+ "sr": 24000,
+ "falas": [
+  {
+   "i": 0,
+   "c": "td02_00",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.32,
+   "nota": 1.0,
+   "ouvido": "O melhor restaurante de Londres era um barracão no quintal."
+  },
+  {
+   "i": 1,
+   "c": "td02_01",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.85,
+   "dur": 7.28,
+   "nota": 0.85,
+   "ouvido": "Em 2017, um jornalista cadastrou a própria casinha num site de avaliações."
+  },
+  {
+   "i": 2,
+   "c": "td02_02",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.606,
+   "dur": 6.2,
+   "nota": 0.606,
+   "ouvido": "Posição inicial 18.149.  Último lugar."
+  },
+  {
+   "i": 3,
+   "c": "td02_03",
+   "q": "n",
+   "tomada": 1,
+   "sim": 0.975,
+   "dur": 3.92,
+   "nota": 0.975,
+   "ouvido": "A comida das fotos era espuma de barbiar?"
+  },
+  {
+   "i": 4,
+   "c": "td02_04",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.8,
+   "nota": 1.0,
+   "ouvido": "Aí, ele pediu pros amigos escreverem avaliações cinco estrelas."
+  },
+  {
+   "i": 5,
+   "c": "td02_05",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.84,
+   "dur": 4.6,
+   "nota": 0.84,
+   "ouvido": "Em quatro meses, já era o número 156."
+  },
+  {
+   "i": 6,
+   "c": "td02_06",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.88,
+   "nota": 1.0,
+   "ouvido": "O telefone não parava, gente do mundo inteiro implorando por uma mesa."
+  },
+  {
+   "i": 7,
+   "c": "td02_07",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 6.2,
+   "nota": 1.0,
+   "ouvido": "Sete meses depois, número um de Londres, sem nunca ter servido um prato."
+  },
+  {
+   "i": 8,
+   "c": "td02_08",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 6.2,
+   "nota": 1.0,
+   "ouvido": "Agora pensa. Se um barracão vazio chegou no topo só com perfil e avaliação."
+  },
+  {
+   "i": 9,
+   "c": "td02_09",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.986,
+   "dur": 5.92,
+   "nota": 0.986,
+   "ouvido": "onde está o seu negócio, que é de verdade, quando o cliente procura no Google."
+  },
+  {
+   "i": 10,
+   "c": "td02_10",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 6.68,
+   "nota": 1.0,
+   "ouvido": "A gente monta o seu perfil do Google e faz os seus clientes de verdade te avaliarem no automático."
+  },
+  {
+   "i": 11,
+   "c": "td02_11",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.973,
+   "dur": 2.4,
+   "nota": 0.973,
+   "ouvido": "Comenta a Google, que eu te mostro como..."
+  },
+  {
+   "i": 12,
+   "c": "td03_00",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.843,
+   "dur": 4.24,
+   "nota": 0.843,
+   "ouvido": "O logo mais famoso do mundo custou 35 dólares."
+  },
+  {
+   "i": 13,
+   "c": "td03_01",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.763,
+   "dur": 6.84,
+   "nota": 0.763,
+   "ouvido": "1971, uma estudante de design precisava de uma grana extra."
+  },
+  {
+   "i": 14,
+   "c": "td03_02",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.994,
+   "dur": 5.8,
+   "nota": 0.994,
+   "ouvido": "Um professor de contabilidade pediu para ela desenhar a marca de um tênis novo."
+  },
+  {
+   "i": 15,
+   "c": "td03_03",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 5.44,
+   "nota": 1.0,
+   "ouvido": "Ela cobrou dois dólares por hora, dezessete horas e meia de trabalho."
+  },
+  {
+   "i": 16,
+   "c": "td03_04",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 5.08,
+   "nota": 1.0,
+   "ouvido": "Quando viu o desenho, ele disse, não amei, mas vou me acostumar."
+  },
+  {
+   "i": 17,
+   "c": "td03_05",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.909,
+   "dur": 4.96,
+   "nota": 0.895,
+   "ouvido": "O nome dele era Phil Knight e o tênis era Danaique."
+  },
+  {
+   "i": 18,
+   "c": "td03_06",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.99,
+   "dur": 4.88,
+   "nota": 0.99,
+   "ouvido": "Doze anos depois, chamaram ela para um almoço surpresa."
+  },
+  {
+   "i": 19,
+   "c": "td03_07",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.901,
+   "dur": 5.76,
+   "nota": 0.901,
+   "ouvido": "Ela ganhou um anel de ouro com diamante e 500 ações da empresa."
+  },
+  {
+   "i": 20,
+   "c": "td03_08",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.04,
+   "nota": 1.0,
+   "ouvido": "Só que o segredo nunca foi o desenho."
+  },
+  {
+   "i": 21,
+   "c": "td03_09",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 6.12,
+   "nota": 1.0,
+   "ouvido": "Foi usar a mesma marca do mesmo jeito em tudo por 50 anos."
+  },
+  {
+   "i": 22,
+   "c": "td03_10",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.994,
+   "dur": 6.52,
+   "nota": 0.994,
+   "ouvido": "É isso que a gente entrega logo cores, letras e um guia para tudo sair com a mesma cara."
+  },
+  {
+   "i": 23,
+   "c": "td03_11",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.968,
+   "dur": 2.72,
+   "nota": 0.968,
+   "ouvido": "Comenta a marca que eu te mostro."
+  },
+  {
+   "i": 24,
+   "c": "td04_00",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.713,
+   "dur": 4.28,
+   "nota": 0.713,
+   "ouvido": "Um vídeo de 4.500 dólares rendeu 1 bilhão."
+  },
+  {
+   "i": 25,
+   "c": "td04_01",
+   "q": "n",
+   "tomada": 1,
+   "sim": 0.915,
+   "dur": 7.12,
+   "nota": 0.915,
+   "ouvido": "2012, um cara vendia lâmina de barbear pela internet por um dólar por mês."
+  },
+  {
+   "i": 26,
+   "c": "td04_02",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.956,
+   "dur": 5.72,
+   "nota": 0.956,
+   "ouvido": "do outro lado, uma gigante que dominava o mercado há mais de 100 anos."
+  },
+  {
+   "i": 27,
+   "c": "td04_03",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.994,
+   "dur": 7.76,
+   "nota": 0.994,
+   "ouvido": "Ele não tinha verba para anúncio, então gravou um vídeo num dia só dentro do galpão."
+  },
+  {
+   "i": 28,
+   "c": "td04_04",
+   "q": "n",
+   "tomada": 1,
+   "sim": 0.618,
+   "dur": 3.6,
+   "nota": 0.618,
+   "ouvido": "custo total 4.500 dólares."
+  },
+  {
+   "i": 29,
+   "c": "td04_05",
+   "q": "n",
+   "tomada": 2,
+   "sim": 1.0,
+   "dur": 5.44,
+   "nota": 0.958,
+   "ouvido": "Ele postou. E em uma hora, o site caiu de tanto acesso."
+  },
+  {
+   "i": 30,
+   "c": "td04_06",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.738,
+   "dur": 4.0,
+   "nota": 0.738,
+   "ouvido": "em 48 horas 12 mil pedidos."
+  },
+  {
+   "i": 31,
+   "c": "td04_07",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 5.88,
+   "nota": 1.0,
+   "ouvido": "Quatro anos depois, a empresa foi vendida por um bilhão de dólares."
+  },
+  {
+   "i": 32,
+   "c": "td04_08",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.52,
+   "nota": 1.0,
+   "ouvido": "Ele não tinha o melhor produto, tinha o melhor vídeo."
+  },
+  {
+   "i": 33,
+   "c": "td04_09",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.959,
+   "dur": 4.64,
+   "nota": 0.959,
+   "ouvido": "e o seu negócio.  Está aparecendo ou está só postando?"
+  },
+  {
+   "i": 34,
+   "c": "td04_10",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.88,
+   "nota": 1.0,
+   "ouvido": "A gente cria os vídeos que fazem o cliente parar e chamar você."
+  },
+  {
+   "i": 35,
+   "c": "td04_11",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.12,
+   "nota": 0.969,
+   "ouvido": "Comenta vídeo que eu te mostro."
+  },
+  {
+   "i": 36,
+   "c": "td05_00",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.72,
+   "nota": 1.0,
+   "ouvido": "Esse cara conseguiu o emprego dos sonhos gastando 6 dólares."
+  },
+  {
+   "i": 37,
+   "c": "td05_01",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.962,
+   "dur": 6.28,
+   "nota": 0.962,
+   "ouvido": "Ele era redator e queria trabalhar com cinco diretores de criação de Nova Iorque."
+  },
+  {
+   "i": 38,
+   "c": "td05_02",
+   "q": "n",
+   "tomada": 2,
+   "sim": 1.0,
+   "dur": 3.48,
+   "nota": 0.954,
+   "ouvido": "Mandar currículo. Todo mundo manda."
+  },
+  {
+   "i": 39,
+   "c": "td05_03",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.64,
+   "nota": 1.0,
+   "ouvido": "Aí ele pensou, todo chefe pesquisa o próprio nome no Google."
+  },
+  {
+   "i": 40,
+   "c": "td05_04",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.967,
+   "dur": 3.88,
+   "nota": 0.967,
+   "ouvido": "Então, comprou um anúncio para o nome de cada um."
+  },
+  {
+   "i": 41,
+   "c": "td05_05",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 8.12,
+   "nota": 1.0,
+   "ouvido": "Quando o diretor se pesquisava, o primeiro resultado dizia se pesquisar é divertido.  Me contratar também."
+  },
+  {
+   "i": 42,
+   "c": "td05_06",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.932,
+   "dur": 5.32,
+   "nota": 0.932,
+   "ouvido": "Ninguém mais anunciava ali.  Cada clique custou 15 centavos."
+  },
+  {
+   "i": 43,
+   "c": "td05_07",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 5.28,
+   "nota": 1.0,
+   "ouvido": "Resultado, quatro entrevistas, duas propostas e um emprego."
+  },
+  {
+   "i": 44,
+   "c": "td05_08",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.972,
+   "dur": 5.32,
+   "nota": 0.972,
+   "ouvido": "Ele não gritou para todo mundo. Apareceu para a pessoa certa, na hora certa."
+  },
+  {
+   "i": 45,
+   "c": "td05_09",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.978,
+   "dur": 6.4,
+   "nota": 0.978,
+   "ouvido": "É isso que o Google Ads faz pelo seu negócio. Te coloca na frente de quem já está procurando."
+  },
+  {
+   "i": 46,
+   "c": "td05_10",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.24,
+   "nota": 1.0,
+   "ouvido": "A gente monta e cuida dos seus anúncios."
+  },
+  {
+   "i": 47,
+   "c": "td05_11",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 2.84,
+   "nota": 1.0,
+   "ouvido": "Comenta anúncio que eu te mostro."
+  },
+  {
+   "i": 48,
+   "c": "td06_00",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.928,
+   "dur": 6.44,
+   "nota": 0.928,
+   "ouvido": "Essa empresa faturava 200 dólares por semana.  Uma câmera alugada mudou tudo."
+  },
+  {
+   "i": 49,
+   "c": "td06_01",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.874,
+   "dur": 7.64,
+   "nota": 0.874,
+   "ouvido": "2009. Três sócios, um site de aluguel de quartos e quase nenhuma reserva."
+  },
+  {
+   "i": 50,
+   "c": "td06_02",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.8,
+   "nota": 1.0,
+   "ouvido": "Eles olharam os anúncios de Nova York e acharam o problema."
+  },
+  {
+   "i": 51,
+   "c": "td06_03",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 5.56,
+   "nota": 1.0,
+   "ouvido": "As fotos eram horríveis, tiradas de celular, escuras e tortas."
+  },
+  {
+   "i": 52,
+   "c": "td06_04",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.2,
+   "nota": 1.0,
+   "ouvido": "Ninguém reserva o que não consegue ver."
+  },
+  {
+   "i": 53,
+   "c": "td06_05",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 6.56,
+   "nota": 1.0,
+   "ouvido": "A solução não tinha nada de tecnologia.  Pegaram um avião, alugaram uma câmera..."
+  },
+  {
+   "i": 54,
+   "c": "td06_06",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.2,
+   "nota": 1.0,
+   "ouvido": "e bateram de porta em porta, fotografando cada quarto."
+  },
+  {
+   "i": 55,
+   "c": "td06_07",
+   "q": "n",
+   "tomada": 1,
+   "sim": 1.0,
+   "dur": 3.28,
+   "nota": 1.0,
+   "ouvido": "Uma semana depois, o faturamento dobrou."
+  },
+  {
+   "i": 56,
+   "c": "td06_08",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.925,
+   "dur": 4.68,
+   "nota": 0.925,
+   "ouvido": "Hoje você conhece essa empresa. O nome dela é Airbnb."
+  },
+  {
+   "i": 57,
+   "c": "td06_09",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 5.2,
+   "nota": 1.0,
+   "ouvido": "O quarto era o mesmo, o preço era o mesmo, só mudou a imagem."
+  },
+  {
+   "i": 58,
+   "c": "td06_10",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.72,
+   "nota": 1.0,
+   "ouvido": "Com o seu negócio é igual. O cliente decide pelo que vê."
+  },
+  {
+   "i": 59,
+   "c": "td06_11",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.993,
+   "dur": 6.04,
+   "nota": 0.993,
+   "ouvido": "A gente cuida do seu visual, site, fotos e postes com cara de marca grande."
+  },
+  {
+   "i": 60,
+   "c": "td06_12",
+   "q": "n",
+   "tomada": 1,
+   "sim": 1.0,
+   "dur": 2.88,
+   "nota": 1.0,
+   "ouvido": "Comenta visual, que eu te mostro."
+  }
+ ]
+}
