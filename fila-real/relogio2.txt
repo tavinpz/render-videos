@@ -1,0 +1,6 @@
+60
+relogio
+312
+1920 1080 28
+monta_relogio
+1

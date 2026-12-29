@@ -175,11 +175,15 @@ dx, dy = P6[0] - P5[0], P6[1] - P5[1]; PA = (P5[0] + dx * .56, P5[1] + dy * .56)
 # pontes: bracos com ponta redonda
 def braco(pts, raios):
     """contorno suave em volta de uma linha de circulos (casca convexa por trechos)"""
+    import json
+    arq = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'relogio_pontes.json'); D = json.load(open(arq)) if os.path.exists(arq) else {}
+    ch = json.dumps([pts, raios])
+    if ch in D: return D[ch]
     from shapely.geometry import Point
     from shapely.ops import unary_union
     S = []
     for (p, r), (q, s) in zip(list(zip(pts, raios))[:-1], list(zip(pts, raios))[1:]): S.append(unary_union([Point(p).buffer(r, 48), Point(q).buffer(s, 48)]).convex_hull)
-    u = unary_union(S).buffer(.12, 24).buffer(-.24, 24).buffer(.12, 24); return list(u.exterior.coords)[:-1]
+    u = unary_union(S).buffer(.12, 24).buffer(-.24, 24).buffer(.12, 24); D[ch] = [[round(x, 6), round(y, 6)] for x, y in list(u.exterior.coords)[:-1]]; json.dump(D, open(arq, 'w')); return D[ch]
 ZP = 1.12
 def ponte(name, pts, raios, joias, parafs, z=ZP, m=PONTE, h=.13):
     e = vazio(name); curva(name + 'c', [braco(pts, raios)] + [circ(.105, 32, *j) for j in joias], h, .028, m, e, z, 3)
