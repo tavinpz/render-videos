@@ -63,7 +63,7 @@ tt = np.arange(N) / SR; mix = room(mae, 0.3) + room(filho, 0.1) + room(fx, 0.22)
 mix = np.tanh(mix * 1.5) / 1.5; mix = mix / np.abs(mix).max() * 0.92; fade = int(0.02 * SR); mix[:fade] *= np.linspace(0, 1, fade); mix[-fade:] *= np.linspace(1, 0, fade)
 sf.write(f'{TMP}/mix.wav', np.stack([mix, mix], 1), SR)
 
-W, H = 1080, 1920; FONT = ROOT + '/fontes/Poppins-Bold.ttf'
+W, H = 1080, 1920; FONT = ROOT + '/fontes/Poppins-Bold.ttf'; CX = 510   # centro da area segura (x 110-910)
 
 
 def card(lines, size, fill, cy, stroke=7, name='x'):
@@ -71,14 +71,14 @@ def card(lines, size, fill, cy, stroke=7, name='x'):
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(sh)
     for i, l in enumerate(lines):
         w = ds.textlength(l, font=f); assert w <= 800, (l, w)
-        ds.text(((W - w) / 2, y0 + i * lh + 5), l, font=f, fill=(0, 0, 0, 150), stroke_width=stroke + 2, stroke_fill=(0, 0, 0, 150))
+        ds.text((CX - w / 2, y0 + i * lh + 5), l, font=f, fill=(0, 0, 0, 150), stroke_width=stroke + 2, stroke_fill=(0, 0, 0, 150))
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(7))); d = ImageDraw.Draw(im)
     for i, l in enumerate(lines):
-        w = d.textlength(l, font=f); d.text(((W - w) / 2, y0 + i * lh), l, font=f, fill=fill, stroke_width=stroke, stroke_fill=(12, 12, 12, 255))
+        w = d.textlength(l, font=f); d.text((CX - w / 2, y0 + i * lh), l, font=f, fill=fill, stroke_width=stroke, stroke_fill=(12, 12, 12, 255))
     p = f'{TMP}/ov_{name}.png'; im.save(p); return p
 
 
-WH, YE = (255, 255, 255, 255), (255, 214, 64, 255); SY = int(os.environ.get('SUBY', '585'))
+WH, YE = (255, 255, 255, 255), (255, 214, 64, 255); SY = int(os.environ.get('SUBY', '560'))
 hook = card(['A primeira vez que você', 'segura o chinelo', 'da sua mãe'], 58, WH, 392, 6, 'hook')
 e = lambda k: TL[k] + dur[k] + 0.08
 SUBS = [(TL['m1'], e('m1'), ['Vem cá, moleque!'], WH), (TL['f1'], e('f1'), ['Opa! Segurei.'], YE), (TL['m2'], e('m2'), ['Você segurou', 'o meu chinelo?'], WH),
@@ -89,7 +89,7 @@ ins = ['-framerate', str(FPS), '-i', f'{FR}/%05d.jpg', '-i', f'{TMP}/mix.wav', '
 fc = [f'[0:v]scale=1080:1920:flags=lanczos,unsharp=5:5:0.5,vignette=PI/5.5,noise=alls=3:allf=t,tpad=stop_mode=add:stop_duration={TAIL}:color=black[b0]', f"[b0][2:v]overlay=0:0:enable='lt(t,{TC - 0.06:.2f})'[b1]"]; last = 'b1'
 for i, (a, b, lines, colr) in enumerate(SUBS):
     p = card(lines, 54, colr, SY + (55 if a < TC else 0), 7, f's{i}'); ins += ['-i', p]; fc.append(f"[{last}][{3 + i}:v]overlay=0:0:enable='between(t,{a:.2f},{min(b, END):.2f})'[c{i}]"); last = f'c{i}'
-fc.append('[1:a]loudnorm=I=-14:TP=-1.5:LRA=9[a]')
+fc.append('[1:a]loudnorm=I=-13.0:TP=-1.5:LRA=9,aresample=48000,alimiter=limit=0.5:attack=2:release=40:level=false[a]')
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', *ins, '-filter_complex', ';'.join(fc), '-map', f'[{last}]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'medium', '-b:v', '9000k', '-maxrate', '12M', '-bufsize', '18M', '-pix_fmt', 'yuv420p',
-                '-r', str(FPS), '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', f'{DUR:.3f}', '-movflags', '+faststart', OUT], check=True)
+                '-r', str(FPS), '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-t', f'{DUR:.3f}', '-movflags', '+faststart', OUT], check=True)
 print('ok', OUT, round(DUR, 2), 's')
