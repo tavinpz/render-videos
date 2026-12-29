@@ -1,0 +1,52 @@
+{
+ "falas": [
+  {
+   "c": "td10_00",
+   "q": "n",
+   "txt": "Sexta, oito da noite. Alguém com fome procura onde jantar.",
+   "ex": 0.6
+  },
+  {
+   "c": "td10_01",
+   "q": "n",
+   "txt": "Abre dois restaurantes no celular.",
+   "ex": 0.5
+  },
+  {
+   "c": "td10_02",
+   "q": "n",
+   "txt": "O primeiro manda um pê dê éfe torto do cardápio. Ela fecha.",
+   "ex": 0.6
+  },
+  {
+   "c": "td10_03",
+   "q": "n",
+   "txt": "O segundo mostra o prato, o preço, e um botão: reservar mesa.",
+   "ex": 0.55
+  },
+  {
+   "c": "td10_04",
+   "q": "n",
+   "txt": "Três toques. Mesa pra dois, às nove.",
+   "ex": 0.6
+  },
+  {
+   "c": "td10_05",
+   "q": "n",
+   "txt": "Agora faz a conta. Uma mesa de cem reais perdida por dia, são três mil reais por mês.",
+   "ex": 0.65
+  },
+  {
+   "c": "td10_06",
+   "q": "n",
+   "txt": "A comida é a mesma. O que mudou foi o site.",
+   "ex": 0.6
+  },
+  {
+   "c": "td10_07",
+   "q": "n",
+   "txt": "A gente faz o seu em quarenta e oito horas. Comenta: site.",
+   "ex": 0.55
+  }
+ ]
+}
