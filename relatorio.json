@@ -1,0 +1,87 @@
+{
+ "info": {
+  "pt_br_arquivos": [
+   ".gitattributes",
+   "README.md",
+   "grapheme_mtl_merged_expanded_v1.json",
+   "s3gen_v3.pt",
+   "s3gen_v3.safetensors",
+   "t3_pt_br.safetensors"
+  ],
+  "modelo": "pt-br:t3_pt_br.safetensors",
+  "s3gen": "pack v3 (faltando 2, sobrando 0)"
+ },
+ "sr": 24000,
+ "falas": [
+  {
+   "i": 0,
+   "c": "td14_00",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.92,
+   "nota": 1.0,
+   "ouvido": "Por que você chama palha de aço de bombril?"
+  },
+  {
+   "i": 1,
+   "c": "td14_01",
+   "q": "n",
+   "tomada": 1,
+   "sim": 0.814,
+   "dur": 8.56,
+   "nota": 0.814,
+   "ouvido": "1948. O empresário recebe uma máquina como pagamento de uma dívida. Ela fazia Lã de  Aço."
+  },
+  {
+   "i": 2,
+   "c": "td14_02",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.872,
+   "dur": 5.96,
+   "nota": 0.872,
+   "ouvido": "No primeiro ano, vem de 48 mil unidades. Limpava tudo, mil e uma utilidades."
+  },
+  {
+   "i": 3,
+   "c": "td14_03",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.968,
+   "dur": 9.88,
+   "nota": 0.968,
+   "ouvido": "30 anos depois, a marca faz a jogada que ninguém esquece.  Coloca na TV um rapaz tímido, de terno, conversando com a dona de casa."
+  },
+  {
+   "i": 4,
+   "c": "td14_04",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.904,
+   "dur": 10.04,
+   "nota": 0.904,
+   "ouvido": "eram para ser quatro comerciais. Viraram mais de 300. O mesmo rosto por 26 anos foi parar  no livro dos recordes."
+  },
+  {
+   "i": 5,
+   "c": "td14_05",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.976,
+   "dur": 6.04,
+   "nota": 0.976,
+   "ouvido": "A Bombreu não ganhou com um vídeo genial, ganhou aparecendo sempre com a mesma cara."
+  },
+  {
+   "i": 6,
+   "c": "td14_06",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.96,
+   "nota": 1.0,
+   "ouvido": "É isso que a gente faz pelo seu negócio.  Comenta. Vídeo."
+  }
+ ]
+}
