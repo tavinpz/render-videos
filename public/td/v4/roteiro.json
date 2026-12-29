@@ -1,0 +1,64 @@
+{
+ "falas": [
+  {
+   "c": "td12_00",
+   "q": "n",
+   "txt": "Por que a Havaianas, o chinelo de pobre, hoje faz coleção com grife italiana?",
+   "ex": 0.65
+  },
+  {
+   "c": "td12_01",
+   "q": "n",
+   "txt": "Mil novecentos e sessenta e dois. A Alpargatas se inspira numa sandália japonesa de palha, a zori, e troca a palha por borracha.",
+   "ex": 0.55
+  },
+  {
+   "c": "td12_02",
+   "q": "n",
+   "txt": "Sabe aquelas bolinhas na sola? São grãos de arroz. Uma homenagem à palha da original.",
+   "ex": 0.6
+  },
+  {
+   "c": "td12_03",
+   "q": "n",
+   "txt": "Barata e resistente, ela vira o calçado do Brasil. E ganha um apelido: chinelo de pobre.",
+   "ex": 0.6
+  },
+  {
+   "c": "td12_04",
+   "q": "n",
+   "txt": "Por trinta e dois anos, foi isso. Vendida em mercadinho, pra quem não podia comprar outra coisa.",
+   "ex": 0.55
+  },
+  {
+   "c": "td12_05",
+   "q": "n",
+   "txt": "Aí acontece uma coisa estranha. Nos anos noventa, surfista começa a virar a sola pra cima, pra sandália ficar de uma cor só.",
+   "ex": 0.65
+  },
+  {
+   "c": "td12_06",
+   "q": "n",
+   "txt": "A empresa podia ter ignorado. Em vez disso, copiou o cliente. Em noventa e quatro, lança a Havaianas Top: uma cor só, e famoso usando na propaganda.",
+   "ex": 0.6
+  },
+  {
+   "c": "td12_07",
+   "q": "n",
+   "txt": "O chinelo era o mesmo. Mudou a cara, e mudou quem aparecia com ele.",
+   "ex": 0.6
+  },
+  {
+   "c": "td12_08",
+   "q": "n",
+   "txt": "Hoje são mais de duzentos milhões de pares por ano.",
+   "ex": 0.55
+  },
+  {
+   "c": "td12_09",
+   "q": "n",
+   "txt": "A Havaianas não melhorou o chinelo. Melhorou a marca. É isso que a gente faz pelo seu negócio. Comenta: marca.",
+   "ex": 0.6
+  }
+ ]
+}
