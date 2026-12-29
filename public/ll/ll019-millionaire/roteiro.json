@@ -989,28 +989,39 @@
    "fala_q": "Three of these people are waiting to get paid back. One of them owes all three. Who?",
    "cena": "A street corner. Four people side by side. 1st, 2nd and 4th each hold a small paper note that says I.O.U. and look angrily at the 3rd. 3rd: man wearing a FAKE NOSE with glasses and a mustache as a disguise, collar up, tiptoeing.",
    "pista": "A fake nose and a mustache.",
-   "fala_r": "C. Three angry notes, and one fake mustache. It's not working.",
+   "fala_r": "C. Three people pointing, and one fake mustache. It's not working.",
    "carimbo": "OWES ALL",
    "dica": "Who is hiding?",
    "img": 24,
    "pos": [
     [
-     0.15,
-     0.09
+     0.16826923076923078,
+     0.145
     ],
     [
-     0.38,
-     0.09
+     0.38804945054945056,
+     0.126
     ],
     [
-     0.62,
-     0.09
+     0.5975274725274725,
+     0.132
     ],
     [
-     0.85,
-     0.09
+     0.8207417582417582,
+     0.132
     ]
-   ]
+   ],
+   "foco": [
+    0.592032967032967,
+    0.339
+   ],
+   "zoomf": 1.5,
+   "raio": 135,
+   "zoom": [
+    0.592032967032967,
+    0.339
+   ],
+   "cdy": 270
   },
   {
    "n": 25,
@@ -1052,7 +1063,8 @@
    "zoom": [
     0.42925824175824173,
     0.397
-   ]
+   ],
+   "cdy": 250
   }
  ],
  "intro_cenas": [
