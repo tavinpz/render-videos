@@ -1,0 +1,38 @@
+{
+ "id": "ll019-millionaire",
+ "canal": "liar-lineup",
+ "numero": 19,
+ "titulo": "Who Is Secretly a Millionaire? 25 Riddles, 10 Seconds Each",
+ "arquivo": "ll019-millionaire.mp4",
+ "video_url": "https://raw.githubusercontent.com/tavinpz/tavindigial/envio-videos/envio/liar-lineup/ll019-millionaire.mp4",
+ "capa_url": "https://raw.githubusercontent.com/tavinpz/tavindigial/envio-videos/envio/liar-lineup/ll019-capa1.jpg",
+ "capas": [
+  {
+   "url": "https://raw.githubusercontent.com/tavinpz/tavindigial/envio-videos/envio/liar-lineup/ll019-capa1.jpg",
+   "nome": "1 · WHO IS SECRETLY A MILLIONAIRE? (título 1)"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/tavinpz/tavindigial/envio-videos/envio/liar-lineup/ll019-capa2.jpg",
+   "nome": "2 · WHO IS SECRETLY POOR? (título 2)"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/tavinpz/tavindigial/envio-videos/envio/liar-lineup/ll019-capa3.jpg",
+   "nome": "3 · WHOSE GOLD IS FAKE? (título 3)"
+  }
+ ],
+ "duracao": 614.2,
+ "yt_titulo": "Who Is Secretly a Millionaire? 25 Riddles, 10 Seconds Each",
+ "yt_titulos": [
+  "Who Is Secretly a Millionaire? 25 Riddles, 10 Seconds Each",
+  "Who Is Secretly Poor? 25 Riddles, 10 Seconds Each",
+  "Whose Gold Is Fake? 25 Money Riddles, 10 Seconds Each"
+ ],
+ "yt_descricao": "25 money riddles, 10 seconds each. One of these four is secretly a millionaire, and the first case is a trap. Remember his face: he comes back in the final case. Every clue is in the picture.\n\nEasy cases first, then hard, then genius, and one final case that brings back someone you already met.\n\n00:00 Intro\n00:05 Case 1: Who Is Secretly A Millionaire?\n00:33 Case 2: Who Bet His Clothes?\n00:55 Case 3: Who Is Secretly Poor?\n01:22 Case 4: Who Sleeps At The Office?\n01:46 Case 5: Who Sold His Watch?\n02:13 Case 6: Whose Bag Is Fake?\n02:35 Case 7: Who Is Cheating The Scale?\n02:55 Case 8: Which Two Split The Money?\n03:15 Case 9: Who Never Worked A Day?\n03:40 Case 10: Who Borrowed The Shoes?\n04:04 Case 11: Who Spent The Rent Money?\n04:24 Case 12: Who Found The Wallet?\n04:45 Case 13: Who Didn't Tip?\n05:10 Case 14: Whose Gold Chain Is Plastic?\n05:31 Case 15: Who Is The Pickpocket?\n05:56 Case 16: Who Works Two Jobs?\n06:17 Case 17: Who Lied About The Vacation?\n06:41 Case 18: Who Sneaked Into The V.I.P.?\n07:03 Case 19: Who Rented The Tuxedo?\n07:25 Case 20: Who Can't Afford The Hotel?\n07:53 Case 21: Who Broke The Piggy Bank?\n08:14 Case 22: Whose Ticket Is Fake?\n08:37 Case 23: Who Sold The Car?\n08:59 Case 24: Who Owes Everybody Money?\n09:24 Case 25: Who Paid For Everyone?\n09:51 Your Score\n\nYour score: 0-9 Rookie, 10-17 Detective, 18-24 Inspector, 25/25 Legend.\n\nMusic and sound effects: Mixkit.\n\n#riddles #brainteasers #detectiveriddles",
+ "yt_tags": "riddles, who is secretly a millionaire, who is secretly rich, who is secretly poor, money riddles, detective riddles, picture riddles, brain teasers, quiz, liar lineup",
+ "notas": "Produzido em 28/12 (motor ferramentas/ll, ramo ll019-wip, 25 casos, 10:14). Piloto de retenção modelado no Secretly Rich (doc 182): isca no caso 1, fio até o 25, Hard no caso 5, zoom/timer/som novos, pedido de inscrição no fim. Cenas: Gemini (1 a 20, 24, 25) e ChatGPT (21 a 23). A/B: capa N com título N. Trilha Mixkit: Comical (2), Tapis (615), Echoes (188). Arquivo do painel em ~1,1 Mbps; a versão cheia (191 MB) está só na sessão do chat de 28/12.",
+ "comentario_fixado": "How many did you get out of 25? Write your score and the case that fooled you.",
+ "yt_status": "pendente",
+ "ig_status": "pendente",
+ "yt_etapa": "revisao",
+ "publicar_em": "2026-12-30T13:00:00-03:00"
+}
