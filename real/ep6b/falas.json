@@ -1,0 +1,90 @@
+[
+ {
+  "id": "m1",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.26,
+  "tom": 1.05,
+  "texto": "Vem cá, meu amor. Mamãe não vai te bater não."
+ },
+ {
+  "id": "f1",
+  "quem": "filho",
+  "voz": "pm_alex",
+  "vel": 1.38,
+  "tom": 1.0,
+  "texto": "E esse braço aí pra trás, caralho?"
+ },
+ {
+  "id": "m2",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.26,
+  "tom": 1.07,
+  "texto": "Isso? Isso é carinho, porra."
+ },
+ {
+  "id": "f2",
+  "quem": "filho",
+  "voz": "pm_alex",
+  "vel": 1.2,
+  "tom": 1.0,
+  "texto": "A senhora jura?"
+ },
+ {
+  "id": "m3",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.2,
+  "tom": 1.08,
+  "texto": "Juro pela alma da tua avó!"
+ },
+ {
+  "id": "f3",
+  "quem": "filho",
+  "voz": "pm_alex",
+  "vel": 1.26,
+  "tom": 0.98,
+  "texto": "A vó tá viva, mãe."
+ },
+ {
+  "id": "m4",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.2,
+  "tom": 0.98,
+  "texto": "Foda-se. Chega mais."
+ },
+ {
+  "id": "m5",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.5,
+  "tom": 1.08,
+  "texto": "Mais um pouquinho..."
+ },
+ {
+  "id": "m6",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.44,
+  "tom": 1.12,
+  "texto": "Toma um tapão nessa boga, caralho!"
+ },
+ {
+  "id": "m7",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.2,
+  "tom": 1.02,
+  "texto": "Isso dói mais em mim do que em você, porra."
+ },
+ {
+  "id": "f4",
+  "quem": "filho",
+  "voz": "pm_alex",
+  "vel": 1.2,
+  "tom": 0.97,
+  "texto": "Duvido, cacete."
+ }
+]
