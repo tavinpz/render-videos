@@ -1,7 +1,8 @@
 # Mãe realista (Blender/Cycles + MPFB/MakeHuman, pasta real/): renderiza os quadros em paralelo e monta o vídeo.
 # Disparo: push que mude fila-real/<id>.txt.
 #   Linha 1 = nº de partes. Linha 2 = script em real/ (ex.: build4). Linha 3 = total de quadros.
-#   Linha 4 = largura altura amostras (ex.: 720 1280 24). Linha 5 (opcional) = script de montagem em real/ (ex.: monta4).
+#   Linha 4 = largura altura amostras (ex.: 720 1280 24). Linha 5 (opcional) = script de montagem em real/ (ex.: monta4; '-' = sem montagem).
+#   Linha 6 (opcional) = passo (ex.: 6 renderiza 1 a cada 6 quadros, so para conferir; sem video).
 # Saída: ramo saida-real-<id> com <id>.mp4 (se houver montagem), quadros de conferência e tempos.
 name: render-real
 on:
@@ -10,7 +11,7 @@ on:
 jobs:
   plano:
     runs-on: ubuntu-latest
-    outputs: { id: '${{ steps.p.outputs.id }}', script: '${{ steps.p.outputs.script }}', res: '${{ steps.p.outputs.res }}', monta: '${{ steps.p.outputs.monta }}', matriz: '${{ steps.p.outputs.matriz }}' }
+    outputs: { id: '${{ steps.p.outputs.id }}', script: '${{ steps.p.outputs.script }}', res: '${{ steps.p.outputs.res }}', monta: '${{ steps.p.outputs.monta }}', passo: '${{ steps.p.outputs.passo }}', matriz: '${{ steps.p.outputs.matriz }}' }
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
@@ -18,11 +19,11 @@ jobs:
         run: |
           F=$(git diff --name-only HEAD~1 HEAD -- fila-real | grep '\.txt$' | head -1); [ -z "$F" ] && F=$(ls -t fila-real/*.txt | head -1)
           ID=$(basename "$F" .txt); N=$(sed -n 1p "$F" | tr -dc 0-9); S=$(sed -n 2p "$F" | tr -dc 'a-z0-9_'); Q=$(sed -n 3p "$F" | tr -dc 0-9)
-          RES=$(sed -n 4p "$F" | tr -dc '0-9 '); MONTA=$(sed -n 5p "$F" | tr -dc 'a-z0-9_')
+          RES=$(sed -n 4p "$F" | tr -dc '0-9 '); MONTA=$(sed -n 5p "$F" | tr -dc 'a-z0-9_'); PASSO=$(sed -n 6p "$F" | tr -dc 0-9); PASSO=${PASSO:-1}
           M=$(python3 -c "
           Q=$Q;N=$N;p=-(-Q//N);import json
           print(json.dumps([{'k':i,'ini':i*p+1,'fim':min(Q,(i+1)*p)} for i in range(N) if i*p<Q]))")
-          echo "id=$ID" >> $GITHUB_OUTPUT; echo "script=$S" >> $GITHUB_OUTPUT; echo "res=$RES" >> $GITHUB_OUTPUT; echo "monta=$MONTA" >> $GITHUB_OUTPUT; echo "matriz=$M" >> $GITHUB_OUTPUT; echo "$ID $S $Q quadros $RES"
+          echo "id=$ID" >> $GITHUB_OUTPUT; echo "script=$S" >> $GITHUB_OUTPUT; echo "res=$RES" >> $GITHUB_OUTPUT; echo "monta=$MONTA" >> $GITHUB_OUTPUT; echo "passo=$PASSO" >> $GITHUB_OUTPUT; echo "matriz=$M" >> $GITHUB_OUTPUT; echo "$ID $S $Q quadros $RES"
   render:
     needs: plano
     runs-on: ubuntu-latest
@@ -42,7 +43,7 @@ jobs:
           git init -q mpfb2 && cd mpfb2 && git fetch -q --depth 1 https://github.com/makehumancommunity/mpfb2 30c159e4632ce72a6c0c6ec9650987cf432608cc && git checkout -q FETCH_HEAD
       - name: quadros ${{ matrix.parte.ini }}-${{ matrix.parte.fim }}
         run: |
-          export MPFB_SRC=$PWD/mpfb2/src/mpfb
+          set -o pipefail; export MPFB_SRC=$PWD/mpfb2/src/mpfb STEP=${{ needs.plano.outputs.passo }}; nproc
           python3 real/${{ needs.plano.outputs.script }}.py anim ${{ needs.plano.outputs.res }} fr ${{ matrix.parte.ini }} ${{ matrix.parte.fim }} 2>&1 | grep -v -E '^(Fra:|Saved:| Time:)' | tail -80
           ls fr | wc -l
       - uses: actions/upload-artifact@v4
@@ -63,8 +64,12 @@ jobs:
           for i in 1 2 3; do command -v ffmpeg && break; (timeout 60 sudo apt-get update -qq && timeout 200 sudo apt-get install -y -qq ffmpeg > /dev/null) || sleep 5; done
           pip install -q numpy soundfile scipy pillow
           ls fr | wc -l; mkdir -p pub/conf
-          if [ -n "$MONTA" ]; then python3 real/$MONTA.py fr pub/$ID.mp4; else ffmpeg -y -loglevel error -framerate 24 -i fr/%05d.jpg -c:v libx264 -crf 16 -pix_fmt yuv420p pub/$ID.mp4; fi
-          N=$(ls fr | wc -l); for k in 0 1 2 3 4 5 6 7 8 9 10 11; do f=$(printf %05d $((1 + k * (N - 1) / 11))); [ -f fr/$f.jpg ] && cp fr/$f.jpg pub/conf/q_$f.jpg; done
+          PASSO=${{ needs.plano.outputs.passo }}
+          if [ "$PASSO" -gt 1 ]; then cp fr/*.jpg pub/conf/
+          else
+            if [ -n "$MONTA" ]; then python3 real/$MONTA.py fr pub/$ID.mp4; rm -rf pub/_tmp; else ffmpeg -y -loglevel error -framerate 24 -i fr/%05d.jpg -c:v libx264 -crf 16 -pix_fmt yuv420p pub/$ID.mp4; fi
+            N=$(ls fr | wc -l); for k in 0 1 2 3 4 5 6 7 8 9 10 11; do f=$(printf %05d $((1 + k * (N - 1) / 11))); [ -f fr/$f.jpg ] && cp fr/$f.jpg pub/conf/q_$f.jpg; done
+          fi
           ls -la pub
       - name: publicar
         run: |
