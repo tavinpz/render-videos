@@ -1,0 +1,74 @@
+# Mãe realista (Blender/Cycles + MPFB/MakeHuman, pasta real/): renderiza os quadros em paralelo e monta o vídeo.
+# Disparo: push que mude fila-real/<id>.txt.
+#   Linha 1 = nº de partes. Linha 2 = script em real/ (ex.: build4). Linha 3 = total de quadros.
+#   Linha 4 = largura altura amostras (ex.: 720 1280 24). Linha 5 (opcional) = script de montagem em real/ (ex.: monta4).
+# Saída: ramo saida-real-<id> com <id>.mp4 (se houver montagem), quadros de conferência e tempos.
+name: render-real
+on:
+  push:
+    paths: ['fila-real/*.txt']
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs: { id: '${{ steps.p.outputs.id }}', script: '${{ steps.p.outputs.script }}', res: '${{ steps.p.outputs.res }}', monta: '${{ steps.p.outputs.monta }}', matriz: '${{ steps.p.outputs.matriz }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: p
+        run: |
+          F=$(git diff --name-only HEAD~1 HEAD -- fila-real | grep '\.txt$' | head -1); [ -z "$F" ] && F=$(ls -t fila-real/*.txt | head -1)
+          ID=$(basename "$F" .txt); N=$(sed -n 1p "$F" | tr -dc 0-9); S=$(sed -n 2p "$F" | tr -dc 'a-z0-9_'); Q=$(sed -n 3p "$F" | tr -dc 0-9)
+          RES=$(sed -n 4p "$F" | tr -dc '0-9 '); MONTA=$(sed -n 5p "$F" | tr -dc 'a-z0-9_')
+          M=$(python3 -c "
+          Q=$Q;N=$N;p=-(-Q//N);import json
+          print(json.dumps([{'k':i,'ini':i*p+1,'fim':min(Q,(i+1)*p)} for i in range(N) if i*p<Q]))")
+          echo "id=$ID" >> $GITHUB_OUTPUT; echo "script=$S" >> $GITHUB_OUTPUT; echo "res=$RES" >> $GITHUB_OUTPUT; echo "monta=$MONTA" >> $GITHUB_OUTPUT; echo "matriz=$M" >> $GITHUB_OUTPUT; echo "$ID $S $Q quadros $RES"
+  render:
+    needs: plano
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: { parte: '${{ fromJson(needs.plano.outputs.matriz) }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - name: instalar
+        run: |
+          pip install -q bpy==5.3.1 numpy soundfile scipy pillow
+          for i in 1 2 3; do (sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 > /dev/null) && break || (sudo apt-get update -qq; sleep 5); done
+          git init -q mpfb2 && cd mpfb2 && git fetch -q --depth 1 https://github.com/makehumancommunity/mpfb2 30c159e4632ce72a6c0c6ec9650987cf432608cc && git checkout -q FETCH_HEAD
+      - name: quadros ${{ matrix.parte.ini }}-${{ matrix.parte.fim }}
+        run: |
+          export MPFB_SRC=$PWD/mpfb2/src/mpfb
+          python3 real/${{ needs.plano.outputs.script }}.py anim ${{ needs.plano.outputs.res }} fr ${{ matrix.parte.ini }} ${{ matrix.parte.fim }} 2>&1 | grep -v -E '^(Fra:|Saved:| Time:)' | tail -80
+          ls fr | wc -l
+      - uses: actions/upload-artifact@v4
+        with: { name: 'parte-${{ matrix.parte.k }}', path: 'fr/*.jpg', retention-days: 3 }
+  juntar:
+    needs: [plano, render]
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'parte-*', merge-multiple: true, path: fr }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - name: montar
+        run: |
+          ID=${{ needs.plano.outputs.id }}; MONTA=${{ needs.plano.outputs.monta }}
+          for i in 1 2 3; do command -v ffmpeg && break; (timeout 60 sudo apt-get update -qq && timeout 200 sudo apt-get install -y -qq ffmpeg > /dev/null) || sleep 5; done
+          pip install -q numpy soundfile scipy pillow
+          ls fr | wc -l; mkdir -p pub/conf
+          if [ -n "$MONTA" ]; then python3 real/$MONTA.py fr pub/$ID.mp4; else ffmpeg -y -loglevel error -framerate 24 -i fr/%05d.jpg -c:v libx264 -crf 16 -pix_fmt yuv420p pub/$ID.mp4; fi
+          N=$(ls fr | wc -l); for k in 0 1 2 3 4 5 6 7 8 9 10 11; do f=$(printf %05d $((1 + k * (N - 1) / 11))); [ -f fr/$f.jpg ] && cp fr/$f.jpg pub/conf/q_$f.jpg; done
+          ls -la pub
+      - name: publicar
+        run: |
+          ID=${{ needs.plano.outputs.id }}
+          cd pub && git init -q -b saida-real-$ID && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
+          git add -A && git commit -qm "real $ID ($(date -u +%FT%TZ))"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" saida-real-$ID

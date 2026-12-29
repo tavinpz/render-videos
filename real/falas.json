@@ -1,0 +1,74 @@
+[
+ {
+  "id": "m1",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.18,
+  "texto": "Vem cá, moleque!",
+  "tom": 1.06
+ },
+ {
+  "id": "f1",
+  "quem": "filho",
+  "voz": "pm_alex",
+  "vel": 1.12,
+  "texto": "Opa! Segurei.",
+  "tom": 1.0
+ },
+ {
+  "id": "m2",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.0,
+  "texto": "Você segurou o meu chinelo?",
+  "tom": 1.03
+ },
+ {
+  "id": "m3",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.2,
+  "texto": "Nove meses na barriga! Trinta horas de parto!",
+  "tom": 1.06
+ },
+ {
+  "id": "m4",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.15,
+  "texto": "Pra hoje você segurar a minha mão?!",
+  "tom": 1.07
+ },
+ {
+  "id": "m4b",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.15,
+  "texto": "Eu lavei a tua cueca até os vinte e cinco!",
+  "tom": 1.0
+ },
+ {
+  "id": "m4c",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.15,
+  "texto": "Eu vou contar tudo pro teu pai!",
+  "tom": 1.06
+ },
+ {
+  "id": "f2",
+  "quem": "filho",
+  "voz": "pm_alex",
+  "vel": 1.12,
+  "texto": "Mãe, eu tenho trinta e dois anos.",
+  "tom": 1.0
+ },
+ {
+  "id": "m5",
+  "quem": "mae",
+  "voz": "pf_dora",
+  "vel": 1.02,
+  "texto": "E eu tenho um chinelo reserva.",
+  "tom": 0.98
+ }
+]
