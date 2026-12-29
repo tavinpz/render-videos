@@ -1,0 +1,97 @@
+{
+ "info": {
+  "pt_br_arquivos": [
+   ".gitattributes",
+   "README.md",
+   "grapheme_mtl_merged_expanded_v1.json",
+   "s3gen_v3.pt",
+   "s3gen_v3.safetensors",
+   "t3_pt_br.safetensors"
+  ],
+  "modelo": "pt-br:t3_pt_br.safetensors",
+  "s3gen": "pack v3 (faltando 2, sobrando 0)"
+ },
+ "sr": 24000,
+ "falas": [
+  {
+   "i": 0,
+   "c": "td10_00",
+   "q": "n",
+   "tomada": 1,
+   "sim": 1.0,
+   "dur": 5.28,
+   "nota": 1.0,
+   "ouvido": "sexta, oito da noite. Alguém com fome procura onde jantar."
+  },
+  {
+   "i": 1,
+   "c": "td10_01",
+   "q": "n",
+   "tomada": 1,
+   "sim": 1.0,
+   "dur": 3.12,
+   "nota": 1.0,
+   "ouvido": "Abre dois restaurantes no celular."
+  },
+  {
+   "i": 2,
+   "c": "td10_02",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.944,
+   "dur": 5.24,
+   "nota": 0.944,
+   "ouvido": "O primeiro manda um PDF torto do cardápio.  Ela fecha..."
+  },
+  {
+   "i": 3,
+   "c": "td10_03",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 5.32,
+   "nota": 1.0,
+   "ouvido": "O segundo mostra o prato, o preço e um botão Reservar mesa."
+  },
+  {
+   "i": 4,
+   "c": "td10_04",
+   "q": "n",
+   "tomada": 1,
+   "sim": 0.985,
+   "dur": 3.36,
+   "nota": 0.985,
+   "ouvido": "Três toques. Mesa para dois às nove."
+  },
+  {
+   "i": 5,
+   "c": "td10_05",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.932,
+   "dur": 7.16,
+   "nota": 0.932,
+   "ouvido": "Agora, faz a conta. Uma mesa de 100 reais perdida por dia são 3 mil reais por mês."
+  },
+  {
+   "i": 6,
+   "c": "td10_06",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.0,
+   "nota": 1.0,
+   "ouvido": "A comida é a mesma. O que mudou foi o site."
+  },
+  {
+   "i": 7,
+   "c": "td10_07",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.825,
+   "dur": 5.0,
+   "nota": 0.825,
+   "ouvido": "A gente faz o seu em 48 horas. Comenta site."
+  }
+ ]
+}
