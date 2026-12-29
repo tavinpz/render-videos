@@ -1,0 +1,12 @@
+[
+ {"id": "m1", "quem": "mae", "voz": "pf_dora", "vel": 0.95, "tom": 1.04, "texto": "Vem cá, meu filho. A mamãe não vai te bater."},
+ {"id": "f1", "quem": "filho", "voz": "pm_alex", "vel": 1.08, "tom": 1.0, "texto": "E esse braço aí pra trás?"},
+ {"id": "m2", "quem": "mae", "voz": "pf_dora", "vel": 1.0, "tom": 1.06, "texto": "Isso? É carinho, meu amor."},
+ {"id": "f2", "quem": "filho", "voz": "pm_alex", "vel": 1.08, "tom": 1.0, "texto": "A senhora jura?"},
+ {"id": "m3", "quem": "mae", "voz": "pf_dora", "vel": 1.05, "tom": 1.05, "texto": "Juro pela alma da sua avó!"},
+ {"id": "f3", "quem": "filho", "voz": "pm_alex", "vel": 1.0, "tom": 1.0, "texto": "A vó tá viva, mãe."},
+ {"id": "m4", "quem": "mae", "voz": "pf_dora", "vel": 1.0, "tom": 1.0, "texto": "Detalhe. Chega mais."},
+ {"id": "m5", "quem": "mae", "voz": "pf_dora", "vel": 0.85, "tom": 1.07, "texto": "Mais um pouquinho..."},
+ {"id": "m6", "quem": "mae", "voz": "pf_dora", "vel": 0.95, "tom": 1.0, "texto": "Isso dói mais em mim do que em você."},
+ {"id": "f4", "quem": "filho", "voz": "pm_alex", "vel": 1.0, "tom": 0.97, "texto": "Duvido."}
+]
