@@ -1,0 +1,370 @@
+{
+ "falas": [
+  {
+   "c": "td02_00",
+   "q": "n",
+   "txt": "O melhor restaurante de Londres era um barracão no quintal.",
+   "ex": 0.7
+  },
+  {
+   "c": "td02_01",
+   "q": "n",
+   "txt": "Em dois mil e dezessete, um jornalista cadastrou a própria casinha num site de avaliações.",
+   "ex": 0.5
+  },
+  {
+   "c": "td02_02",
+   "q": "n",
+   "txt": "Posição inicial: dezoito mil, cento e quarenta e nove. Último lugar.",
+   "ex": 0.55
+  },
+  {
+   "c": "td02_03",
+   "q": "n",
+   "txt": "A comida das fotos? Era espuma de barbear.",
+   "ex": 0.65
+  },
+  {
+   "c": "td02_04",
+   "q": "n",
+   "txt": "Aí ele pediu pros amigos escreverem avaliações cinco estrelas.",
+   "ex": 0.5
+  },
+  {
+   "c": "td02_05",
+   "q": "n",
+   "txt": "Em quatro meses, já era o número cento e cinquenta e seis.",
+   "ex": 0.55
+  },
+  {
+   "c": "td02_06",
+   "q": "n",
+   "txt": "O telefone não parava. Gente do mundo inteiro implorando por uma mesa.",
+   "ex": 0.6
+  },
+  {
+   "c": "td02_07",
+   "q": "n",
+   "txt": "Sete meses depois: número um de Londres. Sem nunca ter servido um prato.",
+   "ex": 0.7
+  },
+  {
+   "c": "td02_08",
+   "q": "n",
+   "txt": "Agora pensa. Se um barracão vazio chegou no topo só com perfil e avaliação,",
+   "ex": 0.55
+  },
+  {
+   "c": "td02_09",
+   "q": "n",
+   "txt": "onde tá o seu negócio, que é de verdade, quando o cliente procura no Google?",
+   "ex": 0.6
+  },
+  {
+   "c": "td02_10",
+   "q": "n",
+   "txt": "A gente monta o seu Perfil do Google, e faz os seus clientes de verdade te avaliarem no automático.",
+   "ex": 0.5
+  },
+  {
+   "c": "td02_11",
+   "q": "n",
+   "txt": "Comenta Google, que eu te mostro como.",
+   "ex": 0.6
+  },
+  {
+   "c": "td03_00",
+   "q": "n",
+   "txt": "O logo mais famoso do mundo custou trinta e cinco dólares.",
+   "ex": 0.7
+  },
+  {
+   "c": "td03_01",
+   "q": "n",
+   "txt": "Mil novecentos e setenta e um. Uma estudante de design precisava de uma grana extra.",
+   "ex": 0.5
+  },
+  {
+   "c": "td03_02",
+   "q": "n",
+   "txt": "Um professor de contabilidade pediu pra ela desenhar a marca de um tênis novo.",
+   "ex": 0.5
+  },
+  {
+   "c": "td03_03",
+   "q": "n",
+   "txt": "Ela cobrou dois dólares por hora. Dezessete horas e meia de trabalho.",
+   "ex": 0.5
+  },
+  {
+   "c": "td03_04",
+   "q": "n",
+   "txt": "Quando viu o desenho, ele disse: não amei. Mas vou me acostumar.",
+   "ex": 0.65
+  },
+  {
+   "c": "td03_05",
+   "q": "n",
+   "txt": "O nome dele era Fil Naite. E o tênis, era da Naique.",
+   "ex": 0.65
+  },
+  {
+   "c": "td03_06",
+   "q": "n",
+   "txt": "Doze anos depois, chamaram ela pra um almoço surpresa.",
+   "ex": 0.5
+  },
+  {
+   "c": "td03_07",
+   "q": "n",
+   "txt": "Ela ganhou um anel de ouro com diamante, e quinhentas ações da empresa.",
+   "ex": 0.6
+  },
+  {
+   "c": "td03_08",
+   "q": "n",
+   "txt": "Só que o segredo nunca foi o desenho.",
+   "ex": 0.6
+  },
+  {
+   "c": "td03_09",
+   "q": "n",
+   "txt": "Foi usar a mesma marca, do mesmo jeito, em tudo, por cinquenta anos.",
+   "ex": 0.55
+  },
+  {
+   "c": "td03_10",
+   "q": "n",
+   "txt": "É isso que a gente entrega: logo, cores, letras, e um guia pra tudo sair com a mesma cara.",
+   "ex": 0.5
+  },
+  {
+   "c": "td03_11",
+   "q": "n",
+   "txt": "Comenta marca, que eu te mostro.",
+   "ex": 0.6
+  },
+  {
+   "c": "td04_00",
+   "q": "n",
+   "txt": "Um vídeo de quatro mil e quinhentos dólares rendeu um bilhão.",
+   "ex": 0.7
+  },
+  {
+   "c": "td04_01",
+   "q": "n",
+   "txt": "Dois mil e doze. Um cara vendia lâmina de barbear pela internet, por um dólar por mês.",
+   "ex": 0.5
+  },
+  {
+   "c": "td04_02",
+   "q": "n",
+   "txt": "Do outro lado, uma gigante que dominava o mercado há mais de cem anos.",
+   "ex": 0.55
+  },
+  {
+   "c": "td04_03",
+   "q": "n",
+   "txt": "Ele não tinha verba pra anúncio. Então gravou um vídeo. Num dia só, dentro do galpão.",
+   "ex": 0.5
+  },
+  {
+   "c": "td04_04",
+   "q": "n",
+   "txt": "Custo total: quatro mil e quinhentos dólares.",
+   "ex": 0.55
+  },
+  {
+   "c": "td04_05",
+   "q": "n",
+   "txt": "Ele postou. E em uma hora, o site caiu de tanto acesso.",
+   "ex": 0.65
+  },
+  {
+   "c": "td04_06",
+   "q": "n",
+   "txt": "Em quarenta e oito horas: doze mil pedidos.",
+   "ex": 0.65
+  },
+  {
+   "c": "td04_07",
+   "q": "n",
+   "txt": "Quatro anos depois, a empresa foi vendida por um bilhão de dólares.",
+   "ex": 0.6
+  },
+  {
+   "c": "td04_08",
+   "q": "n",
+   "txt": "Ele não tinha o melhor produto. Tinha o melhor vídeo.",
+   "ex": 0.65
+  },
+  {
+   "c": "td04_09",
+   "q": "n",
+   "txt": "E o seu negócio? Tá aparecendo, ou tá só postando?",
+   "ex": 0.6
+  },
+  {
+   "c": "td04_10",
+   "q": "n",
+   "txt": "A gente cria os vídeos que fazem o cliente parar, e chamar você.",
+   "ex": 0.5
+  },
+  {
+   "c": "td04_11",
+   "q": "n",
+   "txt": "Comenta vídeo, que eu te mostro.",
+   "ex": 0.6
+  },
+  {
+   "c": "td05_00",
+   "q": "n",
+   "txt": "Esse cara conseguiu o emprego dos sonhos gastando seis dólares.",
+   "ex": 0.7
+  },
+  {
+   "c": "td05_01",
+   "q": "n",
+   "txt": "Ele era redator, e queria trabalhar com cinco diretores de criação de Nova York.",
+   "ex": 0.5
+  },
+  {
+   "c": "td05_02",
+   "q": "n",
+   "txt": "Mandar currículo? Todo mundo manda.",
+   "ex": 0.6
+  },
+  {
+   "c": "td05_03",
+   "q": "n",
+   "txt": "Aí ele pensou: todo chefe pesquisa o próprio nome no Google.",
+   "ex": 0.55
+  },
+  {
+   "c": "td05_04",
+   "q": "n",
+   "txt": "Então comprou um anúncio pro nome de cada um.",
+   "ex": 0.55
+  },
+  {
+   "c": "td05_05",
+   "q": "n",
+   "txt": "Quando o diretor se pesquisava, o primeiro resultado dizia: se pesquisar é divertido. Me contratar também.",
+   "ex": 0.6
+  },
+  {
+   "c": "td05_06",
+   "q": "n",
+   "txt": "Ninguém mais anunciava ali. Cada clique custou quinze centavos.",
+   "ex": 0.5
+  },
+  {
+   "c": "td05_07",
+   "q": "n",
+   "txt": "Resultado: quatro entrevistas, duas propostas, e um emprego.",
+   "ex": 0.65
+  },
+  {
+   "c": "td05_08",
+   "q": "n",
+   "txt": "Ele não gritou pra todo mundo. Apareceu pra pessoa certa, na hora certa.",
+   "ex": 0.6
+  },
+  {
+   "c": "td05_09",
+   "q": "n",
+   "txt": "É isso que o Google Éds faz pelo seu negócio: te coloca na frente de quem já tá procurando.",
+   "ex": 0.5
+  },
+  {
+   "c": "td05_10",
+   "q": "n",
+   "txt": "A gente monta e cuida dos seus anúncios.",
+   "ex": 0.5
+  },
+  {
+   "c": "td05_11",
+   "q": "n",
+   "txt": "Comenta anúncio, que eu te mostro.",
+   "ex": 0.6
+  },
+  {
+   "c": "td06_00",
+   "q": "n",
+   "txt": "Essa empresa faturava duzentos dólares por semana. Uma câmera alugada mudou tudo.",
+   "ex": 0.7
+  },
+  {
+   "c": "td06_01",
+   "q": "n",
+   "txt": "Dois mil e nove. Três sócios, um site de aluguel de quartos, e quase nenhuma reserva.",
+   "ex": 0.5
+  },
+  {
+   "c": "td06_02",
+   "q": "n",
+   "txt": "Eles olharam os anúncios de Nova York, e acharam o problema.",
+   "ex": 0.5
+  },
+  {
+   "c": "td06_03",
+   "q": "n",
+   "txt": "As fotos eram horríveis. Tiradas de celular, escuras e tortas.",
+   "ex": 0.65
+  },
+  {
+   "c": "td06_04",
+   "q": "n",
+   "txt": "Ninguém reserva o que não consegue ver.",
+   "ex": 0.6
+  },
+  {
+   "c": "td06_05",
+   "q": "n",
+   "txt": "A solução não tinha nada de tecnologia. Pegaram um avião, alugaram uma câmera,",
+   "ex": 0.5
+  },
+  {
+   "c": "td06_06",
+   "q": "n",
+   "txt": "e bateram de porta em porta, fotografando cada quarto.",
+   "ex": 0.5
+  },
+  {
+   "c": "td06_07",
+   "q": "n",
+   "txt": "Uma semana depois, o faturamento dobrou.",
+   "ex": 0.65
+  },
+  {
+   "c": "td06_08",
+   "q": "n",
+   "txt": "Hoje você conhece essa empresa. O nome dela é Érbi en bi.",
+   "ex": 0.65
+  },
+  {
+   "c": "td06_09",
+   "q": "n",
+   "txt": "O quarto era o mesmo. O preço era o mesmo. Só mudou a imagem.",
+   "ex": 0.6
+  },
+  {
+   "c": "td06_10",
+   "q": "n",
+   "txt": "Com o seu negócio é igual: o cliente decide pelo que vê.",
+   "ex": 0.55
+  },
+  {
+   "c": "td06_11",
+   "q": "n",
+   "txt": "A gente cuida do seu visual: site, fotos e posts, com cara de marca grande.",
+   "ex": 0.5
+  },
+  {
+   "c": "td06_12",
+   "q": "n",
+   "txt": "Comenta visual, que eu te mostro.",
+   "ex": 0.6
+  }
+ ]
+}
