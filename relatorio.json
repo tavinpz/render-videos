@@ -1,0 +1,117 @@
+{
+ "info": {
+  "pt_br_arquivos": [
+   ".gitattributes",
+   "README.md",
+   "grapheme_mtl_merged_expanded_v1.json",
+   "s3gen_v3.pt",
+   "s3gen_v3.safetensors",
+   "t3_pt_br.safetensors"
+  ],
+  "modelo": "pt-br:t3_pt_br.safetensors",
+  "s3gen": "pack v3 (faltando 2, sobrando 0)"
+ },
+ "sr": 24000,
+ "falas": [
+  {
+   "i": 0,
+   "c": "td11_00",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.76,
+   "nota": 1.0,
+   "ouvido": "Uma das garrafas mais famosas do mundo nasceu de um erro."
+  },
+  {
+   "i": 1,
+   "c": "td11_01",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.847,
+   "dur": 7.8,
+   "nota": 0.847,
+   "ouvido": "1915. Um refrigerante era tão copiado que ninguém sabia mais qual era o original."
+  },
+  {
+   "i": 2,
+   "c": "td11_02",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.976,
+   "dur": 4.76,
+   "nota": 0.976,
+   "ouvido": "Aí a empresa lançou um desafio maluco para as fábricas de vidro."
+  },
+  {
+   "i": 3,
+   "c": "td11_03",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.977,
+   "dur": 5.36,
+   "nota": 0.977,
+   "ouvido": "uma garrafa que desce para reconhecer no escuro ou quebrada no chão."
+  },
+  {
+   "i": 4,
+   "c": "td11_04",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.723,
+   "dur": 2.64,
+   "nota": 0.723,
+   "ouvido": "o prêmio 500 dólares."
+  },
+  {
+   "i": 5,
+   "c": "td11_05",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.983,
+   "dur": 7.08,
+   "nota": 0.983,
+   "ouvido": "Numa fábrica de Indiana, dois funcionários correram para a biblioteca atrás dos ingredientes."
+  },
+  {
+   "i": 6,
+   "c": "td11_06",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 8.24,
+   "nota": 1.0,
+   "ouvido": "E aqui fica engraçado.  Eles acharam o desenho de um cacau e pensaram que era ingrediente.  Não era."
+  },
+  {
+   "i": 7,
+   "c": "td11_07",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 4.12,
+   "nota": 1.0,
+   "ouvido": "mas a garrafa com gomos de cacau ganhou o concurso."
+  },
+  {
+   "i": 8,
+   "c": "td11_08",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.987,
+   "dur": 8.48,
+   "nota": 0.987,
+   "ouvido": "E deu tão certo que repara, eu não falei o nome, não mostrei o logo e você sabe exatamente de que marca eu estou falando."
+  },
+  {
+   "i": 9,
+   "c": "td11_09",
+   "q": "n",
+   "tomada": 1,
+   "sim": 1.0,
+   "dur": 5.24,
+   "nota": 1.0,
+   "ouvido": "Isso é identidade visual. A gente cria a sua comenta marca."
+  }
+ ]
+}
