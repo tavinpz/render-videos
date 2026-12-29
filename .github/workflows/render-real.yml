@@ -1,9 +1,11 @@
 # Mãe realista (Blender/Cycles + MPFB/MakeHuman, pasta real/): renderiza os quadros em paralelo e monta o vídeo.
 # Disparo: push que mude fila-real/<id>.txt.
-#   Linha 1 = nº de partes. Linha 2 = script em real/ (ex.: build4). Linha 3 = total de quadros.
-#   Linha 4 = largura altura amostras (ex.: 720 1280 24). Linha 5 (opcional) = script de montagem em real/ (ex.: monta4; '-' = sem montagem).
-#   Linha 6 (opcional) = passo (ex.: 6 renderiza 1 a cada 6 quadros, so para conferir; sem video).
-# Saída: ramo saida-real-<id> com <id>.mp4 (se houver montagem), quadros de conferência e tempos.
+#   Linha 1 = nº de partes (a conta roda 20 ao mesmo tempo). Linha 2 = script em real/ (ex.: build6). Linha 3 = total de quadros.
+#   Linha 4 = largura altura amostras (ex.: 576 1024 12). Linha 5 (opcional) = script de montagem em real/ (ex.: monta6; '-' = sem montagem).
+#   Linha 6 (opcional) = passo (ex.: 6 renderiza 1 a cada 6 quadros, só para conferir; sem vídeo).
+# Os quadros são distribuídos intercalados (quadro 1 na parte 0, 2 na parte 1, ...), para todas as partes levarem o mesmo tempo.
+# Se alguma parte falhar ou travar, o "juntar" renderiza os quadros que faltaram antes de montar.
+# Saída: ramo saida-real-<id> com <id>.mp4 (se houver montagem) e quadros de conferência.
 name: render-real
 on:
   push:
@@ -11,60 +13,79 @@ on:
 jobs:
   plano:
     runs-on: ubuntu-latest
-    outputs: { id: '${{ steps.p.outputs.id }}', script: '${{ steps.p.outputs.script }}', res: '${{ steps.p.outputs.res }}', monta: '${{ steps.p.outputs.monta }}', passo: '${{ steps.p.outputs.passo }}', matriz: '${{ steps.p.outputs.matriz }}' }
+    timeout-minutes: 5
+    outputs: { id: '${{ steps.p.outputs.id }}', script: '${{ steps.p.outputs.script }}', res: '${{ steps.p.outputs.res }}', monta: '${{ steps.p.outputs.monta }}', passo: '${{ steps.p.outputs.passo }}', q: '${{ steps.p.outputs.q }}', matriz: '${{ steps.p.outputs.matriz }}' }
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 2 }
+        timeout-minutes: 2
+        with: { fetch-depth: 2, sparse-checkout: 'fila-real' }
       - id: p
         run: |
           F=$(git diff --name-only HEAD~1 HEAD -- fila-real | grep '\.txt$' | head -1); [ -z "$F" ] && F=$(ls -t fila-real/*.txt | head -1)
           ID=$(basename "$F" .txt); N=$(sed -n 1p "$F" | tr -dc 0-9); S=$(sed -n 2p "$F" | tr -dc 'a-z0-9_'); Q=$(sed -n 3p "$F" | tr -dc 0-9)
           RES=$(sed -n 4p "$F" | tr -dc '0-9 '); MONTA=$(sed -n 5p "$F" | tr -dc 'a-z0-9_'); PASSO=$(sed -n 6p "$F" | tr -dc 0-9); PASSO=${PASSO:-1}
           M=$(python3 -c "
-          Q=$Q;N=$N;p=-(-Q//N);import json
-          print(json.dumps([{'k':i,'ini':i*p+1,'fim':min(Q,(i+1)*p)} for i in range(N) if i*p<Q]))")
-          echo "id=$ID" >> $GITHUB_OUTPUT; echo "script=$S" >> $GITHUB_OUTPUT; echo "res=$RES" >> $GITHUB_OUTPUT; echo "monta=$MONTA" >> $GITHUB_OUTPUT; echo "passo=$PASSO" >> $GITHUB_OUTPUT; echo "matriz=$M" >> $GITHUB_OUTPUT; echo "$ID $S $Q quadros $RES"
+          import json; L = list(range(1, $Q + 1, $PASSO)); N = $N
+          print(json.dumps([{'k': i, 'lista': ','.join(map(str, L[i::N]))} for i in range(N) if L[i::N]]))")
+          echo "id=$ID" >> $GITHUB_OUTPUT; echo "script=$S" >> $GITHUB_OUTPUT; echo "res=$RES" >> $GITHUB_OUTPUT; echo "monta=$MONTA" >> $GITHUB_OUTPUT; echo "passo=$PASSO" >> $GITHUB_OUTPUT; echo "q=$Q" >> $GITHUB_OUTPUT; echo "matriz=$M" >> $GITHUB_OUTPUT; echo "$ID $S $Q quadros $RES passo $PASSO"
   render:
     needs: plano
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 25
     strategy:
       fail-fast: false
-      max-parallel: 40
+      max-parallel: 20
       matrix: { parte: '${{ fromJson(needs.plano.outputs.matriz) }}' }
     steps:
       - uses: actions/checkout@v4
+        timeout-minutes: 2
+        with: { sparse-checkout: 'real' }
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
       - name: instalar
+        timeout-minutes: 6
         run: |
           pip install -q bpy==5.3.1 numpy soundfile scipy pillow
           for i in 1 2 3; do (sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 > /dev/null) && break || (sudo apt-get update -qq; sleep 5); done
           git init -q mpfb2 && cd mpfb2 && git fetch -q --depth 1 https://github.com/makehumancommunity/mpfb2 30c159e4632ce72a6c0c6ec9650987cf432608cc && git checkout -q FETCH_HEAD
-      - name: quadros ${{ matrix.parte.ini }}-${{ matrix.parte.fim }}
+      - name: quadros da parte ${{ matrix.parte.k }}
         run: |
-          set -o pipefail; export MPFB_SRC=$PWD/mpfb2/src/mpfb STEP=${{ needs.plano.outputs.passo }}; nproc
-          python3 real/${{ needs.plano.outputs.script }}.py anim ${{ needs.plano.outputs.res }} fr ${{ matrix.parte.ini }} ${{ matrix.parte.fim }} 2>&1 | grep -v -E '^(Fra:|Saved:| Time:)' | tail -80
+          set -o pipefail; export MPFB_SRC=$PWD/mpfb2/src/mpfb; nproc
+          python3 real/${{ needs.plano.outputs.script }}.py poses ${{ needs.plano.outputs.res }} fr ${{ matrix.parte.lista }} 2>&1 | grep -v -E '^(Fra:|Saved:| Time:)' | tail -60
           ls fr | wc -l
       - uses: actions/upload-artifact@v4
         with: { name: 'parte-${{ matrix.parte.k }}', path: 'fr/*.jpg', retention-days: 3 }
   juntar:
     needs: [plano, render]
+    if: ${{ always() && needs.plano.result == 'success' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     permissions: { contents: write }
     steps:
       - uses: actions/checkout@v4
+        timeout-minutes: 2
+        with: { sparse-checkout: 'real' }
       - uses: actions/download-artifact@v4
+        continue-on-error: true
         with: { pattern: 'parte-*', merge-multiple: true, path: fr }
       - uses: actions/setup-python@v5
         with: { python-version: '3.13' }
+      - name: completar quadros que faltaram
+        run: |
+          mkdir -p fr; pip install -q numpy soundfile scipy pillow
+          FALTA=$(python3 -c "import os; print(','.join(str(f) for f in range(1, ${{ needs.plano.outputs.q }} + 1, ${{ needs.plano.outputs.passo }}) if not os.path.exists(f'fr/{f:05d}.jpg')))")
+          if [ -n "$FALTA" ]; then
+            echo "faltaram: $FALTA"; pip install -q bpy==5.3.1
+            for i in 1 2 3; do (sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 > /dev/null) && break || (sudo apt-get update -qq; sleep 5); done
+            git init -q mpfb2 && (cd mpfb2 && git fetch -q --depth 1 https://github.com/makehumancommunity/mpfb2 30c159e4632ce72a6c0c6ec9650987cf432608cc && git checkout -q FETCH_HEAD)
+            MPFB_SRC=$PWD/mpfb2/src/mpfb python3 real/${{ needs.plano.outputs.script }}.py poses ${{ needs.plano.outputs.res }} fr $FALTA 2>&1 | grep -E '^(quadro|Traceback|[A-Za-z]*Error)' | tail -40
+          fi
+          ls fr | wc -l
       - name: montar
         run: |
-          ID=${{ needs.plano.outputs.id }}; MONTA=${{ needs.plano.outputs.monta }}
+          ID=${{ needs.plano.outputs.id }}; MONTA=${{ needs.plano.outputs.monta }}; PASSO=${{ needs.plano.outputs.passo }}
           for i in 1 2 3; do command -v ffmpeg && break; (timeout 60 sudo apt-get update -qq && timeout 200 sudo apt-get install -y -qq ffmpeg > /dev/null) || sleep 5; done
-          pip install -q numpy soundfile scipy pillow
-          ls fr | wc -l; mkdir -p pub/conf
-          PASSO=${{ needs.plano.outputs.passo }}
+          mkdir -p pub/conf
           if [ "$PASSO" -gt 1 ]; then cp fr/*.jpg pub/conf/
           else
             if [ -n "$MONTA" ]; then python3 real/$MONTA.py fr pub/$ID.mp4; rm -rf pub/_tmp; else ffmpeg -y -loglevel error -framerate 24 -i fr/%05d.jpg -c:v libx264 -crf 16 -pix_fmt yuv420p pub/$ID.mp4; fi
