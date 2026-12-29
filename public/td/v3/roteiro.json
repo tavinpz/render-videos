@@ -1,0 +1,64 @@
+{
+ "falas": [
+  {
+   "c": "td11_00",
+   "q": "n",
+   "txt": "Uma das garrafas mais famosas do mundo nasceu de um erro.",
+   "ex": 0.65
+  },
+  {
+   "c": "td11_01",
+   "q": "n",
+   "txt": "Mil novecentos e quinze. Um refrigerante era tão copiado, que ninguém sabia mais qual era o original.",
+   "ex": 0.55
+  },
+  {
+   "c": "td11_02",
+   "q": "n",
+   "txt": "Aí a empresa lançou um desafio maluco pras fábricas de vidro.",
+   "ex": 0.6
+  },
+  {
+   "c": "td11_03",
+   "q": "n",
+   "txt": "Uma garrafa que desse pra reconhecer no escuro. Ou quebrada no chão.",
+   "ex": 0.6
+  },
+  {
+   "c": "td11_04",
+   "q": "n",
+   "txt": "O prêmio: quinhentos dólares.",
+   "ex": 0.55
+  },
+  {
+   "c": "td11_05",
+   "q": "n",
+   "txt": "Numa fábrica de Indiana, dois funcionários correram pra biblioteca, atrás dos ingredientes.",
+   "ex": 0.55
+  },
+  {
+   "c": "td11_06",
+   "q": "n",
+   "txt": "E aqui fica engraçado. Eles acharam o desenho de um cacau, e pensaram que era ingrediente. Não era.",
+   "ex": 0.65
+  },
+  {
+   "c": "td11_07",
+   "q": "n",
+   "txt": "Mas a garrafa com gomos de cacau ganhou o concurso.",
+   "ex": 0.6
+  },
+  {
+   "c": "td11_08",
+   "q": "n",
+   "txt": "E deu tão certo, que repara: eu não falei o nome. Não mostrei o logo. E você sabe exatamente de que marca eu tô falando.",
+   "ex": 0.65
+  },
+  {
+   "c": "td11_09",
+   "q": "n",
+   "txt": "Isso é identidade visual. A gente cria a sua. Comenta: marca.",
+   "ex": 0.55
+  }
+ ]
+}
