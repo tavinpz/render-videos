@@ -1,0 +1,45 @@
+{
+ "k": 1,
+ "tipo": "custom",
+ "nome": "uncle_fu",
+ "instrucao": "Speak as an elderly man in his sixties with a very deep, low, slightly gravelly voice. Slow, calm and weighty motivational narration, with confident pauses.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 4.16,
+   "seg": 26
+  },
+  {
+   "i": 1,
+   "dur": 6.96,
+   "seg": 44
+  },
+  {
+   "i": 2,
+   "dur": 13.12,
+   "seg": 81
+  },
+  {
+   "i": 3,
+   "dur": 3.92,
+   "seg": 25
+  },
+  {
+   "i": 4,
+   "dur": 5.68,
+   "seg": 35
+  }
+ ],
+ "speaker": "uncle_fu",
+ "speakers": [
+  "aiden",
+  "dylan",
+  "eric",
+  "ono_anna",
+  "ryan",
+  "serena",
+  "sohee",
+  "uncle_fu",
+  "vivian"
+ ]
+}
