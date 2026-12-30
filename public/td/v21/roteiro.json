@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td30_00",
+   "q": "n",
+   "txt": "Por que seu negócio parece amador, mesmo com produto bom?",
+   "ex": 0.6
+  },
+  {
+   "c": "td30_01",
+   "q": "n",
+   "txt": "Porque cada lugar tem uma cara. Uma logo no Instagram, outra na fachada, uma cor em cada post, e uma letra diferente no cartão.",
+   "ex": 0.6
+  },
+  {
+   "c": "td30_02",
+   "q": "n",
+   "txt": "Quem parece bagunçado, parece arriscado.",
+   "ex": 0.6
+  },
+  {
+   "c": "td30_03",
+   "q": "n",
+   "txt": "Agora olha o mesmo negócio com uma identidade só. Mesma logo, mesmas cores, mesma letra, no perfil, na embalagem e no site.",
+   "ex": 0.6
+  },
+  {
+   "c": "td30_04",
+   "q": "n",
+   "txt": "O cliente bate o olho, e reconhece na hora.",
+   "ex": 0.6
+  },
+  {
+   "c": "td30_05",
+   "q": "n",
+   "txt": "Mesmo produto, mesmo preço. Só que agora parece marca, e marca cobra mais.",
+   "ex": 0.6
+  },
+  {
+   "c": "td30_06",
+   "q": "n",
+   "txt": "Quer uma identidade assim? Clica no link da bio. Ou comenta aqui, que a gente te chama.",
+   "ex": 0.6
+  }
+ ]
+}

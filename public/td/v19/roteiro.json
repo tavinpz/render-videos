@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td28_00",
+   "q": "n",
+   "txt": "Por que o cliente compra de você uma vez, e nunca mais volta?",
+   "ex": 0.6
+  },
+  {
+   "c": "td28_01",
+   "q": "n",
+   "txt": "Não é porque ele não gostou. É porque ele esqueceu. Você entregou, agradeceu, e nunca mais falou com ele.",
+   "ex": 0.6
+  },
+  {
+   "c": "td28_02",
+   "q": "n",
+   "txt": "Cliente esquecido compra do primeiro que aparecer.",
+   "ex": 0.6
+  },
+  {
+   "c": "td28_03",
+   "q": "n",
+   "txt": "Agora olha o mesmo cliente bem cuidado. Uma semana depois, chega uma mensagem perguntando se deu tudo certo. No mês seguinte, um aviso de novidade, com o nome dele.",
+   "ex": 0.6
+  },
+  {
+   "c": "td28_04",
+   "q": "n",
+   "txt": "Ele lembra de você, responde, e pede de novo.",
+   "ex": 0.6
+  },
+  {
+   "c": "td28_05",
+   "q": "n",
+   "txt": "Mesmo cliente, mesmo produto. Só que agora ele volta, sem você gastar com anúncio.",
+   "ex": 0.6
+  },
+  {
+   "c": "td28_06",
+   "q": "n",
+   "txt": "Quer montar isso no seu negócio? Clica no link da bio. Ou comenta aqui, que a gente te chama.",
+   "ex": 0.6
+  }
+ ]
+}

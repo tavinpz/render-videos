@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td29_00",
+   "q": "n",
+   "txt": "Por que seu cardápio em PDF tá fazendo você perder pedido?",
+   "ex": 0.6
+  },
+  {
+   "c": "td29_01",
+   "q": "n",
+   "txt": "Porque o cliente tem que baixar o arquivo, dar zoom, arrastar pro lado, voltar pro WhatsApp e digitar tudo. Com fome, ninguém tem essa paciência.",
+   "ex": 0.6
+  },
+  {
+   "c": "td29_02",
+   "q": "n",
+   "txt": "Quanto mais difícil pedir, menos gente pede.",
+   "ex": 0.6
+  },
+  {
+   "c": "td29_03",
+   "q": "n",
+   "txt": "Agora olha o mesmo cardápio arrumado. Abre na hora, com foto e preço. Ele toca no que quer, e o pedido já chega pronto no seu WhatsApp.",
+   "ex": 0.6
+  },
+  {
+   "c": "td29_04",
+   "q": "n",
+   "txt": "Sem baixar nada, sem digitar nada.",
+   "ex": 0.6
+  },
+  {
+   "c": "td29_05",
+   "q": "n",
+   "txt": "Mesma comida, mesmo preço. Só que agora pedir leva menos de um minuto.",
+   "ex": 0.6
+  },
+  {
+   "c": "td29_06",
+   "q": "n",
+   "txt": "Quer um cardápio assim? Clica no link da bio. Ou comenta aqui, que a gente te chama.",
+   "ex": 0.6
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td27_00",
+   "q": "n",
+   "txt": "Por que você impulsiona o post, ganha um monte de curtida, e não vende nada?",
+   "ex": 0.6
+  },
+  {
+   "c": "td27_01",
+   "q": "n",
+   "txt": "Porque o botão de impulsionar manda seu post pra quem gosta de curtir. Não pra quem quer comprar. E quem clica, cai no seu perfil, sem saber o que fazer.",
+   "ex": 0.6
+  },
+  {
+   "c": "td27_02",
+   "q": "n",
+   "txt": "Curtida não paga boleto.",
+   "ex": 0.6
+  },
+  {
+   "c": "td27_03",
+   "q": "n",
+   "txt": "Agora olha o mesmo dinheiro bem usado. O anúncio aparece pra quem tá procurando, e o botão leva direto pro seu WhatsApp, já com a mensagem pronta.",
+   "ex": 0.6
+  },
+  {
+   "c": "td27_04",
+   "q": "n",
+   "txt": "A pessoa clica, e já chega perguntando o preço.",
+   "ex": 0.6
+  },
+  {
+   "c": "td27_05",
+   "q": "n",
+   "txt": "Mesmo valor, mesmo post. Só que agora ele traz conversa, não só coraçãozinho.",
+   "ex": 0.6
+  },
+  {
+   "c": "td27_06",
+   "q": "n",
+   "txt": "Quer um anúncio assim? Clica no link da bio. Ou comenta aqui, que a gente te chama.",
+   "ex": 0.6
+  }
+ ]
+}
