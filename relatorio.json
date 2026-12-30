@@ -1,0 +1,45 @@
+{
+ "k": 2,
+ "tipo": "custom",
+ "nome": "aiden",
+ "instrucao": "Speak as an elderly man in his sixties with a very deep, low, slightly gravelly voice. Slow, calm and weighty motivational narration, with confident pauses.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 4.4,
+   "seg": 43
+  },
+  {
+   "i": 1,
+   "dur": 6.72,
+   "seg": 64
+  },
+  {
+   "i": 2,
+   "dur": 14.48,
+   "seg": 140
+  },
+  {
+   "i": 3,
+   "dur": 3.6,
+   "seg": 34
+  },
+  {
+   "i": 4,
+   "dur": 4.48,
+   "seg": 42
+  }
+ ],
+ "speaker": "aiden",
+ "speakers": [
+  "aiden",
+  "dylan",
+  "eric",
+  "ono_anna",
+  "ryan",
+  "serena",
+  "sohee",
+  "uncle_fu",
+  "vivian"
+ ]
+}
