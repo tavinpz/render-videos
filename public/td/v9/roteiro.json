@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td18_00",
+   "q": "n",
+   "txt": "Por que o cliente passa pelo seu perfil, e não lembra de você?",
+   "ex": 0.6
+  },
+  {
+   "c": "td18_01",
+   "q": "n",
+   "txt": "Porque cada post parece de uma loja diferente. Uma cor aqui, outra letra ali, e o logo esticado.",
+   "ex": 0.6
+  },
+  {
+   "c": "td18_02",
+   "q": "n",
+   "txt": "Ele não achou feio. Ele só não guardou.",
+   "ex": 0.6
+  },
+  {
+   "c": "td18_03",
+   "q": "n",
+   "txt": "Agora olha o mesmo perfil com identidade. Uma cor, uma letra, um jeito só.",
+   "ex": 0.6
+  },
+  {
+   "c": "td18_04",
+   "q": "n",
+   "txt": "Ele bate o olho e já sabe que é você. No post, na sacola, na fachada.",
+   "ex": 0.6
+  },
+  {
+   "c": "td18_05",
+   "q": "n",
+   "txt": "E marca que fica na cabeça, vende de novo.",
+   "ex": 0.6
+  },
+  {
+   "c": "td18_06",
+   "q": "n",
+   "txt": "Quer a sua marca assim? Comenta marca, que eu te mostro como fica.",
+   "ex": 0.6
+  }
+ ]
+}
