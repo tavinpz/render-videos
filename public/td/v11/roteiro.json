@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td20_00",
+   "q": "n",
+   "txt": "Por que o seu anúncio gasta todo dia, e o telefone não toca?",
+   "ex": 0.6
+  },
+  {
+   "c": "td20_01",
+   "q": "n",
+   "txt": "Porque ele aparece pra quem não quer comprar. Alguém procura receita de bolo, e o seu anúncio de confeitaria paga o clique.",
+   "ex": 0.6
+  },
+  {
+   "c": "td20_02",
+   "q": "n",
+   "txt": "E quem clica certo cai na página inicial, e precisa caçar o botão.",
+   "ex": 0.6
+  },
+  {
+   "c": "td20_03",
+   "q": "n",
+   "txt": "Dinheiro saindo. Pedido, nenhum.",
+   "ex": 0.6
+  },
+  {
+   "c": "td20_04",
+   "q": "n",
+   "txt": "Agora olha o mesmo anúncio arrumado. Só aparece pra quem quer encomendar. E o clique cai direto no pedido.",
+   "ex": 0.6
+  },
+  {
+   "c": "td20_05",
+   "q": "n",
+   "txt": "Mesma verba. Só que agora ela vira cliente.",
+   "ex": 0.6
+  },
+  {
+   "c": "td20_06",
+   "q": "n",
+   "txt": "Quer o seu anúncio assim? Clica no link da bio. Ou comenta aqui, que a gente te chama.",
+   "ex": 0.6
+  }
+ ]
+}
