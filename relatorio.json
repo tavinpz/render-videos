@@ -1,0 +1,45 @@
+{
+ "modelo": "Qwen3-TTS-12Hz-1.7B",
+ "voz": {
+  "tipo": "custom",
+  "speaker": "ryan",
+  "instruct": "Narrador brasileiro de vídeo curto. Fala rápida, dinâmica e empolgada, bem natural, sem pausas longas."
+ },
+ "falas": [
+  {
+   "i": 0,
+   "dur": 5.92,
+   "seg": 35
+  },
+  {
+   "i": 1,
+   "dur": 8.0,
+   "seg": 48
+  },
+  {
+   "i": 2,
+   "dur": 2.96,
+   "seg": 18
+  },
+  {
+   "i": 3,
+   "dur": 13.92,
+   "seg": 84
+  },
+  {
+   "i": 4,
+   "dur": 4.0,
+   "seg": 24
+  },
+  {
+   "i": 5,
+   "dur": 6.32,
+   "seg": 38
+  },
+  {
+   "i": 6,
+   "dur": 6.72,
+   "seg": 40
+  }
+ ]
+}
