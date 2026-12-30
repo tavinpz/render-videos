@@ -1,0 +1,33 @@
+{
+ "k": 4,
+ "tipo": "design",
+ "nome": "velho grave EN",
+ "instrucao": "Elderly Brazilian man, 65 years old. Bass voice, very low pitch, deep, warm and slightly husky. Slow, calm, wise motivational-speech narrator with dramatic pauses. Brazilian Portuguese.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 3.92,
+   "seg": 34
+  },
+  {
+   "i": 1,
+   "dur": 8.8,
+   "seg": 64
+  },
+  {
+   "i": 2,
+   "dur": 13.04,
+   "seg": 90
+  },
+  {
+   "i": 3,
+   "dur": 4.24,
+   "seg": 37
+  },
+  {
+   "i": 4,
+   "dur": 6.32,
+   "seg": 50
+  }
+ ]
+}
