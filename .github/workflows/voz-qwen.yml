@@ -1,0 +1,33 @@
+# Voz Qwen3-TTS (Apache 2.0, grátis, CPU). Disparo: push que mude fila-qwen/<id>.txt (linha 1 = pasta em public com roteiro.json).
+# Resultado: ramo saida-qwen-<id> com ref.wav, f00.wav... e relatorio.json.
+name: voz-qwen
+on:
+  push:
+    paths: ['fila-qwen/*.txt']
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: instalar
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -U qwen-tts soundfile
+          sudo apt-get install -y -qq sox libsox-dev >/dev/null 2>&1 || true
+      - name: gerar
+        run: |
+          F=$(git diff --name-only HEAD~1 HEAD -- fila-qwen | grep '\.txt$' | head -1); [ -z "$F" ] && F=$(ls -t fila-qwen/*.txt | head -1)
+          PASTA=$(sed -n 1p "$F" | tr -d '\r '); echo "ID=$(basename "$F" .txt)" >> $GITHUB_ENV
+          python3 ferramentas/qwen_voz.py "$PASTA" pub
+      - name: publicar
+        if: always()
+        run: |
+          cd pub 2>/dev/null || exit 0; ls -la
+          git init -q -b saida-qwen-$ID && git config user.name render-bot && git config user.email render-bot@users.noreply.github.com
+          git add -A && git commit -qm "voz qwen $ID ($(date -u +%FT%TZ))"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" saida-qwen-$ID
