@@ -1,0 +1,52 @@
+{
+ "falas": [
+  {
+   "c": "td17_00",
+   "q": "n",
+   "txt": "Por que o cliente procura pizza perto de mim, e acha o seu concorrente?",
+   "ex": 0.6
+  },
+  {
+   "c": "td17_01",
+   "q": "n",
+   "txt": "Porque ele abre o mapa e vê dois lugares. O do lado tem foto, nota quatro vírgula oito, e tá aberto agora.",
+   "ex": 0.6
+  },
+  {
+   "c": "td17_02",
+   "q": "n",
+   "txt": "O seu? Sem foto, sem horário, e três avaliações de dois mil e dezenove.",
+   "ex": 0.6
+  },
+  {
+   "c": "td17_03",
+   "q": "n",
+   "txt": "Ele não achou a sua pizza ruim. Ele nem entrou.",
+   "ex": 0.6
+  },
+  {
+   "c": "td17_04",
+   "q": "n",
+   "txt": "Agora olha o mesmo perfil arrumado. Foto de dar fome, horário certo, avaliação respondida.",
+   "ex": 0.6
+  },
+  {
+   "c": "td17_05",
+   "q": "n",
+   "txt": "O cliente procura, bate o olho, toca em ligar, e o telefone toca aí no balcão.",
+   "ex": 0.6
+  },
+  {
+   "c": "td17_06",
+   "q": "n",
+   "txt": "E quanto você pagou de anúncio pra isso? Nada.",
+   "ex": 0.6
+  },
+  {
+   "c": "td17_07",
+   "q": "n",
+   "txt": "Quer o seu perfil assim? Comenta Google, que eu te mostro como ele fica.",
+   "ex": 0.6
+  }
+ ]
+}
