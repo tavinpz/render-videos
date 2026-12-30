@@ -1,0 +1,45 @@
+{
+ "k": 0,
+ "tipo": "custom",
+ "nome": "ryan",
+ "instrucao": "Speak as an elderly man in his sixties with a very deep, low, slightly gravelly voice. Slow, calm and weighty motivational narration, with confident pauses.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 4.56,
+   "seg": 34
+  },
+  {
+   "i": 1,
+   "dur": 15.12,
+   "seg": 115
+  },
+  {
+   "i": 2,
+   "dur": 12.96,
+   "seg": 100
+  },
+  {
+   "i": 3,
+   "dur": 5.28,
+   "seg": 41
+  },
+  {
+   "i": 4,
+   "dur": 6.08,
+   "seg": 47
+  }
+ ],
+ "speaker": "ryan",
+ "speakers": [
+  "aiden",
+  "dylan",
+  "eric",
+  "ono_anna",
+  "ryan",
+  "serena",
+  "sohee",
+  "uncle_fu",
+  "vivian"
+ ]
+}
