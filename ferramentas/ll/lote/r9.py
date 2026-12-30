@@ -26,7 +26,7 @@ LL023=[
 "B slept eight hours. C got a letter in his lunch. And D got a kiss at the door. Three quiet evenings.","THE COUCH"),
 ("D","WHO IS HER REAL","BOYFRIEND?","Four men say they're her boyfriend. Her dog knows the answer. Who is it?",
 "DOG KNOWS. A park. On the far left a woman holds a small brown dog on a long leash, the dog runs happily with a wagging tail. Four men side by side. 1st: a man with flowers. 2nd: a man with a heart balloon. 3rd: a man with chocolate. 4th: a simple man in a grey sweater covered in small BROWN DOG HAIRS, kneeling with open arms, a dog BISCUIT in his hand, the dog is looking straight at him.",
-"Brown dog hair on his sweater.","D. No flowers, no balloon. But his sweater is full of dog hair. He's been on that sofa many times.",
+"Brown dog hair on his sweater.","D. No flowers, no balloon. But his sweater is full of dog hair. And look where the dog is running.",
 "A, B and C brought a gift for her. He brought one for the dog. That's how you win.","BOYFRIEND"),
 ("B","WHO KISSED THE","BRIDE?","Somebody kissed the bride on the cheek, and left a mark. Who?",
 "BRIDE KISS. A wedding party. On the far left a bride with a bright PURPLE lipstick kiss mark on her cheek. Four guests side by side. 1st: a woman with red lipstick. 2nd: a grandmother with bright PURPLE lipstick, smudged. 3rd: a woman with pink lipstick. 4th: a man with a moustache and cake.",
@@ -99,7 +99,7 @@ LL023=[
 ("A","WHO IS SECRETLY THE","GROOM?","Final case. The wedding starts in one minute, and nobody can find the groom. Who is it?",
 "HIDDEN GROOM. A flower garden wedding. On the far left the smiling woman from an office, now a bride in a white dress, holding ONE single red rose. Four men side by side. 1st: a shy man with a big ORANGE BEARD and a yellow bow tie, in a gardener's apron over a tuxedo, small PLASTERS on all his fingers, hiding behind a huge bouquet of red roses. 2nd: a photographer. 3rd: a waiter with a tray. 4th: a man with a trumpet.",
 "The orange beard from case 3.","A. Same orange beard, same plasters. First one rose on her desk, and now a whole garden. She said yes.",
-"B is taking the photos. C is bringing the cake. And D is about to play the song. So, no more secrets.","THE GROOM"),
+"B is taking the photos. C is bringing the drinks. And D is about to play the song. So, no more secrets.","THE GROOM"),
 ]
 assert len(LL023)==25
 META={"tit":"Who Is Secretly Married? 25 Riddles, 10 Seconds Each","cb":3,"ic":[1,10,19,13,6,23],

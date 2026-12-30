@@ -6,9 +6,10 @@ K = Kokoro("/home/claude/kok/kokoro-v1.0.onnx", "/home/claude/kok/voices-v1.0.bi
 VOZ, VEL = R.get("voz", "am_michael"), R.get("vel", 0.95)
 os.makedirs(f"{d}/voz", exist_ok=True)
 falas = {}
+ANT = json.load(open(f"{d}/voz/_txt.json")) if os.path.exists(f"{d}/voz/_txt.json") else {}
 def gera(k, t):
     p = f"{d}/voz/{k}.wav"
-    if not os.path.exists(p) or json.load(open(f"{d}/voz/_txt.json")).get(k) != t if os.path.exists(f"{d}/voz/_txt.json") else True:
+    if not os.path.exists(p) or ANT.get(k) != t:
         a, sr = K.create(t, voice=VOZ, speed=VEL, lang="en-us")
         # corta silêncio das pontas
         idx = np.where(np.abs(a) > 0.01)[0]

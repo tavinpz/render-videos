@@ -1,0 +1,358 @@
+{
+ "intro0": {
+  "txt": "Twenty-five love secrets. Ten seconds each.",
+  "dur": 2.845
+ },
+ "intro1": {
+  "txt": "And one of these people is hiding until the very end.",
+  "dur": 3.248
+ },
+ "q01": {
+  "txt": "Four people on a dating show. All of them say they're single. One is secretly married. Who?",
+  "dur": 5.591
+ },
+ "r01": {
+  "txt": "C. The ring is off, but the sun remembers. There's a white line on his finger, and a pacifier in his pocket.",
+  "dur": 6.965
+ },
+ "x01": {
+  "txt": "A has ten rings, but none of them is from a wedding. B is only married to that rose. And D lives with three cats. All single.",
+  "dur": 8.893
+ },
+ "q02": {
+  "txt": "Four husbands come home. One of them just remembered what day it is. Who?",
+  "dur": 4.905
+ },
+ "r02": {
+  "txt": "A. Those flowers still have roots. He got them two minutes ago, from her own garden.",
+  "dur": 5.38
+ },
+ "x02": {
+  "txt": "B, C and D have it wrapped. That means they knew yesterday. He found out at the front door.",
+  "dur": 5.936
+ },
+ "q03": {
+  "txt": "Every morning, there's a red rose on her desk. One of her coworkers puts it there. Who?",
+  "dur": 5.52
+ },
+ "r03": {
+  "txt": "D. Roses have thorns, and he has a plaster on every finger. Remember that orange beard.",
+  "dur": 6.194
+ },
+ "x03": {
+  "txt": "A is in love with his stapler. B hasn't heard a word since Monday. And C only has feelings for the donut.",
+  "dur": 6.803
+ },
+ "q04": {
+  "txt": "Four couples in a restaurant. One of them met an hour ago. Which couple?",
+  "dur": 4.571
+ },
+ "r04": {
+  "txt": "B. New shirt, tag still on it, and nobody dares to eat. That's a first date.",
+  "dur": 4.99
+ },
+ "x04": {
+  "txt": "A shares a spoon, and that takes thirty years. C has said everything there is to say. And D hasn't slept since April.",
+  "dur": 7.995
+ },
+ "q05": {
+  "txt": "Four men on a romantic bridge. One of them has a ring in his pocket. Who?",
+  "dur": 5.066
+ },
+ "r05": {
+  "txt": "C. One dusty knee. He's been practicing. And the violin player isn't here by accident.",
+  "dur": 6.198
+ },
+ "x05": {
+  "txt": "A is waiting for a fish. B is waiting for the light. And D isn't waiting for anybody. Smart.",
+  "dur": 6.274
+ },
+ "q06": {
+  "txt": "Four husbands at work. One of them had a very bad evening. Who?",
+  "dur": 4.231
+ },
+ "r06": {
+  "txt": "A. You can still see the couch on his face. And that flower is for tonight.",
+  "dur": 4.463
+ },
+ "x06": {
+  "txt": "B slept eight hours. C got a letter in his lunch. And D got a kiss at the door. Three quiet evenings.",
+  "dur": 7.081
+ },
+ "q07": {
+  "txt": "Four men say they're her boyfriend. Her dog knows the answer. Who is it?",
+  "dur": 4.749
+ },
+ "r07": {
+  "txt": "D. No flowers, no balloon. But his sweater is full of dog hair. And look where the dog is running.",
+  "dur": 6.903
+ },
+ "x07": {
+  "txt": "A, B and C brought a gift for her. He brought one for the dog. That's how you win.",
+  "dur": 5.226
+ },
+ "q08": {
+  "txt": "Somebody kissed the bride on the cheek, and left a mark. Who?",
+  "dur": 3.62
+ },
+ "r08": {
+  "txt": "B. Red, purple, pink. Only one color matches, and it belongs to grandma.",
+  "dur": 5.262
+ },
+ "x08": {
+  "txt": "A is wearing red. C is wearing pink. And D has a moustache full of cake, so please, stay away from the dress.",
+  "dur": 7.332
+ },
+ "q09": {
+  "txt": "She got a love letter with no name. One of these men wrote it. Who?",
+  "dur": 4.166
+ },
+ "r09": {
+  "txt": "A. Green ink on the letter, and green ink on his pocket. His pen told her before he could.",
+  "dur": 6.063
+ },
+ "x09": {
+  "txt": "B writes in blue. D writes in black, and very loud. And C would have sent an email.",
+  "dur": 5.704
+ },
+ "q10": {
+  "txt": "Four guests at the wedding. One of them used to love the groom. Who?",
+  "dur": 4.286
+ },
+ "r10": {
+  "txt": "C. A black dress, a frozen smile, and a very small head in her hand. Somebody take the knife away from the cake.",
+  "dur": 7.651
+ },
+ "x10": {
+  "txt": "A cries at every wedding. B doesn't know anyone here. And D is throwing rice, not plates. She's fine.",
+  "dur": 6.914
+ },
+ "q11": {
+  "txt": "Two of these coworkers are together, and nobody knows. Which two?",
+  "dur": 4.071
+ },
+ "r11": {
+  "txt": "B and D. One pink, one blue. One blue, one pink. Somebody got dressed in the same dark room.",
+  "dur": 7.353
+ },
+ "x11": {
+  "txt": "A has no socks on at all. And C has two of the same, because he lives alone.",
+  "dur": 4.851
+ },
+ "q12": {
+  "txt": "Three of them are happily married. One has a meeting with a lawyer today. Who?",
+  "dur": 4.893
+ },
+ "r12": {
+  "txt": "D. Half a sofa, half a TV, and half a photo. The lawyer said split everything, and somebody owned a saw.",
+  "dur": 7.04
+ },
+ "x12": {
+  "txt": "A is carrying her bags, so that's true love. B has the necklace on. And C bought two hats. Nobody buys two hats and leaves.",
+  "dur": 8.943
+ },
+ "q13": {
+  "txt": "Four wives. Three love their husband. One loves something else. Who?",
+  "dur": 4.31
+ },
+ "r13": {
+  "txt": "A. She's hugging somebody, but it isn't him. He's the one standing behind the safe.",
+  "dur": 5.078
+ },
+ "x13": {
+  "txt": "B is hugging a person. C is sharing a strawberry. And D fell asleep on his shoulder. You can't buy that.",
+  "dur": 7.068
+ },
+ "q14": {
+  "txt": "Somebody in the village brings all the couples together. Who?",
+  "dur": 3.566
+ },
+ "r14": {
+  "txt": "C. A bow in the shopping bag, arrows with hearts, and a list. A long list. You might be on it.",
+  "dur": 6.196
+ },
+ "x14": {
+  "txt": "A brings the bread. B brings the tickets. And D is only interested in the chicken.",
+  "dur": 5.646
+ },
+ "q15": {
+  "txt": "One of these four was supposed to get married today. It didn't happen. Who?",
+  "dur": 4.49
+ },
+ "r15": {
+  "txt": "B. A wedding cake for a hundred people, and one spoon. Somebody sit with him.",
+  "dur": 5.059
+ },
+ "x15": {
+  "txt": "A is going on vacation. C is going to work. And D also wears a bow tie, but he's getting paid for it.",
+  "dur": 7.296
+ },
+ "q16": {
+  "txt": "Four people writing a message. One of them is writing to his mother-in-law. Who?",
+  "dur": 4.981
+ },
+ "r16": {
+  "txt": "D. A tie, a dictionary, and ten drafts on the floor. For one message. It says, thank you for the soup.",
+  "dur": 6.744
+ },
+ "x16": {
+  "txt": "A is writing to a friend. B is writing to his boss, badly. And C is writing to somebody she likes.",
+  "dur": 6.963
+ },
+ "q17": {
+  "txt": "Four couples in the photo. One of them is only pretending. Which one?",
+  "dur": 4.695
+ },
+ "r17": {
+  "txt": "A. He's a great listener, he never complains, and he's made of cardboard.",
+  "dur": 4.355
+ },
+ "x17": {
+  "txt": "B has held that hand for fifty years. C can't even look at the camera. And D is wearing those sweaters in public. That's real love.",
+  "dur": 9.242
+ },
+ "q18": {
+  "txt": "Valentine's Day. Four people got flowers. One of them bought his own. Who?",
+  "dur": 4.842
+ },
+ "r18": {
+  "txt": "C. The biggest bouquet in the office, and the receipt is still in his pocket. Honestly, good for him.",
+  "dur": 6.484
+ },
+ "x18": {
+  "txt": "A is blushing, and you can't fake that. B's card has a kiss on it. And D is crying. Somebody finally remembered.",
+  "dur": 7.776
+ },
+ "d18": {
+  "txt": "Follow the money.",
+  "dur": 1.042
+ },
+ "q19": {
+  "txt": "Four men at the cinema. One of them has a very big problem. Who?",
+  "dur": 4.281
+ },
+ "r19": {
+  "txt": "B. One red kiss, and one orange kiss. Same evening, same cinema, two different rows.",
+  "dur": 6.479
+ },
+ "x19": {
+  "txt": "A came alone, and he's fine. C has two drinks, but one ring. And D has a date with his pillow.",
+  "dur": 6.434
+ },
+ "d19": {
+  "txt": "Compare the two cheeks.",
+  "dur": 1.336
+ },
+ "q20": {
+  "txt": "She's been gone for ten years. One of these men still waits for her. Who is her husband?",
+  "dur": 5.448
+ },
+ "r20": {
+  "txt": "D. She has one half, and he has the other. Ten years, one lantern, and a lot of cobwebs.",
+  "dur": 5.778
+ },
+ "x20": {
+  "txt": "A is waiting for fish. B is waiting for the tide. And C has a whole heart. A whole one doesn't fit.",
+  "dur": 6.698
+ },
+ "d20": {
+  "txt": "Hers is broken.",
+  "dur": 1.078
+ },
+ "q21": {
+  "txt": "A very romantic dinner. One of them lied in the dating profile. Which one?",
+  "dur": 4.943
+ },
+ "r21": {
+  "txt": "A. The horse is a toy, the hair is in his hand, and please look at what he's standing on.",
+  "dur": 5.395
+ },
+ "x21": {
+  "txt": "B, C and D work here. They see this every Friday. The violin player has a special song for it.",
+  "dur": 6.726
+ },
+ "d21": {
+  "txt": "Look at his feet.",
+  "dur": 1.095
+ },
+ "q22": {
+  "txt": "Four couples were married by the same priest. One of them comes back every year. Which one?",
+  "dur": 5.756
+ },
+ "r22": {
+  "txt": "C. The same dress, the same suit, and a few more patches. They do it again every year.",
+  "dur": 5.583
+ },
+ "x22": {
+  "txt": "A is only starting. B is arguing about the parking. And D is already on the honeymoon.",
+  "dur": 5.967
+ },
+ "d22": {
+  "txt": "Look at the clothes.",
+  "dur": 1.192
+ },
+ "q23": {
+  "txt": "Somebody came home too early. One of these closets isn't empty. Which one?",
+  "dur": 5.103
+ },
+ "r23": {
+  "txt": "B. A tie in the door, two shoes at the bottom, and the closet is breathing.",
+  "dur": 4.785
+ },
+ "x23": {
+  "txt": "A has a cat on top, and she'd be gone by now. C is open. And D is locked from the outside. If somebody's in there, that's a different video.",
+  "dur": 9.447
+ },
+ "d23": {
+  "txt": "Look down.",
+  "dur": 0.905
+ },
+ "q24": {
+  "txt": "Four engagement rings. One of the men bought his in a toy store. Who?",
+  "dur": 4.63
+ },
+ "r24": {
+  "txt": "D. No rainbow, no sparkle, and somebody already took a bite. Strawberry.",
+  "dur": 4.887
+ },
+ "x24": {
+  "txt": "A, B and C have a little rainbow on the shirt. That's what a real diamond does with light. His only does it with ants.",
+  "dur": 7.933
+ },
+ "d24": {
+  "txt": "Look at the light.",
+  "dur": 1.003
+ },
+ "q25": {
+  "txt": "Final case. The wedding starts in one minute, and nobody can find the groom. Who is it?",
+  "dur": 5.618
+ },
+ "r25": {
+  "txt": "A. Same orange beard, same plasters. First one rose on her desk, and now a whole garden. She said yes.",
+  "dur": 7.654
+ },
+ "x25": {
+  "txt": "B is taking the photos. C is bringing the drinks. And D is about to play the song. So, no more secrets.",
+  "dur": 7.603
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. Love makes people terrible liars.",
+  "dur": 3.724
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Most couples fail together from here.",
+  "dur": 3.328
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember the roses?",
+  "dur": 2.28
+ },
+ "fim0": {
+  "txt": "So, how many secrets did you find?",
+  "dur": 2.192
+ },
+ "fim1": {
+  "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Write your score in the comments, and the case that fooled you. There's a new lineup every day, so subscribe, and tomorrow's case is yours. The next one is waiting right here.",
+  "dur": 21.055
+ }
+}

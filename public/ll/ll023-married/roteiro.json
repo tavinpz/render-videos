@@ -1,0 +1,1270 @@
+{
+ "id": "ll023-married",
+ "titulo": "Who Is Secretly Married? 25 Riddles, 10 Seconds Each",
+ "intro": [
+  {
+   "txt": "Twenty-five love secrets. Ten seconds each.",
+   "tela": "25 SECRETS"
+  },
+  {
+   "txt": "And one of these people is hiding until the very end.",
+   "tela": "10 SECONDS EACH"
+  }
+ ],
+ "intro_sub": "ONE OF THEM IS HIDING",
+ "resp_extra": 0.3,
+ "corte_meio": true,
+ "casos": [
+  {
+   "n": 1,
+   "nivel": "EASY",
+   "q": "WHO IS SECRETLY",
+   "kw": "MARRIED?",
+   "resp": "C",
+   "fala_q": "Four people on a dating show. All of them say they're single. One is secretly married. Who?",
+   "cena": "DATING SHOW. A colorful dating TV show stage with hearts and lights. Four people sit side by side on high pink chairs. 1st: a woman in a red dress with many colorful rings on every finger, but no wedding ring. 2nd: a man with a rose in his teeth. 3rd: a handsome man in a blue suit hiding his left hand, a clear PALE WHITE RING MARK on his tanned ring finger, a small child's drawing and a BABY PACIFIER falling out of his pocket. 4th: a shy woman with glasses and a cat hair covered sweater.",
+   "pista": "A pale line where the ring was.",
+   "fala_r": "C. The ring is off, but the sun remembers. There's a white line on his finger, and a pacifier in his pocket.",
+   "fala_x": "A has ten rings, but none of them is from a wedding. B is only married to that rose. And D lives with three cats. All single.",
+   "carimbo": "MARRIED",
+   "pos": [
+    [
+     0.1374,
+     0.0775
+    ],
+    [
+     0.3735,
+     0.045
+    ],
+    [
+     0.6359,
+     0.045
+    ],
+    [
+     0.8735,
+     0.1106
+    ]
+   ],
+   "img": 1,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.414,
+    "D": 0.702
+   },
+   "foco": [
+    0.6541,
+    0.4945
+   ],
+   "zoomf": 1.5,
+   "raio": 240,
+   "zoom": [
+    0.6541,
+    0.4945
+   ]
+  },
+  {
+   "n": 2,
+   "nivel": "EASY",
+   "q": "WHO FORGOT THE",
+   "kw": "ANNIVERSARY?",
+   "resp": "A",
+   "fala_q": "Four husbands come home. One of them just remembered what day it is. Who?",
+   "cena": "ANNIVERSARY. A front door of a house in the evening. Four men side by side. 1st: a sweating man hiding flowers that he just pulled out of the GARDEN, with ROOTS and dirt hanging down, muddy knees. 2nd: a man with a wrapped jewelry box. 3rd: a man with a cake. 4th: a man with a proper bouquet in paper.",
+   "pista": "The flowers still have roots.",
+   "fala_r": "A. Those flowers still have roots. He got them two minutes ago, from her own garden.",
+   "fala_x": "B, C and D have it wrapped. That means they knew yesterday. He found out at the front door.",
+   "carimbo": "FORGOT",
+   "pos": [
+    [
+     0.2042,
+     0.045
+    ],
+    [
+     0.4055,
+     0.045
+    ],
+    [
+     0.6235,
+     0.045
+    ],
+    [
+     0.8372,
+     0.045
+    ]
+   ],
+   "img": 2,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.023,
+    "D": 0.089
+   },
+   "foco": [
+    0.1381,
+    0.5774
+   ],
+   "zoomf": 1.4,
+   "raio": 240,
+   "zoom": [
+    0.1381,
+    0.5774
+   ]
+  },
+  {
+   "n": 3,
+   "nivel": "EASY",
+   "q": "WHO IS THE SECRET",
+   "kw": "ADMIRER?",
+   "resp": "D",
+   "fala_q": "Every morning, there's a red rose on her desk. One of her coworkers puts it there. Who?",
+   "cena": "SECRET ADMIRER. An office. On the far left a smiling woman at a desk with a red rose in a glass. Four coworkers side by side. 1st: a man with a stapler. 2nd: a man with headphones. 3rd: a man with a donut. 4th: a shy man with a big ORANGE BEARD and a yellow bow tie, small PLASTERS on all his fingers, one red rose petal on his shoulder, hiding garden scissors.",
+   "pista": "Plasters on every finger.",
+   "fala_r": "D. Roses have thorns, and he has a plaster on every finger. Remember that orange beard.",
+   "fala_x": "A is in love with his stapler. B hasn't heard a word since Monday. And C only has feelings for the donut.",
+   "carimbo": "IT'S HIM",
+   "pos": [
+    [
+     0.3597,
+     0.1838
+    ],
+    [
+     0.508,
+     0.1603
+    ],
+    [
+     0.6599,
+     0.1797
+    ],
+    [
+     0.8503,
+     0.2045
+    ]
+   ],
+   "img": 3,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.285,
+    "C": 0.666
+   },
+   "foco": [
+    0.8503,
+    0.7431
+   ],
+   "zoomf": 1.4,
+   "raio": 240,
+   "zoom": [
+    0.8503,
+    0.7431
+   ],
+   "rosto": [
+    0.8576,
+    0.4531
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 4,
+   "nivel": "EASY",
+   "q": "WHO IS ON A FIRST",
+   "kw": "DATE?",
+   "resp": "B",
+   "fala_q": "Four couples in a restaurant. One of them met an hour ago. Which couple?",
+   "cena": "FOUR COUPLES. A restaurant with four small tables side by side, one couple at each table. 1st table: an old couple sharing one dessert. 2nd table: a very nervous couple sitting very straight, he is SWEATING with a new shirt that still has the PRICE TAG, she is hiding spinach in her teeth with her hand. 3rd table: a couple, both looking at phones, bored. 4th table: a tired couple with a baby.",
+   "pista": "His shirt still has the tag.",
+   "fala_r": "B. New shirt, tag still on it, and nobody dares to eat. That's a first date.",
+   "fala_x": "A shares a spoon, and that takes thirty years. C has said everything there is to say. And D hasn't slept since April.",
+   "carimbo": "FIRST DATE",
+   "pos": [
+    [
+     0.1526,
+     0.3702
+    ],
+    [
+     0.3997,
+     0.3288
+    ],
+    [
+     0.6323,
+     0.3537
+    ],
+    [
+     0.8663,
+     0.3454
+    ]
+   ],
+   "img": 4,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.392,
+    "D": 0.759
+   },
+   "foco": [
+    0.3997,
+    0.5635
+   ],
+   "zoomf": 1.5,
+   "raio": 240,
+   "zoom": [
+    0.3997,
+    0.5635
+   ]
+  },
+  {
+   "n": 5,
+   "nivel": "EASY",
+   "q": "WHO IS GOING TO",
+   "kw": "PROPOSE?",
+   "resp": "C",
+   "fala_q": "Four men on a romantic bridge. One of them has a ring in his pocket. Who?",
+   "cena": "PROPOSAL BRIDGE. A romantic bridge at sunset. Four men side by side. 1st: a man fishing. 2nd: a man taking a photo of the sunset. 3rd: a pale nervous man in a nice suit, one trouser KNEE already dusty from practicing, a small square BUMP in his pocket, a violin player hiding behind him. 4th: a man eating ice cream.",
+   "pista": "One dusty knee.",
+   "fala_r": "C. One dusty knee. He's been practicing. And the violin player isn't here by accident.",
+   "fala_x": "A is waiting for a fish. B is waiting for the light. And D isn't waiting for anybody. Smart.",
+   "carimbo": "HE'LL ASK",
+   "pos": [
+    [
+     0.1766,
+     0.0941
+    ],
+    [
+     0.3874,
+     0.0802
+    ],
+    [
+     0.5959,
+     0.0858
+    ],
+    [
+     0.8401,
+     0.0885
+    ]
+   ],
+   "img": 5,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.262,
+    "D": 0.61
+   },
+   "foco": [
+    0.6177,
+    0.6188
+   ],
+   "zoomf": 1.35,
+   "raio": 270,
+   "zoom": [
+    0.6177,
+    0.6188
+   ]
+  },
+  {
+   "n": 6,
+   "nivel": "EASY",
+   "q": "WHO SLEPT ON THE",
+   "kw": "COUCH?",
+   "resp": "A",
+   "fala_q": "Four husbands at work. One of them had a very bad evening. Who?",
+   "cena": "COUCH SLEEPER. An office kitchen in the morning. Four men side by side with coffee. 1st: a man with a bent neck, a couch BUTTON PATTERN printed on his cheek, a small sofa cushion stuck to his back, messy hair, holding a sad flower. 2nd: a fresh man smiling. 3rd: a man with a love letter in his lunch box. 4th: a man with a kiss mark on his cheek.",
+   "pista": "The couch is printed on his face.",
+   "fala_r": "A. You can still see the couch on his face. And that flower is for tonight.",
+   "fala_x": "B slept eight hours. C got a letter in his lunch. And D got a kiss at the door. Three quiet evenings.",
+   "carimbo": "THE COUCH",
+   "pos": [
+    [
+     0.157,
+     0.1134
+    ],
+    [
+     0.3932,
+     0.1313
+    ],
+    [
+     0.6323,
+     0.1438
+    ],
+    [
+     0.8663,
+     0.1217
+    ]
+   ],
+   "img": 6,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.198,
+    "D": 0.525
+   },
+   "foco": [
+    0.1526,
+    0.4255
+   ],
+   "zoomf": 1.5,
+   "raio": 220,
+   "zoom": [
+    0.1526,
+    0.4255
+   ]
+  },
+  {
+   "n": 7,
+   "nivel": "EASY",
+   "q": "WHO IS HER REAL",
+   "kw": "BOYFRIEND?",
+   "resp": "D",
+   "fala_q": "Four men say they're her boyfriend. Her dog knows the answer. Who is it?",
+   "cena": "DOG KNOWS. A park. On the far left a woman holds a small brown dog on a long leash, the dog runs happily with a wagging tail. Four men side by side. 1st: a man with flowers. 2nd: a man with a heart balloon. 3rd: a man with chocolate. 4th: a simple man in a grey sweater covered in small BROWN DOG HAIRS, kneeling with open arms, a dog BISCUIT in his hand, the dog is looking straight at him.",
+   "pista": "Brown dog hair on his sweater.",
+   "fala_r": "D. No flowers, no balloon. But his sweater is full of dog hair. And look where the dog is running.",
+   "fala_x": "A, B and C brought a gift for her. He brought one for the dog. That's how you win.",
+   "carimbo": "BOYFRIEND",
+   "pos": [
+    [
+     0.3503,
+     0.1189
+    ],
+    [
+     0.5,
+     0.1631
+    ],
+    [
+     0.6403,
+     0.141
+    ],
+    [
+     0.8387,
+     0.3371
+    ]
+   ],
+   "img": 7,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.027,
+    "C": 0.1
+   },
+   "foco": [
+    0.8212,
+    0.6326
+   ],
+   "zoomf": 1.35,
+   "raio": 260,
+   "zoom": [
+    0.8212,
+    0.6326
+   ]
+  },
+  {
+   "n": 8,
+   "nivel": "EASY",
+   "q": "WHO KISSED THE",
+   "kw": "BRIDE?",
+   "resp": "B",
+   "fala_q": "Somebody kissed the bride on the cheek, and left a mark. Who?",
+   "cena": "BRIDE KISS. A wedding party. On the far left a bride with a bright PURPLE lipstick kiss mark on her cheek. Four guests side by side. 1st: a woman with red lipstick. 2nd: a grandmother with bright PURPLE lipstick, smudged. 3rd: a woman with pink lipstick. 4th: a man with a moustache and cake.",
+   "pista": "Purple lipstick.",
+   "fala_r": "B. Red, purple, pink. Only one color matches, and it belongs to grandma.",
+   "fala_x": "A is wearing red. C is wearing pink. And D has a moustache full of cake, so please, stay away from the dress.",
+   "carimbo": "GRANDMA",
+   "pos": [
+    [
+     0.3634,
+     0.1631
+    ],
+    [
+     0.5124,
+     0.2501
+    ],
+    [
+     0.6919,
+     0.2073
+    ],
+    [
+     0.8823,
+     0.1769
+    ]
+   ],
+   "img": 8,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.155,
+    "D": 0.366
+   },
+   "foco": [
+    0.5087,
+    0.5635
+   ],
+   "zoomf": 1.6,
+   "raio": 200,
+   "zoom": [
+    0.5087,
+    0.5635
+   ]
+  },
+  {
+   "n": 9,
+   "nivel": "HARD",
+   "q": "WHO WROTE THE LOVE",
+   "kw": "LETTER?",
+   "resp": "A",
+   "fala_q": "She got a love letter with no name. One of these men wrote it. Who?",
+   "cena": "LOVE LETTER. A library. On the far left a woman reads a letter on YELLOW paper with a big GREEN ink stain on it. Four men side by side. 1st: a shy man with a GREEN ink stain on his shirt pocket and green fingers, a corner of YELLOW paper in his book. 2nd: a man with a blue pen. 3rd: a man with a laptop. 4th: a man with a black marker.",
+   "pista": "Green ink on his pocket.",
+   "fala_r": "A. Green ink on the letter, and green ink on his pocket. His pen told her before he could.",
+   "fala_x": "B writes in blue. D writes in black, and very loud. And C would have sent an email.",
+   "carimbo": "IT'S HIM",
+   "pos": [
+    [
+     0.3096,
+     0.2156
+    ],
+    [
+     0.5073,
+     0.1866
+    ],
+    [
+     0.6984,
+     0.2211
+    ],
+    [
+     0.8808,
+     0.1866
+    ]
+   ],
+   "img": 9,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.665,
+    "D": 0.207
+   },
+   "foco": [
+    0.327,
+    0.6326
+   ],
+   "zoomf": 1.45,
+   "raio": 230,
+   "zoom": [
+    0.327,
+    0.6326
+   ]
+  },
+  {
+   "n": 10,
+   "nivel": "HARD",
+   "q": "WHO IS THE",
+   "kw": "EX?",
+   "resp": "C",
+   "fala_q": "Four guests at the wedding. One of them used to love the groom. Who?",
+   "cena": "WEDDING EX. A wedding table with a cake with two little figures on top, the head of the BRIDE FIGURE is missing. Four guests side by side. 1st: a crying happy grandmother. 2nd: a man clapping. 3rd: a woman in a BLACK dress and black veil with a frozen smile, the tiny head of the cake BRIDE FIGURE in her hand. 4th: a woman throwing rice.",
+   "pista": "The little bride lost her head.",
+   "fala_r": "C. A black dress, a frozen smile, and a very small head in her hand. Somebody take the knife away from the cake.",
+   "fala_x": "A cries at every wedding. B doesn't know anyone here. And D is throwing rice, not plates. She's fine.",
+   "carimbo": "THE EX",
+   "pos": [
+    [
+     0.2209,
+     0.1976
+    ],
+    [
+     0.4041,
+     0.1106
+    ],
+    [
+     0.6279,
+     0.1465
+    ],
+    [
+     0.8459,
+     0.1838
+    ]
+   ],
+   "img": 10,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.247,
+    "D": 0.564
+   },
+   "foco": [
+    0.5596,
+    0.4531
+   ],
+   "zoomf": 1.5,
+   "raio": 200,
+   "zoom": [
+    0.5596,
+    0.4531
+   ]
+  },
+  {
+   "n": 11,
+   "nivel": "HARD",
+   "q": "WHICH TWO ARE A SECRET",
+   "kw": "COUPLE?",
+   "resp": "B",
+   "fala_q": "Two of these coworkers are together, and nobody knows. Which two?",
+   "cena": "SECRET COUPLE. An office. Four coworkers side by side, all looking forward. 1st: a woman with a tablet. 2nd: a man in a suit whose LEFT sock is pink with hearts and RIGHT sock is blue with stripes. 3rd: a man with a coffee and white socks. 4th: a woman in a skirt whose LEFT sock is blue with stripes and RIGHT sock is pink with hearts.",
+   "pista": "They mixed up their socks.",
+   "fala_r": "B and D. One pink, one blue. One blue, one pink. Somebody got dressed in the same dark room.",
+   "fala_x": "A has no socks on at all. And C has two of the same, because he lives alone.",
+   "carimbo": "COUPLE",
+   "pos": [
+    [
+     0.1664,
+     0.045
+    ],
+    [
+     0.3844,
+     0.045
+    ],
+    [
+     0.6192,
+     0.045
+    ],
+    [
+     0.8401,
+     0.045
+    ]
+   ],
+   "img": 11,
+   "resp2": "D",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.385
+   },
+   "foco": [
+    0.3852,
+    0.8604
+   ],
+   "zoomf": 1.08,
+   "raio": 150,
+   "zoom": [
+    0.6105,
+    0.5
+   ],
+   "foco2": [
+    0.8358,
+    0.8604
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 12,
+   "nivel": "HARD",
+   "q": "WHO IS GETTING",
+   "kw": "DIVORCED?",
+   "resp": "D",
+   "fala_q": "Three of them are happily married. One has a meeting with a lawyer today. Who?",
+   "cena": "HALF OF EVERYTHING. A moving day street. Four people side by side. 1st: a man carrying his wife's shopping bags happily. 2nd: a woman with a heart shaped necklace. 3rd: a man with matching his and hers hats, holding both. 4th: a man holding exactly HALF of a sofa cut with a saw, half of a TV under his arm, and a photo torn in half.",
+   "pista": "Half a sofa.",
+   "fala_r": "D. Half a sofa, half a TV, and half a photo. The lawyer said split everything, and somebody owned a saw.",
+   "fala_x": "A is carrying her bags, so that's true love. B has the necklace on. And C bought two hats. Nobody buys two hats and leaves.",
+   "carimbo": "DIVORCED",
+   "pos": [
+    [
+     0.1613,
+     0.1051
+    ],
+    [
+     0.3735,
+     0.1313
+    ],
+    [
+     0.5872,
+     0.1175
+    ],
+    [
+     0.8735,
+     0.1175
+    ]
+   ],
+   "img": 12,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.356,
+    "C": 0.575
+   },
+   "foco": [
+    0.8212,
+    0.5635
+   ],
+   "zoomf": 1.3,
+   "raio": 300,
+   "zoom": [
+    0.8212,
+    0.5635
+   ]
+  },
+  {
+   "n": 13,
+   "nivel": "HARD",
+   "q": "WHO MARRIED FOR THE",
+   "kw": "MONEY?",
+   "resp": "A",
+   "fala_q": "Four wives. Three love their husband. One loves something else. Who?",
+   "cena": "MONEY WIFE. A luxury yacht deck. Four couples side by side, a wife and a husband in each. 1st: a young woman hugging a big golden SAFE tightly with hearts around her, while her old husband stands alone behind her with empty arms. 2nd: a woman hugging her husband. 3rd: a woman feeding her husband a strawberry. 4th: a woman sleeping on her husband's shoulder.",
+   "pista": "She's hugging the safe.",
+   "fala_r": "A. She's hugging somebody, but it isn't him. He's the one standing behind the safe.",
+   "fala_x": "B is hugging a person. C is sharing a strawberry. And D fell asleep on his shoulder. You can't buy that.",
+   "carimbo": "THE MONEY",
+   "pos": [
+    [
+     0.1962,
+     0.1769
+    ],
+    [
+     0.4651,
+     0.1313
+    ],
+    [
+     0.6555,
+     0.1382
+    ],
+    [
+     0.8692,
+     0.1313
+    ]
+   ],
+   "img": 13,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.211,
+    "D": 0.509
+   },
+   "foco": [
+    0.1453,
+    0.4807
+   ],
+   "zoomf": 1.45,
+   "raio": 240,
+   "zoom": [
+    0.1453,
+    0.4807
+   ]
+  },
+  {
+   "n": 14,
+   "nivel": "HARD",
+   "q": "WHO IS THE",
+   "kw": "MATCHMAKER?",
+   "resp": "C",
+   "fala_q": "Somebody in the village brings all the couples together. Who?",
+   "cena": "MATCHMAKER. A village square with happy couples in the background. Four people side by side. 1st: a baker with bread. 2nd: a policeman with a whistle. 3rd: an old woman with small white fake WINGS on her back, a toy BOW and arrows with HEART tips in her shopping bag, a long list. 4th: a farmer with a chicken.",
+   "pista": "Arrows with little hearts.",
+   "fala_r": "C. A bow in the shopping bag, arrows with hearts, and a list. A long list. You might be on it.",
+   "fala_x": "A brings the bread. B brings the tickets. And D is only interested in the chicken.",
+   "carimbo": "MATCHMAKER",
+   "pos": [
+    [
+     0.1403,
+     0.1161
+    ],
+    [
+     0.3808,
+     0.1161
+    ],
+    [
+     0.6221,
+     0.1976
+    ],
+    [
+     0.8656,
+     0.1355
+    ]
+   ],
+   "img": 14,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.234,
+    "D": 0.551
+   },
+   "foco": [
+    0.6323,
+    0.5221
+   ],
+   "zoomf": 1.4,
+   "raio": 260,
+   "zoom": [
+    0.6323,
+    0.5221
+   ]
+  },
+  {
+   "n": 15,
+   "nivel": "HARD",
+   "q": "WHO WAS LEFT AT THE",
+   "kw": "ALTAR?",
+   "resp": "B",
+   "fala_q": "One of these four was supposed to get married today. It didn't happen. Who?",
+   "cena": "LEFT AT ALTAR. A sad train station bench. Four people side by side sitting. 1st: a man with a suitcase and a map. 2nd: a man in a tuxedo with a flower in the jacket, eating a whole three floor WEDDING CAKE alone with a big spoon, mascara black tears, tin cans tied to his shoes. 3rd: a man in a business suit with a laptop. 4th: a man in a waiter uniform.",
+   "pista": "He's eating the whole wedding cake.",
+   "fala_r": "B. A wedding cake for a hundred people, and one spoon. Somebody sit with him.",
+   "fala_x": "A is going on vacation. C is going to work. And D also wears a bow tie, but he's getting paid for it.",
+   "carimbo": "POOR GUY",
+   "pos": [
+    [
+     0.2195,
+     0.1493
+    ],
+    [
+     0.4128,
+     0.141
+    ],
+    [
+     0.6279,
+     0.141
+    ],
+    [
+     0.8372,
+     0.1548
+    ]
+   ],
+   "img": 15,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.228,
+    "D": 0.465
+   },
+   "foco": [
+    0.407,
+    0.5221
+   ],
+   "zoomf": 1.5,
+   "raio": 240,
+   "zoom": [
+    0.407,
+    0.5221
+   ]
+  },
+  {
+   "n": 16,
+   "nivel": "HARD",
+   "q": "WHO IS WRITING TO HIS",
+   "kw": "MOTHER-IN-LAW?",
+   "resp": "D",
+   "fala_q": "Four people writing a message. One of them is writing to his mother-in-law. Who?",
+   "cena": "MOTHER IN LAW MESSAGE. A waiting room. Four people side by side with phones. 1st: a woman laughing at her phone. 2nd: a man typing fast without looking. 3rd: a woman sending a kiss to her phone. 4th: a man extremely SWEATING, sitting very straight in a tie, a DICTIONARY open on his knees, a pile of crumpled paper drafts around him, praying hands.",
+   "pista": "He's on the tenth draft.",
+   "fala_r": "D. A tie, a dictionary, and ten drafts on the floor. For one message. It says, thank you for the soup.",
+   "fala_x": "A is writing to a friend. B is writing to his boss, badly. And C is writing to somebody she likes.",
+   "carimbo": "GOOD LUCK",
+   "pos": [
+    [
+     0.1948,
+     0.1023
+    ],
+    [
+     0.3823,
+     0.0747
+    ],
+    [
+     0.6039,
+     0.1051
+    ],
+    [
+     0.7929,
+     0.0678
+    ]
+   ],
+   "img": 16,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.255,
+    "C": 0.633
+   },
+   "foco": [
+    0.8067,
+    0.5497
+   ],
+   "zoomf": 1.4,
+   "raio": 270,
+   "zoom": [
+    0.8067,
+    0.5497
+   ]
+  },
+  {
+   "n": 17,
+   "nivel": "HARD",
+   "q": "WHO IS NOT REALLY",
+   "kw": "IN LOVE?",
+   "resp": "A",
+   "fala_q": "Four couples in the photo. One of them is only pretending. Which one?",
+   "cena": "FAKE COUPLE. A photo wall with hearts. Four couples side by side. 1st couple: both smiling at the camera, but the man is a CARDBOARD cutout, flat, with a wooden stand behind and a bent corner, the woman holds him by the edge. 2nd couple: an old couple holding hands. 3rd couple: a couple laughing at each other. 4th couple: a couple with matching sweaters.",
+   "pista": "He's made of cardboard.",
+   "fala_r": "A. He's a great listener, he never complains, and he's made of cardboard.",
+   "fala_x": "B has held that hand for fifty years. C can't even look at the camera. And D is wearing those sweaters in public. That's real love.",
+   "carimbo": "FAKE",
+   "pos": [
+    [
+     0.1163,
+     0.0733
+    ],
+    [
+     0.3932,
+     0.1079
+    ],
+    [
+     0.6403,
+     0.0802
+    ],
+    [
+     0.8721,
+     0.0582
+    ]
+   ],
+   "img": 17,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.28,
+    "D": 0.563
+   },
+   "foco": [
+    0.1744,
+    0.4945
+   ],
+   "zoomf": 1.3,
+   "raio": 300,
+   "zoom": [
+    0.1744,
+    0.4945
+   ]
+  },
+  {
+   "n": 18,
+   "nivel": "GENIUS",
+   "q": "WHO SENT HIMSELF",
+   "kw": "FLOWERS?",
+   "resp": "C",
+   "fala_q": "Valentine's Day. Four people got flowers. One of them bought his own. Who?",
+   "cena": "OWN FLOWERS. An office with red hearts. Four workers side by side, each with a bouquet of roses. 1st: a woman blushing, reading a card. 2nd: a man surprised with a kiss mark on the envelope. 3rd: a man with a giant bouquet, a long store RECEIPT and his own open WALLET sticking out of his pocket, winking at himself in a small mirror. 4th: a woman crying from joy.",
+   "pista": "The receipt is in his pocket.",
+   "fala_r": "C. The biggest bouquet in the office, and the receipt is still in his pocket. Honestly, good for him.",
+   "fala_x": "A is blushing, and you can't fake that. B's card has a kiss on it. And D is crying. Somebody finally remembered.",
+   "carimbo": "HIMSELF",
+   "pos": [
+    [
+     0.1323,
+     0.1217
+    ],
+    [
+     0.3794,
+     0.0499
+    ],
+    [
+     0.6265,
+     0.045
+    ],
+    [
+     0.875,
+     0.1355
+    ]
+   ],
+   "img": 18,
+   "dica": "Follow the money.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.347,
+    "D": 0.624
+   },
+   "foco": [
+    0.5669,
+    0.7845
+   ],
+   "zoomf": 1.35,
+   "raio": 260,
+   "zoom": [
+    0.5669,
+    0.7845
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 19,
+   "nivel": "GENIUS",
+   "q": "WHO HAS TWO",
+   "kw": "GIRLFRIENDS?",
+   "resp": "B",
+   "fala_q": "Four men at the cinema. One of them has a very big problem. Who?",
+   "cena": "TWO GIRLFRIENDS. A cinema lobby. Four men side by side. 1st: a man with one popcorn and one drink. 2nd: a sweating man with TWO tickets in each hand, two different scarves around his neck, one pink and one blue, looking left and right, a RED kiss on one cheek and an ORANGE kiss on the other cheek. 3rd: a man with two drinks and a wedding ring. 4th: a man with a big popcorn, asleep.",
+   "pista": "Two different kisses.",
+   "fala_r": "B. One red kiss, and one orange kiss. Same evening, same cinema, two different rows.",
+   "fala_x": "A came alone, and he's fine. C has two drinks, but one ring. And D has a date with his pillow.",
+   "carimbo": "BUSTED",
+   "pos": [
+    [
+     0.1374,
+     0.0941
+    ],
+    [
+     0.3903,
+     0.1023
+    ],
+    [
+     0.6555,
+     0.1079
+    ],
+    [
+     0.9041,
+     0.1465
+    ]
+   ],
+   "img": 19,
+   "dica": "Compare the two cheeks.",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.299,
+    "D": 0.681
+   },
+   "foco": [
+    0.3924,
+    0.4255
+   ],
+   "zoomf": 1.6,
+   "raio": 220,
+   "zoom": [
+    0.3924,
+    0.4255
+   ]
+  },
+  {
+   "n": 20,
+   "nivel": "GENIUS",
+   "q": "WHO IS HER",
+   "kw": "HUSBAND?",
+   "resp": "D",
+   "fala_q": "She's been gone for ten years. One of these men still waits for her. Who is her husband?",
+   "cena": "LIGHTHOUSE WAIT. A harbor in the evening. On the far left a woman sailor walks off a ship, wearing HALF of a broken golden HEART necklace. Four men side by side. 1st: a fisherman with a net. 2nd: a captain with a pipe. 3rd: a man with a full golden heart on a chain. 4th: an old looking man with a very long beard and a lantern, the other HALF of the broken golden HEART around his neck, cobwebs on his hat.",
+   "pista": "The other half of the heart.",
+   "fala_r": "D. She has one half, and he has the other. Ten years, one lantern, and a lot of cobwebs.",
+   "fala_x": "A is waiting for fish. B is waiting for the tide. And C has a whole heart. A whole one doesn't fit.",
+   "carimbo": "HUSBAND",
+   "pos": [
+    [
+     0.3198,
+     0.1631
+    ],
+    [
+     0.5058,
+     0.1631
+    ],
+    [
+     0.694,
+     0.1631
+    ],
+    [
+     0.8735,
+     0.1548
+    ]
+   ],
+   "img": 20,
+   "dica": "Hers is broken.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.222,
+    "C": 0.535
+   },
+   "foco": [
+    0.8757,
+    0.5774
+   ],
+   "zoomf": 1.4,
+   "raio": 240,
+   "zoom": [
+    0.8757,
+    0.5774
+   ]
+  },
+  {
+   "n": 21,
+   "nivel": "GENIUS",
+   "q": "WHO LIED ABOUT",
+   "kw": "EVERYTHING?",
+   "resp": "A",
+   "fala_q": "A very romantic dinner. One of them lied in the dating profile. Which one?",
+   "cena": "DATING PROFILE. A restaurant. On the far left a disappointed woman holds up a big phone showing a photo of a tall strong man with black hair on a horse. Four men side by side. 1st: a tiny bald man standing on a small wooden BOX, a black WIG in his hand, a toy HORSE on a stick. 2nd: a waiter with a menu. 3rd: a cook with a pot. 4th: a violin player.",
+   "pista": "The horse is a toy.",
+   "fala_r": "A. The horse is a toy, the hair is in his hand, and please look at what he's standing on.",
+   "fala_x": "B, C and D work here. They see this every Friday. The violin player has a special song for it.",
+   "carimbo": "LIAR",
+   "pos": [
+    [
+     0.3416,
+     0.3081
+    ],
+    [
+     0.5247,
+     0.1493
+    ],
+    [
+     0.7108,
+     0.141
+    ],
+    [
+     0.883,
+     0.1866
+    ]
+   ],
+   "img": 21,
+   "dica": "Look at his feet.",
+   "riscos": {
+    "B": 0.02,
+    "C": 0.022,
+    "D": 0.086
+   },
+   "foco": [
+    0.3488,
+    0.6326
+   ],
+   "zoomf": 1.4,
+   "raio": 270,
+   "zoom": [
+    0.3488,
+    0.6326
+   ]
+  },
+  {
+   "n": 22,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE PRIEST'S FAVORITE",
+   "kw": "COUPLE?",
+   "resp": "C",
+   "fala_q": "Four couples were married by the same priest. One of them comes back every year. Which one?",
+   "cena": "SAME CHURCH. In front of a small church with a smiling priest on the far left. Four couples side by side. 1st couple: a young couple in wedding clothes. 2nd couple: a couple arguing. 3rd couple: a very old couple in very old, YELLOWED and patched wedding clothes that are too small, holding a cake with a huge number of candles. 4th couple: a couple with sunglasses and suitcases.",
+   "pista": "The same dress, sixty years later.",
+   "fala_r": "C. The same dress, the same suit, and a few more patches. They do it again every year.",
+   "fala_x": "A is only starting. B is arguing about the parking. And D is already on the honeymoon.",
+   "carimbo": "THIS ONE",
+   "pos": [
+    [
+     0.2834,
+     0.2943
+    ],
+    [
+     0.4876,
+     0.3233
+    ],
+    [
+     0.6955,
+     0.3385
+    ],
+    [
+     0.8888,
+     0.3012
+    ]
+   ],
+   "img": 22,
+   "dica": "Look at the clothes.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.223,
+    "D": 0.641
+   },
+   "foco": [
+    0.6977,
+    0.6326
+   ],
+   "zoomf": 1.4,
+   "raio": 270,
+   "zoom": [
+    0.6977,
+    0.6326
+   ]
+  },
+  {
+   "n": 23,
+   "nivel": "GENIUS",
+   "q": "WHO IS HIDING IN THE",
+   "kw": "CLOSET?",
+   "resp": "B",
+   "fala_q": "Somebody came home too early. One of these closets isn't empty. Which one?",
+   "cena": "FOUR CLOSETS. A big bedroom with four tall wooden wardrobes side by side in four different colors. 1st wardrobe: green, closed, a cat sleeping on top. 2nd wardrobe: blue, closed, but a tie is caught in the door and the tips of two SHOES stick out at the bottom, small clouds of breath at the keyhole. 3rd wardrobe: red, open and full of coats. 4th wardrobe: yellow, closed with a big lock on the outside.",
+   "pista": "Shoes don't usually have toes in them.",
+   "fala_r": "B. A tie in the door, two shoes at the bottom, and the closet is breathing.",
+   "fala_x": "A has a cat on top, and she'd be gone by now. C is open. And D is locked from the outside. If somebody's in there, that's a different video.",
+   "carimbo": "OCCUPIED",
+   "pos": [
+    [
+     0.1599,
+     0.045
+    ],
+    [
+     0.3888,
+     0.0968
+    ],
+    [
+     0.6177,
+     0.0885
+    ],
+    [
+     0.8459,
+     0.083
+    ]
+   ],
+   "img": 23,
+   "dica": "Look down.",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.319,
+    "D": 0.426
+   },
+   "foco": [
+    0.3852,
+    0.6326
+   ],
+   "zoomf": 1.25,
+   "raio": 330,
+   "zoom": [
+    0.3852,
+    0.6326
+   ],
+   "cdy": -60,
+   "cdx": 330
+  },
+  {
+   "n": 24,
+   "nivel": "GENIUS",
+   "q": "WHO GAVE THE FAKE",
+   "kw": "DIAMOND?",
+   "resp": "D",
+   "fala_q": "Four engagement rings. One of the men bought his in a toy store. Who?",
+   "cena": "FAKE DIAMOND. A jewelry store with bright light. Four men side by side, each holding up an open ring box with a big ring. 1st, 2nd and 3rd: the diamond throws a bright RAINBOW of light on the man's shirt. 4th: the ring is a big red CANDY ring, with a small bite mark, no rainbow, a colorful candy wrapper in the box.",
+   "pista": "Somebody already took a bite.",
+   "fala_r": "D. No rainbow, no sparkle, and somebody already took a bite. Strawberry.",
+   "fala_x": "A, B and C have a little rainbow on the shirt. That's what a real diamond does with light. His only does it with ants.",
+   "carimbo": "CANDY",
+   "pos": [
+    [
+     0.1512,
+     0.083
+    ],
+    [
+     0.3874,
+     0.0913
+    ],
+    [
+     0.6265,
+     0.112
+    ],
+    [
+     0.8677,
+     0.0968
+    ]
+   ],
+   "img": 24,
+   "dica": "Look at the light.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.02,
+    "C": 0.066
+   },
+   "foco": [
+    0.859,
+    0.6602
+   ],
+   "zoomf": 1.5,
+   "raio": 210,
+   "zoom": [
+    0.859,
+    0.6602
+   ]
+  },
+  {
+   "n": 25,
+   "nivel": "FINAL",
+   "q": "WHO IS SECRETLY THE",
+   "kw": "GROOM?",
+   "resp": "A",
+   "fala_q": "Final case. The wedding starts in one minute, and nobody can find the groom. Who is it?",
+   "cena": "HIDDEN GROOM. A flower garden wedding. On the far left the smiling woman from an office, now a bride in a white dress, holding ONE single red rose. Four men side by side. 1st: a shy man with a big ORANGE BEARD and a yellow bow tie, in a gardener's apron over a tuxedo, small PLASTERS on all his fingers, hiding behind a huge bouquet of red roses. 2nd: a photographer. 3rd: a waiter with a tray. 4th: a man with a trumpet.",
+   "pista": "The orange beard from case 3.",
+   "fala_r": "A. Same orange beard, same plasters. First one rose on her desk, and now a whole garden. She said yes.",
+   "fala_x": "B is taking the photos. C is bringing the drinks. And D is about to play the song. So, no more secrets.",
+   "carimbo": "THE GROOM",
+   "pos": [
+    [
+     0.343,
+     0.0609
+    ],
+    [
+     0.5233,
+     0.083
+    ],
+    [
+     0.7209,
+     0.0733
+    ],
+    [
+     0.8808,
+     0.0775
+    ]
+   ],
+   "img": 25,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.223,
+    "D": 0.514
+   },
+   "callback": 3,
+   "foco": [
+    0.327,
+    0.4255
+   ],
+   "zoomf": 1.4,
+   "raio": 270,
+   "zoom": [
+    0.327,
+    0.4255
+   ],
+   "rosto": [
+    0.343,
+    0.2667
+   ],
+   "cdy": 260,
+   "cdx": -20
+  }
+ ],
+ "intro_cenas": [
+  1,
+  10,
+  19,
+  13,
+  6,
+  23
+ ],
+ "trilha": {
+  "EASY": 2,
+  "HARD": 615,
+  "GENIUS": 188,
+  "FINAL": 188
+ },
+ "ranks": [
+  [
+   "0 - 9",
+   "ROOKIE"
+  ],
+  [
+   "10 - 17",
+   "DETECTIVE"
+  ],
+  [
+   "18 - 24",
+   "INSPECTOR"
+  ],
+  [
+   "25/25",
+   "LEGEND"
+  ]
+ ],
+ "fim": [
+  {
+   "txt": "So, how many secrets did you find?",
+   "tela": "HOW MANY DID YOU FIND?"
+  },
+  {
+   "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Write your score in the comments, and the case that fooled you. There's a new lineup every day, so subscribe, and tomorrow's case is yours. The next one is waiting right here."
+  }
+ ],
+ "niveis": {
+  "HARD": "Hard cases now. Love makes people terrible liars.",
+  "GENIUS": "Genius level. Most couples fail together from here.",
+  "FINAL": "Final case. Remember the roses?"
+ }
+}
