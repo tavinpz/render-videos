@@ -1,0 +1,358 @@
+{
+ "intro0": {
+  "txt": "Twenty-five family riddles. Ten seconds each.",
+  "dur": 3.005
+ },
+ "intro1": {
+  "txt": "And one of these people fools two families.",
+  "dur": 2.383
+ },
+ "q01": {
+  "txt": "He was adopted as a baby. Today he meets his mother. One of these women is her. Who?",
+  "dur": 5.503
+ },
+ "r01": {
+  "txt": "B. She's hiding her hair, but one curl got away. Same green eyes, and the same little star on the cheek.",
+  "dur": 7.086
+ },
+ "x01": {
+  "txt": "A has orange hair, but it's straight, and it came from a bottle. C has a star too, but she bought it in a store. And D only matches the flowers.",
+  "dur": 9.463
+ },
+ "q02": {
+  "txt": "Mom said no sugar before dinner. One of the grandparents didn't listen. Who?",
+  "dur": 4.933
+ },
+ "r02": {
+  "txt": "D. Finger on her lips, and a handbag full of lollipops. She'd do it again.",
+  "dur": 4.935
+ },
+ "x02": {
+  "txt": "A hasn't looked up since breakfast. B is making the fourteenth scarf. And C has been asleep since the second commercial.",
+  "dur": 7.844
+ },
+ "q03": {
+  "txt": "Four nannies came for the job. One of them has never seen a baby. Who?",
+  "dur": 4.73
+ },
+ "r03": {
+  "txt": "A. The bottle is upside down, the wig is crooked, and there's an anchor on that arm. Remember that anchor.",
+  "dur": 6.556
+ },
+ "x03": {
+  "txt": "B brought a bear, C brought a diaper, and D brought a story. Three people who have done this before.",
+  "dur": 6.187
+ },
+ "q04": {
+  "txt": "The kids have one favorite aunt. It isn't hard to see why. Who?",
+  "dur": 4.366
+ },
+ "r04": {
+  "txt": "C. Stickers on her face, and candy in every pocket. The jury didn't need long.",
+  "dur": 5.229
+ },
+ "x04": {
+  "txt": "A brought rules. B brought broccoli. And D wants everybody to clean up first. We love them too. Just a little later.",
+  "dur": 7.633
+ },
+ "q05": {
+  "txt": "He just learned to drive. One of these relatives was his teacher. Who?",
+  "dur": 4.55
+ },
+ "r05": {
+  "txt": "B. A neck brace, wild hair, and he still won't let go of that piece of the door. Lesson one went well.",
+  "dur": 6.834
+ },
+ "x05": {
+  "txt": "A's sunglasses are still straight. C didn't spill one drop. And D is on row two hundred.",
+  "dur": 6.35
+ },
+ "q06": {
+  "txt": "Two sisters share the same birthday. One's blowing out candles. Who's her twin?",
+  "dur": 5.246
+ },
+ "r06": {
+  "txt": "A. Half a cake here, half a cake there. They've been sharing it since day one.",
+  "dur": 4.344
+ },
+ "x06": {
+  "txt": "B and C brought something for the birthday girl. Twins don't do that, they trade. And D is only here for the coffee.",
+  "dur": 7.54
+ },
+ "q07": {
+  "txt": "One of these women promised to look after the baby. Who's the godmother?",
+  "dur": 4.284
+ },
+ "r07": {
+  "txt": "D. The baby has a golden moon around her neck. So does D. She bought two.",
+  "dur": 5.127
+ },
+ "x07": {
+  "txt": "A works here on Sundays. B is the photographer. And C is holding a candle, but it belongs to the church.",
+  "dur": 7.019
+ },
+ "q08": {
+  "txt": "The chef's wife is having dinner in his restaurant. Which guest is she?",
+  "dur": 4.166
+ },
+ "r08": {
+  "txt": "C. Potatoes cut into tiny hearts, one by one. Nobody tips that well.",
+  "dur": 5.444
+ },
+ "x08": {
+  "txt": "A got lettuce. B got soup. D got a fish that looks disappointed too. The kitchen likes them, but not that much.",
+  "dur": 7.611
+ },
+ "q09": {
+  "txt": "Uncle Joe fainted at the party. One of the cousins is a real doctor. Who?",
+  "dur": 5.168
+ },
+ "r09": {
+  "txt": "B. Everybody's screaming, and she's already counting his pulse. Look at the shoes. She came straight from work.",
+  "dur": 7.133
+ },
+ "x09": {
+  "txt": "A is going to faint next. C wants this on the internet. And D is crying so loud that Uncle Joe just woke up.",
+  "dur": 7.686
+ },
+ "q10": {
+  "txt": "The girl on the left has a sister she's never met. She's in this line. Who is she?",
+  "dur": 5.074
+ },
+ "r10": {
+  "txt": "D. The braids, the socks and the bow all come from a store. The freckles come from grandma.",
+  "dur": 6.038
+ },
+ "x10": {
+  "txt": "A has the same hair, B has the same socks, and C has the same bow. They only shop in the same places.",
+  "dur": 7.32
+ },
+ "q11": {
+  "txt": "The will says there's a brother nobody knew about. He's in this room. Who?",
+  "dur": 4.516
+ },
+ "r11": {
+  "txt": "A. It's the waiter. Look at the painting, and then look at his little finger.",
+  "dur": 4.174
+ },
+ "x11": {
+  "txt": "B holds that cup like a hammer. C needs two hands. And D is keeping all his fingers to himself.",
+  "dur": 6.844
+ },
+ "q12": {
+  "txt": "Two of them pull, one of them lets go, and one doesn't care. Who is the real mother?",
+  "dur": 4.99
+ },
+ "r12": {
+  "txt": "C. She let go, because it was hurting him. And they have the same rabbit. It's a very old riddle, and it still works.",
+  "dur": 7.419
+ },
+ "x12": {
+  "txt": "A and B want to win. That's not the same as love. And D is only here for the palace.",
+  "dur": 5.558
+ },
+ "q13": {
+  "txt": "All four cousins say they grew up on grandpa's farm. One never saw a cow. Who?",
+  "dur": 5.601
+ },
+ "r13": {
+  "txt": "B. White sneakers, a clothes peg on his nose, and he's afraid of the cow. He grew up on the fourteenth floor.",
+  "dur": 7.407
+ },
+ "x13": {
+  "txt": "A even thinks like a cow. C can fill that bucket with her eyes closed. And D's goat clearly knows her.",
+  "dur": 7.083
+ },
+ "q14": {
+  "txt": "Every year, a gift comes without a name. One of these relatives sends it. Who?",
+  "dur": 4.871
+ },
+ "r14": {
+  "txt": "D. A silver ribbon in his pocket, and blue whales on his socks. He was never good at secrets.",
+  "dur": 6.049
+ },
+ "x14": {
+  "txt": "A, B and C wrote their names on theirs. In very big letters. So everybody knows.",
+  "dur": 5.91
+ },
+ "q15": {
+  "txt": "Three of them are real siblings. One went home with the wrong family. Who?",
+  "dur": 4.933
+ },
+ "r15": {
+  "txt": "A. He's been hitting his head on this family's lamps for thirty years. And nobody ever asked a question.",
+  "dur": 6.601
+ },
+ "x15": {
+  "txt": "B, C and D have the glasses, the hair and the height. They could share one jacket. He could use it as a sock.",
+  "dur": 7.345
+ },
+ "q16": {
+  "txt": "Twins, but they stopped talking years ago. Two of these four are twins. Which two?",
+  "dur": 5.193
+ },
+ "r16": {
+  "txt": "C and D. New hair, new clothes. But look at that finger. They both play with their hair, and they don't even know it.",
+  "dur": 7.169
+ },
+ "x16": {
+  "txt": "A and B keep their hands in their laps. You can change your hair, but you can't change what your hand does with it.",
+  "dur": 6.643
+ },
+ "q17": {
+  "txt": "The prince was raised by a baker, and nobody told him. Which one is he?",
+  "dur": 4.615
+ },
+ "r17": {
+  "txt": "B. He doesn't know yet. But that star has been in the royal family for five hundred years.",
+  "dur": 6.035
+ },
+ "x17": {
+  "txt": "A made a crown out of paper. C has the only gold in the building, and it's bread. And D is wearing the kitchen towel.",
+  "dur": 7.823
+ },
+ "q18": {
+  "txt": "Grandma gave the secret recipe to only one of them. Who has it?",
+  "dur": 4.259
+ },
+ "r18": {
+  "txt": "A. She's the only one who isn't looking anything up. Chili and cinnamon. Shh.",
+  "dur": 5.382
+ },
+ "x18": {
+  "txt": "B is on page three hundred. C is asking the internet, and the internet never met grandma. And D is guessing. With a lot of salt.",
+  "dur": 9.22
+ },
+ "d18": {
+  "txt": "Who isn't looking anything up?",
+  "dur": 1.642
+ },
+ "q19": {
+  "txt": "She was adopted as a baby. One of these women is her real sister. Who?",
+  "dur": 4.789
+ },
+ "r19": {
+  "txt": "D. Hearts everywhere, but only one of them is skin. And they're both allergic to the cat.",
+  "dur": 5.496
+ },
+ "x19": {
+  "txt": "A loves cats, so she's out. B can take off her hearts tonight. And C can put hers in the washing machine.",
+  "dur": 6.922
+ },
+ "d19": {
+  "txt": "Not every heart counts.",
+  "dur": 1.489
+ },
+ "q20": {
+  "txt": "An old story says one of them grew up in the forest. Which one?",
+  "dur": 3.91
+ },
+ "r20": {
+  "txt": "C. Nice dress, no shoes, and the street dogs are waiting for orders. They know who's in charge.",
+  "dur": 6.639
+ },
+ "x20": {
+  "txt": "A bought his fur in a shop. B bought the T-shirt in the next one. And D just needs a haircut.",
+  "dur": 5.944
+ },
+ "d20": {
+  "txt": "Watch the dogs.",
+  "dur": 1.184
+ },
+ "q21": {
+  "txt": "This photo is sixty years old. One of these men is the boy in it. Who?",
+  "dur": 4.709
+ },
+ "r21": {
+  "txt": "B. The same ears, the same scar, and the same turtle. Turtles live a very long time.",
+  "dur": 5.85
+ },
+ "x21": {
+  "txt": "A has small ears, and ears never shrink. C has the gap, but he got it from a walnut. And D is hiding his chin behind a beard, but the dog and the rod are new.",
+  "dur": 11.259
+ },
+ "d21": {
+  "txt": "Look down.",
+  "dur": 0.905
+ },
+ "q22": {
+  "txt": "Rich aunt Rose has three nephews. Today, four men came to her birthday. Who's lying?",
+  "dur": 5.805
+ },
+ "r22": {
+  "txt": "A. That streak is still wet. It's dripping on his shoulder, and the brush is in his pocket.",
+  "dur": 5.161
+ },
+ "x22": {
+  "txt": "Aunt Rose has three nephews, and B, C and D have the same dry white streak since the day they were born. She noticed. Look at her face.",
+  "dur": 9.525
+ },
+ "d22": {
+  "txt": "Look very closely at the hair.",
+  "dur": 1.815
+ },
+ "q23": {
+  "txt": "Two grandmas, one baby, and a silent war. Which one is the second grandma?",
+  "dur": 5.233
+ },
+ "r23": {
+  "txt": "D. One grandma made a sweater. So this one made twelve. This isn't about the baby anymore.",
+  "dur": 6.286
+ },
+ "x23": {
+  "txt": "A, B and C are neighbors. They brought a cake, a plant and a book, and now they would like to leave.",
+  "dur": 6.414
+ },
+ "d23": {
+  "txt": "Who is in a competition?",
+  "dur": 1.671
+ },
+ "q24": {
+  "txt": "Family reunion, a hundred guests. One of these four just wanted free food. Who?",
+  "dur": 5.721
+ },
+ "r24": {
+  "txt": "C. Everybody has a tree on the shirt. He has a fish. And three plates.",
+  "dur": 4.673
+ },
+ "x24": {
+  "txt": "A has the tree. B has the tree, and a baby. And D has the tree, and probably planted it.",
+  "dur": 6.054
+ },
+ "d24": {
+  "txt": "Look at the shirts.",
+  "dur": 1.093
+ },
+ "q25": {
+  "txt": "Final case. The dog disappeared during dinner. One of the guests took him. Who?",
+  "dur": 5.127
+ },
+ "r25": {
+  "txt": "B. New suit, new moustache, same anchor. First he wanted the baby, now he has the dog. Look at that tail.",
+  "dur": 7.104
+ },
+ "x25": {
+  "txt": "A is only holding a drink. C is only holding a violin. And D can hardly hold himself. But that jacket is wagging.",
+  "dur": 8.419
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. Families are good at secrets.",
+  "dur": 3.351
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Most people drop below half from here.",
+  "dur": 3.495
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember the anchor?",
+  "dur": 2.121
+ },
+ "fim0": {
+  "txt": "So, who won in your house?",
+  "dur": 1.459
+ },
+ "fim1": {
+  "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Write everyone's score in the comments, and the case that started a fight. There's a new lineup every day, so subscribe, and tomorrow's case is yours. The next one is waiting right here.",
+  "dur": 21.879
+ }
+}
