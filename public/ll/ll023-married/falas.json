@@ -17,7 +17,7 @@
  },
  "x01": {
   "txt": "A has ten rings, but none of them is from a wedding. B is only married to that rose. And D lives with three cats. All single.",
-  "dur": 8.893
+  "dur": 8.969
  },
  "q02": {
   "txt": "Four husbands come home. One of them just remembered what day it is. Who?",
@@ -41,7 +41,7 @@
  },
  "x03": {
   "txt": "A is in love with his stapler. B hasn't heard a word since Monday. And C only has feelings for the donut.",
-  "dur": 6.803
+  "dur": 6.919
  },
  "q04": {
   "txt": "Four couples in a restaurant. One of them met an hour ago. Which couple?",
@@ -53,7 +53,7 @@
  },
  "x04": {
   "txt": "A shares a spoon, and that takes thirty years. C has said everything there is to say. And D hasn't slept since April.",
-  "dur": 7.995
+  "dur": 7.975
  },
  "q05": {
   "txt": "Four men on a romantic bridge. One of them has a ring in his pocket. Who?",
@@ -65,7 +65,7 @@
  },
  "x05": {
   "txt": "A is waiting for a fish. B is waiting for the light. And D isn't waiting for anybody. Smart.",
-  "dur": 6.274
+  "dur": 6.535
  },
  "q06": {
   "txt": "Four husbands at work. One of them had a very bad evening. Who?",
@@ -101,7 +101,7 @@
  },
  "x08": {
   "txt": "A is wearing red. C is wearing pink. And D has a moustache full of cake, so please, stay away from the dress.",
-  "dur": 7.332
+  "dur": 7.436
  },
  "q09": {
   "txt": "She got a love letter with no name. One of these men wrote it. Who?",
@@ -125,7 +125,7 @@
  },
  "x10": {
   "txt": "A cries at every wedding. B doesn't know anyone here. And D is throwing rice, not plates. She's fine.",
-  "dur": 6.914
+  "dur": 7.029
  },
  "q11": {
   "txt": "Two of these coworkers are together, and nobody knows. Which two?",
@@ -137,7 +137,7 @@
  },
  "x11": {
   "txt": "A has no socks on at all. And C has two of the same, because he lives alone.",
-  "dur": 4.851
+  "dur": 4.944
  },
  "q12": {
   "txt": "Three of them are happily married. One has a meeting with a lawyer today. Who?",
@@ -149,7 +149,7 @@
  },
  "x12": {
   "txt": "A is carrying her bags, so that's true love. B has the necklace on. And C bought two hats. Nobody buys two hats and leaves.",
-  "dur": 8.943
+  "dur": 9.019
  },
  "q13": {
   "txt": "Four wives. Three love their husband. One loves something else. Who?",
@@ -173,7 +173,7 @@
  },
  "x14": {
   "txt": "A brings the bread. B brings the tickets. And D is only interested in the chicken.",
-  "dur": 5.646
+  "dur": 5.805
  },
  "q15": {
   "txt": "One of these four was supposed to get married today. It didn't happen. Who?",
@@ -185,7 +185,7 @@
  },
  "x15": {
   "txt": "A is going on vacation. C is going to work. And D also wears a bow tie, but he's getting paid for it.",
-  "dur": 7.296
+  "dur": 7.351
  },
  "q16": {
   "txt": "Four people writing a message. One of them is writing to his mother-in-law. Who?",
@@ -197,7 +197,7 @@
  },
  "x16": {
   "txt": "A is writing to a friend. B is writing to his boss, badly. And C is writing to somebody she likes.",
-  "dur": 6.963
+  "dur": 7.038
  },
  "q17": {
   "txt": "Four couples in the photo. One of them is only pretending. Which one?",
@@ -221,7 +221,7 @@
  },
  "x18": {
   "txt": "A is blushing, and you can't fake that. B's card has a kiss on it. And D is crying. Somebody finally remembered.",
-  "dur": 7.776
+  "dur": 7.882
  },
  "d18": {
   "txt": "Follow the money.",
@@ -237,7 +237,7 @@
  },
  "x19": {
   "txt": "A came alone, and he's fine. C has two drinks, but one ring. And D has a date with his pillow.",
-  "dur": 6.434
+  "dur": 6.478
  },
  "d19": {
   "txt": "Compare the two cheeks.",
@@ -253,7 +253,7 @@
  },
  "x20": {
   "txt": "A is waiting for fish. B is waiting for the tide. And C has a whole heart. A whole one doesn't fit.",
-  "dur": 6.698
+  "dur": 6.73
  },
  "d20": {
   "txt": "Hers is broken.",
@@ -285,7 +285,7 @@
  },
  "x22": {
   "txt": "A is only starting. B is arguing about the parking. And D is already on the honeymoon.",
-  "dur": 5.967
+  "dur": 6.064
  },
  "d22": {
   "txt": "Look at the clothes.",
@@ -301,7 +301,7 @@
  },
  "x23": {
   "txt": "A has a cat on top, and she'd be gone by now. C is open. And D is locked from the outside. If somebody's in there, that's a different video.",
-  "dur": 9.447
+  "dur": 9.548
  },
  "d23": {
   "txt": "Look down.",
