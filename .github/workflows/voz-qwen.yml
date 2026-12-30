@@ -1,4 +1,4 @@
-# Voz Qwen3-TTS (Apache 2.0, grátis, CPU). Disparo: push que mude fila-qwen/<id>.txt (linha 1 = pasta em public com roteiro.json).
+# Voz Qwen3-TTS (Apache 2.0, grátis, CPU). Disparo: push que mude fila-qwen/<id>.txt (linha 1 = pasta em public com roteiro.json; linha 2 opcional = json da voz).
 # Resultado: ramo saida-qwen-<id> com ref.wav, f00.wav... e relatorio.json.
 name: voz-qwen
 on:
@@ -23,7 +23,8 @@ jobs:
         run: |
           F=$(git diff --name-only HEAD~1 HEAD -- fila-qwen | grep '\.txt$' | head -1); [ -z "$F" ] && F=$(ls -t fila-qwen/*.txt | head -1)
           PASTA=$(sed -n 1p "$F" | tr -d '\r '); echo "ID=$(basename "$F" .txt)" >> $GITHUB_ENV
-          python3 ferramentas/qwen_voz.py "$PASTA" pub
+          VOZ=$(sed -n 2p "$F")
+          python3 ferramentas/qwen_voz.py "$PASTA" pub "$VOZ"
       - name: publicar
         if: always()
         run: |
