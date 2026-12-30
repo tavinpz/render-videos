@@ -1,0 +1,41 @@
+{
+ "modelo": "Qwen3-TTS-12Hz-1.7B (VoiceDesign + Base)",
+ "instrucao": "Voz masculina brasileira, cerca de 35 anos, narrador de documentário e de comercial de TV. Timbre grave e caloroso, dicção clara, fala natural e envolvente, ritmo firme, com sorriso na voz. Português do Brasil, sotaque neutro de São Paulo.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 2.8,
+   "seg": 21
+  },
+  {
+   "i": 1,
+   "dur": 5.6,
+   "seg": 39
+  },
+  {
+   "i": 2,
+   "dur": 11.04,
+   "seg": 72
+  },
+  {
+   "i": 3,
+   "dur": 5.04,
+   "seg": 35
+  },
+  {
+   "i": 4,
+   "dur": 6.24,
+   "seg": 43
+  },
+  {
+   "i": 5,
+   "dur": 4.4,
+   "seg": 32
+  },
+  {
+   "i": 6,
+   "dur": 4.24,
+   "seg": 30
+  }
+ ]
+}
