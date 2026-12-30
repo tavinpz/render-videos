@@ -17,7 +17,7 @@
  },
  "x01": {
   "txt": "A dresses like grandpa, but that's his skateboard. C's grey hair came out of a box. And D just likes chess. You were looking at the clothes, weren't you?",
-  "dur": 10.156
+  "dur": 10.241
  },
  "q02": {
   "txt": "Four people waiting for the elevator. One of them runs on batteries. Who?",
@@ -29,7 +29,7 @@
  },
  "x02": {
   "txt": "A is yawning, and robots don't get tired. B's hair has given up. And C has an itchy nose. Very human.",
-  "dur": 7.442
+  "dur": 7.646
  },
  "q03": {
   "txt": "Four waiters at a very elegant party. One of them isn't human. Who?",
@@ -77,7 +77,7 @@
  },
  "x06": {
   "txt": "A needs goggles. B needs a ring. C needs a nose clip. If you need equipment, you're one of us.",
-  "dur": 6.282
+  "dur": 6.387
  },
  "q07": {
   "txt": "Four people at a rock concert. One of them grades homework tomorrow. Who?",
@@ -101,7 +101,7 @@
  },
  "x08": {
   "txt": "A grew that beard himself. B has her own car keys. And D saw this movie when it was new.",
-  "dur": 6.433
+  "dur": 6.462
  },
  "q09": {
   "txt": "Four people reading in the park. One of them is watching you. Who?",
@@ -113,7 +113,7 @@
  },
  "x09": {
   "txt": "A just turned a page. C is really lost. And D is shopping. That's the most normal thing you can do on a bench.",
-  "dur": 7.736
+  "dur": 7.72
  },
  "q10": {
   "txt": "Somebody walked out of a time machine this morning. Who?",
@@ -137,7 +137,7 @@
  },
  "x11": {
   "txt": "A killed an egg. B is feeding the floor. And C is hiding a pizza box. That's also a talent.",
-  "dur": 6.532
+  "dur": 6.751
  },
  "q12": {
   "txt": "The teacher found a love letter in blue ink. One of these students wrote it. Who?",
@@ -149,7 +149,7 @@
  },
  "x12": {
   "txt": "A and B are using a pencil. And D hasn't written a single word. His paper is as clean as his hands.",
-  "dur": 7.171
+  "dur": 7.547
  },
  "q13": {
   "txt": "The witch turned her cat into a person. One of these four. Who?",
@@ -173,7 +173,7 @@
  },
  "x14": {
   "txt": "A is wearing his lunch. C and D have already started. You can't fake a bite mark.",
-  "dur": 5.379
+  "dur": 5.485
  },
  "q15": {
   "txt": "Four women in white. One of them gets married in ten minutes. Who?",
@@ -209,7 +209,7 @@
  },
  "x17": {
   "txt": "A just wants a hot dog. And B is really running. Nobody jogs in police boots.",
-  "dur": 6.013
+  "dur": 6.011
  },
  "q18": {
   "txt": "All four have a medal. Only one of them ran. Who?",
@@ -221,7 +221,7 @@
  },
  "x18": {
   "txt": "A isn't even warm. C ran to the bus stop. And D stopped for coffee, and came back for the photo.",
-  "dur": 6.698
+  "dur": 6.685
  },
  "d18": {
   "txt": "Winning isn't pretty.",
@@ -269,7 +269,7 @@
  },
  "x21": {
   "txt": "A bought the whole costume, but that brush is still clean. B only came to buy. And D has been looking at it for a month, and he still doesn't get it.",
-  "dur": 9.375
+  "dur": 9.412
  },
  "d21": {
   "txt": "Same colors.",
@@ -285,7 +285,7 @@
  },
  "x22": {
   "txt": "A is sitting next to a plant. C only has eyes for the cake. And D is alone with her letter. As far as we know.",
-  "dur": 7.557
+  "dur": 7.663
  },
  "d22": {
   "txt": "Look at the empty space.",
@@ -333,7 +333,7 @@
  },
  "x25": {
   "txt": "A only eats with her eyes. B is a soldier, and he wanted the potatoes. And D is still looking for his other glasses. Nobody ever suspects the penguin.",
-  "dur": 10.646
+  "dur": 10.671
  },
  "nv_HARD": {
   "txt": "Hard cases now. Stop looking at the clothes.",
