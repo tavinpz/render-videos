@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td23_00",
+   "q": "n",
+   "txt": "Por que o cliente escolhe o concorrente, mesmo ele sendo mais caro?",
+   "ex": 0.6
+  },
+  {
+   "c": "td23_01",
+   "q": "n",
+   "txt": "Porque antes de comprar, ele olha as avaliações. O outro tem centenas de estrelas. Você tem três, e a última é de dois anos atrás.",
+   "ex": 0.6
+  },
+  {
+   "c": "td23_02",
+   "q": "n",
+   "txt": "Sem prova, ninguém arrisca.",
+   "ex": 0.6
+  },
+  {
+   "c": "td23_03",
+   "q": "n",
+   "txt": "Agora olha o que muda. Todo cliente satisfeito recebe um link. Um toque, cinco estrelas, e um comentário de verdade.",
+   "ex": 0.6
+  },
+  {
+   "c": "td23_04",
+   "q": "n",
+   "txt": "Semana após semana, a sua nota vai subindo.",
+   "ex": 0.6
+  },
+  {
+   "c": "td23_05",
+   "q": "n",
+   "txt": "Mesmo serviço, mesmo preço. Só que agora o cliente confia antes de entrar.",
+   "ex": 0.6
+  },
+  {
+   "c": "td23_06",
+   "q": "n",
+   "txt": "Quer as suas avaliações assim? Clica no link da bio. Ou comenta aqui, que a gente te chama.",
+   "ex": 0.6
+  }
+ ]
+}

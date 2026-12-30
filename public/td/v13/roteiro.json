@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td22_00",
+   "q": "n",
+   "txt": "Por que o cliente entra no seu site, e fecha sem falar com você?",
+   "ex": 0.6
+  },
+  {
+   "c": "td22_01",
+   "q": "n",
+   "txt": "Porque a primeira tela fala de você. Bem-vindo, nossa história, nossos valores. E não diz o que você vende.",
+   "ex": 0.6
+  },
+  {
+   "c": "td22_02",
+   "q": "n",
+   "txt": "Quem não entende de cara, fecha a aba.",
+   "ex": 0.6
+  },
+  {
+   "c": "td22_03",
+   "q": "n",
+   "txt": "Agora olha o mesmo site arrumado. Em cima, o que você faz e pra quem. Embaixo, o preço, e um botão: agendar agora.",
+   "ex": 0.6
+  },
+  {
+   "c": "td22_04",
+   "q": "n",
+   "txt": "Ele bate o olho, entende, e agenda.",
+   "ex": 0.6
+  },
+  {
+   "c": "td22_05",
+   "q": "n",
+   "txt": "Mesma empresa, mesmo serviço. Só que agora o site vende por você.",
+   "ex": 0.6
+  },
+  {
+   "c": "td22_06",
+   "q": "n",
+   "txt": "Quer o seu site assim? Clica no link da bio. Ou comenta aqui, que a gente te chama.",
+   "ex": 0.6
+  }
+ ]
+}
