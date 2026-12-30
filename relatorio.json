@@ -1,0 +1,33 @@
+{
+ "k": 2,
+ "tipo": "design",
+ "nome": "mulher",
+ "instrucao": "Voz feminina brasileira, 30 anos, apresentadora e narradora. Timbre médio, quente e claro, fala natural, simpática e segura, com sorriso na voz e boa energia. Português do Brasil, sotaque neutro.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 0.16,
+   "seg": 8
+  },
+  {
+   "i": 1,
+   "dur": 6.96,
+   "seg": 45
+  },
+  {
+   "i": 2,
+   "dur": 12.0,
+   "seg": 73
+  },
+  {
+   "i": 3,
+   "dur": 4.0,
+   "seg": 29
+  },
+  {
+   "i": 4,
+   "dur": 5.28,
+   "seg": 36
+  }
+ ]
+}
