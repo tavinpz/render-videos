@@ -1,0 +1,45 @@
+{
+ "modelo": "Qwen3-TTS-12Hz-1.7B",
+ "voz": {
+  "tipo": "custom",
+  "speaker": "ryan",
+  "instruct": "Narrador de documentário, fala natural, envolvente e confiante."
+ },
+ "falas": [
+  {
+   "i": 0,
+   "dur": 5.52,
+   "seg": 35
+  },
+  {
+   "i": 1,
+   "dur": 12.16,
+   "seg": 80
+  },
+  {
+   "i": 2,
+   "dur": 4.0,
+   "seg": 26
+  },
+  {
+   "i": 3,
+   "dur": 10.8,
+   "seg": 71
+  },
+  {
+   "i": 4,
+   "dur": 2.8,
+   "seg": 19
+  },
+  {
+   "i": 5,
+   "dur": 4.88,
+   "seg": 33
+  },
+  {
+   "i": 6,
+   "dur": 6.08,
+   "seg": 41
+  }
+ ]
+}
