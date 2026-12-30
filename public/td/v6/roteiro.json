@@ -1,0 +1,40 @@
+{
+ "falas": [
+  {
+   "c": "td15_00",
+   "q": "n",
+   "txt": "Por que o leite condensado se chama Leite Moça?",
+   "ex": 0.65
+  },
+  {
+   "c": "td15_01",
+   "q": "n",
+   "txt": "Ele chegou ao Brasil importado, com nome em inglês: Milkmaid. Era vendido em farmácia. E quase ninguém conseguia falar aquilo.",
+   "ex": 0.6
+  },
+  {
+   "c": "td15_02",
+   "q": "n",
+   "txt": "Mas no rótulo tinha um desenho: uma camponesa carregando baldes de leite. Então a cliente chegava no balcão e pedia: me vê o leite da moça.",
+   "ex": 0.65
+  },
+  {
+   "c": "td15_03",
+   "q": "n",
+   "txt": "A Nestlé podia ter insistido no nome. Em vez disso, ouviu o cliente e colocou o apelido na lata. Em mil novecentos e vinte e um, abriu a primeira fábrica no Brasil. A moça continua no rótulo, mais de cem anos depois.",
+   "ex": 0.6
+  },
+  {
+   "c": "td15_04",
+   "q": "n",
+   "txt": "O cliente não decorou o nome. Decorou o desenho.",
+   "ex": 0.6
+  },
+  {
+   "c": "td15_05",
+   "q": "n",
+   "txt": "Sua marca é o que as pessoas enxergam. É isso que a gente faz pelo seu negócio. Comenta: visual.",
+   "ex": 0.6
+  }
+ ]
+}
