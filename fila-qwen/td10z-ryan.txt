@@ -1,2 +1,3 @@
 td/v10z
 {"tipo":"custom","speaker":"ryan","instruct":"Narrador de documentário, fala natural, envolvente e confiante."}
+# 14:57:27
