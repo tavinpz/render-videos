@@ -1,0 +1,33 @@
+{
+ "k": 0,
+ "tipo": "design",
+ "nome": "locutor grave",
+ "instrucao": "Voz masculina brasileira de locutor profissional de comercial de TV e trailer de cinema, 45 anos. Timbre bem grave, encorpado e aveludado, dicção impecável, ritmo seguro com pausas dramáticas, tom confiante. Português do Brasil, sotaque neutro.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 4.24,
+   "seg": 35
+  },
+  {
+   "i": 1,
+   "dur": 8.48,
+   "seg": 63
+  },
+  {
+   "i": 2,
+   "dur": 11.36,
+   "seg": 93
+  },
+  {
+   "i": 3,
+   "dur": 4.56,
+   "seg": 42
+  },
+  {
+   "i": 4,
+   "dur": 6.24,
+   "seg": 48
+  }
+ ]
+}
