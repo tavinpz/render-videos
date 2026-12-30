@@ -1,0 +1,33 @@
+{
+ "k": 5,
+ "tipo": "design",
+ "nome": "velho grave PT",
+ "instrucao": "Homem idoso brasileiro, 65 anos. Voz de baixo, tom muito grave, profunda, rouca e pausada. Narrador de vídeo de motivação, sábio e calmo, fala devagar. Português do Brasil.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 3.28,
+   "seg": 25
+  },
+  {
+   "i": 1,
+   "dur": 7.04,
+   "seg": 46
+  },
+  {
+   "i": 2,
+   "dur": 12.96,
+   "seg": 79
+  },
+  {
+   "i": 3,
+   "dur": 4.0,
+   "seg": 30
+  },
+  {
+   "i": 4,
+   "dur": 5.04,
+   "seg": 36
+  }
+ ]
+}
