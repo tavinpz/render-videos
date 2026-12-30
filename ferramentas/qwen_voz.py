@@ -1,5 +1,6 @@
 # Voz Qwen3-TTS (Apache 2.0) em CPU. uso: python3 ferramentas/qwen_voz.py <pasta em public com roteiro.json> <saida> [json da voz]
 # voz pronta:   {"tipo":"custom","speaker":"ryan","instruct":"..."}
+# voz guardada:  {"tipo":"clone","nome":"velho-grave"}
 # voz desenhada: {"tipo":"design","instruct":"..."}  (desenha por descrição e narra clonando essa voz)
 import json, sys, os, time, torch, soundfile as sf
 from qwen_tts import Qwen3TTSModel
@@ -13,6 +14,10 @@ if VZ['tipo'] == 'design':
     ref, sr = d.generate_voice_design(text=ref_text, language='Portuguese', instruct=VZ['instruct']); sf.write(f'{out}/ref.wav', ref[0], sr); del d
     c = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-Base', device_map='cpu', dtype=torch.float32)
     p = c.create_voice_clone_prompt(ref_audio=(ref[0], sr), ref_text=ref_text)
+    gen = lambda t: c.generate_voice_clone(text=t, language='Portuguese', voice_clone_prompt=p)
+elif VZ['tipo'] == 'clone':  # voz já desenhada e guardada em vozes/<nome>.wav: a mesma em todos os vídeos
+    c = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-Base', device_map='cpu', dtype=torch.float32)
+    p = c.create_voice_clone_prompt(ref_audio=f"vozes/{VZ['nome']}.wav", ref_text=VZ.get('ref_text', ref_text))
     gen = lambda t: c.generate_voice_clone(text=t, language='Portuguese', voice_clone_prompt=p)
 else:
     c = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice', device_map='cpu', dtype=torch.float32)
