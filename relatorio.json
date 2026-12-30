@@ -1,0 +1,45 @@
+{
+ "k": 3,
+ "tipo": "custom",
+ "nome": "ryan",
+ "instrucao": "Voz de homem mais velho, uns sessenta anos, bem grave e um pouco rouca. Narração de vídeo de motivação: lenta, calma, com peso e pausas.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 11.28,
+   "seg": 102
+  },
+  {
+   "i": 1,
+   "dur": 7.84,
+   "seg": 71
+  },
+  {
+   "i": 2,
+   "dur": 15.6,
+   "seg": 140
+  },
+  {
+   "i": 3,
+   "dur": 4.24,
+   "seg": 39
+  },
+  {
+   "i": 4,
+   "dur": 8.0,
+   "seg": 72
+  }
+ ],
+ "speaker": "ryan",
+ "speakers": [
+  "aiden",
+  "dylan",
+  "eric",
+  "ono_anna",
+  "ryan",
+  "serena",
+  "sohee",
+  "uncle_fu",
+  "vivian"
+ ]
+}
