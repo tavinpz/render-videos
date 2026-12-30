@@ -17,7 +17,7 @@
  },
  "x01": {
   "txt": "A has orange hair, but it's straight, and it came from a bottle. C has a star too, but she bought it in a store. And D only matches the flowers.",
-  "dur": 9.463
+  "dur": 9.613
  },
  "q02": {
   "txt": "Mom said no sugar before dinner. One of the grandparents didn't listen. Who?",
@@ -29,7 +29,7 @@
  },
  "x02": {
   "txt": "A hasn't looked up since breakfast. B is making the fourteenth scarf. And C has been asleep since the second commercial.",
-  "dur": 7.844
+  "dur": 7.818
  },
  "q03": {
   "txt": "Four nannies came for the job. One of them has never seen a baby. Who?",
@@ -53,7 +53,7 @@
  },
  "x04": {
   "txt": "A brought rules. B brought broccoli. And D wants everybody to clean up first. We love them too. Just a little later.",
-  "dur": 7.633
+  "dur": 7.819
  },
  "q05": {
   "txt": "He just learned to drive. One of these relatives was his teacher. Who?",
@@ -101,7 +101,7 @@
  },
  "x08": {
   "txt": "A got lettuce. B got soup. D got a fish that looks disappointed too. The kitchen likes them, but not that much.",
-  "dur": 7.611
+  "dur": 7.712
  },
  "q09": {
   "txt": "Uncle Joe fainted at the party. One of the cousins is a real doctor. Who?",
@@ -113,7 +113,7 @@
  },
  "x09": {
   "txt": "A is going to faint next. C wants this on the internet. And D is crying so loud that Uncle Joe just woke up.",
-  "dur": 7.686
+  "dur": 7.737
  },
  "q10": {
   "txt": "The girl on the left has a sister she's never met. She's in this line. Who is she?",
@@ -125,7 +125,7 @@
  },
  "x10": {
   "txt": "A has the same hair, B has the same socks, and C has the same bow. They only shop in the same places.",
-  "dur": 7.32
+  "dur": 7.345
  },
  "q11": {
   "txt": "The will says there's a brother nobody knew about. He's in this room. Who?",
@@ -149,7 +149,7 @@
  },
  "x12": {
   "txt": "A and B want to win. That's not the same as love. And D is only here for the palace.",
-  "dur": 5.558
+  "dur": 5.834
  },
  "q13": {
   "txt": "All four cousins say they grew up on grandpa's farm. One never saw a cow. Who?",
@@ -161,7 +161,7 @@
  },
  "x13": {
   "txt": "A even thinks like a cow. C can fill that bucket with her eyes closed. And D's goat clearly knows her.",
-  "dur": 7.083
+  "dur": 7.131
  },
  "q14": {
   "txt": "Every year, a gift comes without a name. One of these relatives sends it. Who?",
@@ -197,7 +197,7 @@
  },
  "x16": {
   "txt": "A and B keep their hands in their laps. You can change your hair, but you can't change what your hand does with it.",
-  "dur": 6.643
+  "dur": 7.12
  },
  "q17": {
   "txt": "The prince was raised by a baker, and nobody told him. Which one is he?",
@@ -209,7 +209,7 @@
  },
  "x17": {
   "txt": "A made a crown out of paper. C has the only gold in the building, and it's bread. And D is wearing the kitchen towel.",
-  "dur": 7.823
+  "dur": 7.881
  },
  "q18": {
   "txt": "Grandma gave the secret recipe to only one of them. Who has it?",
@@ -237,7 +237,7 @@
  },
  "x19": {
   "txt": "A loves cats, so she's out. B can take off her hearts tonight. And C can put hers in the washing machine.",
-  "dur": 6.922
+  "dur": 6.968
  },
  "d19": {
   "txt": "Not every heart counts.",
@@ -253,7 +253,7 @@
  },
  "x20": {
   "txt": "A bought his fur in a shop. B bought the T-shirt in the next one. And D just needs a haircut.",
-  "dur": 5.944
+  "dur": 6.072
  },
  "d20": {
   "txt": "Watch the dogs.",
@@ -269,7 +269,7 @@
  },
  "x21": {
   "txt": "A has small ears, and ears never shrink. C has the gap, but he got it from a walnut. And D is hiding his chin behind a beard, but the dog and the rod are new.",
-  "dur": 11.259
+  "dur": 11.293
  },
  "d21": {
   "txt": "Look down.",
@@ -317,7 +317,7 @@
  },
  "x24": {
   "txt": "A has the tree. B has the tree, and a baby. And D has the tree, and probably planted it.",
-  "dur": 6.054
+  "dur": 6.151
  },
  "d24": {
   "txt": "Look at the shirts.",
@@ -333,7 +333,7 @@
  },
  "x25": {
   "txt": "A is only holding a drink. C is only holding a violin. And D can hardly hold himself. But that jacket is wagging.",
-  "dur": 8.419
+  "dur": 8.552
  },
  "nv_HARD": {
   "txt": "Hard cases now. Families are good at secrets.",
