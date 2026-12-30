@@ -1,0 +1,2 @@
+td/v13
+{"tipo":"custom","speaker":"ryan","instruct":"Narrador de documentário, fala natural, envolvente e confiante."}
