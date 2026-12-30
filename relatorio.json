@@ -1,0 +1,77 @@
+{
+ "info": {
+  "pt_br_arquivos": [
+   ".gitattributes",
+   "README.md",
+   "grapheme_mtl_merged_expanded_v1.json",
+   "s3gen_v3.pt",
+   "s3gen_v3.safetensors",
+   "t3_pt_br.safetensors"
+  ],
+  "modelo": "pt-br:t3_pt_br.safetensors",
+  "s3gen": "pack v3 (faltando 2, sobrando 0)"
+ },
+ "sr": 24000,
+ "falas": [
+  {
+   "i": 0,
+   "c": "td15_00",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.84,
+   "nota": 1.0,
+   "ouvido": "Por que o leite condensado se chama leite moça?"
+  },
+  {
+   "i": 1,
+   "c": "td15_01",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.992,
+   "dur": 9.4,
+   "nota": 0.992,
+   "ouvido": "Ele chegou ao Brasil importado com o nome em inglês, Milkmaid.  Era vendido em farmácia e quase ninguém conseguia falar aquilo."
+  },
+  {
+   "i": 2,
+   "c": "td15_02",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 10.92,
+   "nota": 1.0,
+   "ouvido": "mas no rótulo tinha um desenho, uma camponesa carregando baldes de leite.  Então a cliente chegava no balcão e pedia, me vê o leite da moça."
+  },
+  {
+   "i": 3,
+   "c": "td15_03",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.906,
+   "dur": 15.88,
+   "nota": 0.906,
+   "ouvido": "A Nestlé podia ter insistido no nome.  Em vez disso, ouviu o cliente e colocou o apelido na lata.  Em 1921, abriu a primeira fábrica no Brasil.  A moça continua no rótulo, mais de 100 anos depois."
+  },
+  {
+   "i": 4,
+   "c": "td15_04",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 3.92,
+   "nota": 1.0,
+   "ouvido": "O cliente não decorou o nome, decorou o desenho."
+  },
+  {
+   "i": 5,
+   "c": "td15_05",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 7.88,
+   "nota": 1.0,
+   "ouvido": "Sua marca é o que as pessoas enxergam.  É isso que a gente faz pelo seu negócio.  Comenta!  Visual!"
+  }
+ ]
+}
