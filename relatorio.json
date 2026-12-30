@@ -1,0 +1,45 @@
+{
+ "modelo": "Qwen3-TTS-12Hz-1.7B",
+ "voz": {
+  "tipo": "custom",
+  "speaker": "ryan",
+  "instruct": "Fast-paced, energetic and natural narration, like a short-video storyteller. Speak quickly and fluently, with no long pauses."
+ },
+ "falas": [
+  {
+   "i": 0,
+   "dur": 5.12,
+   "seg": 48
+  },
+  {
+   "i": 1,
+   "dur": 7.76,
+   "seg": 72
+  },
+  {
+   "i": 2,
+   "dur": 2.72,
+   "seg": 26
+  },
+  {
+   "i": 3,
+   "dur": 9.04,
+   "seg": 81
+  },
+  {
+   "i": 4,
+   "dur": 3.92,
+   "seg": 37
+  },
+  {
+   "i": 5,
+   "dur": 5.28,
+   "seg": 49
+  },
+  {
+   "i": 6,
+   "dur": 5.12,
+   "seg": 47
+  }
+ ]
+}
