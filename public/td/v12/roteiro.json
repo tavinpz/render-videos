@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td21_00",
+   "q": "n",
+   "txt": "Por que o cliente clica no link da sua bio, e não pede nada?",
+   "ex": 0.6
+  },
+  {
+   "c": "td21_01",
+   "q": "n",
+   "txt": "Porque ele cai numa lista de botões iguais. Site, catálogo, promoção, contato. Ele não sabe qual apertar.",
+   "ex": 0.6
+  },
+  {
+   "c": "td21_02",
+   "q": "n",
+   "txt": "Quem fica em dúvida, não escolhe. Volta pro feed.",
+   "ex": 0.6
+  },
+  {
+   "c": "td21_03",
+   "q": "n",
+   "txt": "Agora olha a mesma bio arrumada. Uma foto que dá vontade, o preço na cara, e um botão só: pedir agora.",
+   "ex": 0.6
+  },
+  {
+   "c": "td21_04",
+   "q": "n",
+   "txt": "Ele entra, vê, e pede em dois toques.",
+   "ex": 0.6
+  },
+  {
+   "c": "td21_05",
+   "q": "n",
+   "txt": "Mesmo cliente, mesmo link. Só que agora ele sabe o que fazer.",
+   "ex": 0.6
+  },
+  {
+   "c": "td21_06",
+   "q": "n",
+   "txt": "Quer a sua bio assim? Clica no link da bio. Ou comenta aqui, que a gente te chama.",
+   "ex": 0.6
+  }
+ ]
+}
