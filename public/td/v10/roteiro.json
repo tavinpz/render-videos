@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td19_00",
+   "q": "n",
+   "txt": "Por que o seu produto é bom, e ninguém para pra ver?",
+   "ex": 0.6
+  },
+  {
+   "c": "td19_01",
+   "q": "n",
+   "txt": "Porque no feed ele é só mais uma foto parada. O dedo passa direto, e nem diminui.",
+   "ex": 0.6
+  },
+  {
+   "c": "td19_02",
+   "q": "n",
+   "txt": "Não é o preço. É que ele não teve motivo pra parar.",
+   "ex": 0.6
+  },
+  {
+   "c": "td19_03",
+   "q": "n",
+   "txt": "Agora olha o mesmo produto em movimento. Ele gira, abre, mostra o detalhe.",
+   "ex": 0.6
+  },
+  {
+   "c": "td19_04",
+   "q": "n",
+   "txt": "O dedo para. O olho fica. E quem fica até o fim, clica.",
+   "ex": 0.6
+  },
+  {
+   "c": "td19_05",
+   "q": "n",
+   "txt": "Mesmo produto, mesma loja. Só que agora ele se mexe.",
+   "ex": 0.6
+  },
+  {
+   "c": "td19_06",
+   "q": "n",
+   "txt": "Quer o seu produto assim? Comenta vídeo, que eu te mostro como fica.",
+   "ex": 0.6
+  }
+ ]
+}
