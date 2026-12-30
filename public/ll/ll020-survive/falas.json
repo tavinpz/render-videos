@@ -17,7 +17,7 @@
  },
  "x01": {
   "txt": "A is fighting a whole lake. B is wasting the only minute he has. And D can hold her breath, but the car isn't coming back up. Remember the red hammer.",
-  "dur": 10.217
+  "dur": 10.25
  },
  "q02": {
   "txt": "The storm is right above them. One of these four is safe. Who?",
@@ -29,7 +29,7 @@
  },
  "x02": {
   "txt": "A picked the tallest thing in the park. B brought her own lightning rod. And C is flying one.",
-  "dur": 6.096
+  "dur": 6.2
  },
  "q03": {
   "txt": "All four stepped into quicksand. One of them is already getting out. Who?",
@@ -53,7 +53,7 @@
  },
  "x04": {
   "txt": "A bear runs faster than any human, so A just started a race he can't win. Bears climb better than C. And D is teaching it that people are a restaurant.",
-  "dur": 10.138
+  "dur": 10.464
  },
  "q05": {
   "txt": "The oil in the pan is on fire. One of these cooks does it right. Who?",
@@ -89,7 +89,7 @@
  },
  "x07": {
   "txt": "A is swimming against a river, and he's losing. B needs that energy to float. And C, sir, that is an anchor.",
-  "dur": 7.118
+  "dur": 7.422
  },
  "q08": {
   "txt": "No water, no phone, forty degrees. One of them will last the longest. Who?",
@@ -101,7 +101,7 @@
  },
  "x08": {
   "txt": "A took off the only protection he had. C is sweating out more than he'll ever find. And D packed for the wrong vacation.",
-  "dur": 8.218
+  "dur": 8.194
  },
  "q09": {
   "txt": "The hallway is full of smoke. One of these four will find the exit. Who?",
@@ -113,7 +113,7 @@
  },
  "x09": {
   "txt": "A is breathing the worst air in the building. B is waiting for an elevator in a fire, and that's a trap. And D came back for the luggage. All of it.",
-  "dur": 9.375
+  "dur": 9.458
  },
  "q10": {
   "txt": "The car is stuck in the snow, and nobody is around. Who gets rescued?",
@@ -137,7 +137,7 @@
  },
  "x11": {
   "txt": "A found some beautiful shells, and about five minutes. C is about to take the best selfie of his life. And D, somebody wake her up.",
-  "dur": 9.084
+  "dur": 9.214
  },
  "q12": {
   "txt": "A tornado is coming straight to the house. Who picked the right place?",
@@ -149,7 +149,7 @@
  },
  "x12": {
   "txt": "A is standing where the roof used to be. B has a great view and a lot of glass. And C is sitting in the first thing that's going to fly.",
-  "dur": 8.801
+  "dur": 8.915
  },
  "q13": {
   "txt": "They've been lost for two days, and everybody is thirsty. Who drinks safely?",
@@ -161,7 +161,7 @@
  },
  "x13": {
   "txt": "Sea water makes A even more thirsty. B is sharing a glass with a frog. And D, well, D has a new problem now.",
-  "dur": 8.002
+  "dur": 8.011
  },
  "d13": {
   "txt": "Who has a little patience?",
@@ -193,7 +193,7 @@
  },
  "x15": {
   "txt": "A lit a match to look for gas. He'll find it. B and C are smarter, but a switch and a plug can make a spark too.",
-  "dur": 7.41
+  "dur": 7.471
  },
  "d15": {
   "txt": "One little spark is enough.",
@@ -209,7 +209,7 @@
  },
  "x16": {
   "txt": "Now look at A. If the cabin fills with water, that vest lifts him to the ceiling, and he can't get down to the exit. C wants his laptop. And D is having a lovely flight.",
-  "dur": 11.893
+  "dur": 11.99
  },
  "d16": {
   "txt": "Two of them have a vest. Look again.",
@@ -225,7 +225,7 @@
  },
  "x17": {
   "txt": "A keeps breaking the edge. B thinks the coat is the problem, but it's still holding some warm air. And D is making the hole bigger.",
-  "dur": 8.442
+  "dur": 8.644
  },
  "d17": {
   "txt": "Think of an animal.",
@@ -253,7 +253,7 @@
  },
  "x19": {
   "txt": "Water carries electricity, so A and B are both in trouble. And C is building a bridge for it, out of metal.",
-  "dur": 7.272
+  "dur": 7.646
  },
  "d19": {
   "txt": "The scariest place is the safest.",
@@ -269,7 +269,7 @@
  },
  "x20": {
   "txt": "A picked the best clothes for never being found. C is moving away from everyone who's looking for him. And D is only talking to the bats.",
-  "dur": 9.087
+  "dur": 9.089
  },
  "d20": {
   "txt": "Think like the pilot.",
@@ -285,7 +285,7 @@
  },
  "x21": {
   "txt": "A will be the richest man on the bottom. B can take the suitcase or the seat. And D looks ready, but in ice cold water he has a few minutes.",
-  "dur": 9.551
+  "dur": 9.743
  },
  "d21": {
   "txt": "Two of them look ready.",
@@ -297,7 +297,7 @@
  },
  "r22": {
   "txt": "A and D. Most people don't meet the lava. They meet the ash. Cover your eyes, cover your nose, and leave.",
-  "dur": 6.972
+  "dur": 7.184
  },
  "x22": {
   "txt": "B wants the photo of the year. And C brought an umbrella. The ash doesn't fall like rain, it goes everywhere.",
@@ -333,7 +333,7 @@
  },
  "x24": {
   "txt": "A is off the cold ground. B has wool and a fire. And C is wearing a hat, which is the cheapest heater there is.",
-  "dur": 7.522
+  "dur": 7.599
  },
  "d24": {
   "txt": "Look closely at the clothes.",
