@@ -60,6 +60,7 @@ def mixar(d, R, tl, voz, dur, wav_load):
     M *= vr * 10 ** (-12 / 20)   # 28/12: Tavin pediu a música mais baixa (era -9 dB)
     tique, tiqf, ding = sfx(1061, -18), sfx(1061, -13), sfx(2870, -10, 1.7)
     carimbo = sfx(1143, -8, 0.9, 0.5) if glob.glob(f"{DIR}/sfx_1143.*") else sfx(2364, -14, 0.5, 0.2)   # sem o 1143 (403 no Mixkit em 28/12): estalo curto
+    risco = sfx(2364, -21, 0.25, 0.1)
     sobe, baque = sfx(790, -15), sfx(2908, -15, 1.3, 0.9)   # tensão que cresce até a resposta + baque grave por baixo do sino
     w = [sfx(1490, -17, 1.2)] * 3   # uma entrada só, baixa (antes 3 sons alternados)
     riser, hit, pop = sfx(790, -17), sfx(2908, -14, 2.2, 1.0), sfx(2364, -12)
@@ -75,6 +76,7 @@ def mixar(d, R, tl, voz, dur, wav_load):
             nseg = int(round(s["tt"] - s["tq"]))
             for k in range(nseg): put(X, s["tq"] + k, tiqf if nseg - k <= 3 else tique)
             put(X, s["tt"], dings[nvc[s["n"]]]); put(X, s["tt"] + 0.68, carimbo, True)
+            for f in s.get("rx", []): put(X, f, risco, True)   # traço curto em cada errado riscado
         elif s["tipo"] == "nivel": put(X, s["t0"] + 0.12, hit, True)
         elif s["tipo"] == "intro": put(X, 0.05, w[1])
         elif s["tipo"] == "fim":

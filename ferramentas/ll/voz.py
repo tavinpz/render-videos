@@ -18,6 +18,7 @@ def gera(k, t):
 for i, x in enumerate(R["intro"]): gera(f"intro{i}", x["txt"])
 for c in R["casos"]:
     gera(f"q{c['n']:02d}", c["fala_q"]); gera(f"r{c['n']:02d}", c["fala_r"])
+    if c.get("fala_x"): gera(f"x{c['n']:02d}", c["fala_x"])
     if c.get("dica"): gera(f"d{c['n']:02d}", c["dica"])
     for i, a in enumerate(c.get("alibis", [])): gera(f"a{c['n']:02d}_{i}", f"{'ABCD'[i]}. {a}")
 for k, t in R.get("niveis", {}).items(): gera(f"nv_{k}", t)

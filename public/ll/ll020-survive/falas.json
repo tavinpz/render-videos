@@ -1,0 +1,374 @@
+{
+ "intro0": {
+  "txt": "Twenty-five survival riddles. Ten seconds each.",
+  "dur": 3.13
+ },
+ "intro1": {
+  "txt": "And one of these people survives twice.",
+  "dur": 2.175
+ },
+ "q01": {
+  "txt": "The car is sinking fast. Only one of them knows what to do. Who survives?",
+  "dur": 5.078
+ },
+ "r01": {
+  "txt": "C. Outside, the water is pushing on the door. Nobody can open it. But a side window breaks, and out he goes.",
+  "dur": 7.71
+ },
+ "x01": {
+  "txt": "A is fighting a whole lake. B is wasting the only minute he has. And D can hold her breath, but the car isn't coming back up. Remember the red hammer.",
+  "dur": 10.217
+ },
+ "q02": {
+  "txt": "The storm is right above them. One of these four is safe. Who?",
+  "dur": 4.029
+ },
+ "r02": {
+  "txt": "D. The metal body of a closed car carries the electricity around her and into the ground.",
+  "dur": 6.195
+ },
+ "x02": {
+  "txt": "A picked the tallest thing in the park. B brought her own lightning rod. And C is flying one.",
+  "dur": 6.096
+ },
+ "q03": {
+  "txt": "All four stepped into quicksand. One of them is already getting out. Who?",
+  "dur": 4.611
+ },
+ "r03": {
+  "txt": "A. Quicksand is thicker than water, so a body floats on it. Lean back, spread your weight, and move slowly.",
+  "dur": 6.772
+ },
+ "x03": {
+  "txt": "The more B kicks, the deeper he goes. C refuses to drop that backpack. And D is pulling herself down.",
+  "dur": 7.307
+ },
+ "q04": {
+  "txt": "A bear walks out of the forest. One of them makes the right move. Who?",
+  "dur": 4.292
+ },
+ "r04": {
+  "txt": "B. Stay calm, face the bear, back away slowly, and keep the bear spray ready.",
+  "dur": 5.079
+ },
+ "x04": {
+  "txt": "A bear runs faster than any human, so A just started a race he can't win. Bears climb better than C. And D is teaching it that people are a restaurant.",
+  "dur": 10.138
+ },
+ "q05": {
+  "txt": "The oil in the pan is on fire. One of these cooks does it right. Who?",
+  "dur": 4.516
+ },
+ "r05": {
+  "txt": "C. Fire needs air. Put the lid on, turn off the heat, and it's over.",
+  "dur": 4.517
+ },
+ "x05": {
+  "txt": "Water makes burning oil explode, so please stop A. B is taking the fire for a walk. And flour can burn too. D is about to find out.",
+  "dur": 9.785
+ },
+ "q06": {
+  "txt": "The ground is shaking. Four people, four ideas. Which one is right?",
+  "dur": 4.325
+ },
+ "r06": {
+  "txt": "A. Drop, cover, and hold on. Most people get hurt by things that fall, and nothing falls through that table.",
+  "dur": 7.25
+ },
+ "x06": {
+  "txt": "B is standing next to a hundred pieces of glass. C is hugging the heaviest thing in the room. And D is on the stairs, the worst place to lose your balance.",
+  "dur": 10.611
+ },
+ "q07": {
+  "txt": "A strong current is pulling them out to sea. Only one will make it back. Who?",
+  "dur": 4.698
+ },
+ "r07": {
+  "txt": "D. That current is strong, but it's narrow. Swim sideways, along the beach, and you simply leave it.",
+  "dur": 6.378
+ },
+ "x07": {
+  "txt": "A is swimming against a river, and he's losing. B needs that energy to float. And C, sir, that is an anchor.",
+  "dur": 7.118
+ },
+ "q08": {
+  "txt": "No water, no phone, forty degrees. One of them will last the longest. Who?",
+  "dur": 5.275
+ },
+ "r08": {
+  "txt": "B. She rests in the shade and walks at night. In the desert, saving your sweat matters more than saving your water.",
+  "dur": 7.566
+ },
+ "x08": {
+  "txt": "A took off the only protection he had. C is sweating out more than he'll ever find. And D packed for the wrong vacation.",
+  "dur": 8.218
+ },
+ "q09": {
+  "txt": "The hallway is full of smoke. One of these four will find the exit. Who?",
+  "dur": 4.626
+ },
+ "r09": {
+  "txt": "C. Smoke goes up, so the clean air is down there. Stay low, and follow the wall to the exit.",
+  "dur": 6.573
+ },
+ "x09": {
+  "txt": "A is breathing the worst air in the building. B is waiting for an elevator in a fire, and that's a trap. And D came back for the luggage. All of it.",
+  "dur": 9.375
+ },
+ "q10": {
+  "txt": "The car is stuck in the snow, and nobody is around. Who gets rescued?",
+  "dur": 4.548
+ },
+ "r10": {
+  "txt": "A. Stay with the car. It's a shelter, and a rescue team can see it. That red scarf is doing all the talking.",
+  "dur": 7.431
+ },
+ "x10": {
+  "txt": "B will be invisible in ten steps. C feels warm, but alcohol makes the body lose heat faster. And D is cooling herself from the inside.",
+  "dur": 10.068
+ },
+ "q11": {
+  "txt": "The sea just disappeared. Only one of them understands why. Who?",
+  "dur": 4.191
+ },
+ "r11": {
+  "txt": "B. When the sea pulls back, it's coming back, and it's bringing friends. Run to high ground right away.",
+  "dur": 6.267
+ },
+ "x11": {
+  "txt": "A found some beautiful shells, and about five minutes. C is about to take the best selfie of his life. And D, somebody wake her up.",
+  "dur": 9.084
+ },
+ "q12": {
+  "txt": "A tornado is coming straight to the house. Who picked the right place?",
+  "dur": 4.182
+ },
+ "r12": {
+  "txt": "D. The lowest room, no windows, something over your head. Exactly right.",
+  "dur": 4.752
+ },
+ "x12": {
+  "txt": "A is standing where the roof used to be. B has a great view and a lot of glass. And C is sitting in the first thing that's going to fly.",
+  "dur": 8.801
+ },
+ "q13": {
+  "txt": "They've been lost for two days, and everybody is thirsty. Who drinks safely?",
+  "dur": 4.826
+ },
+ "r13": {
+  "txt": "C. One minute of real boiling, and the germs are gone. Slower, but he'll still be here tomorrow.",
+  "dur": 6.415
+ },
+ "x13": {
+  "txt": "Sea water makes A even more thirsty. B is sharing a glass with a frog. And D, well, D has a new problem now.",
+  "dur": 8.002
+ },
+ "d13": {
+  "txt": "Who has a little patience?",
+  "dur": 1.388
+ },
+ "q14": {
+  "txt": "All four were bitten by the same snake. One of them does the right thing. Who?",
+  "dur": 4.832
+ },
+ "r14": {
+  "txt": "A. Stay calm, stay still, and get to a hospital. That's it. That's the whole secret.",
+  "dur": 5.177
+ },
+ "x14": {
+  "txt": "B saw that in a movie, and it doesn't work. C's belt can cost him the leg. And D is pumping the venom around her body.",
+  "dur": 8.077
+ },
+ "d14": {
+  "txt": "It's the boring answer.",
+  "dur": 1.424
+ },
+ "q15": {
+  "txt": "The kitchen smells like gas. One of them does the right thing. Who?",
+  "dur": 4.199
+ },
+ "r15": {
+  "txt": "D. No switches, no sparks, no phone in the kitchen. Walk out, and call from outside. And she saved the cat.",
+  "dur": 7.501
+ },
+ "x15": {
+  "txt": "A lit a match to look for gas. He'll find it. B and C are smarter, but a switch and a plug can make a spark too.",
+  "dur": 7.41
+ },
+ "d15": {
+  "txt": "One little spark is enough.",
+  "dur": 1.598
+ },
+ "q16": {
+  "txt": "The plane is going down on the water. Who is really ready?",
+  "dur": 3.727
+ },
+ "r16": {
+  "txt": "B. Belt low and tight, head down, and the vest still flat. She'll inflate it at the door.",
+  "dur": 5.715
+ },
+ "x16": {
+  "txt": "Now look at A. If the cabin fills with water, that vest lifts him to the ceiling, and he can't get down to the exit. C wants his laptop. And D is having a lovely flight.",
+  "dur": 11.893
+ },
+ "d16": {
+  "txt": "Two of them have a vest. Look again.",
+  "dur": 2.2
+ },
+ "q17": {
+  "txt": "The ice broke, and all four fell in. One of them is getting out. Who?",
+  "dur": 4.304
+ },
+ "r17": {
+  "txt": "C. Kick your legs, slide out flat, and roll away. Like a seal. Seals know.",
+  "dur": 5.127
+ },
+ "x17": {
+  "txt": "A keeps breaking the edge. B thinks the coat is the problem, but it's still holding some warm air. And D is making the hole bigger.",
+  "dur": 8.442
+ },
+ "d17": {
+  "txt": "Think of an animal.",
+  "dur": 1.256
+ },
+ "q18": {
+  "txt": "The beehive fell down, and they're angry. Only one makes a good choice. Who?",
+  "dur": 4.891
+ },
+ "r18": {
+  "txt": "A. Run in a straight line, cover your face, and close a door behind you.",
+  "dur": 4.363
+ },
+ "x18": {
+  "txt": "B forgot that he needs to breathe, and the bees know how to wait. Every hit makes C more interesting. And D, bees don't care if you're a statue.",
+  "dur": 9.729
+ },
+ "q19": {
+  "txt": "A power line fell on the street. One of these people is safe. Who?",
+  "dur": 4.267
+ },
+ "r19": {
+  "txt": "D. The cable is on her car, and that's why she stays inside. The danger starts when one foot touches the ground.",
+  "dur": 7.875
+ },
+ "x19": {
+  "txt": "Water carries electricity, so A and B are both in trouble. And C is building a bridge for it, out of metal.",
+  "dur": 7.272
+ },
+ "d19": {
+  "txt": "The scariest place is the safest.",
+  "dur": 2.085
+ },
+ "q20": {
+  "txt": "Four people are lost in the same forest. The helicopter finds one of them. Who?",
+  "dur": 5.3
+ },
+ "r20": {
+  "txt": "B. Three fires in a row is an old signal for help. And she stayed in one place, in the open.",
+  "dur": 6.147
+ },
+ "x20": {
+  "txt": "A picked the best clothes for never being found. C is moving away from everyone who's looking for him. And D is only talking to the bats.",
+  "dur": 9.087
+ },
+ "d20": {
+  "txt": "Think like the pilot.",
+  "dur": 1.22
+ },
+ "q21": {
+  "txt": "The ship is going down. One of them will be fine. Who?",
+  "dur": 3.349
+ },
+ "r21": {
+  "txt": "C. A life jacket and warm clothes. In cold water, the cold is faster than the sharks.",
+  "dur": 5.867
+ },
+ "x21": {
+  "txt": "A will be the richest man on the bottom. B can take the suitcase or the seat. And D looks ready, but in ice cold water he has a few minutes.",
+  "dur": 9.551
+ },
+ "d21": {
+  "txt": "Two of them look ready.",
+  "dur": 1.236
+ },
+ "q22": {
+  "txt": "The volcano woke up. This time, two of them will make it. Which two?",
+  "dur": 4.281
+ },
+ "r22": {
+  "txt": "A and D. Most people don't meet the lava. They meet the ash. Cover your eyes, cover your nose, and leave.",
+  "dur": 6.972
+ },
+ "x22": {
+  "txt": "B wants the photo of the year. And C brought an umbrella. The ash doesn't fall like rain, it goes everywhere.",
+  "dur": 7.244
+ },
+ "d22": {
+  "txt": "The lava isn't the biggest problem.",
+  "dur": 2.293
+ },
+ "q23": {
+  "txt": "Four survival experts. One of them learned everything from TV. Who?",
+  "dur": 4.825
+ },
+ "r23": {
+  "txt": "B. The hat still has a price tag, and that map is upside down. He's never slept outside in his life.",
+  "dur": 7.079
+ },
+ "x23": {
+  "txt": "A's boots have walked a thousand miles. C's knife is older than he is. And D is the only one you should follow.",
+  "dur": 8.015
+ },
+ "d23": {
+  "txt": "Look at what they're holding.",
+  "dur": 1.491
+ },
+ "q24": {
+  "txt": "It's going to be a freezing night. One of these campers made a big mistake. Who?",
+  "dur": 5.214
+ },
+ "r24": {
+  "txt": "D. Wet clothes steal your heat many times faster than dry ones. Change them first. Smile later.",
+  "dur": 6.897
+ },
+ "x24": {
+  "txt": "A is off the cold ground. B has wool and a fire. And C is wearing a hat, which is the cheapest heater there is.",
+  "dur": 7.522
+ },
+ "d24": {
+  "txt": "Look closely at the clothes.",
+  "dur": 1.601
+ },
+ "q25": {
+  "txt": "Final case. One year on a desert island. Only one of them gets rescued today. Who?",
+  "dur": 6.127
+ },
+ "r25": {
+  "txt": "A. Same grey hoodie, same red hammer. He survived the lake, and now he's using a mirror. A ship can see that flash from miles away.",
+  "dur": 9.027
+ },
+ "x25": {
+  "txt": "B already has a friend. D's letter will arrive in about forty years. And C is sleeping through the ship. Honestly, this man should just stay home.",
+  "dur": 10.01
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. Your instincts will lie to you.",
+  "dur": 3.318
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. This is where most people don't make it.",
+  "dur": 3.39
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember the red hammer?",
+  "dur": 2.394
+ },
+ "fim0": {
+  "txt": "So, would you survive?",
+  "dur": 1.333
+ },
+ "fim1": {
+  "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Write your score in the comments, and the case that got you. There's a new lineup every day, so subscribe, and tomorrow's case is yours. The next one is waiting right here.",
+  "dur": 20.929
+ }
+}

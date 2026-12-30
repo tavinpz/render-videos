@@ -71,7 +71,11 @@ def plano(d):
         tim = c.get("timer", R.get("timer", 10))
         seg = {"tipo": "caso", "n": n, "t0": t, "tq": t + tq, "tt": t + tq + tim, "al": al}
         if c.get("dica"): fala(f"d{n:02d}", seg["tq"] + tim * 0.55)
-        tr = fala(f"r{n:02d}", seg["tt"] + 0.55) + 0.55 + 0.7 + R.get("resp_extra", 0)
+        tr = fala(f"r{n:02d}", seg["tt"] + 0.55) + 0.55
+        if f"x{n:02d}" in FL:   # 2ª parte da resposta: a câmera volta e risca os errados enquanto a voz explica (30/12)
+            tr += 0.3; seg["tx"] = round(seg["tt"] + tr, 3); seg["dx"] = fala(f"x{n:02d}", seg["tx"]); tr += seg["dx"]
+        tr += 0.7 + R.get("resp_extra", 0)
+        if "tx" in seg: seg["rx"] = [round(seg["tx"] + f * seg["dx"], 3) for f in c.get("riscos", {}).values()]
         if c.get("callback"): tr += 1.2
         seg["t1"] = seg["tt"] + tr; tl.append(seg); t = seg["t1"]
     # FIM
@@ -331,22 +335,40 @@ class Motor:
             k = ease(a / 0.9); z = z0 + (zf - z0) * k
             cx = 0.5 + (zx - 0.5) * k; cy = 0.5 + (zy - 0.5) * k
             z *= 1 + 0.03 * min(1, a / 9)   # quase parado depois de chegar
+            kx = ease((t - s["tx"] + 0.35) / 0.9) if "tx" in s else 0   # volta para a cena inteira na explicação
+            if kx > 0: z += (z0 - z) * kx; cx += (0.5 - cx) * kx; cy += (0.5 - cy) * kx
             im, box = self.base(n, cx, cy, z)
             fx, fy = c.get("foco", [zx, zy]); X = PX0 + (fx - box[0]) / box[2] * PW; Y = PY0 + (fy - box[1]) / box[3] * PH
-            circulo(im, X, Y, c.get("raio", 190), (a - 0.45) / 0.45)
+            rk = 1 - 0.22 * kx
+            circulo(im, X, Y, c.get("raio", 190) * rk, (a - 0.45) / 0.45)
             if r2:
                 gx, gy = c.get("foco2", [pos["ABCD".index(r2)][0], 0.5]); X2 = PX0 + (gx - box[0]) / box[2] * PW; Y2 = PY0 + (gy - box[1]) / box[3] * PH
-                circulo(im, X2, Y2, c.get("raio", 150), (a - 0.6) / 0.45)
-                carimbo(im, (X + X2) / 2, (Y + Y2) / 2 + (170 if (Y + Y2) / 2 < PY1 - 400 else -230), c.get("carimbo", "BOTH"), (a - 0.62) / 0.5)
+                circulo(im, X2, Y2, c.get("raio", 150) * rk, (a - 0.6) / 0.45)
+                if kx < 0.05: carimbo(im, (X + X2) / 2, (Y + Y2) / 2 + (170 if (Y + Y2) / 2 < PY1 - 400 else -230), c.get("carimbo", "BOTH"), (a - 0.62) / 0.5)
             else:   # carimbo nunca embaixo da legenda nem fora da tela
                 cdy = c.get("cdy", 150 if Y + 150 < PY1 - 230 else -c.get("raio", 190) - 60)
-                carimbo(im, min(X + c.get("cdx", 150), PX1 - 260), Y + cdy, c.get("carimbo", "FAKE"), (a - 0.62) / 0.5)
-            legenda(im, c["pista"], (a - 1.0) / 0.4, c.get("leg_topo", False))
+                if kx < 0.05: carimbo(im, min(X + c.get("cdx", 150), PX1 - 260), Y + cdy, c.get("carimbo", "FAKE"), (a - 0.62) / 0.5)
+            if kx < 1: legenda(im, c["pista"], min((a - 1.0) / 0.4, 1 - kx), c.get("leg_topo", False))
+            if kx > 0.5: self.riscos(im, pos, box, c, (t - s["tx"]) / s["dx"], s["dx"])
             faixa(im, GREEN, c["nivel"], n, self.total, [("ANSWER:", (255, 255, 255)), (c["resp"] + (" & " + r2 if r2 else ""), YEL)])
-            if c.get("callback"): self.callback(im, c, a - (s["t1"] - s["tt"]) + 6.5)
+            if c.get("callback") and "tx" not in s: self.callback(im, c, a - (s["t1"] - s["tt"]) + 6.5)
+            elif c.get("callback") and kx < 0.15: self.callback(im, c, a - 2.2)
             if a < 0.12: im = Image.blend(im, Image.new("RGB", (W, H), (255, 255, 255)), 0.2 * (1 - a / 0.12))
         pontos(im, n if t < s["tt"] else n + 1, self.total, None)
         return im
+
+    def riscos(self, im, pos, box, c, p, dx):
+        """marca A-D na cena: a certa fica verde e cada errada ganha um X vermelho na ordem em que a voz fala dela"""
+        dr = ImageDraw.Draw(im); T = c.get("riscos", {})
+        for i, (px, py) in enumerate(pos):
+            L = "ABCD"[i]; X = PX0 + (px - box[0]) / box[2] * PW; Y = PY0 + (py - box[1]) / box[3] * PH; r = 30
+            ok = L in (c["resp"], c.get("resp2")); k = 1 if ok else eout((p - T.get(L, 0)) * dx / 0.25) if p >= T.get(L, 0) else 0
+            dr.ellipse([X - r, Y - r, X + r, Y + r], fill=(60, 190, 80) if ok else (255, 255, 255), outline=(0, 0, 0), width=4)
+            txt_c(dr, (X, Y + 2), L, F(ANTON, 38), (255, 255, 255) if ok else (0, 0, 0), stroke=3 if ok else 0)
+            if not ok and k > 0:
+                q = 46 * (1.5 - 0.5 * k)
+                for w, cor in ((20, (0, 0, 0)), (12, (230, 25, 30))):
+                    dr.line([X - q, Y - q, X + q, Y + q], fill=cor, width=w); dr.line([X - q, Y + q, X + q, Y - q], fill=cor, width=w)
 
     def balao(self, im, pos, box, i, txt, prog):
         px, py = pos[i]; X = PX0 + (px - box[0]) / box[2] * PW; Y = PY0 + (py - box[1]) / box[3] * PH + 52
