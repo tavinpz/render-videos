@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td24_00",
+   "q": "n",
+   "txt": "Por que o cliente procura o que você vende, e o seu site não aparece?",
+   "ex": 0.6
+  },
+  {
+   "c": "td24_01",
+   "q": "n",
+   "txt": "Porque o seu site fala início, sobre, contato. E o cliente digita outra coisa: buquê de rosas, entrega hoje.",
+   "ex": 0.6
+  },
+  {
+   "c": "td24_02",
+   "q": "n",
+   "txt": "O buscador não adivinha. Ele lê.",
+   "ex": 0.6
+  },
+  {
+   "c": "td24_03",
+   "q": "n",
+   "txt": "Agora olha o mesmo site arrumado. Uma página pra cada coisa que você vende, com o nome que o cliente usa.",
+   "ex": 0.6
+  },
+  {
+   "c": "td24_04",
+   "q": "n",
+   "txt": "Ele procura, você aparece, ele clica.",
+   "ex": 0.6
+  },
+  {
+   "c": "td24_05",
+   "q": "n",
+   "txt": "Mesma loja, mesmo produto. Só que agora o cliente te acha sem anúncio.",
+   "ex": 0.6
+  },
+  {
+   "c": "td24_06",
+   "q": "n",
+   "txt": "Quer aparecer assim? Clica no link da bio. Ou comenta aqui, que a gente te chama.",
+   "ex": 0.6
+  }
+ ]
+}

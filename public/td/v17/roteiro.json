@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td26_00",
+   "q": "n",
+   "txt": "Por que o cliente gosta do seu produto, e desiste na hora de comprar?",
+   "ex": 0.6
+  },
+  {
+   "c": "td26_01",
+   "q": "n",
+   "txt": "Porque pra comprar ele precisa criar conta, confirmar e-mail, e preencher dez campos. No meio do caminho, ele cansa.",
+   "ex": 0.6
+  },
+  {
+   "c": "td26_02",
+   "q": "n",
+   "txt": "Cada passo a mais, é um cliente a menos.",
+   "ex": 0.6
+  },
+  {
+   "c": "td26_03",
+   "q": "n",
+   "txt": "Agora olha a mesma compra arrumada. Uma página só: a foto, o preço, e três campos. Nome, endereço e pagamento.",
+   "ex": 0.6
+  },
+  {
+   "c": "td26_04",
+   "q": "n",
+   "txt": "Ele decide, preenche, e compra em um minuto.",
+   "ex": 0.6
+  },
+  {
+   "c": "td26_05",
+   "q": "n",
+   "txt": "Mesmo produto, mesmo cliente. Só que agora ele chega até o fim.",
+   "ex": 0.6
+  },
+  {
+   "c": "td26_06",
+   "q": "n",
+   "txt": "Quer uma página assim? Clica no link da bio. Ou comenta aqui, que a gente te chama.",
+   "ex": 0.6
+  }
+ ]
+}

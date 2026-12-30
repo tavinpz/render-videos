@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td25_00",
+   "q": "n",
+   "txt": "Por que o cliente pergunta o preço, e some?",
+   "ex": 0.6
+  },
+  {
+   "c": "td25_01",
+   "q": "n",
+   "txt": "Porque você responde só o número. Cento e vinte reais. Sem dizer o que vem junto, nem por que vale.",
+   "ex": 0.6
+  },
+  {
+   "c": "td25_02",
+   "q": "n",
+   "txt": "Preço sozinho parece caro.",
+   "ex": 0.6
+  },
+  {
+   "c": "td25_03",
+   "q": "n",
+   "txt": "Agora olha a mesma resposta arrumada. O que ele leva, o que ganha de bônus, e até quando vale.",
+   "ex": 0.6
+  },
+  {
+   "c": "td25_04",
+   "q": "n",
+   "txt": "Ele entende a oferta, e fecha na hora.",
+   "ex": 0.6
+  },
+  {
+   "c": "td25_05",
+   "q": "n",
+   "txt": "Mesmo produto, mesmo preço. Só que agora ele vê o valor antes do número.",
+   "ex": 0.6
+  },
+  {
+   "c": "td25_06",
+   "q": "n",
+   "txt": "Quer uma oferta assim? Clica no link da bio. Ou comenta aqui, que a gente te chama.",
+   "ex": 0.6
+  }
+ ]
+}
