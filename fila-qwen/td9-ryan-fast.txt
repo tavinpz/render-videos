@@ -1,0 +1,2 @@
+td/v9
+{"tipo":"custom","speaker":"ryan","instruct":"Fast-paced, energetic and natural narration, like a short-video storyteller. Speak quickly and fluently, with no long pauses."}
