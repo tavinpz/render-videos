@@ -1,0 +1,45 @@
+{
+ "k": 5,
+ "tipo": "custom",
+ "nome": "Aiden",
+ "instrucao": "Narrador de vídeo curto, fala animada, clara e natural.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 2.8,
+   "seg": 24
+  },
+  {
+   "i": 1,
+   "dur": 6.48,
+   "seg": 55
+  },
+  {
+   "i": 2,
+   "dur": 14.24,
+   "seg": 123
+  },
+  {
+   "i": 3,
+   "dur": 3.68,
+   "seg": 31
+  },
+  {
+   "i": 4,
+   "dur": 4.0,
+   "seg": 35
+  }
+ ],
+ "speaker": "aiden",
+ "speakers": [
+  "aiden",
+  "dylan",
+  "eric",
+  "ono_anna",
+  "ryan",
+  "serena",
+  "sohee",
+  "uncle_fu",
+  "vivian"
+ ]
+}
