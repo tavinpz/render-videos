@@ -17,7 +17,7 @@ if VZ['tipo'] == 'design':
     gen = lambda t: c.generate_voice_clone(text=t, language='Portuguese', voice_clone_prompt=p)
 elif VZ['tipo'] == 'clone':  # voz já desenhada e guardada em vozes/<nome>.wav: a mesma em todos os vídeos
     c = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-Base', device_map='cpu', dtype=torch.float32)
-    p = c.create_voice_clone_prompt(ref_audio=f"vozes/{VZ['nome']}.wav", ref_text=VZ.get('ref_text', ref_text))
+    p = c.create_voice_clone_prompt(ref_audio=f"vozes/{VZ['nome']}.wav", ref_text=VZ.get('ref_text', ref_text), x_vector_only_mode=bool(VZ.get('xvec')))  # xvec: só o timbre, sem copiar ritmo e sotaque da amostra
     gen = lambda t: c.generate_voice_clone(text=t, language='Portuguese', voice_clone_prompt=p)
 else:
     c = Qwen3TTSModel.from_pretrained('Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice', device_map='cpu', dtype=torch.float32)
@@ -25,6 +25,9 @@ else:
 rel = []
 for i, f in enumerate(falas):
     t1 = time.time(); w, sr = gen(f['txt'])
-    if len(w[0]) / sr < 0.25 * len(f['txt']) / 16: w, sr = gen(f['txt'])  # fala curta demais: tenta de novo
+    for _ in range(2):  # fala curta ou longa demais: tenta de novo
+        d = len(w[0]) / sr; n = len(f['txt'])
+        if n / 26 < d < n / 7.5: break
+        w2, sr = gen(f['txt']); w = w2 if abs(len(w2[0]) / sr - n / 13) < abs(d - n / 13) else w
     sf.write(f'{out}/f{i:02d}.wav', w[0], sr); rel.append({'i': i, 'dur': round(len(w[0]) / sr, 2), 'seg': round(time.time() - t1)}); print(rel[-1], flush=True)
 json.dump({'modelo': 'Qwen3-TTS-12Hz-1.7B', 'voz': VZ, 'falas': rel}, open(f'{out}/relatorio.json', 'w'), ensure_ascii=False, indent=1)
