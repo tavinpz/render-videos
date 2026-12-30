@@ -1,0 +1,45 @@
+{
+ "k": 4,
+ "tipo": "custom",
+ "nome": "Ryan",
+ "instrucao": "Narrador de documentário, fala natural, envolvente e confiante.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 3.2,
+   "seg": 26
+  },
+  {
+   "i": 1,
+   "dur": 8.48,
+   "seg": 70
+  },
+  {
+   "i": 2,
+   "dur": 13.6,
+   "seg": 112
+  },
+  {
+   "i": 3,
+   "dur": 3.04,
+   "seg": 25
+  },
+  {
+   "i": 4,
+   "dur": 4.96,
+   "seg": 40
+  }
+ ],
+ "speaker": "ryan",
+ "speakers": [
+  "aiden",
+  "dylan",
+  "eric",
+  "ono_anna",
+  "ryan",
+  "serena",
+  "sohee",
+  "uncle_fu",
+  "vivian"
+ ]
+}
