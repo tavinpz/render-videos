@@ -83,7 +83,7 @@ LL022=[
 "ARTIST. An art gallery. On the far left a big painting of swirling PURPLE and ORANGE spirals. Four people side by side. 1st: a man with a beret, a scarf and a big brush, all perfectly clean. 2nd: a woman in an elegant black dress with a catalogue. 3rd: a CLEANING LADY with a broom, small PURPLE and ORANGE paint under her fingernails and spots on her shoes, smiling at the painting. 4th: a security guard with folded arms.",
 "Purple and orange on her hands.","C. Purple and orange, under her fingernails. She painted it on Sunday, and on Monday she cleans under it.",
 "A bought the whole costume, but that brush is still clean. B only came to buy. And D has been looking at it for a month, and he still doesn't get it.","ARTIST","Same colors."),
-("B","WHO IS ACTUALLY","INVISIBLE?","There are five people in this room, and you can see four. Who is standing next to the fifth?",
+("B","WHO IS NEXT TO THE","INVISIBLE MAN?","There are five people in this room, and you can see four. Who is standing next to the fifth?",
 "INVISIBLE MAN. A fancy tea party room. Four people side by side. 1st: a woman with a tea cup and a normal chair. 2nd: a man smiling at a pair of floating GLASSES and a floating HAT in the air next to him, a floating tea cup, a deep dent in the empty cushion. 3rd: a man eating cake. 4th: a woman reading a letter.",
 "A hat that nobody is wearing.","B. A hat, a pair of glasses and a cup of tea. And nobody in the middle. Polite man, by the way.",
 "A is sitting next to a plant. C only has eyes for the cake. And D is alone with her letter. As far as we know.","NEXT TO HIM","Look at the empty space."),
@@ -103,6 +103,7 @@ LL022=[
 # caso 17: dupla
 LL022[16]=("C","WHICH TWO ARE ACTUALLY","COPS?",LL022[16][3],LL022[16][4],"The same boots, the same wire.","C and D. Two strangers, and both of them have the same shiny boots, and the same little wire in the ear.",
 "A just wants a hot dog. And B is really running. Nobody jogs in police boots.","COPS","","D")
+LL022[4],LL022[18]=LL022[18][:9],LL022[4]+("Look at what he's wearing, and what he's holding.",)   # o alien é fácil: troca de lugar com o chefe
 assert len(LL022)==25
 META={"tit":"Who Is Actually 70 Years Old? 25 Riddles, 10 Seconds Each","cb":3,"ic":[1,6,3,16,8,19],
 "intro":[("Twenty-five people with a secret. Ten seconds each.","25 SECRETS"),("And one of them fools you twice.","10 SECONDS EACH")],"sub":"ONE OF THEM FOOLS YOU TWICE",

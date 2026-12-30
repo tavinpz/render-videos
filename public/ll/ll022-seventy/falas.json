@@ -1,0 +1,358 @@
+{
+ "intro0": {
+  "txt": "Twenty-five people with a secret. Ten seconds each.",
+  "dur": 3.28
+ },
+ "intro1": {
+  "txt": "And one of them fools you twice.",
+  "dur": 1.833
+ },
+ "q01": {
+  "txt": "Four friends at a cafe. One of them is actually seventy. Who?",
+  "dur": 4.276
+ },
+ "r01": {
+  "txt": "B. New hair, new jacket, new sunglasses. She can hide everything, except those hands. Hands never lie.",
+  "dur": 7.087
+ },
+ "x01": {
+  "txt": "A dresses like grandpa, but that's his skateboard. C's grey hair came out of a box. And D just likes chess. You were looking at the clothes, weren't you?",
+  "dur": 10.156
+ },
+ "q02": {
+  "txt": "Four people waiting for the elevator. One of them runs on batteries. Who?",
+  "dur": 4.78
+ },
+ "r02": {
+  "txt": "D. Perfect hair, perfect smile, and forty percent battery.",
+  "dur": 3.736
+ },
+ "x02": {
+  "txt": "A is yawning, and robots don't get tired. B's hair has given up. And C has an itchy nose. Very human.",
+  "dur": 7.442
+ },
+ "q03": {
+  "txt": "Four waiters at a very elegant party. One of them isn't human. Who?",
+  "dur": 4.784
+ },
+ "r03": {
+  "txt": "C. Best dressed waiter in the room, and it isn't even a suit. Remember him.",
+  "dur": 4.616
+ },
+ "x03": {
+  "txt": "A, B and D rented their tuxedos. They also brought glasses. Nobody ordered the fish.",
+  "dur": 6.243
+ },
+ "q04": {
+  "txt": "The boss is talking. All four look awake. One of them is sleeping. Who?",
+  "dur": 4.451
+ },
+ "r04": {
+  "txt": "A. He hasn't blinked in forty minutes. Those eyes are made of paper.",
+  "dur": 4.278
+ },
+ "x04": {
+  "txt": "B is on her third page. C has a question, and everybody hates him for it. And D is awake, thanks to four coffees.",
+  "dur": 8.31
+ },
+ "q05": {
+  "txt": "Four new neighbors. One of them moved here from very far away. Who?",
+  "dur": 4.421
+ },
+ "r05": {
+  "txt": "A. Those curls are hiding two antennas. And who eats a banana with the peel?",
+  "dur": 4.96
+ },
+ "x05": {
+  "txt": "B's ears are from his father. C will wash the green off in ten minutes. And D just has a very shiny jacket. All of them are from around here.",
+  "dur": 9.918
+ },
+ "q06": {
+  "txt": "Four women at the swimming pool. One of them can breathe down there. Who?",
+  "dur": 4.411
+ },
+ "r06": {
+  "txt": "D. The towel is long, but not long enough. That is not a foot.",
+  "dur": 4.126
+ },
+ "x06": {
+  "txt": "A needs goggles. B needs a ring. C needs a nose clip. If you need equipment, you're one of us.",
+  "dur": 6.282
+ },
+ "q07": {
+  "txt": "Four people at a rock concert. One of them grades homework tomorrow. Who?",
+  "dur": 4.886
+ },
+ "r07": {
+  "txt": "A. A red pen behind her ear, and chalk on her fingers. On Monday, she's Miss Brown again.",
+  "dur": 6.08
+ },
+ "x07": {
+  "txt": "B, C and D have no homework to correct. And D has already lost his voice. She never loses hers.",
+  "dur": 7.353
+ },
+ "q08": {
+  "txt": "Four people buying a ticket for a scary movie. One of them is nine years old. Who?",
+  "dur": 5.449
+ },
+ "r08": {
+  "txt": "C. That coat has four eyes, and one of them just blinked. It's two kids, and the one below is not having fun.",
+  "dur": 7.258
+ },
+ "x08": {
+  "txt": "A grew that beard himself. B has her own car keys. And D saw this movie when it was new.",
+  "dur": 6.433
+ },
+ "q09": {
+  "txt": "Four people reading in the park. One of them is watching you. Who?",
+  "dur": 4.186
+ },
+ "r09": {
+  "txt": "B. Two holes in the newspaper, and an antenna on his shoe. He's been on page one since Tuesday.",
+  "dur": 6.35
+ },
+ "x09": {
+  "txt": "A just turned a page. C is really lost. And D is shopping. That's the most normal thing you can do on a bench.",
+  "dur": 7.736
+ },
+ "q10": {
+  "txt": "Somebody walked out of a time machine this morning. Who?",
+  "dur": 3.237
+ },
+ "r10": {
+  "txt": "A. The jeans are new. The shoes are from seventeen seventy-six. And he's talking into the wrong end of the phone.",
+  "dur": 7.417
+ },
+ "x10": {
+  "txt": "B only likes old dresses. C bought that record player online. And D has never waited for anything in her life.",
+  "dur": 8.062
+ },
+ "q11": {
+  "txt": "Four people in white hats. Only one of them can really cook. Who?",
+  "dur": 4.306
+ },
+ "r11": {
+  "txt": "D. Look at the arms. Those little burns are twenty years of kitchen. And nothing falls out of her pan.",
+  "dur": 6.88
+ },
+ "x11": {
+  "txt": "A killed an egg. B is feeding the floor. And C is hiding a pizza box. That's also a talent.",
+  "dur": 6.532
+ },
+ "q12": {
+  "txt": "The teacher found a love letter in blue ink. One of these students wrote it. Who?",
+  "dur": 4.992
+ },
+ "r12": {
+  "txt": "C. Blue ink on both hands, and she's hiding the next one under a scribble. She really likes somebody.",
+  "dur": 6.485
+ },
+ "x12": {
+  "txt": "A and B are using a pencil. And D hasn't written a single word. His paper is as clean as his hands.",
+  "dur": 7.171
+ },
+ "q13": {
+  "txt": "The witch turned her cat into a person. One of these four. Who?",
+  "dur": 3.778
+ },
+ "r13": {
+  "txt": "A. He looks you in the eyes, and he pushes the glass. Slowly. There is only one animal that does that.",
+  "dur": 6.66
+ },
+ "x13": {
+  "txt": "B is drinking from hers, like people do. C likes dogs, so no. And D bought those ears.",
+  "dur": 6.451
+ },
+ "q14": {
+  "txt": "Four friends at a barbecue. One of them has a secret. Who?",
+  "dur": 3.785
+ },
+ "r14": {
+  "txt": "B. His steak has no bite, there's a carrot in his pocket, and that dog has never been happier.",
+  "dur": 5.792
+ },
+ "x14": {
+  "txt": "A is wearing his lunch. C and D have already started. You can't fake a bite mark.",
+  "dur": 5.379
+ },
+ "q15": {
+  "txt": "Four women in white. One of them gets married in ten minutes. Who?",
+  "dur": 4.321
+ },
+ "r15": {
+  "txt": "D. Nobody does karate in high heels. The veil is in the backpack. She had one last class.",
+  "dur": 6.636
+ },
+ "x15": {
+  "txt": "A, B and C wear white every day. It's called work. Congratulations to D, and good luck to him.",
+  "dur": 6.858
+ },
+ "q16": {
+  "txt": "Four guests in an old hotel. One of them checked in a hundred years ago. Who?",
+  "dur": 5.105
+ },
+ "r16": {
+  "txt": "A. Look at the mirror. Four guests, and only three reflections. And his feet don't even touch the carpet.",
+  "dur": 6.49
+ },
+ "x16": {
+  "txt": "B is just out of the shower. C is making the bed. And D is wearing face cream. Scary, but alive.",
+  "dur": 6.931
+ },
+ "q17": {
+  "txt": "A quiet hot dog stand. Two of these four are undercover cops. Which two?",
+  "dur": 5.235
+ },
+ "r17": {
+  "txt": "C and D. Two strangers, and both of them have the same shiny boots, and the same little wire in the ear.",
+  "dur": 7.317
+ },
+ "x17": {
+  "txt": "A just wants a hot dog. And B is really running. Nobody jogs in police boots.",
+  "dur": 6.013
+ },
+ "q18": {
+  "txt": "All four have a medal. Only one of them ran. Who?",
+  "dur": 3.148
+ },
+ "r18": {
+  "txt": "B. Forty-two kilometers look exactly like that. Torn shoes, salt on her shirt, and she can't feel her legs.",
+  "dur": 7.493
+ },
+ "x18": {
+  "txt": "A isn't even warm. C ran to the bus stop. And D stopped for coffee, and came back for the photo.",
+  "dur": 6.698
+ },
+ "d18": {
+  "txt": "Winning isn't pretty.",
+  "dur": 1.38
+ },
+ "q19": {
+  "txt": "Four people cleaning the office. One of them owns the company. Who?",
+  "dur": 4.43
+ },
+ "r19": {
+  "txt": "B. A gold watch, leather shoes, and he's holding the mop upside down. He's never cleaned anything in his life.",
+  "dur": 7.575
+ },
+ "x19": {
+  "txt": "A, C and D have old shoes and strong arms. They built this shine. He just signs the papers.",
+  "dur": 6.591
+ },
+ "d19": {
+  "txt": "Look at what he's wearing, and what he's holding.",
+  "dur": 2.442
+ },
+ "q20": {
+  "txt": "Four people selling old stuff at a flea market. One of them doesn't need the money. Who?",
+  "dur": 5.597
+ },
+ "r20": {
+  "txt": "D. She's in a simple dress. But the dog has diamonds, a silver bowl, and a better chair than you.",
+  "dur": 6.55
+ },
+ "x20": {
+  "txt": "A, B and C are here to pay the rent. She's here because the house was too quiet.",
+  "dur": 5.603
+ },
+ "d20": {
+  "txt": "It's not about the people.",
+  "dur": 1.368
+ },
+ "q21": {
+  "txt": "This painting sold for a fortune, and nobody knows who made it. One of them did. Who?",
+  "dur": 5.528
+ },
+ "r21": {
+  "txt": "C. Purple and orange, under her fingernails. She painted it on Sunday, and on Monday she cleans under it.",
+  "dur": 6.887
+ },
+ "x21": {
+  "txt": "A bought the whole costume, but that brush is still clean. B only came to buy. And D has been looking at it for a month, and he still doesn't get it.",
+  "dur": 9.375
+ },
+ "d21": {
+  "txt": "Same colors.",
+  "dur": 0.968
+ },
+ "q22": {
+  "txt": "There are five people in this room, and you can see four. Who is standing next to the fifth?",
+  "dur": 5.354
+ },
+ "r22": {
+  "txt": "B. A hat, a pair of glasses and a cup of tea. And nobody in the middle. Polite man, by the way.",
+  "dur": 6.622
+ },
+ "x22": {
+  "txt": "A is sitting next to a plant. C only has eyes for the cake. And D is alone with her letter. As far as we know.",
+  "dur": 7.557
+ },
+ "d22": {
+  "txt": "Look at the empty space.",
+  "dur": 1.515
+ },
+ "q23": {
+  "txt": "Four friends got dressed in the dark. One of them thinks it matches. Who?",
+  "dur": 4.701
+ },
+ "r23": {
+  "txt": "D. One red, one green, twice. And look how proud he is. For some people, those two colors look almost the same.",
+  "dur": 7.991
+ },
+ "x23": {
+  "txt": "A, B and C match. It took them all morning. He was ready in two minutes.",
+  "dur": 5.028
+ },
+ "d23": {
+  "txt": "Look below the knees.",
+  "dur": 1.385
+ },
+ "q24": {
+  "txt": "Tom has a twin brother. Today, the brother went to work for him. Which one is not Tom?",
+  "dur": 5.686
+ },
+ "r24": {
+  "txt": "A. The mole jumped to the other cheek, and the wedding ring is gone. That's the brother.",
+  "dur": 5.031
+ },
+ "x24": {
+  "txt": "B, C and D are Tom. The same Tom, on three different days, and he always forgets to iron that shirt.",
+  "dur": 7.462
+ },
+ "d24": {
+  "txt": "Find what's on the wrong side.",
+  "dur": 1.689
+ },
+ "q25": {
+  "txt": "Final case. All the fish is gone from the king's dinner. One of the guests ate it. Who?",
+  "dur": 5.279
+ },
+ "r25": {
+  "txt": "C. The best dressed guest in the room. Again. First he served the fish, and now he's finished it.",
+  "dur": 6.15
+ },
+ "x25": {
+  "txt": "A only eats with her eyes. B is a soldier, and he wanted the potatoes. And D is still looking for his other glasses. Nobody ever suspects the penguin.",
+  "dur": 10.646
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. Stop looking at the clothes.",
+  "dur": 3.118
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Only a few people get all of these.",
+  "dur": 3.354
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Remember the elegant waiter?",
+  "dur": 2.773
+ },
+ "fim0": {
+  "txt": "So, how many did you get?",
+  "dur": 1.544
+ },
+ "fim1": {
+  "txt": "Zero to nine, rookie. Ten to seventeen, detective. Eighteen to twenty-four, inspector. And twenty-five out of twenty-five, you're a legend. Write your score in the comments, and the one who fooled you. There's a new lineup every day, so subscribe, and tomorrow's case is yours. The next one is waiting right here.",
+  "dur": 20.801
+ }
+}
