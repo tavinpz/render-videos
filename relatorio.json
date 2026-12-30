@@ -1,0 +1,33 @@
+{
+ "k": 3,
+ "tipo": "design",
+ "nome": "contador de história",
+ "instrucao": "Voz masculina brasileira, 35 anos, contador de histórias de podcast. Timbre médio grave, relaxado e próximo do microfone, fala conversada, com leve ironia e variação de entonação, nada robótica. Português do Brasil, sotaque neutro.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 3.04,
+   "seg": 37
+  },
+  {
+   "i": 1,
+   "dur": 6.96,
+   "seg": 73
+  },
+  {
+   "i": 2,
+   "dur": 11.6,
+   "seg": 116
+  },
+  {
+   "i": 3,
+   "dur": 2.8,
+   "seg": 35
+  },
+  {
+   "i": 4,
+   "dur": 4.48,
+   "seg": 51
+  }
+ ]
+}
