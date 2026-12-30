@@ -1,0 +1,46 @@
+{
+ "falas": [
+  {
+   "c": "td16_00",
+   "q": "n",
+   "txt": "Por que a gente fala: não é assim uma Brastemp?",
+   "ex": 0.65
+  },
+  {
+   "c": "td16_01",
+   "q": "n",
+   "txt": "Começo dos anos noventa. Comercial de TV era superprodução. Tudo grande, tudo caro.",
+   "ex": 0.6
+  },
+  {
+   "c": "td16_02",
+   "q": "n",
+   "txt": "Aí a agência Talent chama o diretor Fernando Meirelles, o mesmo que depois faria Cidade de Deus. E ele faz o contrário: duas pessoas num sofá, um vaso de flor, e conversa.",
+   "ex": 0.6
+  },
+  {
+   "c": "td16_03",
+   "q": "n",
+   "txt": "A pessoa reclamava de alguma coisa e soltava: é boa, mas não é assim uma Brastemp.",
+   "ex": 0.7
+  },
+  {
+   "c": "td16_04",
+   "q": "n",
+   "txt": "A frase saiu da TV e foi parar na boca do brasileiro. Virou jeito de dizer que uma coisa é mais ou menos.",
+   "ex": 0.6
+  },
+  {
+   "c": "td16_05",
+   "q": "n",
+   "txt": "Não foi dinheiro. Foi uma ideia simples.",
+   "ex": 0.6
+  },
+  {
+   "c": "td16_06",
+   "q": "n",
+   "txt": "É isso que a gente faz pelo seu negócio. Comenta: ideia.",
+   "ex": 0.6
+  }
+ ]
+}
