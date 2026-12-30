@@ -1,0 +1,87 @@
+{
+ "info": {
+  "pt_br_arquivos": [
+   ".gitattributes",
+   "README.md",
+   "grapheme_mtl_merged_expanded_v1.json",
+   "s3gen_v3.pt",
+   "s3gen_v3.safetensors",
+   "t3_pt_br.safetensors"
+  ],
+  "modelo": "pt-br:t3_pt_br.safetensors",
+  "s3gen": "pack v3 (faltando 2, sobrando 0)"
+ },
+ "sr": 24000,
+ "falas": [
+  {
+   "i": 0,
+   "c": "td16_00",
+   "q": "n",
+   "tomada": 1,
+   "sim": 0.989,
+   "dur": 3.6,
+   "nota": 0.989,
+   "ouvido": "Porque a gente fala, não é assim uma Brastemp."
+  },
+  {
+   "i": 1,
+   "c": "td16_01",
+   "q": "n",
+   "tomada": 2,
+   "sim": 0.941,
+   "dur": 6.48,
+   "nota": 0.941,
+   "ouvido": "Começo dos anos 90, comercial de TV era superprodução, tudo grande, tudo caro."
+  },
+  {
+   "i": 2,
+   "c": "td16_02",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.994,
+   "dur": 12.52,
+   "nota": 0.994,
+   "ouvido": "Aí a agência-talente chama o diretor Fernando Meireles, o mesmo que depois faria Cidade de Deus.  E ele faz o contrário, duas pessoas num sofá, um vaso de flor e conversa."
+  },
+  {
+   "i": 3,
+   "c": "td16_03",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.981,
+   "dur": 6.04,
+   "nota": 0.981,
+   "ouvido": "A pessoa reclamava de alguma coisa e soltava, é boa, mas não é assim uma braztempe."
+  },
+  {
+   "i": 4,
+   "c": "td16_04",
+   "q": "n",
+   "tomada": 0,
+   "sim": 0.99,
+   "dur": 7.48,
+   "nota": 0.99,
+   "ouvido": "A frase saiu da TV e foi parar na boca do brasileiro.  Virou o jeito de dizer que uma coisa é mais ou menos."
+  },
+  {
+   "i": 5,
+   "c": "td16_05",
+   "q": "n",
+   "tomada": 1,
+   "sim": 1.0,
+   "dur": 3.24,
+   "nota": 1.0,
+   "ouvido": "Não foi dinheiro.  Foi uma ideia simples."
+  },
+  {
+   "i": 6,
+   "c": "td16_06",
+   "q": "n",
+   "tomada": 0,
+   "sim": 1.0,
+   "dur": 5.04,
+   "nota": 1.0,
+   "ouvido": "É isso que a gente faz pelo seu negócio. Comenta. Ideia."
+  }
+ ]
+}
