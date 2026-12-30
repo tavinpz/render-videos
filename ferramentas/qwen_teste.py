@@ -5,12 +5,12 @@ k, out = int(sys.argv[1]), sys.argv[2]; os.makedirs(out, exist_ok=True)
 F = json.load(open('public/td/v7/roteiro.json'))['falas']; falas = [F[i]['txt'] for i in (0, 1, 2, 5, 6)]
 REF = 'Olá, tudo bem? Hoje eu vou te contar uma história curiosa, sobre uma marca que todo brasileiro conhece. E no final, você vai entender por que ela deu tão certo.'
 V = [
- ('design', 'locutor grave', 'Voz masculina brasileira de locutor profissional de comercial de TV e trailer de cinema, 45 anos. Timbre bem grave, encorpado e aveludado, dicção impecável, ritmo seguro com pausas dramáticas, tom confiante. Português do Brasil, sotaque neutro.'),
- ('design', 'jovem criador', 'Voz masculina brasileira jovem, 26 anos, criador de conteúdo de vídeos curtos. Timbre médio, limpo e brilhante, fala animada, rápida e empolgada, muito natural, como quem conta uma curiosidade para um amigo. Português do Brasil, sotaque de São Paulo.'),
- ('design', 'mulher', 'Voz feminina brasileira, 30 anos, apresentadora e narradora. Timbre médio, quente e claro, fala natural, simpática e segura, com sorriso na voz e boa energia. Português do Brasil, sotaque neutro.'),
- ('design', 'contador de história', 'Voz masculina brasileira, 35 anos, contador de histórias de podcast. Timbre médio grave, relaxado e próximo do microfone, fala conversada, com leve ironia e variação de entonação, nada robótica. Português do Brasil, sotaque neutro.'),
- ('custom', 'Ryan', 'Narrador de documentário, fala natural, envolvente e confiante.'),
- ('custom', 'Aiden', 'Narrador de vídeo curto, fala animada, clara e natural.'),
+ ('custom', 'ryan', 'Speak as an elderly man in his sixties with a very deep, low, slightly gravelly voice. Slow, calm and weighty motivational narration, with confident pauses.'),
+ ('custom', 'uncle_fu', 'Speak as an elderly man in his sixties with a very deep, low, slightly gravelly voice. Slow, calm and weighty motivational narration, with confident pauses.'),
+ ('custom', 'aiden', 'Speak as an elderly man in his sixties with a very deep, low, slightly gravelly voice. Slow, calm and weighty motivational narration, with confident pauses.'),
+ ('custom', 'ryan', 'Voz de homem mais velho, uns sessenta anos, bem grave e um pouco rouca. Narração de vídeo de motivação: lenta, calma, com peso e pausas.'),
+ ('design', 'velho grave EN', 'Elderly Brazilian man, 65 years old. Bass voice, very low pitch, deep, warm and slightly husky. Slow, calm, wise motivational-speech narrator with dramatic pauses. Brazilian Portuguese.'),
+ ('design', 'velho grave PT', 'Homem idoso brasileiro, 65 anos. Voz de baixo, tom muito grave, profunda, rouca e pausada. Narrador de vídeo de motivação, sábio e calmo, fala devagar. Português do Brasil.'),
 ]
 tipo, nome, inst = V[k]; torch.set_num_threads(os.cpu_count() or 4); rel = {'k': k, 'tipo': tipo, 'nome': nome, 'instrucao': inst, 'falas': []}
 if tipo == 'design':
