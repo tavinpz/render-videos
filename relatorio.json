@@ -1,0 +1,33 @@
+{
+ "k": 1,
+ "tipo": "design",
+ "nome": "jovem criador",
+ "instrucao": "Voz masculina brasileira jovem, 26 anos, criador de conteúdo de vídeos curtos. Timbre médio, limpo e brilhante, fala animada, rápida e empolgada, muito natural, como quem conta uma curiosidade para um amigo. Português do Brasil, sotaque de São Paulo.",
+ "falas": [
+  {
+   "i": 0,
+   "dur": 4.24,
+   "seg": 36
+  },
+  {
+   "i": 1,
+   "dur": 7.84,
+   "seg": 57
+  },
+  {
+   "i": 2,
+   "dur": 12.48,
+   "seg": 86
+  },
+  {
+   "i": 3,
+   "dur": 4.16,
+   "seg": 34
+  },
+  {
+   "i": 4,
+   "dur": 5.44,
+   "seg": 42
+  }
+ ]
+}
