@@ -9,7 +9,7 @@ falas = {}
 # a letra A virava artigo ("uh is fighting"): troca por "Kay", fonemiza e tira o k (30/12)
 import re
 from kokoro_onnx.tokenizer import Tokenizer
-TK = Tokenizer(); ART = "bear black bow gold hat life long neck power quiet ship silver strong tie tornado very wedding whole red".split(); CH = {}
+TK = Tokenizer(); ART = "bear black bow gold hat life long neck power quiet ship silver strong tie tornado very wedding whole red snake sleeping small second few lot little good real warm dark new".split(); CH = {}
 def letra(t): return re.sub(r"\bA\b(?! (?:%s)\b)" % "|".join(ART), "Kay", t)
 def fala_wav(t):
     t2 = letra(t)
