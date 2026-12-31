@@ -1,0 +1,2482 @@
+{
+ "dur": 908.255,
+ "bs": [
+  {
+   "img": "soldier_parade",
+   "de": [
+    0.3,
+    0.6,
+    1.5
+   ],
+   "ate": [
+    0.35,
+    0.6,
+    1.3
+   ],
+   "fala": "In every picture, one of these doesn't belong. One of them is lying to you.",
+   "sfx": [
+    [
+     1490,
+     -17,
+     0,
+     1.2
+    ]
+   ],
+   "t0": 0,
+   "tq": 5.104041666666667,
+   "t1": 5.154041666666667
+  },
+  {
+   "img": "ghost_party",
+   "de": [
+    0.6,
+    0.6,
+    1.4
+   ],
+   "ate": [
+    0.3,
+    0.5,
+    1.4
+   ],
+   "fala": "Thirty-nine pictures. Four levels. It starts easy. Then it gets mean. Count your points.",
+   "titulo": [
+    "39 PICTURES.",
+    "4 LEVELS"
+   ],
+   "t0": 5.154041666666667,
+   "tq": 11.413583333333335,
+   "t1": 11.463583333333336
+  },
+  {
+   "img": "snowmen",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Level one. Easy. If you miss one of these, go back to bed.",
+   "cartao": [
+    "LEVEL 1",
+    "EASY"
+   ],
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ],
+   "trilha": 2,
+   "resp": 0.3,
+   "t0": 11.463583333333336,
+   "tq": 15.82491666666667,
+   "t1": 15.874916666666671
+  },
+  {
+   "img": "snowmen",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "All of these are snowmen. Except one.",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 10,
+   "fala2": "Snow doesn't get cold.",
+   "selo": "1 OF 39",
+   "t0": 15.874916666666671,
+   "tq": 18.810250000000003,
+   "t1": 28.810250000000003
+  },
+  {
+   "img": "snowmen",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.18,
+    0.74,
+    1.9
+   ],
+   "fala": "Down on the left. Snowmen don't need gloves. Or boots.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.18,
+     0.74,
+     0.13,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "HE'S COLD",
+    0.389,
+    0.895,
+    1.7
+   ],
+   "selo": "1 OF 39",
+   "resp": 0.6,
+   "t0": 28.810250000000003,
+   "tq": 32.8695,
+   "t1": 33.219500000000004
+  },
+  {
+   "img": "chess_knights",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Fourteen chess pieces, and one liar. Who is it?",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 10,
+   "fala2": "One of them is having lunch.",
+   "selo": "2 OF 39",
+   "t0": 33.219500000000004,
+   "tq": 36.703833333333336,
+   "t1": 46.703833333333336
+  },
+  {
+   "img": "chess_knights",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.155,
+    0.5,
+    2
+   ],
+   "fala": "That one's a real horse. Chess horses don't eat carrots.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.155,
+     0.5,
+     0.1,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "REAL HORSE",
+    0.37,
+    0.65,
+    1.7
+   ],
+   "selo": "2 OF 39",
+   "resp": 0.6,
+   "t0": 46.703833333333336,
+   "tq": 50.88616666666667,
+   "t1": 51.23616666666667
+  },
+  {
+   "img": "tin_cans",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "A shelf full of cans. One of them has a secret.",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 10,
+   "fala2": "It really needs to breathe.",
+   "selo": "3 OF 39",
+   "t0": 51.23616666666667,
+   "tq": 54.65375,
+   "t1": 64.65375
+  },
+  {
+   "img": "tin_cans",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.79,
+    0.83,
+    2.2
+   ],
+   "fala": "Bottom shelf. It has feet, and it's holding its breath. How long has it been standing there?",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.79,
+     0.83,
+     0.075,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "BREATHE!",
+    0.664,
+    0.636,
+    1.7
+   ],
+   "selo": "3 OF 39",
+   "resp": 0.6,
+   "t0": 64.65375,
+   "tq": 70.70633333333333,
+   "t1": 71.05633333333333
+  },
+  {
+   "img": "bat_cave",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Bats, sleeping upside down. Which one doesn't belong?",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 10,
+   "fala2": "It only wakes up when it rains.",
+   "selo": "4 OF 39",
+   "ty": 985,
+   "t0": 71.05633333333333,
+   "tq": 74.90733333333333,
+   "t1": 84.90733333333333
+  },
+  {
+   "img": "bat_cave",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.795,
+    0.45,
+    1.9
+   ],
+   "fala": "That's an umbrella. Somebody hung it there and never came back.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.795,
+     0.45,
+     0.1,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "UMBRELLA",
+    0.611,
+    0.608,
+    1.7
+   ],
+   "selo": "4 OF 39",
+   "resp": 0.6,
+   "t0": 84.90733333333333,
+   "tq": 88.971875,
+   "t1": 89.32187499999999
+  },
+  {
+   "img": "clown_cars",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "A circus full of happy clowns. One of them isn't happy.",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 10,
+   "fala2": "He needs his coffee.",
+   "selo": "5 OF 39",
+   "t0": 89.32187499999999,
+   "tq": 93.26104166666666,
+   "t1": 103.26104166666666
+  },
+  {
+   "img": "clown_cars",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.12,
+    0.63,
+    2
+   ],
+   "fala": "On the left. No makeup, no smile, only coffee. It's Monday for clowns, too.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.12,
+     0.63,
+     0.1,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "MONDAY",
+    0.37,
+    0.78,
+    1.7
+   ],
+   "selo": "5 OF 39",
+   "resp": 0.6,
+   "t0": 103.26104166666666,
+   "tq": 109.15404166666666,
+   "t1": 109.50404166666665
+  },
+  {
+   "img": "mouse_cheese",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Everybody in this cheese is a mouse. But one is a different kind of mouse.",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 10,
+   "fala2": "It has a very long tail.",
+   "selo": "6 OF 39",
+   "t0": 109.50404166666665,
+   "tq": 114.51083333333332,
+   "t1": 124.51083333333332
+  },
+  {
+   "img": "mouse_cheese",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.31,
+    0.42,
+    2.1
+   ],
+   "fala": "Technically, it's still a mouse. But this one doesn't eat cheese. It clicks.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.31,
+     0.42,
+     0.085,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "CLICK",
+    0.424,
+    0.563,
+    1.7
+   ],
+   "selo": "6 OF 39",
+   "resp": 0.6,
+   "t0": 124.51083333333332,
+   "tq": 129.46604166666665,
+   "t1": 129.81604166666665
+  },
+  {
+   "img": "egg_carton",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Don't make breakfast yet. One of these isn't an egg.",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 10,
+   "fala2": "Look at the surface.",
+   "selo": "7 OF 39",
+   "t0": 129.81604166666665,
+   "tq": 133.347625,
+   "t1": 143.347625
+  },
+  {
+   "img": "egg_carton",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.865,
+    0.8,
+    1.9
+   ],
+   "fala": "A golf ball. That would have been a very hard omelet.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.865,
+     0.8,
+     0.1,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "GOLF BALL",
+    0.611,
+    0.579,
+    1.7
+   ],
+   "selo": "7 OF 39",
+   "resp": 0.6,
+   "t0": 143.347625,
+   "tq": 146.808125,
+   "t1": 147.15812499999998
+  },
+  {
+   "img": "robot_factory",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Twenty robots. One of them has to be home for dinner.",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 10,
+   "fala2": "Look for the tape.",
+   "selo": "8 OF 39",
+   "t0": 147.15812499999998,
+   "tq": 151.08962499999998,
+   "t1": 161.08962499999998
+  },
+  {
+   "img": "robot_factory",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.225,
+    0.4,
+    2
+   ],
+   "fala": "That's a boy in a cardboard box. Nice try. The eyes don't even light up.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.225,
+     0.4,
+     0.1,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "CARDBOARD",
+    0.37,
+    0.55,
+    1.7
+   ],
+   "selo": "8 OF 39",
+   "resp": 0.6,
+   "t0": 161.08962499999998,
+   "tq": 166.69412499999999,
+   "t1": 167.04412499999998
+  },
+  {
+   "img": "goldfish_bowls",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Sixteen bowls, fifteen fish. What's in the last one?",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 10,
+   "fala2": "It's orange, too. But it can't swim.",
+   "selo": "9 OF 39",
+   "t0": 167.04412499999998,
+   "tq": 170.870625,
+   "t1": 180.870625
+  },
+  {
+   "img": "goldfish_bowls",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.84,
+    0.645,
+    2.3
+   ],
+   "fala": "A carrot. And somebody has been feeding it for two weeks.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.84,
+     0.645,
+     0.075,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "A CARROT",
+    0.678,
+    0.775,
+    1.7
+   ],
+   "selo": "9 OF 39",
+   "resp": 0.6,
+   "t0": 180.870625,
+   "tq": 184.67091666666664,
+   "t1": 185.02091666666664
+  },
+  {
+   "img": "zebra_herd",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "All the zebras are going home. One of them has other plans.",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 10,
+   "fala2": "Forget the stripes. Where are they going?",
+   "selo": "10 OF 39",
+   "t0": 185.02091666666664,
+   "tq": 189.2942083333333,
+   "t1": 199.2942083333333
+  },
+  {
+   "img": "zebra_herd",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.87,
+    0.77,
+    1.8
+   ],
+   "fala": "The last one is walking the other way. Maybe he forgot his keys.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.87,
+     0.77,
+     0.13,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "WRONG WAY",
+    0.589,
+    0.556,
+    1.7
+   ],
+   "selo": "10 OF 39",
+   "resp": 0.6,
+   "t0": 199.2942083333333,
+   "tq": 203.78479166666665,
+   "t1": 204.13479166666664
+  },
+  {
+   "img": "penguins",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Level two. Medium. Now they're starting to hide.",
+   "cartao": [
+    "LEVEL 2",
+    "MEDIUM"
+   ],
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ],
+   "trilha": 615,
+   "resp": 0.3,
+   "t0": 204.13479166666664,
+   "tq": 207.84324999999998,
+   "t1": 207.89325
+  },
+  {
+   "img": "penguins",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "One of these penguins takes the bus to work. Which one?",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 11,
+   "fala2": "No, the big one is just big.",
+   "selo": "11 OF 39",
+   "t0": 207.89325,
+   "tq": 211.68779166666667,
+   "t1": 222.68779166666667
+  },
+  {
+   "img": "penguins",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.335,
+    0.42,
+    2.6
+   ],
+   "fala": "Back row, third from the left. He has a zipper, and brown shoes. Good try, Kevin.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.335,
+     0.42,
+     0.05,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "KEVIN",
+    0.427,
+    0.535,
+    1.7
+   ],
+   "selo": "11 OF 39",
+   "resp": 0.6,
+   "t0": 222.68779166666667,
+   "tq": 228.693875,
+   "t1": 229.04387499999999
+  },
+  {
+   "img": "ghost_party",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "A party for ghosts. One guest is still alive.",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 11,
+   "fala2": "Ghosts don't need shoes.",
+   "selo": "12 OF 39",
+   "t0": 229.04387499999999,
+   "tq": 232.52987499999998,
+   "t1": 243.52987499999998
+  },
+  {
+   "img": "ghost_party",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.675,
+    0.83,
+    2
+   ],
+   "fala": "He's a kid under a bed sheet, with sneakers. He only came for the candy.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.675,
+     0.83,
+     0.1,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "ALIVE",
+    0.795,
+    0.6,
+    1.7
+   ],
+   "selo": "12 OF 39",
+   "resp": 0.6,
+   "t0": 243.52987499999998,
+   "tq": 248.43812499999999,
+   "t1": 248.78812499999998
+  },
+  {
+   "img": "ladybug_leaf",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "One of these ladybugs has never moved in its life.",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 11,
+   "fala2": "Look for the legs.",
+   "selo": "13 OF 39",
+   "t0": 248.78812499999998,
+   "tq": 252.60404166666666,
+   "t1": 263.60404166666666
+  },
+  {
+   "img": "ladybug_leaf",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.24,
+    0.7,
+    2.3
+   ],
+   "fala": "It's a button. Four holes, no legs. Somebody's coat is open right now.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.24,
+     0.7,
+     0.075,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "A BUTTON",
+    0.344,
+    0.83,
+    1.7
+   ],
+   "selo": "13 OF 39",
+   "resp": 0.6,
+   "t0": 263.60404166666666,
+   "tq": 268.97575,
+   "t1": 269.32575
+  },
+  {
+   "img": "swan_lake",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "The ballet has started. One dancer didn't have time to shave.",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 11,
+   "fala2": "Second row.",
+   "selo": "14 OF 39",
+   "t0": 269.32575,
+   "tq": 273.615875,
+   "t1": 284.615875
+  },
+  {
+   "img": "swan_lake",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.155,
+    0.49,
+    2.6
+   ],
+   "fala": "On the left. That's a beautiful beard. And honestly, his legs are perfect.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.155,
+     0.49,
+     0.05,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "STEVE",
+    0.285,
+    0.605,
+    1.7
+   ],
+   "selo": "14 OF 39",
+   "resp": 0.6,
+   "t0": 284.615875,
+   "tq": 289.77341666666666,
+   "t1": 290.1234166666667
+  },
+  {
+   "img": "key_wall",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Twenty-four golden keys. One of them won't open anything.",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 11,
+   "fala2": "You already used one today.",
+   "selo": "15 OF 39",
+   "t0": 290.1234166666667,
+   "tq": 294.3550416666667,
+   "t1": 305.3550416666667
+  },
+  {
+   "img": "key_wall",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.255,
+    0.83,
+    2.4
+   ],
+   "fala": "That's a spoon. It opens a yogurt, if you're patient.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.255,
+     0.83,
+     0.06,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "A SPOON",
+    0.355,
+    0.667,
+    1.7
+   ],
+   "selo": "15 OF 39",
+   "resp": 0.6,
+   "t0": 305.3550416666667,
+   "tq": 309.109125,
+   "t1": 309.45912500000003
+  },
+  {
+   "img": "sheep_field",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Count these sheep. And please don't fall asleep, because one of them is hungry.",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 11,
+   "fala2": "Look at the fur. It has a zipper.",
+   "selo": "16 OF 39",
+   "t0": 309.45912500000003,
+   "tq": 314.665,
+   "t1": 325.665
+  },
+  {
+   "img": "sheep_field",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.31,
+    0.55,
+    2.3
+   ],
+   "fala": "There he is. A wolf in a sheep costume. The oldest trick in the book.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.31,
+     0.55,
+     0.075,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "A WOLF",
+    0.414,
+    0.68,
+    1.7
+   ],
+   "selo": "16 OF 39",
+   "resp": 0.6,
+   "t0": 325.665,
+   "tq": 330.2244166666667,
+   "t1": 330.5744166666667
+  },
+  {
+   "img": "bee_hive",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Everybody in this hive is working. One of them is only pretending.",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 11,
+   "fala2": "Bees have very good eyes.",
+   "selo": "17 OF 39",
+   "t0": 330.5744166666667,
+   "tq": 335.1690416666667,
+   "t1": 346.1690416666667
+  },
+  {
+   "img": "bee_hive",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.225,
+    0.76,
+    2.3
+   ],
+   "fala": "That's a man with glasses and a striped sweater. He's been here since Tuesday, and he still hasn't made any honey.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.225,
+     0.76,
+     0.07,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "NOT A BEE",
+    0.329,
+    0.89,
+    1.7
+   ],
+   "selo": "17 OF 39",
+   "resp": 0.6,
+   "t0": 346.1690416666667,
+   "tq": 353.4066666666667,
+   "t1": 353.7566666666667
+  },
+  {
+   "img": "koala_trees",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Koalas sleep twenty hours a day. One of these never wakes up.",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 11,
+   "fala2": "It has pockets.",
+   "selo": "18 OF 39",
+   "t0": 353.7566666666667,
+   "tq": 358.2535833333334,
+   "t1": 369.2535833333334
+  },
+  {
+   "img": "koala_trees",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.885,
+    0.6,
+    2.2
+   ],
+   "fala": "On the right. That's a backpack with ears. Somebody is walking home without lunch.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.885,
+     0.6,
+     0.08,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "A BACKPACK",
+    0.664,
+    0.736,
+    1.7
+   ],
+   "selo": "18 OF 39",
+   "resp": 0.6,
+   "t0": 369.2535833333334,
+   "tq": 374.70545833333335,
+   "t1": 375.0554583333334
+  },
+  {
+   "img": "frog_leaves",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "One of these frogs would like you to kiss him.",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 11,
+   "fala2": "He's a little better dressed than the others.",
+   "selo": "19 OF 39",
+   "t0": 375.0554583333334,
+   "tq": 377.83220833333337,
+   "t1": 388.83220833333337
+  },
+  {
+   "img": "frog_leaves",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.255,
+    0.63,
+    2.3
+   ],
+   "fala": "He's wearing a crown. He's a prince. Or he's a frog who found a crown. You go first.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.255,
+     0.63,
+     0.065,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "A PRINCE?",
+    0.359,
+    0.76,
+    1.7
+   ],
+   "selo": "19 OF 39",
+   "resp": 0.6,
+   "t0": 388.83220833333337,
+   "tq": 394.545875,
+   "t1": 394.89587500000005
+  },
+  {
+   "img": "pumpkin_patch",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Pumpkins. The same smile on every one. But one of them bounces.",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 11,
+   "fala2": "Look at the lines.",
+   "selo": "20 OF 39",
+   "t0": 394.89587500000005,
+   "tq": 399.38612500000005,
+   "t1": 410.38612500000005
+  },
+  {
+   "img": "pumpkin_patch",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.86,
+    0.6,
+    2.2
+   ],
+   "fala": "That's a basketball. Same color, same smile, terrible soup.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.86,
+     0.6,
+     0.08,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "BASKETBALL",
+    0.664,
+    0.736,
+    1.7
+   ],
+   "selo": "20 OF 39",
+   "resp": 0.6,
+   "t0": 410.38612500000005,
+   "tq": 414.8765833333334,
+   "t1": 415.2265833333334
+  },
+  {
+   "img": "gnomes",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Level three. Hard. You'll need to look at every single one.",
+   "cartao": [
+    "LEVEL 3",
+    "HARD"
+   ],
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ],
+   "trilha": 188,
+   "resp": 0.3,
+   "t0": 415.2265833333334,
+   "tq": 419.29054166666674,
+   "t1": 419.34054166666675
+  },
+  {
+   "img": "gnomes",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Eighteen garden gnomes. Seventeen of them are made of clay.",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 13,
+   "fala2": "Look at the faces.",
+   "selo": "21 OF 39",
+   "ty": 985,
+   "t0": 419.34054166666675,
+   "tq": 423.6047500000001,
+   "t1": 436.6047500000001
+  },
+  {
+   "img": "gnomes",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.277,
+    0.47,
+    2.6
+   ],
+   "fala": "Middle shelf, first on the left. He's sweating, he's blushing, and he's breathing. Don't buy that one.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.277,
+     0.47,
+     0.055,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "ALIVE",
+    0.369,
+    0.585,
+    1.7
+   ],
+   "selo": "21 OF 39",
+   "resp": 0.6,
+   "t0": 436.6047500000001,
+   "tq": 443.0593750000001,
+   "t1": 443.4093750000001
+  },
+  {
+   "img": "stone_heads",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "These heads haven't moved for a thousand years. Well. One of them just did.",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 13,
+   "fala2": "There's something on his nose.",
+   "selo": "22 OF 39",
+   "t0": 443.4093750000001,
+   "tq": 448.65733333333344,
+   "t1": 461.65733333333344
+  },
+  {
+   "img": "stone_heads",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.745,
+    0.57,
+    2.4
+   ],
+   "fala": "A mosquito landed on his nose, and he can't scratch it. He doesn't have hands.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.745,
+     0.57,
+     0.07,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "IT ITCHES",
+    0.845,
+    0.695,
+    1.7
+   ],
+   "selo": "22 OF 39",
+   "resp": 0.6,
+   "t0": 461.65733333333344,
+   "tq": 467.10108333333346,
+   "t1": 467.4510833333335
+  },
+  {
+   "img": "flamingo_lake",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "One of these flamingos was on sale for nine dollars.",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 13,
+   "fala2": "Look at the legs.",
+   "selo": "23 OF 39",
+   "t0": 467.4510833333335,
+   "tq": 471.1574166666668,
+   "t1": 484.1574166666668
+  },
+  {
+   "img": "flamingo_lake",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.297,
+    0.6,
+    2.1
+   ],
+   "fala": "No knee, no foot, only a metal stick. He's a garden flamingo. And he's living his dream.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.297,
+     0.6,
+     0.1,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "PLASTIC",
+    0.411,
+    0.743,
+    1.7
+   ],
+   "selo": "23 OF 39",
+   "resp": 0.6,
+   "t0": 484.1574166666668,
+   "tq": 490.51820833333346,
+   "t1": 490.8682083333335
+  },
+  {
+   "img": "duck_pond",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Rubber ducks. One of them can actually say quack.",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 13,
+   "fala2": "Rubber doesn't have feathers.",
+   "selo": "24 OF 39",
+   "t0": 490.8682083333335,
+   "tq": 494.4298333333335,
+   "t1": 507.4298333333335
+  },
+  {
+   "img": "duck_pond",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.22,
+    0.33,
+    2.5
+   ],
+   "fala": "Up on the left. That's a real duckling. He thinks this is his family. Nobody tell him.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.22,
+     0.33,
+     0.06,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "QUACK",
+    0.316,
+    0.45,
+    1.7
+   ],
+   "selo": "24 OF 39",
+   "resp": 0.6,
+   "t0": 507.4298333333335,
+   "tq": 513.1567916666668,
+   "t1": 513.5067916666668
+  },
+  {
+   "img": "astronaut_crew",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Sixteen people went to the moon. Fifteen are coming back.",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 13,
+   "fala2": "Look at the hands.",
+   "selo": "25 OF 39",
+   "t0": 513.5067916666668,
+   "tq": 517.4947500000002,
+   "t1": 530.4947500000002
+  },
+  {
+   "img": "astronaut_crew",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.79,
+    0.26,
+    2.3
+   ],
+   "fala": "Back row, on the right. Those are green hands. Nobody say anything. Stay calm, and close the door.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.79,
+     0.26,
+     0.09,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "GREEN HANDS",
+    0.678,
+    0.39,
+    1.7
+   ],
+   "selo": "25 OF 39",
+   "resp": 0.6,
+   "t0": 530.4947500000002,
+   "tq": 537.7758750000002,
+   "t1": 538.1258750000002
+  },
+  {
+   "img": "owl_tree",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "A tree full of owls. One of them is just waiting for the others to fall asleep.",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 13,
+   "fala2": "Owls don't have whiskers.",
+   "selo": "26 OF 39",
+   "t0": 538.1258750000002,
+   "tq": 543.7800833333336,
+   "t1": 556.7800833333336
+  },
+  {
+   "img": "owl_tree",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.75,
+    0.26,
+    2.5
+   ],
+   "fala": "It's a cat. With feathers glued on. That took all afternoon.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.75,
+     0.26,
+     0.06,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "MEOW",
+    0.846,
+    0.38,
+    1.7
+   ],
+   "selo": "26 OF 39",
+   "resp": 0.6,
+   "t0": 556.7800833333336,
+   "tq": 560.9681250000002,
+   "t1": 561.3181250000002
+  },
+  {
+   "img": "panda_forest",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Pandas eat bamboo. Only bamboo. Always bamboo. Right?",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 13,
+   "fala2": "Check what everybody is having for lunch.",
+   "selo": "27 OF 39",
+   "t0": 561.3181250000002,
+   "tq": 565.7770000000003,
+   "t1": 578.7770000000003
+  },
+  {
+   "img": "panda_forest",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.12,
+    0.7,
+    2.2
+   ],
+   "fala": "On the left. That's a slice of pizza. And I don't blame him.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.12,
+     0.7,
+     0.08,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "PIZZA",
+    0.336,
+    0.836,
+    1.7
+   ],
+   "selo": "27 OF 39",
+   "resp": 0.6,
+   "t0": 578.7770000000003,
+   "tq": 582.7661250000002,
+   "t1": 583.1161250000002
+  },
+  {
+   "img": "mushroom_ring",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "One of these mushrooms isn't poisonous. But I still wouldn't eat it.",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 13,
+   "fala2": "It has a handle.",
+   "selo": "28 OF 39",
+   "t0": 583.1161250000002,
+   "tq": 587.4960416666669,
+   "t1": 600.4960416666669
+  },
+  {
+   "img": "mushroom_ring",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.81,
+    0.55,
+    2.4
+   ],
+   "fala": "It's a tiny umbrella. So who's the owner? That's another riddle.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.81,
+     0.55,
+     0.065,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "UMBRELLA",
+    0.692,
+    0.675,
+    1.7
+   ],
+   "selo": "28 OF 39",
+   "resp": 0.6,
+   "t0": 600.4960416666669,
+   "tq": 604.5691250000002,
+   "t1": 604.9191250000002
+  },
+  {
+   "img": "school_of_fish",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "All these fish are swimming to school. One of them can't swim very well.",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 13,
+   "fala2": "He's afraid of getting water in his eyes.",
+   "selo": "29 OF 39",
+   "t0": 604.9191250000002,
+   "tq": 609.7161250000003,
+   "t1": 622.7161250000003
+  },
+  {
+   "img": "school_of_fish",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.78,
+    0.7,
+    2.4
+   ],
+   "fala": "He has a mask and a snorkel. A fish. With a snorkel. He's doing his best.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.78,
+     0.7,
+     0.065,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "BEGINNER",
+    0.88,
+    0.825,
+    1.7
+   ],
+   "selo": "29 OF 39",
+   "resp": 0.6,
+   "t0": 622.7161250000003,
+   "tq": 628.0520833333336,
+   "t1": 628.4020833333336
+  },
+  {
+   "img": "snail_race",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Every snail carries its house. One of them takes that very seriously.",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 13,
+   "fala2": "Look for the window.",
+   "selo": "30 OF 39",
+   "t0": 628.4020833333336,
+   "tq": 633.254166666667,
+   "t1": 646.254166666667
+  },
+  {
+   "img": "snail_race",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.86,
+    0.58,
+    2.3
+   ],
+   "fala": "It has a window and a chimney. In this economy, that snail is rich.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.86,
+     0.58,
+     0.07,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "HOMEOWNER",
+    0.678,
+    0.71,
+    1.7
+   ],
+   "selo": "30 OF 39",
+   "resp": 0.6,
+   "t0": 646.254166666667,
+   "tq": 651.256416666667,
+   "t1": 651.606416666667
+  },
+  {
+   "img": "crow_wires",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Level four. Almost impossible. Most people lose their points right here.",
+   "cartao": [
+    "LEVEL 4",
+    "ALMOST IMPOSSIBLE"
+   ],
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ],
+   "trilha": 615,
+   "resp": 0.3,
+   "t0": 651.606416666667,
+   "tq": 657.0637916666669,
+   "t1": 657.1137916666669
+  },
+  {
+   "img": "crow_wires",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "A lot of crows on the wires. One of them came out of a washing machine.",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 15,
+   "fala2": "Third wire.",
+   "selo": "31 OF 39",
+   "t0": 657.1137916666669,
+   "tq": 661.9202083333336,
+   "t1": 676.9202083333336
+  },
+  {
+   "img": "crow_wires",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.185,
+    0.57,
+    2.7
+   ],
+   "fala": "That's a black sock with a beak. So that's where they all go.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.185,
+     0.57,
+     0.045,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "A SOCK",
+    0.274,
+    0.681,
+    1.7
+   ],
+   "selo": "31 OF 39",
+   "resp": 0.6,
+   "t0": 676.9202083333336,
+   "tq": 680.8429583333335,
+   "t1": 681.1929583333335
+  },
+  {
+   "img": "cactus_desert",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "It's very hot, and nobody here is moving. But one of them would love a glass of water.",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 15,
+   "fala2": "A cactus doesn't blink.",
+   "selo": "32 OF 39",
+   "t0": 681.1929583333335,
+   "tq": 687.3531250000002,
+   "t1": 702.3531250000002
+  },
+  {
+   "img": "cactus_desert",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.81,
+    0.58,
+    2.2
+   ],
+   "fala": "He has two eyes, and he's wearing sandals. Be careful if he wants a hug.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.81,
+     0.58,
+     0.09,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "THIRSTY",
+    0.664,
+    0.716,
+    1.7
+   ],
+   "selo": "32 OF 39",
+   "resp": 0.6,
+   "t0": 702.3531250000002,
+   "tq": 707.3192083333336,
+   "t1": 707.6692083333336
+  },
+  {
+   "img": "santa_line",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Eighteen Santas. One of them normally pulls the sleigh.",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 15,
+   "fala2": "Look at the hats.",
+   "selo": "33 OF 39",
+   "t0": 707.6692083333336,
+   "tq": 711.6580416666669,
+   "t1": 726.6580416666669
+  },
+  {
+   "img": "santa_line",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.885,
+    0.22,
+    2.5
+   ],
+   "fala": "Back row, on the right. Antlers, and a very red nose. He wants to know how it feels to sit down.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.885,
+     0.22,
+     0.06,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "REINDEER",
+    0.704,
+    0.34,
+    1.7
+   ],
+   "selo": "33 OF 39",
+   "resp": 0.6,
+   "t0": 726.6580416666669,
+   "tq": 733.7232500000002,
+   "t1": 734.0732500000003
+  },
+  {
+   "img": "soldier_parade",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Wooden soldiers don't get tired. So who's this one?",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 15,
+   "fala2": "It's getting late for him.",
+   "selo": "34 OF 39",
+   "t0": 734.0732500000003,
+   "tq": 737.9375000000002,
+   "t1": 752.9375000000002
+  },
+  {
+   "img": "soldier_parade",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.81,
+    0.43,
+    2.7
+   ],
+   "fala": "Middle row, on the right. He's yawning. And now you're yawning, too.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.81,
+     0.43,
+     0.05,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "SO TIRED",
+    0.899,
+    0.541,
+    1.7
+   ],
+   "selo": "34 OF 39",
+   "resp": 0.6,
+   "t0": 752.9375000000002,
+   "tq": 757.1073333333336,
+   "t1": 757.4573333333336
+  },
+  {
+   "img": "ninja_roof",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Sixteen ninjas. Silent, invisible, deadly. One of them is also very comfortable.",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 15,
+   "fala2": "Look down. Look at the feet.",
+   "selo": "35 OF 39",
+   "ty": 985,
+   "t0": 757.4573333333336,
+   "tq": 763.9214583333336,
+   "t1": 778.9214583333336
+  },
+  {
+   "img": "ninja_roof",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.23,
+    0.22,
+    2.6
+   ],
+   "fala": "Pink bunny slippers. You can laugh. He didn't make any noise, did he?",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.23,
+     0.22,
+     0.065,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "FLUFFY",
+    0.322,
+    0.335,
+    1.7
+   ],
+   "selo": "35 OF 39",
+   "resp": 0.6,
+   "t0": 778.9214583333336,
+   "tq": 783.3756250000002,
+   "t1": 783.7256250000003
+  },
+  {
+   "img": "mask_shop",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Every mask in this shop is empty. Every mask but one.",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 15,
+   "fala2": "It's looking at something.",
+   "selo": "36 OF 39",
+   "t0": 783.7256250000003,
+   "tq": 787.7097083333337,
+   "t1": 802.7097083333337
+  },
+  {
+   "img": "mask_shop",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.82,
+    0.37,
+    2.5
+   ],
+   "fala": "This one has blue eyes. And it's not looking at you. It's looking at the person behind you.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.82,
+     0.37,
+     0.065,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "DON'T TURN",
+    0.704,
+    0.49,
+    1.7
+   ],
+   "selo": "36 OF 39",
+   "resp": 0.6,
+   "t0": 802.7097083333337,
+   "tq": 808.8121666666669,
+   "t1": 809.162166666667
+  },
+  {
+   "img": "candle_altar",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "All of these candles are melting. One of them never will.",
+   "titulo": [
+    "ONE",
+    "DOESN'T BELONG"
+   ],
+   "timer": 15,
+   "fala2": "Wax drips.",
+   "selo": "37 OF 39",
+   "t0": 809.162166666667,
+   "tq": 813.1056666666669,
+   "t1": 828.1056666666669
+  },
+  {
+   "img": "candle_altar",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.217,
+    0.57,
+    2.7
+   ],
+   "fala": "No drops, no wax, perfectly straight. That's a piece of chalk with a painted flame.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.217,
+     0.57,
+     0.05,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "CHALK",
+    0.306,
+    0.681,
+    1.7
+   ],
+   "selo": "37 OF 39",
+   "resp": 0.6,
+   "t0": 828.1056666666669,
+   "tq": 834.1384583333336,
+   "t1": 834.4884583333336
+  },
+  {
+   "img": "teddy_shelf",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "This is a toy shop. One of these teddy bears isn't for sale.",
+   "titulo": [
+    "ONE",
+    "IS LYING"
+   ],
+   "timer": 15,
+   "fala2": "The others don't have claws.",
+   "selo": "38 OF 39",
+   "t0": 834.4884583333336,
+   "tq": 838.9035416666669,
+   "t1": 853.9035416666669
+  },
+  {
+   "img": "teddy_shelf",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.92,
+    0.78,
+    2.2
+   ],
+   "fala": "That's a real bear cub. And if the baby is here, then where's the mother?",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.92,
+     0.78,
+     0.08,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "WHERE'S MOM?",
+    0.664,
+    0.909,
+    1.7
+   ],
+   "selo": "38 OF 39",
+   "resp": 0.6,
+   "t0": 853.9035416666669,
+   "tq": 858.5776666666669,
+   "t1": 858.9276666666669
+  },
+  {
+   "img": "pirate_crew",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "The last one. Sixteen pirates, and they all look the same. I promise, one of them is different.",
+   "titulo": [
+    "ONE",
+    "IS DIFFERENT"
+   ],
+   "timer": 15,
+   "fala2": "It's not the beard. It's not the hat. It's the eye.",
+   "selo": "39 OF 39",
+   "t0": 858.9276666666669,
+   "tq": 865.1833750000003,
+   "t1": 880.1833750000003
+  },
+  {
+   "img": "pirate_crew",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.745,
+    0.415,
+    3.0
+   ],
+   "fala": "Second row, on the right. His patch is on the other eye. He forgot which one was missing.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.745,
+     0.415,
+     0.04,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "OTHER EYE",
+    0.825,
+    0.515,
+    1.7
+   ],
+   "selo": "39 OF 39",
+   "resp": 0.6,
+   "t0": 880.1833750000003,
+   "tq": 886.4046250000004,
+   "t1": 886.7546250000004
+  },
+  {
+   "img": "pirate_crew",
+   "de": [
+    0.5,
+    0.5,
+    1.2
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "That was all of them. So, how many did you find? Write your number in the comments, and the one that got you. If you like games like this, subscribe. The next one is waiting right here.",
+   "fim": "HOW MANY DID YOU FIND?",
+   "ranks": [
+    [
+     "0-12",
+     "SLEEPY"
+    ],
+    [
+     "13-25",
+     "AWAKE"
+    ],
+    [
+     "26-38",
+     "DETECTIVE"
+    ],
+    [
+     "39/39",
+     "LEGEND"
+    ]
+   ],
+   "dur": 21.5,
+   "selo": "",
+   "t0": 886.7546250000004,
+   "tq": 898.8189583333337,
+   "t1": 908.2546250000004
+  }
+ ]
+}
