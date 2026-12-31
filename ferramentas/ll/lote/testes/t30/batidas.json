@@ -1,0 +1,184 @@
+{
+ "trilha": 2,
+ "selo": "ROUND 1 OF 40",
+ "batidas": [
+  {
+   "img": "s",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "All of these are snowmen. Except one.",
+   "titulo": [
+    "ONE DOESN'T",
+    "BELONG"
+   ],
+   "timer": 5,
+   "sfx": [
+    [
+     1490,
+     -17,
+     0,
+     1.2
+    ]
+   ]
+  },
+  {
+   "img": "s",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.22,
+    0.72,
+    1.9
+   ],
+   "cam": 0.8,
+   "fala": "Down on the left. Snowmen don't need gloves. Or boots.",
+   "circ": [
+    [
+     0.18,
+     0.74,
+     0.13,
+     0.8
+    ]
+   ],
+   "carimbo": [
+    "HE'S COLD",
+    0.36,
+    0.88,
+    1.6
+   ],
+   "resp": 0.6
+  },
+  {
+   "img": "p",
+   "selo": "ROUND 2 OF 40",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "One of these penguins takes the bus to work. Which one?",
+   "titulo": [
+    "ONE DOESN'T",
+    "BELONG"
+   ],
+   "timer": 10,
+   "fala2": "No, the big one is just big.",
+   "sfx": [
+    [
+     1490,
+     -17,
+     0,
+     1.2
+    ]
+   ]
+  },
+  {
+   "img": "p",
+   "selo": "ROUND 2 OF 40",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.36,
+    0.44,
+    2.6
+   ],
+   "cam": 0.9,
+   "fala": "Back row, third from the left. He has a zipper, and brown shoes. Good try, Kevin.",
+   "circ": [
+    [
+     0.335,
+     0.42,
+     0.05,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "KEVIN",
+    0.44,
+    0.58,
+    4.4
+   ],
+   "resp": 0.7
+  },
+  {
+   "img": "g",
+   "selo": "ROUND 3 OF 40",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Eighteen garden gnomes. Seventeen of them are made of clay.",
+   "titulo": [
+    "ONE DOESN'T",
+    "BELONG"
+   ],
+   "timer": 10,
+   "fala2": "Look at the faces.",
+   "sfx": [
+    [
+     1490,
+     -17,
+     0,
+     1.2
+    ]
+   ],
+   "ty": 985
+  },
+  {
+   "img": "g",
+   "selo": "ROUND 3 OF 40",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.3,
+    0.48,
+    2.6
+   ],
+   "cam": 0.9,
+   "fala": "Middle shelf, first on the left. He's sweating, he's blushing, and he's breathing. Don't buy that one.",
+   "circ": [
+    [
+     0.277,
+     0.47,
+     0.055,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "ALIVE",
+    0.4,
+    0.58,
+    3.4
+   ],
+   "resp": 1.0
+  }
+ ]
+}
