@@ -3,13 +3,13 @@
   {
    "c": "td31_00",
    "q": "n",
-   "txt": "A marca de copo mais desejada do mundo, quase tirou esse copo de linha.",
+   "txt": "A Istênli quase tirou de linha o copo que fez ela faturar dez vezes mais.",
    "ex": 0.6
   },
   {
    "c": "td31_01",
    "q": "n",
-   "txt": "Dois mil e dezenove. A Istênli tinha mais de cem anos, e vendia garrafa térmica pra operário e pescador.",
+   "txt": "Dois mil e dezenove. A marca tinha mais de cem anos, e vendia garrafa térmica pra operário e pescador.",
    "ex": 0.6
   },
   {
@@ -45,11 +45,17 @@
   {
    "c": "td31_07",
    "q": "n",
-   "txt": "O produto era o mesmo. Mudou pra quem ele era mostrado, e quem mostrava.",
+   "txt": "No Brasil, o caminho foi outro. Virou o copo da cerveja gelada, do churrasco ao carnaval.",
    "ex": 0.6
   },
   {
    "c": "td31_08",
+   "q": "n",
+   "txt": "O produto era o mesmo. Mudou pra quem ele era mostrado, e quem mostrava.",
+   "ex": 0.6
+  },
+  {
+   "c": "td31_09",
    "q": "n",
    "txt": "É isso que a gente faz pelo seu negócio. Clica no link da bio. Ou comenta aqui, que a gente te chama.",
    "ex": 0.6
