@@ -1,0 +1,4825 @@
+{
+ "dur": 914.079,
+ "bs": [
+  {
+   "img": "d",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "A storm. An island. One hotel, and twelve guests at the table.",
+   "sfx": [
+    [
+     1490,
+     -17,
+     0,
+     1.2
+    ]
+   ],
+   "t0": 0,
+   "tq": 4.6795,
+   "t1": 4.7295
+  },
+  {
+   "img": "d",
+   "de": [
+    0.12,
+    0.55,
+    1.9
+   ],
+   "ate": [
+    0.88,
+    0.55,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "One of them is a thief. You have seven cases to find out who. And every case is a clue for the last one.",
+   "titulo": [
+    "12 GUESTS,",
+    "1 THIEF"
+   ],
+   "t0": 4.7295,
+   "tq": 12.216625,
+   "t1": 12.266625000000001
+  },
+  {
+   "img": "d",
+   "de": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "ate": [
+    0.5,
+    0.54,
+    2.6
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "She wore the necklace for dinner, and then she locked it in a glass case. Four million dollars.",
+   "cam": 1.6,
+   "t0": 12.266625000000001,
+   "tq": 18.45475,
+   "t1": 18.50475
+  },
+  {
+   "img": "d",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "At nine o'clock, the lights went out.",
+   "escuro": 0.88,
+   "sfx": [
+    [
+     2908,
+     -10,
+     0,
+     2
+    ]
+   ],
+   "t0": 18.50475,
+   "tq": 20.968583333333335,
+   "t1": 21.018583333333336
+  },
+  {
+   "img": "c",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.45,
+    0.5,
+    1.15
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "When they came back on, the case was open. And empty.",
+   "pisca": 1,
+   "resp": 0.6,
+   "t0": 21.018583333333336,
+   "tq": 24.830833333333334,
+   "t1": 25.180833333333336
+  },
+  {
+   "img": "c",
+   "de": [
+    0.45,
+    0.5,
+    1.0
+   ],
+   "ate": [
+    0.45,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "The thief left two clues on this case. Can you find both?",
+   "titulo": [
+    "FIND",
+    "2 CLUES"
+   ],
+   "timer": 12,
+   "fala2": "One is red, one is green.",
+   "t0": 25.180833333333336,
+   "tq": 29.120375000000003,
+   "t1": 41.120375
+  },
+  {
+   "img": "c",
+   "de": [
+    0.45,
+    0.5,
+    1.15
+   ],
+   "ate": [
+    0.36,
+    0.2,
+    2.5
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "Look at the lid. Red candle wax.",
+   "cam": 1.0,
+   "circ": [
+    [
+     0.35,
+     0.17,
+     0.075,
+     1.0
+    ]
+   ],
+   "leg": "Clue 1: red wax",
+   "legt": 1.1,
+   "resp": 0.9,
+   "t0": 41.120375,
+   "tq": 43.84641666666667,
+   "t1": 44.49641666666667
+  },
+  {
+   "img": "c",
+   "de": [
+    0.36,
+    0.2,
+    2.5
+   ],
+   "ate": [
+    0.6,
+    0.76,
+    2.5
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "And look at the lock. One green thread. Wool.",
+   "cam": 1.1,
+   "circ": [
+    [
+     0.6,
+     0.8,
+     0.085,
+     1.1
+    ]
+   ],
+   "leg": "Clue 2: green wool",
+   "legt": 1.3,
+   "resp": 0.9,
+   "t0": 44.49641666666667,
+   "tq": 47.539750000000005,
+   "t1": 48.189750000000004
+  },
+  {
+   "img": "s",
+   "de": [
+    0.14,
+    0.47,
+    1.8239999999999998
+   ],
+   "ate": [
+    0.14,
+    0.47,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "The waiter says he was lighting candles.",
+   "letras": [
+    [
+     0.14,
+     0.25
+    ],
+    [
+     0.39,
+     0.32
+    ],
+    [
+     0.61,
+     0.2
+    ],
+    [
+     0.85,
+     0.24
+    ]
+   ],
+   "quem": 0,
+   "resp": 0.45,
+   "t0": 48.189750000000004,
+   "tq": 50.88254166666667,
+   "t1": 51.08254166666667
+  },
+  {
+   "img": "s",
+   "de": [
+    0.39,
+    0.54,
+    1.8239999999999998
+   ],
+   "ate": [
+    0.39,
+    0.54,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "Granny says she was knitting, all evening.",
+   "letras": [
+    [
+     0.14,
+     0.25
+    ],
+    [
+     0.39,
+     0.32
+    ],
+    [
+     0.61,
+     0.2
+    ],
+    [
+     0.85,
+     0.24
+    ]
+   ],
+   "quem": 1,
+   "resp": 0.45,
+   "t0": 51.08254166666667,
+   "tq": 53.805708333333335,
+   "t1": 54.00570833333334
+  },
+  {
+   "img": "s",
+   "de": [
+    0.61,
+    0.42000000000000004,
+    1.8239999999999998
+   ],
+   "ate": [
+    0.61,
+    0.42000000000000004,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "The man in green says he was looking for the bathroom.",
+   "letras": [
+    [
+     0.14,
+     0.25
+    ],
+    [
+     0.39,
+     0.32
+    ],
+    [
+     0.61,
+     0.2
+    ],
+    [
+     0.85,
+     0.24
+    ]
+   ],
+   "quem": 2,
+   "resp": 0.45,
+   "t0": 54.00570833333334,
+   "tq": 57.25858333333334,
+   "t1": 57.458583333333344
+  },
+  {
+   "img": "s",
+   "de": [
+    0.85,
+    0.45999999999999996,
+    1.8239999999999998
+   ],
+   "ate": [
+    0.85,
+    0.45999999999999996,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "And the cook says he never left his kitchen.",
+   "letras": [
+    [
+     0.14,
+     0.25
+    ],
+    [
+     0.39,
+     0.32
+    ],
+    [
+     0.61,
+     0.2
+    ],
+    [
+     0.85,
+     0.24
+    ]
+   ],
+   "quem": 3,
+   "resp": 0.45,
+   "t0": 57.458583333333344,
+   "tq": 60.37362500000001,
+   "t1": 60.573625000000014
+  },
+  {
+   "img": "s",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "Two clues, one pair of hands. Who opened the case?",
+   "ty": 985,
+   "titulo": [
+    "WHO OPENED THE",
+    "CASE?"
+   ],
+   "letras": [
+    [
+     0.14,
+     0.25
+    ],
+    [
+     0.39,
+     0.32
+    ],
+    [
+     0.61,
+     0.2
+    ],
+    [
+     0.85,
+     0.24
+    ]
+   ],
+   "timer": 18,
+   "fala2": "Remember. Both clues have to fit.",
+   "t0": 60.573625000000014,
+   "tq": 64.28741666666669,
+   "t1": 82.28741666666669
+  },
+  {
+   "img": "s",
+   "de": [
+    0.5,
+    0.5,
+    1.06
+   ],
+   "ate": [
+    0.4,
+    0.62,
+    2.1
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "B. Her shawl is green wool, and it's coming apart. And look at her sleeve. Red wax.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.14,
+     0.25
+    ],
+    [
+     0.39,
+     0.32
+    ],
+    [
+     0.61,
+     0.2
+    ],
+    [
+     0.85,
+     0.24
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.35,
+     0.75,
+     0.055,
+     3.6
+    ]
+   ],
+   "carimbo": [
+    "SHE OPENED IT",
+    0.53,
+    0.71,
+    4.6
+   ],
+   "resp": 1.0,
+   "t0": 82.28741666666669,
+   "tq": 88.30545833333335,
+   "t1": 89.05545833333335
+  },
+  {
+   "img": "s",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "A has the candle, but nothing green on him. C is green, but that's silk, not wool. And D can't open anything with those gloves.",
+   "letras": [
+    [
+     0.14,
+     0.25
+    ],
+    [
+     0.39,
+     0.32
+    ],
+    [
+     0.61,
+     0.2
+    ],
+    [
+     0.85,
+     0.24
+    ]
+   ],
+   "certa": 1,
+   "erradas": [
+    [
+     0,
+     0.02
+    ],
+    [
+     2,
+     0.33
+    ],
+    [
+     3,
+     0.64
+    ]
+   ],
+   "resp": 0.5,
+   "t0": 89.05545833333335,
+   "tq": 98.49441666666668,
+   "t1": 98.74441666666668
+  },
+  {
+   "img": "purple_envelope",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.6,
+    0.6,
+    1.7
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "But we searched her, and she doesn't have the necklace. Somebody paid her to open that case. Cash, in a purple envelope.",
+   "circ": [
+    [
+     0.62,
+     0.66,
+     0.15,
+     5.2
+    ]
+   ],
+   "leg": "Remember the purple envelope.",
+   "legt": 5.6,
+   "resp": 0.9,
+   "sfx": [
+    [
+     2908,
+     -12,
+     0,
+     2
+    ]
+   ],
+   "t0": 98.74441666666668,
+   "tq": 106.48066666666668,
+   "t1": 107.13066666666668
+  },
+  {
+   "img": "d",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "12"
+   ],
+   "selo": "CASE 1 OF 7",
+   "fala": "So Granny only opened it. She's not our thief. That leaves eleven.",
+   "placa": [
+    [],
+    [
+     11
+    ]
+   ],
+   "dur": 3.0500000000000003,
+   "resp": 0.9,
+   "sfx": [
+    [
+     2364,
+     -14,
+     0.9,
+     0.3
+    ]
+   ],
+   "t0": 107.13066666666668,
+   "tq": 111.89479166666669,
+   "t1": 112.5447916666667
+  },
+  {
+   "img": "empty_table",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "Case two.",
+   "cartao": [
+    "CASE 2",
+    "THE GUEST WHO DIDN'T EAT"
+   ],
+   "dur": 2.6,
+   "sfx": [
+    [
+     2908,
+     -14,
+     0.1,
+     2
+    ]
+   ],
+   "t0": 112.5447916666667,
+   "tq": 113.77875000000003,
+   "t1": 115.14479166666669
+  },
+  {
+   "img": "empty_table",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "The thief had to leave the table in the dark. So let's go back to the dining room.",
+   "t0": 115.14479166666669,
+   "tq": 120.4942916666667,
+   "t1": 120.5442916666667
+  },
+  {
+   "img": "empty_table",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "Everybody says they never stood up. But this room says something else. What doesn't fit here?",
+   "titulo": [
+    "FIND THE",
+    "CLUE"
+   ],
+   "timer": 16,
+   "fala2": "Look at the floor.",
+   "t0": 120.5442916666667,
+   "tq": 126.71420833333336,
+   "t1": 142.71420833333337
+  },
+  {
+   "img": "empty_table",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.75,
+    0.73,
+    2.1
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "Paw prints. Somebody went out into the rain, and came back with a dog.",
+   "cam": 0.9,
+   "circ": [
+    [
+     0.75,
+     0.73,
+     0.1,
+     0.8
+    ]
+   ],
+   "carimbo": [
+    "A DOG?",
+    0.61,
+    0.5599999999999999,
+    1.6
+   ],
+   "resp": 0.7,
+   "t0": 142.71420833333337,
+   "tq": 147.49570833333337,
+   "t1": 147.94570833333336
+  },
+  {
+   "img": "four_plates",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.06
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "These four sat closest to the door.",
+   "letras": [
+    [
+     0.15,
+     0.2
+    ],
+    [
+     0.4,
+     0.27
+    ],
+    [
+     0.64,
+     0.09
+    ],
+    [
+     0.87,
+     0.24
+    ]
+   ],
+   "t0": 147.94570833333336,
+   "tq": 150.33050000000003,
+   "t1": 150.38050000000004
+  },
+  {
+   "img": "four_plates",
+   "de": [
+    0.15,
+    0.42000000000000004,
+    1.92
+   ],
+   "ate": [
+    0.15,
+    0.42000000000000004,
+    2.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "Captain Reed says the meat was delicious.",
+   "letras": [
+    [
+     0.15,
+     0.2
+    ],
+    [
+     0.4,
+     0.27
+    ],
+    [
+     0.64,
+     0.09
+    ],
+    [
+     0.87,
+     0.24
+    ]
+   ],
+   "quem": 0,
+   "resp": 0.45,
+   "t0": 150.38050000000004,
+   "tq": 153.1409166666667,
+   "t1": 153.3409166666667
+  },
+  {
+   "img": "four_plates",
+   "de": [
+    0.4,
+    0.49,
+    1.92
+   ],
+   "ate": [
+    0.4,
+    0.49,
+    2.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "Old Mister Crane says he had two portions.",
+   "letras": [
+    [
+     0.15,
+     0.2
+    ],
+    [
+     0.4,
+     0.27
+    ],
+    [
+     0.64,
+     0.09
+    ],
+    [
+     0.87,
+     0.24
+    ]
+   ],
+   "quem": 1,
+   "resp": 0.45,
+   "t0": 153.3409166666667,
+   "tq": 156.35483333333335,
+   "t1": 156.55483333333333
+  },
+  {
+   "img": "four_plates",
+   "de": [
+    0.64,
+    0.31,
+    1.92
+   ],
+   "ate": [
+    0.64,
+    0.31,
+    2.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "Lady Plume says she only eats fish.",
+   "letras": [
+    [
+     0.15,
+     0.2
+    ],
+    [
+     0.4,
+     0.27
+    ],
+    [
+     0.64,
+     0.09
+    ],
+    [
+     0.87,
+     0.24
+    ]
+   ],
+   "quem": 2,
+   "resp": 0.45,
+   "t0": 156.55483333333333,
+   "tq": 159.05458333333334,
+   "t1": 159.25458333333333
+  },
+  {
+   "img": "four_plates",
+   "de": [
+    0.87,
+    0.45999999999999996,
+    1.92
+   ],
+   "ate": [
+    0.87,
+    0.45999999999999996,
+    2.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "And Goldie says she skips dinner, and goes straight to dessert.",
+   "letras": [
+    [
+     0.15,
+     0.2
+    ],
+    [
+     0.4,
+     0.27
+    ],
+    [
+     0.64,
+     0.09
+    ],
+    [
+     0.87,
+     0.24
+    ]
+   ],
+   "quem": 3,
+   "resp": 0.45,
+   "t0": 159.25458333333333,
+   "tq": 162.96175,
+   "t1": 163.16174999999998
+  },
+  {
+   "img": "four_plates",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "One of them wasn't sitting here at all. Who left the table?",
+   "titulo": [
+    "WHO LEFT THE",
+    "TABLE?"
+   ],
+   "letras": [
+    [
+     0.15,
+     0.63
+    ],
+    [
+     0.4,
+     0.63
+    ],
+    [
+     0.65,
+     0.63
+    ],
+    [
+     0.875,
+     0.63
+    ]
+   ],
+   "timer": 18,
+   "fala2": "The plates don't lie.",
+   "t0": 163.16174999999998,
+   "tq": 166.96183333333332,
+   "t1": 184.96183333333332
+  },
+  {
+   "img": "four_plates",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.15,
+    0.78,
+    2.1
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "A. Delicious, he says. He didn't touch it. And why is the Captain wet? It's not raining in the dining room.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.15,
+     0.63
+    ],
+    [
+     0.4,
+     0.63
+    ],
+    [
+     0.65,
+     0.63
+    ],
+    [
+     0.875,
+     0.63
+    ]
+   ],
+   "certa": 0,
+   "circ": [
+    [
+     0.15,
+     0.78,
+     0.1,
+     1.0
+    ]
+   ],
+   "carimbo": [
+    "HE LEFT",
+    0.28,
+    0.63,
+    3.4
+   ],
+   "resp": 0.9,
+   "t0": 184.96183333333332,
+   "tq": 192.1195,
+   "t1": 192.7695
+  },
+  {
+   "img": "four_plates",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "B still has the sauce in his moustache. C left nothing but bones. And D had three desserts. That takes time.",
+   "letras": [
+    [
+     0.15,
+     0.63
+    ],
+    [
+     0.4,
+     0.63
+    ],
+    [
+     0.65,
+     0.63
+    ],
+    [
+     0.875,
+     0.63
+    ]
+   ],
+   "certa": 0,
+   "erradas": [
+    [
+     1,
+     0.02
+    ],
+    [
+     2,
+     0.36
+    ],
+    [
+     3,
+     0.62
+    ]
+   ],
+   "resp": 0.5,
+   "t0": 192.7695,
+   "tq": 201.05341666666666,
+   "t1": 201.30341666666666
+  },
+  {
+   "img": "hidden_dog",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.55,
+    0.5,
+    1.3
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "But he isn't our thief. Dogs aren't allowed in this hotel. So he hid his best friend in the barn, and brought him dinner.",
+   "resp": 0.8,
+   "t0": 201.30341666666666,
+   "tq": 208.99166666666667,
+   "t1": 209.54166666666669
+  },
+  {
+   "img": "four_plates",
+   "de": [
+    0.64,
+    0.8,
+    2.6
+   ],
+   "ate": [
+    0.64,
+    0.8,
+    2.8
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "Before we go on, a quick memory check.",
+   "resp": 0.5,
+   "t0": 209.54166666666669,
+   "tq": 212.31691666666669,
+   "t1": 212.56691666666669
+  },
+  {
+   "img": "q2",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "Whose plate had nothing but bones on it?",
+   "titulo": [
+    "WHOSE PLATE WAS",
+    "IT?"
+   ],
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "timer": 15,
+   "fala2": "It wasn't the dog's.",
+   "t0": 212.56691666666669,
+   "tq": 215.1481666666667,
+   "t1": 230.1481666666667
+  },
+  {
+   "img": "q2",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.38226744186046513,
+    0.53,
+    1.7
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "B. Lady Plume. I only eat fish, she said. And that's the only true thing I heard at that table.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.38226744186046513,
+     0.53,
+     0.115,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "FISH ONLY",
+    0.5822674418604652,
+    0.74,
+    1.7
+   ],
+   "resp": 0.9,
+   "t0": 230.1481666666667,
+   "tq": 236.93683333333337,
+   "t1": 237.58683333333337
+  },
+  {
+   "img": "d",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "11"
+   ],
+   "selo": "CASE 2 OF 7",
+   "fala": "Four people, four alibis. All of them are out. Seven left.",
+   "placa": [
+    [
+     11
+    ],
+    [
+     0,
+     1,
+     3,
+     4
+    ]
+   ],
+   "dur": 4.4,
+   "resp": 0.9,
+   "sfx": [
+    [
+     2364,
+     -14,
+     0.9,
+     0.3
+    ],
+    [
+     2364,
+     -14,
+     1.35,
+     0.3
+    ],
+    [
+     2364,
+     -14,
+     1.8,
+     0.3
+    ],
+    [
+     2364,
+     -14,
+     2.25,
+     0.3
+    ]
+   ],
+   "t0": 237.58683333333337,
+   "tq": 241.90900000000005,
+   "t1": 242.55900000000005
+  },
+  {
+   "img": "music_room",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "Case three.",
+   "cartao": [
+    "CASE 3",
+    "THE MAN WHO ISN'T HIMSELF"
+   ],
+   "dur": 2.6,
+   "sfx": [
+    [
+     2908,
+     -14,
+     0.1,
+     2
+    ]
+   ],
+   "trilha": 615,
+   "t0": 242.55900000000005,
+   "tq": 243.84029166666673,
+   "t1": 245.15900000000005
+  },
+  {
+   "img": "music_room",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.08
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "At nine o'clock, music came from this room. At least, that's what four people told me.",
+   "t0": 245.15900000000005,
+   "tq": 251.1279583333334,
+   "t1": 251.1779583333334
+  },
+  {
+   "img": "music_room",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "One of them said, I played the piano, all evening. What's wrong with that?",
+   "titulo": [
+    "WHAT'S",
+    "WRONG?"
+   ],
+   "timer": 16,
+   "fala2": "Don't look at the wine glass.",
+   "t0": 251.1779583333334,
+   "tq": 255.92925000000008,
+   "t1": 271.9292500000001
+  },
+  {
+   "img": "music_room",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.45,
+    0.47,
+    2.2
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "There's a spider web on the piano, and dust all over it. Nobody has played that thing in years.",
+   "cam": 0.9,
+   "circ": [
+    [
+     0.45,
+     0.47,
+     0.1,
+     0.8
+    ]
+   ],
+   "carimbo": [
+    "DUST",
+    0.5900000000000001,
+    0.6,
+    1.6
+   ],
+   "resp": 0.7,
+   "t0": 271.9292500000001,
+   "tq": 278.3542500000001,
+   "t1": 278.8042500000001
+  },
+  {
+   "img": "four_talents",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.06
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "So one of these four is lying.",
+   "letras": [
+    [
+     0.17,
+     0.2
+    ],
+    [
+     0.36,
+     0.16
+    ],
+    [
+     0.64,
+     0.18
+    ],
+    [
+     0.88,
+     0.15
+    ]
+   ],
+   "t0": 278.8042500000001,
+   "tq": 280.9419583333334,
+   "t1": 280.9919583333334
+  },
+  {
+   "img": "four_talents",
+   "de": [
+    0.17,
+    0.42000000000000004,
+    1.92
+   ],
+   "ate": [
+    0.17,
+    0.42000000000000004,
+    2.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "Doctor Stone says he was with a patient.",
+   "letras": [
+    [
+     0.17,
+     0.2
+    ],
+    [
+     0.36,
+     0.16
+    ],
+    [
+     0.64,
+     0.18
+    ],
+    [
+     0.88,
+     0.15
+    ]
+   ],
+   "quem": 0,
+   "resp": 0.45,
+   "t0": 280.9919583333334,
+   "tq": 283.59875000000005,
+   "t1": 283.79875000000004
+  },
+  {
+   "img": "four_talents",
+   "de": [
+    0.36,
+    0.38,
+    1.92
+   ],
+   "ate": [
+    0.36,
+    0.38,
+    2.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "Rosa says she was singing.",
+   "letras": [
+    [
+     0.17,
+     0.2
+    ],
+    [
+     0.36,
+     0.16
+    ],
+    [
+     0.64,
+     0.18
+    ],
+    [
+     0.88,
+     0.15
+    ]
+   ],
+   "quem": 1,
+   "resp": 0.45,
+   "t0": 283.79875000000004,
+   "tq": 285.6199583333334,
+   "t1": 285.8199583333334
+  },
+  {
+   "img": "four_talents",
+   "de": [
+    0.64,
+    0.4,
+    1.92
+   ],
+   "ate": [
+    0.64,
+    0.4,
+    2.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "Tim says he was playing the piano.",
+   "letras": [
+    [
+     0.17,
+     0.2
+    ],
+    [
+     0.36,
+     0.16
+    ],
+    [
+     0.64,
+     0.18
+    ],
+    [
+     0.88,
+     0.15
+    ]
+   ],
+   "quem": 2,
+   "resp": 0.45,
+   "t0": 285.8199583333334,
+   "tq": 288.0422916666667,
+   "t1": 288.2422916666667
+  },
+  {
+   "img": "four_talents",
+   "de": [
+    0.88,
+    0.37,
+    1.92
+   ],
+   "ate": [
+    0.88,
+    0.37,
+    2.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "And Mister Black says he was practicing his card tricks.",
+   "letras": [
+    [
+     0.17,
+     0.2
+    ],
+    [
+     0.36,
+     0.16
+    ],
+    [
+     0.64,
+     0.18
+    ],
+    [
+     0.88,
+     0.15
+    ]
+   ],
+   "quem": 3,
+   "resp": 0.45,
+   "t0": 288.2422916666667,
+   "tq": 291.57616666666667,
+   "t1": 291.77616666666665
+  },
+  {
+   "img": "four_talents",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "So who isn't who he says he is?",
+   "ty": 985,
+   "titulo": [
+    "WHO IS NOT WHO HE",
+    "SAYS?"
+   ],
+   "letras": [
+    [
+     0.17,
+     0.2
+    ],
+    [
+     0.36,
+     0.16
+    ],
+    [
+     0.64,
+     0.18
+    ],
+    [
+     0.88,
+     0.15
+    ]
+   ],
+   "timer": 18,
+   "fala2": "What is he hiding under his jacket?",
+   "t0": 291.77616666666665,
+   "tq": 294.1057916666667,
+   "t1": 312.1057916666667
+  },
+  {
+   "img": "four_talents",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.68,
+    0.65,
+    2.3
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "C. Tim, the famous pianist. But what's that in his jacket? A camera. He's not a pianist. He's a reporter.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.17,
+     0.2
+    ],
+    [
+     0.36,
+     0.16
+    ],
+    [
+     0.64,
+     0.18
+    ],
+    [
+     0.88,
+     0.15
+    ]
+   ],
+   "certa": 2,
+   "circ": [
+    [
+     0.68,
+     0.65,
+     0.08,
+     1.0
+    ]
+   ],
+   "carimbo": [
+    "REPORTER",
+    0.55,
+    0.77,
+    4.4
+   ],
+   "resp": 0.9,
+   "t0": 312.1057916666667,
+   "tq": 319.364125,
+   "t1": 320.014125
+  },
+  {
+   "img": "four_talents",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "A really is a doctor. His patient has four legs, and we know that dog. B sang so loud that she broke a glass. And D could do this trick in his sleep.",
+   "letras": [
+    [
+     0.17,
+     0.2
+    ],
+    [
+     0.36,
+     0.16
+    ],
+    [
+     0.64,
+     0.18
+    ],
+    [
+     0.88,
+     0.15
+    ]
+   ],
+   "certa": 2,
+   "erradas": [
+    [
+     0,
+     0.02
+    ],
+    [
+     1,
+     0.45
+    ],
+    [
+     3,
+     0.74
+    ]
+   ],
+   "resp": 0.5,
+   "t0": 320.014125,
+   "tq": 331.08425,
+   "t1": 331.33425
+  },
+  {
+   "img": "red_darkroom",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.62,
+    0.5,
+    1.4
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "Tim came for the story of the year. And at nine o'clock, in the dark, he took one photo. Just one.",
+   "resp": 0.8,
+   "t0": 331.33425,
+   "tq": 338.14779166666665,
+   "t1": 338.69779166666666
+  },
+  {
+   "img": "red_darkroom",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "Quick question. How many photos are hanging on that string?",
+   "titulo": [
+    "COUNT THE",
+    "PHOTOS"
+   ],
+   "timer": 9,
+   "t0": 338.69779166666666,
+   "tq": 342.602125,
+   "t1": 351.602125
+  },
+  {
+   "img": "red_darkroom",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.32,
+    0.25,
+    1.7
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "Five. And none of them helps us. But the one he's hiding in his pocket does.",
+   "cam": 1.0,
+   "circ": [
+    [
+     0.1,
+     0.26,
+     0.05,
+     0.5
+    ],
+    [
+     0.265,
+     0.29,
+     0.045,
+     0.7
+    ],
+    [
+     0.375,
+     0.28,
+     0.035,
+     0.9
+    ],
+    [
+     0.455,
+     0.27,
+     0.03,
+     1.1
+    ],
+    [
+     0.525,
+     0.2,
+     0.035,
+     1.3
+    ]
+   ],
+   "resp": 0.7,
+   "t0": 351.602125,
+   "tq": 356.6566666666667,
+   "t1": 357.1066666666667
+  },
+  {
+   "img": "d",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "7"
+   ],
+   "selo": "CASE 3 OF 7",
+   "fala": "Tim was behind his camera. The doctor and Rosa were heard by the whole floor. Three more are out. Four left.",
+   "placa": [
+    [
+     11,
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     7,
+     6,
+     9
+    ]
+   ],
+   "dur": 3.95,
+   "resp": 0.9,
+   "sfx": [
+    [
+     2364,
+     -14,
+     0.9,
+     0.3
+    ],
+    [
+     2364,
+     -14,
+     1.35,
+     0.3
+    ],
+    [
+     2364,
+     -14,
+     1.8,
+     0.3
+    ]
+   ],
+   "t0": 357.1066666666667,
+   "tq": 364.7655416666667,
+   "t1": 365.4155416666667
+  },
+  {
+   "img": "corridor_photograph",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "Case four.",
+   "cartao": [
+    "CASE 4",
+    "THE PHOTO FROM NINE O'CLOCK"
+   ],
+   "dur": 2.6,
+   "sfx": [
+    [
+     2908,
+     -14,
+     0.1,
+     2
+    ]
+   ],
+   "t0": 365.4155416666667,
+   "tq": 366.70250000000004,
+   "t1": 368.0155416666667
+  },
+  {
+   "img": "corridor_photograph",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.25,
+    0.45,
+    1.6
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "This is it. The corridor to the glass case, at nine o'clock. The flash caught a shadow.",
+   "resp": 0.5,
+   "t0": 368.0155416666667,
+   "tq": 373.82625,
+   "t1": 374.07625
+  },
+  {
+   "img": "corridor_photograph",
+   "de": [
+    0.25,
+    0.45,
+    1.6
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "Look at it carefully. All of it. You'll need this photo again.",
+   "cam": 1.2,
+   "titulo": [
+    "REMEMBER THIS",
+    "PHOTO"
+   ],
+   "timer": 7,
+   "t0": 374.07625,
+   "tq": 378.091625,
+   "t1": 385.091625
+  },
+  {
+   "img": "four_shadows",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "I asked everybody who was still awake to stand in the same corridor.",
+   "letras": [
+    [
+     0.19,
+     0.2
+    ],
+    [
+     0.405,
+     0.15
+    ],
+    [
+     0.635,
+     0.2
+    ],
+    [
+     0.855,
+     0.2
+    ]
+   ],
+   "t0": 385.091625,
+   "tq": 389.6805,
+   "t1": 389.7305
+  },
+  {
+   "img": "four_shadows",
+   "de": [
+    0.19,
+    0.42000000000000004,
+    1.92
+   ],
+   "ate": [
+    0.19,
+    0.42000000000000004,
+    2.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "The waiter was bringing tea.",
+   "letras": [
+    [
+     0.19,
+     0.2
+    ],
+    [
+     0.405,
+     0.15
+    ],
+    [
+     0.635,
+     0.2
+    ],
+    [
+     0.855,
+     0.2
+    ]
+   ],
+   "quem": 0,
+   "resp": 0.45,
+   "t0": 389.7305,
+   "tq": 391.74716666666666,
+   "t1": 391.94716666666665
+  },
+  {
+   "img": "four_shadows",
+   "de": [
+    0.405,
+    0.37,
+    1.92
+   ],
+   "ate": [
+    0.405,
+    0.37,
+    2.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "Mister Black was looking for his rabbit.",
+   "letras": [
+    [
+     0.19,
+     0.2
+    ],
+    [
+     0.405,
+     0.15
+    ],
+    [
+     0.635,
+     0.2
+    ],
+    [
+     0.855,
+     0.2
+    ]
+   ],
+   "quem": 1,
+   "resp": 0.45,
+   "t0": 391.94716666666665,
+   "tq": 394.381375,
+   "t1": 394.581375
+  },
+  {
+   "img": "four_shadows",
+   "de": [
+    0.635,
+    0.42000000000000004,
+    1.92
+   ],
+   "ate": [
+    0.635,
+    0.42000000000000004,
+    2.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "Moss was going out for some air. In a storm.",
+   "letras": [
+    [
+     0.19,
+     0.2
+    ],
+    [
+     0.405,
+     0.15
+    ],
+    [
+     0.635,
+     0.2
+    ],
+    [
+     0.855,
+     0.2
+    ]
+   ],
+   "quem": 2,
+   "resp": 0.45,
+   "t0": 394.581375,
+   "tq": 398.0060833333333,
+   "t1": 398.2060833333333
+  },
+  {
+   "img": "four_shadows",
+   "de": [
+    0.855,
+    0.42000000000000004,
+    1.92
+   ],
+   "ate": [
+    0.855,
+    0.42000000000000004,
+    2.0
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "And this man didn't tell me his name. He never does.",
+   "letras": [
+    [
+     0.19,
+     0.2
+    ],
+    [
+     0.405,
+     0.15
+    ],
+    [
+     0.635,
+     0.2
+    ],
+    [
+     0.855,
+     0.2
+    ]
+   ],
+   "quem": 3,
+   "resp": 0.45,
+   "t0": 398.2060833333333,
+   "tq": 401.763125,
+   "t1": 401.963125
+  },
+  {
+   "img": "four_shadows",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "Whose shadow is in the photo?",
+   "ty": 985,
+   "titulo": [
+    "WHOSE SHADOW IS",
+    "IT?"
+   ],
+   "letras": [
+    [
+     0.19,
+     0.2
+    ],
+    [
+     0.405,
+     0.15
+    ],
+    [
+     0.635,
+     0.2
+    ],
+    [
+     0.855,
+     0.2
+    ]
+   ],
+   "timer": 18,
+   "fala2": "Look at the hat. And at the coat.",
+   "t0": 401.963125,
+   "tq": 404.047875,
+   "t1": 422.047875
+  },
+  {
+   "img": "four_shadows",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.855,
+    0.36,
+    2.1
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "D. A wide hat, and a long coat with the collar up. That's him.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.19,
+     0.2
+    ],
+    [
+     0.405,
+     0.15
+    ],
+    [
+     0.635,
+     0.2
+    ],
+    [
+     0.855,
+     0.2
+    ]
+   ],
+   "certa": 3,
+   "circ": [
+    [
+     0.855,
+     0.36,
+     0.09,
+     1.0
+    ]
+   ],
+   "carimbo": [
+    "THAT'S HIM",
+    0.725,
+    0.48,
+    3.0
+   ],
+   "resp": 0.9,
+   "t0": 422.047875,
+   "tq": 426.54520833333333,
+   "t1": 427.1952083333333
+  },
+  {
+   "img": "four_shadows",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "A doesn't wear a hat at work. B has a hat, but his is much taller. And C only has that hair.",
+   "letras": [
+    [
+     0.19,
+     0.2
+    ],
+    [
+     0.405,
+     0.15
+    ],
+    [
+     0.635,
+     0.2
+    ],
+    [
+     0.855,
+     0.2
+    ]
+   ],
+   "certa": 3,
+   "erradas": [
+    [
+     0,
+     0.02
+    ],
+    [
+     1,
+     0.36
+    ],
+    [
+     2,
+     0.72
+    ]
+   ],
+   "resp": 0.5,
+   "t0": 427.1952083333333,
+   "tq": 434.0083333333333,
+   "t1": 434.2583333333333
+  },
+  {
+   "img": "golden_badge",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.62,
+    0.55,
+    1.6
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "I thought I had him. Then he opened his coat. He's an insurance detective. And he told me something strange.",
+   "resp": 0.6,
+   "sfx": [
+    [
+     2908,
+     -12,
+     2.2,
+     2
+    ]
+   ],
+   "t0": 434.2583333333333,
+   "tq": 441.64258333333333,
+   "t1": 441.99258333333336
+  },
+  {
+   "img": "golden_badge",
+   "de": [
+    0.62,
+    0.55,
+    1.6
+   ],
+   "ate": [
+    0.76,
+    0.46,
+    2.4
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "This necklace was insured last week. For twice the price. Somebody knew it would disappear.",
+   "cam": 1.0,
+   "circ": [
+    [
+     0.76,
+     0.48,
+     0.08,
+     1.2
+    ]
+   ],
+   "leg": "Insured last week. For double.",
+   "legt": 2.4,
+   "resp": 0.9,
+   "t0": 441.99258333333336,
+   "tq": 448.522875,
+   "t1": 449.172875
+  },
+  {
+   "img": "d",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "4"
+   ],
+   "selo": "CASE 4 OF 7",
+   "fala": "So he's out too. Three left. Mister Black, Moss, and the lady herself.",
+   "placa": [
+    [
+     11,
+     0,
+     1,
+     3,
+     4,
+     7,
+     6,
+     9
+    ],
+    [
+     8
+    ]
+   ],
+   "dur": 3.0500000000000003,
+   "resp": 0.9,
+   "sfx": [
+    [
+     2364,
+     -14,
+     0.9,
+     0.3
+    ]
+   ],
+   "t0": 449.172875,
+   "tq": 454.15679166666666,
+   "t1": 454.80679166666664
+  },
+  {
+   "img": "garden_hole",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "Case five.",
+   "cartao": [
+    "CASE 5",
+    "THE HOLE IN THE GARDEN"
+   ],
+   "dur": 2.6,
+   "sfx": [
+    [
+     2908,
+     -14,
+     0.1,
+     2
+    ]
+   ],
+   "trilha": 188,
+   "t0": 454.80679166666664,
+   "tq": 456.13012499999996,
+   "t1": 457.40679166666666
+  },
+  {
+   "img": "garden_hole",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.45,
+    0.6,
+    1.25
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "Two in the morning. Somebody has been digging in the garden. And you know what people bury.",
+   "resp": 0.4,
+   "t0": 457.40679166666666,
+   "tq": 463.39225,
+   "t1": 463.54224999999997
+  },
+  {
+   "img": "garden_hole",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "The thief left in a hurry, and got hurt on the way. What did he run into?",
+   "titulo": [
+    "FIND THE",
+    "CLUE"
+   ],
+   "timer": 16,
+   "fala2": "What's sharp in this garden?",
+   "t0": 463.54224999999997,
+   "tq": 468.3539583333333,
+   "t1": 484.3539583333333
+  },
+  {
+   "img": "garden_hole",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.7,
+    0.55,
+    1.7
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "The roses. Blue roses, with a lot of thorns. So we're looking for scratches.",
+   "cam": 0.9,
+   "circ": [
+    [
+     0.7,
+     0.55,
+     0.15,
+     0.8
+    ]
+   ],
+   "carimbo": [
+    "THORNS",
+    0.5599999999999999,
+    0.68,
+    1.6
+   ],
+   "resp": 0.7,
+   "t0": 484.3539583333333,
+   "tq": 490.00699999999995,
+   "t1": 490.45699999999994
+  },
+  {
+   "img": "four_hands",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "Everybody in the kitchen. Show me your hands.",
+   "letras": [
+    [
+     0.18,
+     0.11
+    ],
+    [
+     0.4,
+     0.12
+    ],
+    [
+     0.635,
+     0.13
+    ],
+    [
+     0.86,
+     0.12
+    ]
+   ],
+   "t0": 490.45699999999994,
+   "tq": 493.67595833333326,
+   "t1": 493.72595833333327
+  },
+  {
+   "img": "four_hands",
+   "de": [
+    0.18,
+    0.33,
+    1.8239999999999998
+   ],
+   "ate": [
+    0.18,
+    0.33,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "The cook says it's only potato dirt.",
+   "letras": [
+    [
+     0.18,
+     0.11
+    ],
+    [
+     0.4,
+     0.12
+    ],
+    [
+     0.635,
+     0.13
+    ],
+    [
+     0.86,
+     0.12
+    ]
+   ],
+   "quem": 0,
+   "resp": 0.45,
+   "t0": 493.72595833333327,
+   "tq": 496.29074999999995,
+   "t1": 496.49074999999993
+  },
+  {
+   "img": "four_hands",
+   "de": [
+    0.4,
+    0.33999999999999997,
+    1.8239999999999998
+   ],
+   "ate": [
+    0.4,
+    0.33999999999999997,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "Moss says he fell down the stairs.",
+   "letras": [
+    [
+     0.18,
+     0.11
+    ],
+    [
+     0.4,
+     0.12
+    ],
+    [
+     0.635,
+     0.13
+    ],
+    [
+     0.86,
+     0.12
+    ]
+   ],
+   "quem": 1,
+   "resp": 0.45,
+   "t0": 496.49074999999993,
+   "tq": 498.8374999999999,
+   "t1": 499.0374999999999
+  },
+  {
+   "img": "four_hands",
+   "de": [
+    0.635,
+    0.35,
+    1.8239999999999998
+   ],
+   "ate": [
+    0.635,
+    0.35,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "The waiter says he was closing the windows.",
+   "letras": [
+    [
+     0.18,
+     0.11
+    ],
+    [
+     0.4,
+     0.12
+    ],
+    [
+     0.635,
+     0.13
+    ],
+    [
+     0.86,
+     0.12
+    ]
+   ],
+   "quem": 2,
+   "resp": 0.45,
+   "t0": 499.0374999999999,
+   "tq": 501.8552916666666,
+   "t1": 502.05529166666656
+  },
+  {
+   "img": "four_hands",
+   "de": [
+    0.86,
+    0.33999999999999997,
+    1.8239999999999998
+   ],
+   "ate": [
+    0.86,
+    0.33999999999999997,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "And Mister Black says a magician never gets dirty.",
+   "letras": [
+    [
+     0.18,
+     0.11
+    ],
+    [
+     0.4,
+     0.12
+    ],
+    [
+     0.635,
+     0.13
+    ],
+    [
+     0.86,
+     0.12
+    ]
+   ],
+   "quem": 3,
+   "resp": 0.45,
+   "t0": 502.05529166666656,
+   "tq": 505.80579166666655,
+   "t1": 506.00579166666654
+  },
+  {
+   "img": "four_hands",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "Who was digging in the garden?",
+   "ty": 985,
+   "titulo": [
+    "WHO DUG THE",
+    "HOLE?"
+   ],
+   "letras": [
+    [
+     0.18,
+     0.11
+    ],
+    [
+     0.4,
+     0.12
+    ],
+    [
+     0.635,
+     0.13
+    ],
+    [
+     0.86,
+     0.12
+    ]
+   ],
+   "timer": 18,
+   "fala2": "Forget the dirt. Remember the roses.",
+   "t0": 506.00579166666654,
+   "tq": 508.01229166666656,
+   "t1": 526.0122916666666
+  },
+  {
+   "img": "four_hands",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.4,
+    0.2,
+    2.3
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "B. Those stairs have petals? There's a blue one in his hair. And look at his knees.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.18,
+     0.11
+    ],
+    [
+     0.4,
+     0.12
+    ],
+    [
+     0.635,
+     0.13
+    ],
+    [
+     0.86,
+     0.12
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.4,
+     0.2,
+     0.07,
+     1.0
+    ]
+   ],
+   "carimbo": [
+    "HE DUG IT",
+    0.53,
+    0.32,
+    3.2
+   ],
+   "resp": 0.9,
+   "t0": 526.0122916666666,
+   "tq": 531.5351249999999,
+   "t1": 532.1851249999999
+  },
+  {
+   "img": "four_hands",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "A has dirt on his hands, but there's a potato in one of them. C is only wet. And D's gloves have never touched a shovel.",
+   "letras": [
+    [
+     0.18,
+     0.11
+    ],
+    [
+     0.4,
+     0.12
+    ],
+    [
+     0.635,
+     0.13
+    ],
+    [
+     0.86,
+     0.12
+    ]
+   ],
+   "certa": 1,
+   "erradas": [
+    [
+     0,
+     0.02
+    ],
+    [
+     2,
+     0.44
+    ],
+    [
+     3,
+     0.62
+    ]
+   ],
+   "resp": 0.5,
+   "t0": 532.1851249999999,
+   "tq": 540.6289999999999,
+   "t1": 540.8789999999999
+  },
+  {
+   "img": "the_ring",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.52,
+    0.5,
+    1.5
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "He did bury something in that garden. A ring. He wanted Rosa to find it between the roses. And she said yes.",
+   "resp": 0.9,
+   "t0": 540.8789999999999,
+   "tq": 548.7513333333333,
+   "t1": 549.4013333333332
+  },
+  {
+   "img": "q5",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "Everybody here has a secret. Quick check. Who was hiding a dog?",
+   "titulo": [
+    "WHO HID THE",
+    "DOG?"
+   ],
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "timer": 15,
+   "fala2": "He was wet.",
+   "t0": 549.4013333333332,
+   "tq": 553.9658749999999,
+   "t1": 568.9658749999999
+  },
+  {
+   "img": "q5",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.38226744186046513,
+    0.53,
+    1.7
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "B. Captain Reed. Tim had a camera, and the man with the hat had a badge.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.38226744186046513,
+     0.53,
+     0.115,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "GOOD BOY",
+    0.5822674418604652,
+    0.74,
+    1.7
+   ],
+   "resp": 0.9,
+   "t0": 568.9658749999999,
+   "tq": 574.1793333333331,
+   "t1": 574.8293333333331
+  },
+  {
+   "img": "d",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "3"
+   ],
+   "selo": "CASE 5 OF 7",
+   "fala": "Moss isn't a thief. He's just very romantic. Two left.",
+   "placa": [
+    [
+     11,
+     0,
+     1,
+     3,
+     4,
+     7,
+     6,
+     9,
+     8
+    ],
+    [
+     10
+    ]
+   ],
+   "dur": 3.0500000000000003,
+   "resp": 0.9,
+   "sfx": [
+    [
+     2364,
+     -14,
+     0.9,
+     0.3
+    ]
+   ],
+   "t0": 574.8293333333331,
+   "tq": 578.9853749999997,
+   "t1": 579.6353749999997
+  },
+  {
+   "img": "magician_desk",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "Case six.",
+   "cartao": [
+    "CASE 6",
+    "THE MAGICIAN'S SECRET"
+   ],
+   "dur": 2.6,
+   "sfx": [
+    [
+     2908,
+     -14,
+     0.1,
+     2
+    ]
+   ],
+   "trilha": 615,
+   "t0": 579.6353749999997,
+   "tq": 580.881208333333,
+   "t1": 582.2353749999997
+  },
+  {
+   "img": "magician_desk",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.55,
+    1.12
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "Two names left. And one of them makes things disappear for a living. This is Mister Black's room.",
+   "t0": 582.2353749999997,
+   "tq": 588.7372916666665,
+   "t1": 588.7872916666664
+  },
+  {
+   "img": "magician_desk",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "He says there's nothing here. But you've already seen something from this desk. What is it?",
+   "titulo": [
+    "YOU'VE SEEN THIS",
+    "BEFORE"
+   ],
+   "timer": 16,
+   "fala2": "Case one. Remember?",
+   "t0": 588.7872916666664,
+   "tq": 594.0950416666665,
+   "t1": 610.0950416666665
+  },
+  {
+   "img": "magician_desk",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.52,
+    0.65,
+    2.4
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "The purple envelope. The same one that Granny had. So somebody paid him, too.",
+   "cam": 0.9,
+   "circ": [
+    [
+     0.52,
+     0.65,
+     0.075,
+     0.8
+    ]
+   ],
+   "carimbo": [
+    "AGAIN!",
+    0.66,
+    0.78,
+    1.6
+   ],
+   "resp": 0.7,
+   "t0": 610.0950416666665,
+   "tq": 615.6130416666665,
+   "t1": 616.0630416666665
+  },
+  {
+   "img": "magic_tricks",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "And there's red glass on that desk. So where's the necklace?",
+   "letras": [
+    [
+     0.16,
+     0.3
+    ],
+    [
+     0.395,
+     0.22
+    ],
+    [
+     0.63,
+     0.35
+    ],
+    [
+     0.85,
+     0.13
+    ]
+   ],
+   "t0": 616.0630416666665,
+   "tq": 619.8857083333332,
+   "t1": 619.9357083333332
+  },
+  {
+   "img": "magic_tricks",
+   "de": [
+    0.16,
+    0.52,
+    1.8239999999999998
+   ],
+   "ate": [
+    0.16,
+    0.52,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "The hat? There's only a rabbit in there.",
+   "letras": [
+    [
+     0.16,
+     0.3
+    ],
+    [
+     0.395,
+     0.22
+    ],
+    [
+     0.63,
+     0.35
+    ],
+    [
+     0.85,
+     0.13
+    ]
+   ],
+   "quem": 0,
+   "resp": 0.45,
+   "t0": 619.9357083333332,
+   "tq": 622.4133749999999,
+   "t1": 622.6133749999999
+  },
+  {
+   "img": "magic_tricks",
+   "de": [
+    0.395,
+    0.44,
+    1.8239999999999998
+   ],
+   "ate": [
+    0.395,
+    0.44,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "The cage? One dove, and it looks innocent.",
+   "letras": [
+    [
+     0.16,
+     0.3
+    ],
+    [
+     0.395,
+     0.22
+    ],
+    [
+     0.63,
+     0.35
+    ],
+    [
+     0.85,
+     0.13
+    ]
+   ],
+   "quem": 1,
+   "resp": 0.45,
+   "t0": 622.6133749999999,
+   "tq": 625.7075416666665,
+   "t1": 625.9075416666666
+  },
+  {
+   "img": "magic_tricks",
+   "de": [
+    0.63,
+    0.57,
+    1.8239999999999998
+   ],
+   "ate": [
+    0.63,
+    0.57,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "The box? Nobody wants to look in there.",
+   "letras": [
+    [
+     0.16,
+     0.3
+    ],
+    [
+     0.395,
+     0.22
+    ],
+    [
+     0.63,
+     0.35
+    ],
+    [
+     0.85,
+     0.13
+    ]
+   ],
+   "quem": 2,
+   "resp": 0.45,
+   "t0": 625.9075416666666,
+   "tq": 628.7627499999999,
+   "t1": 628.9627499999999
+  },
+  {
+   "img": "magic_tricks",
+   "de": [
+    0.85,
+    0.35,
+    1.8239999999999998
+   ],
+   "ate": [
+    0.85,
+    0.35,
+    1.9
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "Or the flowers? They're made of paper.",
+   "letras": [
+    [
+     0.16,
+     0.3
+    ],
+    [
+     0.395,
+     0.22
+    ],
+    [
+     0.63,
+     0.35
+    ],
+    [
+     0.85,
+     0.13
+    ]
+   ],
+   "quem": 3,
+   "resp": 0.45,
+   "t0": 628.9627499999999,
+   "tq": 631.616375,
+   "t1": 631.816375
+  },
+  {
+   "img": "magic_tricks",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "Where did he hide it?",
+   "titulo": [
+    "WHERE IS THE",
+    "NECKLACE?"
+   ],
+   "letras": [
+    [
+     0.16,
+     0.3
+    ],
+    [
+     0.395,
+     0.22
+    ],
+    [
+     0.63,
+     0.35
+    ],
+    [
+     0.85,
+     0.13
+    ]
+   ],
+   "timer": 18,
+   "fala2": "Paper flowers don't need water.",
+   "t0": 631.816375,
+   "tq": 633.3173333333333,
+   "t1": 651.3173333333333
+  },
+  {
+   "img": "magic_tricks",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.87,
+    0.55,
+    2.4
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "D. There's a gold chain between the flowers, and a red stone.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.16,
+     0.3
+    ],
+    [
+     0.395,
+     0.22
+    ],
+    [
+     0.63,
+     0.35
+    ],
+    [
+     0.85,
+     0.13
+    ]
+   ],
+   "certa": 3,
+   "circ": [
+    [
+     0.87,
+     0.55,
+     0.07,
+     1.0
+    ]
+   ],
+   "carimbo": [
+    "FOUND IT",
+    0.74,
+    0.67,
+    3.0
+   ],
+   "resp": 0.9,
+   "t0": 651.3173333333333,
+   "tq": 655.7120833333333,
+   "t1": 656.3620833333333
+  },
+  {
+   "img": "magic_tricks",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "A is just a rabbit. B is just a dove. And C is just a very bad place for a nap.",
+   "letras": [
+    [
+     0.16,
+     0.3
+    ],
+    [
+     0.395,
+     0.22
+    ],
+    [
+     0.63,
+     0.35
+    ],
+    [
+     0.85,
+     0.13
+    ]
+   ],
+   "certa": 3,
+   "erradas": [
+    [
+     0,
+     0.02
+    ],
+    [
+     1,
+     0.3
+    ],
+    [
+     2,
+     0.58
+    ]
+   ],
+   "resp": 0.5,
+   "t0": 656.3620833333333,
+   "tq": 662.73075,
+   "t1": 662.98075
+  },
+  {
+   "img": "melting_ruby",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.74,
+    0.5,
+    1.5
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "Case closed? No. Put a real ruby in water, and nothing happens. This one is painted glass.",
+   "resp": 0.5,
+   "sfx": [
+    [
+     2908,
+     -10,
+     1.0,
+     2
+    ]
+   ],
+   "t0": 662.98075,
+   "tq": 670.12475,
+   "t1": 670.37475
+  },
+  {
+   "img": "melting_ruby",
+   "de": [
+    0.74,
+    0.5,
+    1.5
+   ],
+   "ate": [
+    0.25,
+    0.35,
+    1.6
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "It's a copy. Somebody paid him to make it. So that everybody would look for the wrong one.",
+   "cam": 1.2,
+   "resp": 0.8,
+   "t0": 670.37475,
+   "tq": 676.2396249999999,
+   "t1": 676.7896249999999
+  },
+  {
+   "img": "q6",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "Memory check. Three of these things are in his room. Which one isn't?",
+   "titulo": [
+    "WHICH ONE IS NOT",
+    "HIS?"
+   ],
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "timer": 15,
+   "fala2": "Mister Black doesn't play music.",
+   "t0": 676.7896249999999,
+   "tq": 681.2814583333333,
+   "t1": 696.2814583333333
+  },
+  {
+   "img": "q6",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.6177325581395349,
+    0.53,
+    1.7
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "C. The violin. That one was next to the piano that nobody plays.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "certa": 2,
+   "circ": [
+    [
+     0.6177325581395349,
+     0.53,
+     0.115,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "WRONG ROOM",
+    0.41773255813953486,
+    0.74,
+    1.7
+   ],
+   "resp": 0.9,
+   "t0": 696.2814583333333,
+   "tq": 701.4074999999999,
+   "t1": 702.0574999999999
+  },
+  {
+   "img": "d",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "2"
+   ],
+   "selo": "CASE 6 OF 7",
+   "fala": "Mister Black is out. And that leaves only the victim. Which makes no sense at all.",
+   "placa": [
+    [
+     11,
+     0,
+     1,
+     3,
+     4,
+     7,
+     6,
+     9,
+     8,
+     10
+    ],
+    [
+     2
+    ]
+   ],
+   "dur": 3.0500000000000003,
+   "resp": 0.9,
+   "sfx": [
+    [
+     2364,
+     -14,
+     0.9,
+     0.3
+    ]
+   ],
+   "t0": 702.0574999999999,
+   "tq": 707.7988333333333,
+   "t1": 708.4488333333333
+  },
+  {
+   "img": "four_handbags",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "Case seven.",
+   "cartao": [
+    "CASE 7",
+    "THE LAST GUEST"
+   ],
+   "dur": 2.6,
+   "sfx": [
+    [
+     2908,
+     -14,
+     0.1,
+     2
+    ]
+   ],
+   "trilha": 188,
+   "t0": 708.4488333333333,
+   "tq": 709.7282499999999,
+   "t1": 711.0488333333333
+  },
+  {
+   "img": "four_handbags",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.06
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "Six in the morning. The police boat is on its way. And there's nobody left to ask. Unless we missed something.",
+   "resp": 0.4,
+   "t0": 711.0488333333333,
+   "tq": 718.5130416666666,
+   "t1": 718.6630416666666
+  },
+  {
+   "img": "purple_envelope",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.6,
+    0.6,
+    1.4
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "What do we know? Somebody paid Granny to open the case. In a purple envelope.",
+   "leg": "1. The envelope",
+   "legt": 1.5,
+   "t0": 718.6630416666666,
+   "tq": 724.1375416666666,
+   "t1": 724.1875416666666
+  },
+  {
+   "img": "melting_ruby",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.6,
+    0.5,
+    1.3
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "Somebody paid the magician to make a copy. Same envelope.",
+   "leg": "2. The copy",
+   "legt": 1.5,
+   "t0": 724.1875416666666,
+   "tq": 728.5230416666666,
+   "t1": 728.5730416666665
+  },
+  {
+   "img": "golden_badge",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.7,
+    0.5,
+    1.5
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "And somebody insured the necklace for twice the price. One week ago.",
+   "leg": "3. The insurance",
+   "legt": 1.5,
+   "resp": 0.5,
+   "t0": 728.5730416666665,
+   "tq": 733.3080416666666,
+   "t1": 733.5580416666666
+  },
+  {
+   "img": "corridor_photograph",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "And then there's the photo. We all looked at the shadow. But there's something else in it, and we all missed it. Find it.",
+   "titulo": [
+    "WHAT DID WE",
+    "MISS?"
+   ],
+   "timer": 15,
+   "fala2": "Look all the way down the corridor.",
+   "sfx": [
+    [
+     2908,
+     -13,
+     0,
+     2
+    ]
+   ],
+   "t0": 733.5580416666666,
+   "tq": 740.5938749999999,
+   "t1": 755.5938749999999
+  },
+  {
+   "img": "corridor_photograph",
+   "de": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "ate": [
+    0.64,
+    0.45,
+    4.2
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "There. In the mirror.",
+   "cam": 2.2,
+   "dur": 3.4,
+   "t0": 755.5938749999999,
+   "tq": 757.1372499999999,
+   "t1": 758.9938749999999
+  },
+  {
+   "img": "corridor_photograph",
+   "de": [
+    0.64,
+    0.45,
+    4.2
+   ],
+   "ate": [
+    0.64,
+    0.45,
+    4.4
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "A long black glove. And a red candle.",
+   "circ": [
+    [
+     0.64,
+     0.45,
+     0.035,
+     0.3
+    ]
+   ],
+   "carimbo": [
+    "A GLOVE",
+    0.7,
+    0.52,
+    1.6
+   ],
+   "resp": 1.0,
+   "sfx": [
+    [
+     2908,
+     -10,
+     0,
+     2
+    ]
+   ],
+   "t0": 758.9938749999999,
+   "tq": 762.0149166666665,
+   "t1": 762.7649166666665
+  },
+  {
+   "img": "q7",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "Four ladies had dinner here. Who was wearing long black gloves?",
+   "titulo": [
+    "WHO WORE THE",
+    "GLOVES?"
+   ],
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "timer": 15,
+   "fala2": "Go back to the first minute of this video.",
+   "t0": 762.7649166666665,
+   "tq": 766.9520833333332,
+   "t1": 781.9520833333332
+  },
+  {
+   "img": "q7",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.6177325581395349,
+    0.53,
+    1.7
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "C. She was sitting right there, the whole time.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "certa": 2,
+   "circ": [
+    [
+     0.6177325581395349,
+     0.53,
+     0.115,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "THE GLOVES",
+    0.41773255813953486,
+    0.74,
+    1.7
+   ],
+   "resp": 0.9,
+   "t0": 781.9520833333332,
+   "tq": 784.8514999999999,
+   "t1": 785.5014999999999
+  },
+  {
+   "img": "d",
+   "de": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "ate": [
+    0.5,
+    0.56,
+    2.8
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "The lady who lost the necklace. But that's only a glove. We need proof.",
+   "cam": 1.4,
+   "circ": [
+    [
+     0.5,
+     0.63,
+     0.05,
+     1.6
+    ]
+   ],
+   "resp": 0.6,
+   "t0": 785.5014999999999,
+   "tq": 790.2834999999999,
+   "t1": 790.6334999999999
+  },
+  {
+   "img": "four_handbags",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "Ladies, please open your handbags. Where's the proof?",
+   "ty": 985,
+   "titulo": [
+    "WHO PAID",
+    "THEM?"
+   ],
+   "letras": [
+    [
+     0.14,
+     0.25
+    ],
+    [
+     0.4,
+     0.12
+    ],
+    [
+     0.645,
+     0.25
+    ],
+    [
+     0.865,
+     0.21
+    ]
+   ],
+   "timer": 18,
+   "fala2": "You've seen that color twice.",
+   "t0": 790.6334999999999,
+   "tq": 794.3422499999999,
+   "t1": 812.3422499999999
+  },
+  {
+   "img": "four_handbags",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.63,
+    0.73,
+    2.3
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "C. Purple envelopes. Madame C. stole her own necklace.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.14,
+     0.25
+    ],
+    [
+     0.4,
+     0.12
+    ],
+    [
+     0.645,
+     0.25
+    ],
+    [
+     0.865,
+     0.21
+    ]
+   ],
+   "certa": 2,
+   "circ": [
+    [
+     0.63,
+     0.73,
+     0.08,
+     1.0
+    ]
+   ],
+   "carimbo": [
+    "IT WAS HER",
+    0.5,
+    0.58,
+    3.4
+   ],
+   "resp": 0.9,
+   "t0": 812.3422499999999,
+   "tq": 816.8449583333332,
+   "t1": 817.4949583333332
+  },
+  {
+   "img": "four_handbags",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "A only has lipstick. B only has feathers. And D has a ring now, and other things on her mind.",
+   "letras": [
+    [
+     0.14,
+     0.25
+    ],
+    [
+     0.4,
+     0.12
+    ],
+    [
+     0.645,
+     0.25
+    ],
+    [
+     0.865,
+     0.21
+    ]
+   ],
+   "certa": 2,
+   "erradas": [
+    [
+     0,
+     0.02
+    ],
+    [
+     1,
+     0.3
+    ],
+    [
+     3,
+     0.56
+    ]
+   ],
+   "resp": 0.5,
+   "t0": 817.4949583333332,
+   "tq": 824.4333749999998,
+   "t1": 824.6833749999998
+  },
+  {
+   "img": "lady_bedroom",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "She gets the insurance money, twice the price, and she keeps the necklace. So where's the real one?",
+   "letras": [
+    [
+     0.155,
+     0.55
+    ],
+    [
+     0.42,
+     0.1
+    ],
+    [
+     0.62,
+     0.42
+    ],
+    [
+     0.86,
+     0.32
+    ]
+   ],
+   "t0": 824.6833749999998,
+   "tq": 831.3182083333331,
+   "t1": 831.3682083333331
+  },
+  {
+   "img": "lady_bedroom",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "This is her room. Last question. Where is it?",
+   "ty": 985,
+   "titulo": [
+    "WHERE IS THE REAL",
+    "ONE?"
+   ],
+   "letras": [
+    [
+     0.155,
+     0.55
+    ],
+    [
+     0.42,
+     0.1
+    ],
+    [
+     0.62,
+     0.42
+    ],
+    [
+     0.86,
+     0.32
+    ]
+   ],
+   "timer": 18,
+   "fala2": "She's always very proud of her hair.",
+   "t0": 831.3682083333331,
+   "tq": 834.3423749999997,
+   "t1": 852.3423749999997
+  },
+  {
+   "img": "lady_bedroom",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.448,
+    0.38,
+    2.5
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "B. There's something red, deep in those curls. That isn't her hair. It never was.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.155,
+     0.55
+    ],
+    [
+     0.42,
+     0.1
+    ],
+    [
+     0.62,
+     0.42
+    ],
+    [
+     0.86,
+     0.32
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.448,
+     0.38,
+     0.06,
+     1.0
+    ]
+   ],
+   "carimbo": [
+    "FOUR MILLION",
+    0.5780000000000001,
+    0.5,
+    3.4
+   ],
+   "resp": 0.9,
+   "t0": 852.3423749999997,
+   "tq": 857.9029999999997,
+   "t1": 858.5529999999997
+  },
+  {
+   "img": "lady_bedroom",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "A is only tea. C is only a very good dog. And D is really flowers this time.",
+   "letras": [
+    [
+     0.155,
+     0.55
+    ],
+    [
+     0.42,
+     0.1
+    ],
+    [
+     0.62,
+     0.42
+    ],
+    [
+     0.86,
+     0.32
+    ]
+   ],
+   "certa": 1,
+   "erradas": [
+    [
+     0,
+     0.02
+    ],
+    [
+     2,
+     0.27
+    ],
+    [
+     3,
+     0.62
+    ]
+   ],
+   "resp": 0.5,
+   "t0": 858.5529999999997,
+   "tq": 864.7194166666663,
+   "t1": 864.9694166666663
+  },
+  {
+   "img": "sunrise_boat",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.42,
+    0.6,
+    1.3
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "So the thief goes home by boat. Alone. And everybody else gets breakfast. Even the dog.",
+   "resp": 0.8,
+   "trilha": 2,
+   "t0": 864.9694166666663,
+   "tq": 871.6959166666663,
+   "t1": 872.2459166666663
+  },
+  {
+   "img": "q8",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "One last thing. Who didn't come to the dock to say goodbye?",
+   "titulo": [
+    "WHO IS",
+    "MISSING?"
+   ],
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "timer": 12,
+   "fala2": "There's still ice cream in the kitchen.",
+   "t0": 872.2459166666663,
+   "tq": 876.2088749999996,
+   "t1": 888.2088749999996
+  },
+  {
+   "img": "q8",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.38226744186046513,
+    0.53,
+    1.7
+   ],
+   "conta": [
+    "SUSPECTS LEFT",
+    "1"
+   ],
+   "selo": "CASE 7 OF 7",
+   "fala": "B. Goldie. She's having breakfast. Three ice creams.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.38226744186046513,
+     0.53,
+     0.115,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "DESSERT",
+    0.5822674418604652,
+    0.74,
+    1.7
+   ],
+   "resp": 0.9,
+   "t0": 888.2088749999996,
+   "tq": 891.9286249999996,
+   "t1": 892.5786249999995
+  },
+  {
+   "img": "sunrise_boat",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "So, how many did you get? One thief, and a lot of secrets. Write your score, and the moment you knew it was her. If you want another case like this, subscribe. The next one is waiting right here.",
+   "fim": "HOW MANY DID YOU GET?",
+   "ranks": [
+    [
+     "0-6",
+     "ROOKIE"
+    ],
+    [
+     "7-12",
+     "DETECTIVE"
+    ],
+    [
+     "13-19",
+     "INSPECTOR"
+    ],
+    [
+     "20/20",
+     "LEGEND"
+    ]
+   ],
+   "dur": 21.5,
+   "t0": 892.5786249999995,
+   "tq": 905.2277916666662,
+   "t1": 914.0786249999995
+  }
+ ]
+}
