@@ -1,0 +1,18 @@
+"""ficha10.py: descrição com capítulos + painel.json dos vídeos de 30 casos (rascunhos, sem data)"""
+import json,sys,re
+B='/home/claude/render-videos/public/ll/'; U="https://raw.githubusercontent.com/tavinpz/tavindigial/envio-videos/envio/liar-lineup/"
+F={
+"ll024-grandma":(24,"Four sweet grandmas on a park bench, and one of them is dangerous. 30 cases about people who are in trouble, or who are the trouble. Every clue is in the picture.","Did you make it out alive? Write your score and the case that got you.","riddles, who is dangerous, danger riddles, picture riddles, detective riddles, visual riddles, brain teasers, spot the clue, quiz, liar lineup","This video is a puzzle game, not safety training. In a real emergency, follow the instructions of your local emergency services.","Único dos novos com pedido curto de inscrição no meio (entrada dos casos difíceis): comparar a curva com os outros."),
+"ll025-wife":(25,"He has one wedding photo, and four women say they are his wife. 30 cases about impostors, lost twins and false heirs. Only one person in each picture is telling the truth.","How many liars did you believe? Write your score and the one who fooled you.","riddles, which one is his wife, family riddles, impostor riddles, picture riddles, detective riddles, visual riddles, brain teasers, quiz, liar lineup","","Família e impostores, na linha do ll018 Real Father."),
+"ll026-mermaid":(26,"Four mermaids on a rock, and three of them are wearing a costume. 30 cases of real or fake: gold, ghosts, dragons, doors and more. Look twice.","How many fakes did you catch? Write your score and the fake that got you.","riddles, real or fake, spot the fake, picture riddles, detective riddles, visual riddles, brain teasers, observation test, quiz, liar lineup","","Formato real ou falso, com objetos e criaturas além de pessoas."),
+}
+m=lambda t:f"{int(t)//60:02d}:{int(t)%60:02d}"
+tt=lambda s:re.sub(r"[A-Za-z][A-Za-z'\-]*",lambda x:x.group(0).capitalize(),s.lower())
+for i in sys.argv[1:] or F:
+    n,txt,com,tags,av,hosp=F[i]
+    R=json.load(open(B+i+'/roteiro.json')); P=json.load(open(B+i+'/plano.json')); C=json.load(open(B+i+'/capas.json'))['capas']; q={c['n']:c for c in R['casos']}; tit=[c['titulo'] for c in C]
+    cap=[f"{m(0 if s['n']==1 else s['t0'])} Case {s['n']}: {tt(q[s['n']]['q']+' '+q[s['n']]['kw'])}" for s in P['tl'] if s['tipo']=='caso']+[f"{m(P['tl'][-1]['t0'])} Your Score"]
+    d=txt+"\n\n10 easy cases, 10 hard, 9 genius, and one final case that brings back someone you already met.\n\n"+"\n".join(cap)+"\n\nYour score: 0-11 Rookie, 12-21 Detective, 22-29 Inspector, 30/30 Legend.\n\nSubscribe so you don't miss the next lineup.\n\n"+(av+"\n\n" if av else "")+"Music and sound effects: Mixkit.\n\n#riddles #brainteasers #detectiveriddles"
+    open(B+i+'/desc.txt','w').write(d); k=f"ll0{n}"
+    L={"id":i,"canal":"liar-lineup","numero":n,"titulo":tit[0],"arquivo":i+".mp4","video_url":f"{U}{i}.mp4","capa_url":f"{U}{k}-capa1.jpg","capas":[{"url":f"{U}{k}-capa{j+1}.jpg","nome":f"{j+1} · {c['faixa'][0]} {c['faixa'][1]} (título {j+1})"} for j,c in enumerate(C)],"duracao":round(P['dur'],1),"yt_titulo":tit[0],"yt_titulos":tit,"yt_descricao":d,"yt_tags":tags,"notas":f"Estoque sem data: o Tavin escolhe o dia. Produzido em 30/12 (motor ferramentas/ll, ramo ll020-lote, 30 casos, {m(P['dur'])}). {hosp} Prova no doc 204. Cenas: Google Flow (Nano Banana 2.1). A/B: capa N com título N. Trilha Mixkit.","comentario_fixado":com,"yt_status":"pendente","ig_status":"pendente","yt_etapa":"revisao"}
+    json.dump(L,open(B+i+'/painel.json','w'),ensure_ascii=False,indent=1); print(i,len(d),[len(t) for t in tit],len(cap)); print('\n'.join(cap[:3]+cap[-3:]))
