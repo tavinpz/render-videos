@@ -1,0 +1,418 @@
+{
+ "intro0": {
+  "txt": "Four sweet grandmas. One of them is dangerous.",
+  "dur": 3.406
+ },
+ "q01": {
+  "txt": "Four sweet grandmas on a park bench. One of them is not sweet at all. Which one?",
+  "dur": 5.587
+ },
+ "r01": {
+  "txt": "C. Nice coat, nice smile, and a burning fuse in her handbag. Run.",
+  "dur": 4.654
+ },
+ "x01": {
+  "txt": "B has two needles, but they only hurt the sock. D is asleep. And A is feeding the birds. The birds feel perfectly safe.",
+  "dur": 8.762
+ },
+ "q02": {
+  "txt": "Four dogs behind a fence. One of them is about to bite. Which one?",
+  "dur": 4.505
+ },
+ "r02": {
+  "txt": "A. The smallest one. And that's a piece of the mailman's trousers.",
+  "dur": 4.076
+ },
+ "x02": {
+  "txt": "B is huge, but he wants a belly rub. C wants you to throw the ball. And D wants you to be quiet.",
+  "dur": 6.63
+ },
+ "q03": {
+  "txt": "The school bus leaves in one minute. One of these drivers can't be trusted. Who?",
+  "dur": 5.166
+ },
+ "r03": {
+  "txt": "D. That steering wheel is supposed to be in the bus. Remember that curly red moustache.",
+  "dur": 5.784
+ },
+ "x03": {
+  "txt": "A has the keys. B cleaned his glasses. And C checked the map. Any of them can take the kids.",
+  "dur": 6.312
+ },
+ "q04": {
+  "txt": "Four painters, four ladders. One of them is about to have a very bad day. Which one?",
+  "dur": 5.676
+ },
+ "r04": {
+  "txt": "B. One foot on a watermelon, and the other one on a skateboard. He has about four seconds left.",
+  "dur": 6.63
+ },
+ "x04": {
+  "txt": "A has rubber feet on her ladder. C has a friend holding his. And D is only two steps up. She can fall and stay clean.",
+  "dur": 8.474
+ },
+ "q05": {
+  "txt": "Everybody at the table is crying. One of the four cooks did it. Who?",
+  "dur": 4.48
+ },
+ "r05": {
+  "txt": "C. Gloves, goggles, and tongs. That's how you hold a chili pepper when you know exactly what it does.",
+  "dur": 6.776
+ },
+ "x05": {
+  "txt": "A only cut the carrots. B baked the bread. And D made the salad, which is the only thing still on the plates.",
+  "dur": 7.317
+ },
+ "q06": {
+  "txt": "Four hot air balloons. One of them is coming down soon. Which one?",
+  "dur": 4.491
+ },
+ "r06": {
+  "txt": "A. That woodpecker thinks it's a tree. And the pilot is busy with a selfie.",
+  "dur": 4.714
+ },
+ "x06": {
+  "txt": "B is smooth and full. C is looking where he's going. And D is only waving hello, not help.",
+  "dur": 6.759
+ },
+ "q07": {
+  "txt": "The tiger's cage is empty. One of these four opened it. Who?",
+  "dur": 4.121
+ },
+ "r07": {
+  "txt": "D. Keys behind his back, steak in his pocket, and orange hair on both sleeves. He wanted a pet.",
+  "dur": 6.803
+ },
+ "x07": {
+  "txt": "A feeds the penguins. B only cares about the ice cream. And C has three hundred photos of the cage. Closed.",
+  "dur": 8.185
+ },
+ "q08": {
+  "txt": "Four bowls of mushroom soup. One of them will make you very sick. Which one?",
+  "dur": 5.04
+ },
+ "r08": {
+  "txt": "B. Red with white dots, a black spoon, and even the fly regrets it.",
+  "dur": 4.724
+ },
+ "x08": {
+  "txt": "A is being tested by the cat, and the cat asked for more. C is plain white, and she's on her third spoon. And D is already asking for more bread.",
+  "dur": 9.959
+ },
+ "q09": {
+  "txt": "Four lifeguards at the beach. One of them can't save anybody. Who?",
+  "dur": 4.555
+ },
+ "r09": {
+  "txt": "C. He's wearing arm floaties. For children. If you're drowning, please help him first.",
+  "dur": 5.75
+ },
+ "x09": {
+  "txt": "A has the float. B has the rope. And D saw it all through the binoculars, and she's already worried about him.",
+  "dur": 7.146
+ },
+ "q10": {
+  "txt": "Four abandoned houses. Somebody still lives in one of them. Which one?",
+  "dur": 4.704
+ },
+ "r10": {
+  "txt": "A. Smoke in the chimney, fresh footprints, and a bottle of milk. Ghosts don't drink milk.",
+  "dur": 5.625
+ },
+ "x10": {
+  "txt": "B is covered in spider webs. C has a tree in the living room. And D lost the front door. Only birds live there now.",
+  "dur": 8.582
+ },
+ "q11": {
+  "txt": "The rope bridge fell into the river. One of these hikers did it. Who?",
+  "dur": 4.247
+ },
+ "r11": {
+  "txt": "B. There's rope in her hair, and those scissors aren't for flowers.",
+  "dur": 3.935
+ },
+ "x11": {
+  "txt": "A needs that bridge to get to his camp. C needs it to go home. And D left her lunch on the other side.",
+  "dur": 6.898
+ },
+ "q12": {
+  "txt": "Four packages at your door. One of them is a trap. Which one?",
+  "dur": 4.18
+ },
+ "r12": {
+  "txt": "D. The prettiest one. With a wire, a spring, and a boxing glove. And somebody behind the bush can't stop laughing.",
+  "dur": 7.775
+ },
+ "x12": {
+  "txt": "A is a teddy bear. C is for the fishing trip. And B is a pizza, so please open that one first, before it gets cold.",
+  "dur": 8.059
+ },
+ "q13": {
+  "txt": "A snake disappeared from the pet store. Somebody on this bus has it. Who?",
+  "dur": 4.69
+ },
+ "r13": {
+  "txt": "C. That's a beautiful scarf. And it just looked at you.",
+  "dur": 3.451
+ },
+ "x13": {
+  "txt": "A has a bread. D has a garden hose. And B is holding a baby, which is louder, but much safer.",
+  "dur": 6.792
+ },
+ "q14": {
+  "txt": "Three of these elevators will get stuck. Only one is safe. Which one?",
+  "dur": 4.595
+ },
+ "r14": {
+  "txt": "A. Light on, floor dry, and one calm lady. Her dog wouldn't go in otherwise.",
+  "dur": 5.255
+ },
+ "x14": {
+  "txt": "B is making sparks. C has a fish in it. And D has no floor. Somebody already found that out. He left his hat.",
+  "dur": 7.706
+ },
+ "q15": {
+  "txt": "Four people on the roof at night. One of them has no idea he's there. Who?",
+  "dur": 4.934
+ },
+ "r15": {
+  "txt": "B. Pajamas, one slipper, and both eyes closed. Don't shout. Just turn him around.",
+  "dur": 5.812
+ },
+ "x15": {
+  "txt": "A is counting stars. C works up here. And D is singing for somebody, so everyone else is awake too.",
+  "dur": 7.029
+ },
+ "q16": {
+  "txt": "The bank was robbed at night, by two people. They're standing right here. Which two?",
+  "dur": 4.776
+ },
+ "r16": {
+  "txt": "A and D. They came through the wall, and the wall came with them. Same white dust, same drill.",
+  "dur": 6.122
+ },
+ "x16": {
+  "txt": "B is only here because the dog wanted to go out. And C is writing it all down. Slowly.",
+  "dur": 6.235
+ },
+ "q17": {
+  "txt": "Four hungry people and one peanut cake. One of them must not eat it. Who?",
+  "dur": 4.958
+ },
+ "r17": {
+  "txt": "C. That bracelet has a peanut on it, crossed out. And his face already doubled in size. Put the fork down and call for help.",
+  "dur": 8.603
+ },
+ "x17": {
+  "txt": "A and B have eaten this cake every year. And D only wants the coffee. She's on a diet until Friday.",
+  "dur": 7.234
+ },
+ "q18": {
+  "txt": "Somebody dug a deep hole on the path, and covered it with leaves. Who?",
+  "dur": 4.26
+ },
+ "r18": {
+  "txt": "A. Mud on his knees, a shovel in his backpack, and that face. He's been waiting for an hour.",
+  "dur": 5.924
+ },
+ "x18": {
+  "txt": "B never looks down. C only looks for mushrooms. And D's dog would have dug a much better hole.",
+  "dur": 6.395
+ },
+ "q19": {
+  "txt": "Four swimmers in the sea. One of them isn't alone. Which one?",
+  "dur": 3.976
+ },
+ "r19": {
+  "txt": "D. The most relaxed man in the sea. And lunch is right above the shark.",
+  "dur": 4.731
+ },
+ "x19": {
+  "txt": "A has a dolphin. B has a surfboard. And C made his fin out of a cardboard box, and it's already melting.",
+  "dur": 7.389
+ },
+ "q20": {
+  "txt": "You're in the hospital, and four doctors walk in. Don't let one of them touch you. Who?",
+  "dur": 5.264
+ },
+ "r20": {
+  "txt": "B. That's a saw, that's ketchup, and the book in his hand is about roast chicken.",
+  "dur": 4.934
+ },
+ "x20": {
+  "txt": "A knows where the stethoscope goes. C is holding the picture the right way up. And D already has your name on her list.",
+  "dur": 8.086
+ },
+ "d20": {
+  "txt": "Read the room, not the coat.",
+  "dur": 1.645
+ },
+ "q21": {
+  "txt": "Four tents in the forest. Tonight, a bear visits one of them. Which one?",
+  "dur": 4.8
+ },
+ "r21": {
+  "txt": "C. Honey, fish, and a trail of cookies right up to the bed. That's not a camp, that's an invitation.",
+  "dur": 6.598
+ },
+ "x21": {
+  "txt": "A put the food up in the tree. B washed the table. And D locked everything in a metal box. The bear is not interested.",
+  "dur": 8.421
+ },
+ "q22": {
+  "txt": "Four soldiers have been standing in the sun for hours. One is about to fall. Who?",
+  "dur": 5.475
+ },
+ "r22": {
+  "txt": "A. Green face, soft knees, and he's leaning like the tower of Pisa. Somebody bring a chair.",
+  "dur": 6.229
+ },
+ "x22": {
+  "txt": "B has a bird on his head and didn't move. C has a kid making faces and didn't move. And D has a fly on his nose. That man is a hero.",
+  "dur": 10.159
+ },
+ "q23": {
+  "txt": "Three in the morning, and the fire alarm goes off. There's no fire. Who did it?",
+  "dur": 4.963
+ },
+ "r23": {
+  "txt": "D. Everybody else jumped out of bed. She brought a chair and popcorn.",
+  "dur": 4.57
+ },
+ "x23": {
+  "txt": "A was in the shower. C forgot his teeth. And B only had time to save the cat. That's three honest people in the corridor.",
+  "dur": 8.602
+ },
+ "d23": {
+  "txt": "Who was ready for this?",
+  "dur": 1.348
+ },
+ "q24": {
+  "txt": "Four cups of tea. One of them will put you to sleep. Which one?",
+  "dur": 4.227
+ },
+ "r24": {
+  "txt": "B. The mouse took one sip. And look how much he wants you to try it.",
+  "dur": 4.398
+ },
+ "x24": {
+  "txt": "A is drinking hers. C put a lemon in his. And D just lost a biscuit. Nobody plays with their food if it's poisoned.",
+  "dur": 8.498
+ },
+ "d24": {
+  "txt": "Somebody small already tried it.",
+  "dur": 1.929
+ },
+ "q25": {
+  "txt": "Four people on a frozen lake. The ice breaks under one of them. Who?",
+  "dur": 4.487
+ },
+ "r25": {
+  "txt": "C. He was cold, so he made a fire. On the ice. In a few seconds he'll be much colder.",
+  "dur": 5.921
+ },
+ "x25": {
+  "txt": "A is light and fast. B is lying flat, which is exactly right. And D is pulling an empty sled. She can go home dry.",
+  "dur": 8.735
+ },
+ "d25": {
+  "txt": "What does warm do to ice?",
+  "dur": 1.654
+ },
+ "q26": {
+  "txt": "One of these paintings is looking back at you. Which one?",
+  "dur": 3.376
+ },
+ "r26": {
+  "txt": "A. Those eyes aren't painted. And paintings don't usually wear shoes.",
+  "dur": 4.583
+ },
+ "x26": {
+  "txt": "B is looking at her fan. C is looking at the sea. And D has been looking at that hoop for two hundred years.",
+  "dur": 7.297
+ },
+ "d26": {
+  "txt": "Check below the frames.",
+  "dur": 1.346
+ },
+ "q27": {
+  "txt": "You're alone in the house. Behind one of these doors, you're not. Which one?",
+  "dur": 4.421
+ },
+ "r27": {
+  "txt": "D. The door is open, and there's a man in a hat behind it. You live alone. Leave through the window.",
+  "dur": 6.397
+ },
+ "x27": {
+  "txt": "A hasn't been opened in ten years. C has a window, and it's empty. And B has a dog in front of it. A sleeping dog. He'd be the first to know.",
+  "dur": 9.792
+ },
+ "d27": {
+  "txt": "You closed all four of them.",
+  "dur": 1.737
+ },
+ "q28": {
+  "txt": "The king fell asleep in his dinner. One of his servants did it. Who?",
+  "dur": 4.189
+ },
+ "r28": {
+  "txt": "B. That ring opens, and the drops on his glove are the same purple. He even packed his bags.",
+  "dur": 6.206
+ },
+ "x28": {
+  "txt": "A made the chicken, and the king never touched it. C only played the flute. And D brought the light, which is how you caught him.",
+  "dur": 7.776
+ },
+ "d28": {
+  "txt": "Match the color.",
+  "dur": 0.973
+ },
+ "q29": {
+  "txt": "Four pirates on a ship. One of them has never been on a boat. Who?",
+  "dur": 4.341
+ },
+ "r29": {
+  "txt": "C. That's a life vest, those are rubber boots, and he's in love with that mast. He came by train.",
+  "dur": 6.35
+ },
+ "x29": {
+  "txt": "A lost a hand out here, and he came back. B is up on the ropes in a storm. And D is dancing on one leg. They're home.",
+  "dur": 8.112
+ },
+ "d29": {
+  "txt": "Who is holding on?",
+  "dur": 1.213
+ },
+ "q30": {
+  "txt": "Final case. The school bus is gone. And you've already met the driver. Who took it?",
+  "dur": 5.256
+ },
+ "r30": {
+  "txt": "A. Same curly red moustache. In case three, he had the steering wheel. Now he has the whole bus.",
+  "dur": 6.568
+ },
+ "x30": {
+  "txt": "B was in class. C was making lunch. And D would never drive over his own flowers. Look at those tire marks.",
+  "dur": 8.013
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. And if you got all ten, subscribe. We need people like you.",
+  "dur": 5.218
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. From here, one small detail is all you get.",
+  "dur": 4.051
+ },
+ "nv_FINAL": {
+  "txt": "Final case. I told you to remember a moustache.",
+  "dur": 3.36
+ },
+ "fim0": {
+  "txt": "So, did you make it out alive?",
+  "dur": 1.9
+ },
+ "fim1": {
+  "txt": "Zero to eleven, rookie. Twelve to twenty-one, detective. Twenty-two to twenty-nine, inspector. And thirty out of thirty, you're a legend. Write your score in the comments, and the case that got you. The next lineup is waiting right here.",
+  "dur": 15.442
+ }
+}
