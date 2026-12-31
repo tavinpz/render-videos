@@ -469,6 +469,7 @@ def render_quadros(d, i0, i1, out):
 
 if __name__ == "__main__":
     cmd, d = sys.argv[1], sys.argv[2]
+    if os.path.exists(f"{d}/batidas.json"): sys.exit(subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "batida.py")] + sys.argv[1:]).returncode)   # formatos novos em tela cheia
     if cmd == "plano": plano(d)
     elif cmd == "quadros": render_quadros(d, int(sys.argv[3]), int(sys.argv[4]), sys.argv[5])
     elif cmd == "final":
