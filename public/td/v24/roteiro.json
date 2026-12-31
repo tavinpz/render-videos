@@ -1,0 +1,28 @@
+{
+ "falas": [
+  {
+   "c": "td31g_00",
+   "q": "n",
+   "txt": "A Stanley quase tirou de linha o copo que fez ela faturar dez vezes mais.",
+   "ex": 0.6
+  },
+  {
+   "c": "td31g_01",
+   "q": "n",
+   "txt": "A Stânli quase tirou de linha o copo que fez ela faturar dez vezes mais.",
+   "ex": 0.6
+  },
+  {
+   "c": "td31g_02",
+   "q": "n",
+   "txt": "A Istânli quase tirou de linha o copo que fez ela faturar dez vezes mais.",
+   "ex": 0.6
+  },
+  {
+   "c": "td31g_03",
+   "q": "n",
+   "txt": "A marca Stanley quase tirou de linha o copo que fez ela faturar dez vezes mais.",
+   "ex": 0.6
+  }
+ ]
+}
