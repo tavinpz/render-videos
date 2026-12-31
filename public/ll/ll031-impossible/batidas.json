@@ -1,0 +1,5055 @@
+{
+ "trilha": 2,
+ "batidas": [
+  {
+   "img": "four_silhouettes",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.55,
+    0.52,
+    1.25
+   ],
+   "fala": "Thirty-six riddles. The first one is easy. The last one is almost impossible.",
+   "sfx": [
+    [
+     1490,
+     -17,
+     0,
+     1.2
+    ]
+   ]
+  },
+  {
+   "img": "pirate_cabin",
+   "de": [
+    0.4,
+    0.55,
+    1.35
+   ],
+   "ate": [
+    0.65,
+    0.45,
+    1.35
+   ],
+   "fala": "Lineups, crowds, and rooms that change when you're not looking. One point each. Let's see how far you get.",
+   "titulo": [
+    "36 RIDDLES.",
+    "4 LEVELS"
+   ]
+  },
+  {
+   "img": "four_ice_creams",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Level one. Easy. Just to warm up.",
+   "cartao": [
+    "LEVEL 1",
+    "EASY"
+   ],
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ],
+   "trilha": 2,
+   "resp": 0.3
+  },
+  {
+   "img": "four_ice_creams",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "The ice cream is gone. Who ate it?",
+   "titulo": [
+    "WHO ATE THE",
+    "ICE CREAM?"
+   ],
+   "letras": [
+    [
+     0.12,
+     0.17
+    ],
+    [
+     0.36,
+     0.14
+    ],
+    [
+     0.63,
+     0.13
+    ],
+    [
+     0.89,
+     0.34
+    ]
+   ],
+   "timer": 8,
+   "fala2": "Look at the faces.",
+   "selo": "1 OF 36",
+   "ty": 985
+  },
+  {
+   "img": "four_ice_creams",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.64,
+    0.33,
+    2.2
+   ],
+   "fala": "C. Grandpa never had a white moustache before. And that's a spoon.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.12,
+     0.17
+    ],
+    [
+     0.36,
+     0.14
+    ],
+    [
+     0.63,
+     0.13
+    ],
+    [
+     0.89,
+     0.34
+    ]
+   ],
+   "certa": 2,
+   "circ": [
+    [
+     0.64,
+     0.33,
+     0.09,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "GRANDPA!",
+    0.754,
+    0.48,
+    1.7
+   ],
+   "selo": "1 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_ice_creams",
+   "de": [
+    0.64,
+    0.33,
+    2.2
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A had an apple. B didn't even look up. And D is dreaming.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.12,
+     0.17
+    ],
+    [
+     0.36,
+     0.14
+    ],
+    [
+     0.63,
+     0.13
+    ],
+    [
+     0.89,
+     0.34
+    ]
+   ],
+   "certa": 2,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     1,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "1 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "crowd_of_pigs",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "A farm full of pigs. One of them is full of money.",
+   "titulo": [
+    "ONE ISN'T",
+    "A PIG"
+   ],
+   "timer": 9,
+   "fala2": "Pigs don't have a slot.",
+   "selo": "2 OF 36"
+  },
+  {
+   "img": "crowd_of_pigs",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.77,
+    0.55,
+    2.2
+   ],
+   "fala": "The piggy bank. Somebody will be very sad when they find out.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.77,
+     0.55,
+     0.08,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "CHA-CHING",
+    0.884,
+    0.7,
+    1.7
+   ],
+   "selo": "2 OF 36",
+   "resp": 0.6
+  },
+  {
+   "img": "four_parachutes",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Four people jumped. One of them packed the wrong bag. Who?",
+   "titulo": [
+    "WHO FORGOT THE",
+    "PARACHUTE?"
+   ],
+   "letras": [
+    [
+     0.2,
+     0.77
+    ],
+    [
+     0.42,
+     0.77
+    ],
+    [
+     0.66,
+     0.77
+    ],
+    [
+     0.91,
+     0.77
+    ]
+   ],
+   "timer": 8,
+   "fala2": "Look at the bags.",
+   "selo": "3 OF 36"
+  },
+  {
+   "img": "four_parachutes",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.43,
+    0.41,
+    2
+   ],
+   "fala": "B. Books, a pencil, and a sandwich. At least he'll have lunch.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.2,
+     0.77
+    ],
+    [
+     0.42,
+     0.77
+    ],
+    [
+     0.66,
+     0.77
+    ],
+    [
+     0.91,
+     0.77
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.43,
+     0.41,
+     0.13,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "WRONG BAG",
+    0.555,
+    0.575,
+    1.7
+   ],
+   "selo": "3 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_parachutes",
+   "de": [
+    0.43,
+    0.41,
+    2
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A, C and D will be fine. And they should really hold his hand.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.2,
+     0.77
+    ],
+    [
+     0.42,
+     0.77
+    ],
+    [
+     0.66,
+     0.77
+    ],
+    [
+     0.91,
+     0.77
+    ]
+   ],
+   "certa": 1,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     2,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "3 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "toy_room",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "A room full of toys. Remember everything.",
+   "titulo": [
+    "REMEMBER THIS",
+    "PICTURE"
+   ],
+   "timer": 8,
+   "selo": "4 OF 36"
+  },
+  {
+   "img": "toy_room",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "Lights off. No peeking.",
+   "escuro": 0.93,
+   "selo": "4 OF 36",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "toy_room_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Three things changed. Find them.",
+   "titulo": [
+    "3 THINGS",
+    "CHANGED"
+   ],
+   "timer": 12,
+   "fala2": "Start on the floor.",
+   "pisca": 1,
+   "selo": "4 OF 36",
+   "conta": [
+    "FOUND",
+    "0 / 3"
+   ]
+  },
+  {
+   "img": "toy_room",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.6,
+    0.87,
+    2
+   ],
+   "fala": "The yellow ball is gone.",
+   "cam": 0.8,
+   "troca": [
+    "toy_room_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.6,
+     0.87,
+     0.07,
+     1.8
+    ]
+   ],
+   "selo": "4 OF 36",
+   "conta": [
+    "FOUND",
+    "1 / 3"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "toy_room",
+   "de": [
+    0.6,
+    0.87,
+    2
+   ],
+   "ate": [
+    0.41,
+    0.75,
+    2
+   ],
+   "fala": "The tower fell over. Nobody did it, of course.",
+   "cam": 0.8,
+   "troca": [
+    "toy_room_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.41,
+     0.75,
+     0.13,
+     1.8
+    ]
+   ],
+   "selo": "4 OF 36",
+   "conta": [
+    "FOUND",
+    "2 / 3"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "toy_room",
+   "de": [
+    0.41,
+    0.75,
+    2
+   ],
+   "ate": [
+    0.34,
+    0.22,
+    2
+   ],
+   "fala": "And the kite turned around.",
+   "cam": 0.8,
+   "troca": [
+    "toy_room_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.34,
+     0.22,
+     0.08,
+     1.8
+    ]
+   ],
+   "selo": "4 OF 36",
+   "conta": [
+    "FOUND",
+    "3 / 3"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "four_umbrellas",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "It's raining. One of them wasted his money. Who?",
+   "titulo": [
+    "WHOSE UMBRELLA IS",
+    "USELESS?"
+   ],
+   "letras": [
+    [
+     0.12,
+     0.31
+    ],
+    [
+     0.41,
+     0.31
+    ],
+    [
+     0.63,
+     0.4
+    ],
+    [
+     0.9,
+     0.23
+    ]
+   ],
+   "timer": 8,
+   "fala2": "Who is wet?",
+   "selo": "5 OF 36"
+  },
+  {
+   "img": "four_umbrellas",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.87,
+    0.45,
+    1.9
+   ],
+   "fala": "D. That's not an umbrella. That's a very small antenna.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.12,
+     0.31
+    ],
+    [
+     0.41,
+     0.31
+    ],
+    [
+     0.63,
+     0.4
+    ],
+    [
+     0.9,
+     0.23
+    ]
+   ],
+   "certa": 3,
+   "circ": [
+    [
+     0.87,
+     0.45,
+     0.13,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "WET",
+    0.55,
+    0.27,
+    1.7
+   ],
+   "selo": "5 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_umbrellas",
+   "de": [
+    0.87,
+    0.45,
+    1.9
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A, B and C are all dry. He's the only one who's smiling, and I don't know why.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.12,
+     0.31
+    ],
+    [
+     0.41,
+     0.31
+    ],
+    [
+     0.63,
+     0.4
+    ],
+    [
+     0.9,
+     0.23
+    ]
+   ],
+   "certa": 3,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     1,
+     0.4
+    ],
+    [
+     2,
+     0.68
+    ]
+   ],
+   "selo": "5 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "crowd_of_trees",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "A forest. But one tree came by car.",
+   "titulo": [
+    "ONE ISN'T",
+    "A TREE"
+   ],
+   "timer": 9,
+   "fala2": "Look at the ground.",
+   "selo": "6 OF 36"
+  },
+  {
+   "img": "crowd_of_trees",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.29,
+    0.72,
+    2.2
+   ],
+   "fala": "Trees don't wear boots.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.29,
+     0.72,
+     0.08,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "CAMPER",
+    0.404,
+    0.87,
+    1.7
+   ],
+   "selo": "6 OF 36",
+   "resp": 0.6
+  },
+  {
+   "img": "four_snow_tracks",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "There's a tire track in the snow. Who came by bike?",
+   "titulo": [
+    "WHO CAME BY",
+    "BIKE?"
+   ],
+   "letras": [
+    [
+     0.1,
+     0.27
+    ],
+    [
+     0.47,
+     0.24
+    ],
+    [
+     0.5,
+     0.38
+    ],
+    [
+     0.76,
+     0.27
+    ]
+   ],
+   "timer": 8,
+   "fala2": "Start with the heads.",
+   "selo": "7 OF 36"
+  },
+  {
+   "img": "four_snow_tracks",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.185,
+    0.3,
+    2.3
+   ],
+   "fala": "A. She still has the helmet on. And one leg rolled up, so it doesn't get into the chain.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.1,
+     0.27
+    ],
+    [
+     0.47,
+     0.24
+    ],
+    [
+     0.5,
+     0.38
+    ],
+    [
+     0.76,
+     0.27
+    ]
+   ],
+   "certa": 0,
+   "circ": [
+    [
+     0.185,
+     0.3,
+     0.08,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "BY BIKE",
+    0.326,
+    0.443,
+    1.7
+   ],
+   "selo": "7 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_snow_tracks",
+   "de": [
+    0.185,
+    0.3,
+    2.3
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "B came on skis. C on a sled. And D walked, on tennis rackets.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.1,
+     0.27
+    ],
+    [
+     0.47,
+     0.24
+    ],
+    [
+     0.5,
+     0.38
+    ],
+    [
+     0.76,
+     0.27
+    ]
+   ],
+   "certa": 0,
+   "erradas": [
+    [
+     1,
+     0.12
+    ],
+    [
+     2,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "7 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "beach_picnic",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "A perfect day at the beach. Take a good look.",
+   "titulo": [
+    "REMEMBER THIS",
+    "PICTURE"
+   ],
+   "timer": 8,
+   "selo": "8 OF 36"
+  },
+  {
+   "img": "beach_picnic",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "A cloud. A very big cloud.",
+   "escuro": 0.93,
+   "selo": "8 OF 36",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "beach_picnic_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Three things changed. Find them.",
+   "titulo": [
+    "3 THINGS",
+    "CHANGED"
+   ],
+   "timer": 12,
+   "fala2": "Look all the way out to the sea.",
+   "pisca": 1,
+   "selo": "8 OF 36",
+   "conta": [
+    "FOUND",
+    "0 / 3"
+   ]
+  },
+  {
+   "img": "beach_picnic",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.83,
+    0.7,
+    2
+   ],
+   "fala": "The castle. Somebody sat on it.",
+   "cam": 0.8,
+   "troca": [
+    "beach_picnic_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.83,
+     0.7,
+     0.13,
+     1.8
+    ]
+   ],
+   "selo": "8 OF 36",
+   "conta": [
+    "FOUND",
+    "1 / 3"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "beach_picnic",
+   "de": [
+    0.83,
+    0.7,
+    2
+   ],
+   "ate": [
+    0.335,
+    0.83,
+    2
+   ],
+   "fala": "Somebody had a piece of the watermelon.",
+   "cam": 0.8,
+   "troca": [
+    "beach_picnic_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.335,
+     0.83,
+     0.06,
+     1.8
+    ]
+   ],
+   "selo": "8 OF 36",
+   "conta": [
+    "FOUND",
+    "2 / 3"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "beach_picnic",
+   "de": [
+    0.335,
+    0.83,
+    2
+   ],
+   "ate": [
+    0.765,
+    0.4,
+    2
+   ],
+   "fala": "And the boat is gone.",
+   "cam": 0.8,
+   "troca": [
+    "beach_picnic_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.765,
+     0.4,
+     0.05,
+     1.8
+    ]
+   ],
+   "selo": "8 OF 36",
+   "conta": [
+    "FOUND",
+    "3 / 3"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "four_new_haircuts",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "One of them just had a haircut. Who?",
+   "titulo": [
+    "WHO JUST LEFT THE",
+    "HAIRDRESSER?"
+   ],
+   "letras": [
+    [
+     0.17,
+     0.2
+    ],
+    [
+     0.37,
+     0.3
+    ],
+    [
+     0.64,
+     0.23
+    ],
+    [
+     0.78,
+     0.4
+    ]
+   ],
+   "timer": 8,
+   "fala2": "Look at the shoulders.",
+   "selo": "9 OF 36",
+   "ty": 985
+  },
+  {
+   "img": "four_new_haircuts",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.64,
+    0.45,
+    2.1
+   ],
+   "fala": "C. There's hair on his shoulders, and he forgot the paper around his neck.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.17,
+     0.2
+    ],
+    [
+     0.37,
+     0.3
+    ],
+    [
+     0.64,
+     0.23
+    ],
+    [
+     0.78,
+     0.4
+    ]
+   ],
+   "certa": 2,
+   "circ": [
+    [
+     0.64,
+     0.45,
+     0.1,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "FRESH CUT",
+    0.759,
+    0.607,
+    1.7
+   ],
+   "selo": "9 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_new_haircuts",
+   "de": [
+    0.64,
+    0.45,
+    2.1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A needs one. B can't get one. And D is only cold.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.17,
+     0.2
+    ],
+    [
+     0.37,
+     0.3
+    ],
+    [
+     0.64,
+     0.23
+    ],
+    [
+     0.78,
+     0.4
+    ]
+   ],
+   "certa": 2,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     1,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "9 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "four_roommates",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Level two. Medium. Now you have to look twice.",
+   "cartao": [
+    "LEVEL 2",
+    "MEDIUM"
+   ],
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ],
+   "trilha": 615,
+   "resp": 0.3
+  },
+  {
+   "img": "four_roommates",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Somebody broke the vase, and walked away. Who?",
+   "titulo": [
+    "WHO BROKE THE",
+    "VASE?"
+   ],
+   "letras": [
+    [
+     0.06,
+     0.2
+    ],
+    [
+     0.28,
+     0.2
+    ],
+    [
+     0.76,
+     0.2
+    ],
+    [
+     0.94,
+     0.42
+    ]
+   ],
+   "timer": 9,
+   "fala2": "The floor is wet.",
+   "selo": "10 OF 36"
+  },
+  {
+   "img": "four_roommates",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.4,
+    0.8,
+    2.2
+   ],
+   "fala": "B. One wet sock, and a petal on it. She stepped right in it.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.06,
+     0.2
+    ],
+    [
+     0.28,
+     0.2
+    ],
+    [
+     0.76,
+     0.2
+    ],
+    [
+     0.94,
+     0.42
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.4,
+     0.8,
+     0.08,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "WET SOCK",
+    0.514,
+    0.623,
+    1.7
+   ],
+   "selo": "10 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_roommates",
+   "de": [
+    0.4,
+    0.8,
+    2.2
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A has a ball, but his shoes are dry. C has no idea what's going on. And D would have licked the floor.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.06,
+     0.2
+    ],
+    [
+     0.28,
+     0.2
+    ],
+    [
+     0.76,
+     0.2
+    ],
+    [
+     0.94,
+     0.42
+    ]
+   ],
+   "certa": 1,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     2,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "10 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "crowd_of_donuts",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Twenty four donuts. Don't bite into this one.",
+   "titulo": [
+    "ONE ISN'T",
+    "A DONUT"
+   ],
+   "timer": 10,
+   "fala2": "It floats.",
+   "selo": "11 OF 36"
+  },
+  {
+   "img": "crowd_of_donuts",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.72,
+    0.77,
+    2.3
+   ],
+   "fala": "A swim ring. You can see the little valve.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.72,
+     0.77,
+     0.08,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "POP",
+    0.829,
+    0.913,
+    1.7
+   ],
+   "selo": "11 OF 36",
+   "resp": 0.6
+  },
+  {
+   "img": "four_divers_treasure",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "One of them found gold, and doesn't want to share it. Who?",
+   "titulo": [
+    "WHO FOUND THE",
+    "TREASURE?"
+   ],
+   "letras": [
+    [
+     0.07,
+     0.17
+    ],
+    [
+     0.31,
+     0.17
+    ],
+    [
+     0.53,
+     0.17
+    ],
+    [
+     0.74,
+     0.17
+    ]
+   ],
+   "timer": 9,
+   "fala2": "Who changed his shape?",
+   "selo": "12 OF 36",
+   "ty": 985
+  },
+  {
+   "img": "four_divers_treasure",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.81,
+    0.58,
+    1.8
+   ],
+   "fala": "D. He gained ten pounds under water. And one of them just fell out of his sleeve.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.07,
+     0.17
+    ],
+    [
+     0.31,
+     0.17
+    ],
+    [
+     0.53,
+     0.17
+    ],
+    [
+     0.74,
+     0.17
+    ]
+   ],
+   "certa": 3,
+   "circ": [
+    [
+     0.81,
+     0.58,
+     0.15,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "GOLD",
+    0.583,
+    0.763,
+    1.7
+   ],
+   "selo": "12 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_divers_treasure",
+   "de": [
+    0.81,
+    0.58,
+    1.8
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A caught nothing. B only took pictures. And C is very happy with his star.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.07,
+     0.17
+    ],
+    [
+     0.31,
+     0.17
+    ],
+    [
+     0.53,
+     0.17
+    ],
+    [
+     0.74,
+     0.17
+    ]
+   ],
+   "certa": 3,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     1,
+     0.4
+    ],
+    [
+     2,
+     0.68
+    ]
+   ],
+   "selo": "12 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "school_classroom",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Back to school. Look around, there's a test at the end.",
+   "titulo": [
+    "REMEMBER THIS",
+    "PICTURE"
+   ],
+   "timer": 9,
+   "selo": "13 OF 36"
+  },
+  {
+   "img": "school_classroom",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "That was the bell.",
+   "escuro": 0.93,
+   "selo": "13 OF 36",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "school_classroom_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Four things changed. Find them.",
+   "titulo": [
+    "4 THINGS",
+    "CHANGED"
+   ],
+   "timer": 15,
+   "fala2": "Count the desks.",
+   "pisca": 1,
+   "selo": "13 OF 36",
+   "conta": [
+    "FOUND",
+    "0 / 4"
+   ]
+  },
+  {
+   "img": "school_classroom",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.93,
+    0.31,
+    2
+   ],
+   "fala": "The skeleton is wearing a hat now. It suits him.",
+   "cam": 0.8,
+   "troca": [
+    "school_classroom_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.93,
+     0.31,
+     0.06,
+     1.8
+    ]
+   ],
+   "selo": "13 OF 36",
+   "conta": [
+    "FOUND",
+    "1 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "school_classroom",
+   "de": [
+    0.93,
+    0.31,
+    2
+   ],
+   "ate": [
+    0.315,
+    0.7,
+    2
+   ],
+   "fala": "The apple is gone. The teacher is going to ask questions.",
+   "cam": 0.8,
+   "troca": [
+    "school_classroom_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.315,
+     0.7,
+     0.06,
+     1.8
+    ]
+   ],
+   "selo": "13 OF 36",
+   "conta": [
+    "FOUND",
+    "2 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "school_classroom",
+   "de": [
+    0.315,
+    0.7,
+    2
+   ],
+   "ate": [
+    0.385,
+    0.48,
+    2
+   ],
+   "fala": "The plant is dead. That was fast.",
+   "cam": 0.8,
+   "troca": [
+    "school_classroom_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.385,
+     0.48,
+     0.07,
+     1.8
+    ]
+   ],
+   "selo": "13 OF 36",
+   "conta": [
+    "FOUND",
+    "3 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "school_classroom",
+   "de": [
+    0.385,
+    0.48,
+    2
+   ],
+   "ate": [
+    0.43,
+    0.66,
+    2
+   ],
+   "fala": "And one of the desks is missing.",
+   "cam": 0.8,
+   "troca": [
+    "school_classroom_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.43,
+     0.66,
+     0.09,
+     1.8
+    ]
+   ],
+   "selo": "13 OF 36",
+   "conta": [
+    "FOUND",
+    "4 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "four_night_guards",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Something was stolen, because one guard was asleep. Which one?",
+   "titulo": [
+    "WHO SLEPT ON THE",
+    "JOB?"
+   ],
+   "letras": [
+    [
+     0.15,
+     0.2
+    ],
+    [
+     0.41,
+     0.2
+    ],
+    [
+     0.67,
+     0.14
+    ],
+    [
+     0.88,
+     0.23
+    ]
+   ],
+   "timer": 9,
+   "fala2": "Check their cheeks.",
+   "selo": "14 OF 36",
+   "ty": 985
+  },
+  {
+   "img": "four_night_guards",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.155,
+    0.45,
+    2.5
+   ],
+   "fala": "A. He slept on his keyboard. You can almost read it on his face.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.15,
+     0.2
+    ],
+    [
+     0.41,
+     0.2
+    ],
+    [
+     0.67,
+     0.14
+    ],
+    [
+     0.88,
+     0.23
+    ]
+   ],
+   "certa": 0,
+   "circ": [
+    [
+     0.155,
+     0.45,
+     0.08,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "ASLEEP",
+    0.3,
+    0.582,
+    1.7
+   ],
+   "selo": "14 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_night_guards",
+   "de": [
+    0.155,
+    0.45,
+    2.5
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "B is on his fifth coffee. C keeps moving. And D wrote everything down. Except the thief.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.15,
+     0.2
+    ],
+    [
+     0.41,
+     0.2
+    ],
+    [
+     0.67,
+     0.14
+    ],
+    [
+     0.88,
+     0.23
+    ]
+   ],
+   "certa": 0,
+   "erradas": [
+    [
+     1,
+     0.12
+    ],
+    [
+     2,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "14 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "crowd_of_seals",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "A beach full of seals. One of them hasn't moved for ten thousand years.",
+   "titulo": [
+    "ONE ISN'T",
+    "A SEAL"
+   ],
+   "timer": 10,
+   "fala2": "Who has moss on his back?",
+   "selo": "15 OF 36"
+  },
+  {
+   "img": "crowd_of_seals",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.29,
+    0.5,
+    2
+   ],
+   "fala": "That's a rock. A very lazy one.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.29,
+     0.5,
+     0.1,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "A ROCK",
+    0.415,
+    0.665,
+    1.7
+   ],
+   "selo": "15 OF 36",
+   "resp": 0.6
+  },
+  {
+   "img": "four_fishermen_bet",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Four fishermen, four fish. One of them went to the supermarket. Who?",
+   "titulo": [
+    "WHO BOUGHT HIS",
+    "FISH?"
+   ],
+   "letras": [
+    [
+     0.14,
+     0.19
+    ],
+    [
+     0.36,
+     0.22
+    ],
+    [
+     0.61,
+     0.2
+    ],
+    [
+     0.86,
+     0.19
+    ]
+   ],
+   "timer": 9,
+   "fala2": "Feel how cold it is.",
+   "selo": "16 OF 36"
+  },
+  {
+   "img": "four_fishermen_bet",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.69,
+    0.5,
+    1.9
+   ],
+   "fala": "C. It's frozen. The lake isn't.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.14,
+     0.19
+    ],
+    [
+     0.36,
+     0.22
+    ],
+    [
+     0.61,
+     0.2
+    ],
+    [
+     0.86,
+     0.19
+    ]
+   ],
+   "certa": 2,
+   "circ": [
+    [
+     0.69,
+     0.5,
+     0.13,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "FROZEN",
+    0.822,
+    0.674,
+    1.7
+   ],
+   "selo": "16 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_fishermen_bet",
+   "de": [
+    0.69,
+    0.5,
+    1.9
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A is standing in the mud. B is still fighting with his. And D paid with his nose.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.14,
+     0.19
+    ],
+    [
+     0.36,
+     0.22
+    ],
+    [
+     0.61,
+     0.2
+    ],
+    [
+     0.86,
+     0.19
+    ]
+   ],
+   "certa": 2,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     1,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "16 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "camp_site",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "A nice, quiet place in the woods. Look at every little thing.",
+   "titulo": [
+    "REMEMBER THIS",
+    "PICTURE"
+   ],
+   "timer": 9,
+   "selo": "17 OF 36"
+  },
+  {
+   "img": "camp_site",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "What was that noise?",
+   "escuro": 0.93,
+   "selo": "17 OF 36",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "camp_site_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Four things changed. Find them.",
+   "titulo": [
+    "4 THINGS",
+    "CHANGED"
+   ],
+   "timer": 15,
+   "fala2": "Look at the ground. Then leave.",
+   "pisca": 1,
+   "selo": "17 OF 36",
+   "conta": [
+    "FOUND",
+    "0 / 4"
+   ]
+  },
+  {
+   "img": "camp_site",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.46,
+    0.76,
+    2
+   ],
+   "fala": "The blue chair is gone.",
+   "cam": 0.8,
+   "troca": [
+    "camp_site_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.46,
+     0.76,
+     0.06,
+     1.8
+    ]
+   ],
+   "selo": "17 OF 36",
+   "conta": [
+    "FOUND",
+    "1 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "camp_site",
+   "de": [
+    0.46,
+    0.76,
+    2
+   ],
+   "ate": [
+    0.692,
+    0.41,
+    2
+   ],
+   "fala": "The lantern is off.",
+   "cam": 0.8,
+   "troca": [
+    "camp_site_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.692,
+     0.41,
+     0.05,
+     1.8
+    ]
+   ],
+   "selo": "17 OF 36",
+   "conta": [
+    "FOUND",
+    "2 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "camp_site",
+   "de": [
+    0.692,
+    0.41,
+    2
+   ],
+   "ate": [
+    0.86,
+    0.15,
+    2
+   ],
+   "fala": "The owl left. The owl knew.",
+   "cam": 0.8,
+   "troca": [
+    "camp_site_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.86,
+     0.15,
+     0.07,
+     1.8
+    ]
+   ],
+   "selo": "17 OF 36",
+   "conta": [
+    "FOUND",
+    "3 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "camp_site",
+   "de": [
+    0.86,
+    0.15,
+    2
+   ],
+   "ate": [
+    0.39,
+    0.88,
+    2
+   ],
+   "fala": "Because those are bear prints. And they go right up to your tent.",
+   "cam": 0.8,
+   "troca": [
+    "camp_site_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.39,
+     0.88,
+     0.1,
+     1.8
+    ]
+   ],
+   "selo": "17 OF 36",
+   "conta": [
+    "FOUND",
+    "4 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "four_moving_men",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "The cat is in one of these boxes. Which one?",
+   "titulo": [
+    "WHICH BOX HAS THE",
+    "CAT?"
+   ],
+   "letras": [
+    [
+     0.19,
+     0.93
+    ],
+    [
+     0.41,
+     0.93
+    ],
+    [
+     0.63,
+     0.93
+    ],
+    [
+     0.87,
+     0.93
+    ]
+   ],
+   "timer": 9,
+   "fala2": "The cat needs to breathe.",
+   "selo": "18 OF 36"
+  },
+  {
+   "img": "four_moving_men",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.41,
+    0.75,
+    2
+   ],
+   "fala": "B. Air holes, scratches, and a little bit of fur. And somebody in there is very angry.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.19,
+     0.93
+    ],
+    [
+     0.41,
+     0.93
+    ],
+    [
+     0.63,
+     0.93
+    ],
+    [
+     0.87,
+     0.93
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.41,
+     0.75,
+     0.12,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "MEOW",
+    0.535,
+    0.915,
+    1.7
+   ],
+   "selo": "18 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_moving_men",
+   "de": [
+    0.41,
+    0.75,
+    2
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A is leaking. C is full of glasses. And D is full of books, as always.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.19,
+     0.93
+    ],
+    [
+     0.41,
+     0.93
+    ],
+    [
+     0.63,
+     0.93
+    ],
+    [
+     0.87,
+     0.93
+    ]
+   ],
+   "certa": 1,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     2,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "18 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "four_twin_bakers",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Level three. Hard. Half of you will get stuck in here.",
+   "cartao": [
+    "LEVEL 3",
+    "HARD"
+   ],
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ],
+   "trilha": 188,
+   "resp": 0.3
+  },
+  {
+   "img": "four_twin_bakers",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "One cake was made with salt. Whose is it?",
+   "titulo": [
+    "WHO SWAPPED SALT AND",
+    "SUGAR?"
+   ],
+   "letras": [
+    [
+     0.12,
+     0.27
+    ],
+    [
+     0.36,
+     0.27
+    ],
+    [
+     0.58,
+     0.27
+    ],
+    [
+     0.8,
+     0.27
+    ]
+   ],
+   "timer": 10,
+   "fala2": "Animals know it first.",
+   "selo": "19 OF 36"
+  },
+  {
+   "img": "four_twin_bakers",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.91,
+    0.62,
+    1.8
+   ],
+   "fala": "D. Look at the window. Deer love salt. The fly didn't.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.12,
+     0.27
+    ],
+    [
+     0.36,
+     0.27
+    ],
+    [
+     0.58,
+     0.27
+    ],
+    [
+     0.8,
+     0.27
+    ]
+   ],
+   "certa": 3,
+   "circ": [
+    [
+     0.91,
+     0.62,
+     0.15,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "SALTY",
+    0.583,
+    0.803,
+    1.7
+   ],
+   "selo": "19 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_twin_bakers",
+   "de": [
+    0.91,
+    0.62,
+    1.8
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A tasted his own. Somebody already had a slice of B. And C is burned, but it's sweet.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.12,
+     0.27
+    ],
+    [
+     0.36,
+     0.27
+    ],
+    [
+     0.58,
+     0.27
+    ],
+    [
+     0.8,
+     0.27
+    ]
+   ],
+   "certa": 3,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     1,
+     0.4
+    ],
+    [
+     2,
+     0.68
+    ]
+   ],
+   "selo": "19 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "crowd_of_piano_keys",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "All of these are hats. But one of them was on the stove this morning.",
+   "titulo": [
+    "ONE ISN'T",
+    "A HAT"
+   ],
+   "timer": 11,
+   "fala2": "Hats don't have handles.",
+   "selo": "20 OF 36"
+  },
+  {
+   "img": "crowd_of_piano_keys",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.775,
+    0.14,
+    2.3
+   ],
+   "fala": "It has a handle. That's a pot.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.775,
+     0.14,
+     0.07,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "SOUP",
+    0.884,
+    0.361,
+    1.7
+   ],
+   "selo": "20 OF 36",
+   "resp": 0.6
+  },
+  {
+   "img": "four_coworkers",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Four people were home sick last week. One of them was somewhere else. Who?",
+   "titulo": [
+    "WHO WAS NOT",
+    "SICK?"
+   ],
+   "letras": [
+    [
+     0.13,
+     0.21
+    ],
+    [
+     0.41,
+     0.18
+    ],
+    [
+     0.65,
+     0.21
+    ],
+    [
+     0.88,
+     0.2
+    ]
+   ],
+   "timer": 10,
+   "fala2": "It's raining outside.",
+   "selo": "21 OF 36"
+  },
+  {
+   "img": "four_coworkers",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.4,
+    0.45,
+    1.9
+   ],
+   "fala": "B. That's a sunburn. In this weather. And he brought half of the beach with him.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.13,
+     0.21
+    ],
+    [
+     0.41,
+     0.18
+    ],
+    [
+     0.65,
+     0.21
+    ],
+    [
+     0.88,
+     0.2
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.4,
+     0.45,
+     0.13,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "THE BEACH",
+    0.532,
+    0.624,
+    1.7
+   ],
+   "selo": "21 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_coworkers",
+   "de": [
+    0.4,
+    0.45,
+    1.9
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A, C and D are really sick. They should go home, by the way.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.13,
+     0.21
+    ],
+    [
+     0.41,
+     0.18
+    ],
+    [
+     0.65,
+     0.21
+    ],
+    [
+     0.88,
+     0.2
+    ]
+   ],
+   "certa": 1,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     2,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "21 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "doctor_room",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "The doctor will be here in a minute. Look around.",
+   "titulo": [
+    "REMEMBER THIS",
+    "PICTURE"
+   ],
+   "timer": 9,
+   "selo": "22 OF 36"
+  },
+  {
+   "img": "doctor_room",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "The doctor is saving electricity.",
+   "escuro": 0.93,
+   "selo": "22 OF 36",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "doctor_room_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Four things changed. Find them.",
+   "titulo": [
+    "4 THINGS",
+    "CHANGED"
+   ],
+   "timer": 16,
+   "fala2": "One of them is behind glass.",
+   "pisca": 1,
+   "selo": "22 OF 36",
+   "conta": [
+    "FOUND",
+    "0 / 4"
+   ]
+  },
+  {
+   "img": "doctor_room",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.235,
+    0.44,
+    2
+   ],
+   "fala": "The stethoscope is gone.",
+   "cam": 0.8,
+   "troca": [
+    "doctor_room_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.235,
+     0.44,
+     0.07,
+     1.8
+    ]
+   ],
+   "selo": "22 OF 36",
+   "conta": [
+    "FOUND",
+    "1 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "doctor_room",
+   "de": [
+    0.235,
+    0.44,
+    2
+   ],
+   "ate": [
+    0.18,
+    0.23,
+    2
+   ],
+   "fala": "Both lamps on the wall are off.",
+   "cam": 0.8,
+   "troca": [
+    "doctor_room_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.18,
+     0.23,
+     0.1,
+     1.8
+    ]
+   ],
+   "selo": "22 OF 36",
+   "conta": [
+    "FOUND",
+    "2 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "doctor_room",
+   "de": [
+    0.18,
+    0.23,
+    2
+   ],
+   "ate": [
+    0.44,
+    0.8,
+    2
+   ],
+   "fala": "The stool rolled over to the other side.",
+   "cam": 0.8,
+   "troca": [
+    "doctor_room_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.44,
+     0.8,
+     0.07,
+     1.8
+    ]
+   ],
+   "selo": "22 OF 36",
+   "conta": [
+    "FOUND",
+    "3 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "doctor_room",
+   "de": [
+    0.44,
+    0.8,
+    2
+   ],
+   "ate": [
+    0.915,
+    0.5,
+    2
+   ],
+   "fala": "And two of the bottles in the cabinet turned red. Don't drink the red ones.",
+   "cam": 0.8,
+   "troca": [
+    "doctor_room_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.915,
+     0.5,
+     0.08,
+     1.8
+    ]
+   ],
+   "selo": "22 OF 36",
+   "conta": [
+    "FOUND",
+    "4 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "four_hotel_keys",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Four people at the pool. One of them never checked in. Who?",
+   "titulo": [
+    "WHO IS NOT A",
+    "GUEST?"
+   ],
+   "letras": [
+    [
+     0.18,
+     0.17
+    ],
+    [
+     0.41,
+     0.19
+    ],
+    [
+     0.63,
+     0.19
+    ],
+    [
+     0.83,
+     0.22
+    ]
+   ],
+   "timer": 10,
+   "fala2": "Look at the feet.",
+   "selo": "23 OF 36"
+  },
+  {
+   "img": "four_hotel_keys",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.155,
+    0.84,
+    1.9
+   ],
+   "fala": "A. A bathrobe, a suit, and polished shoes. He's here for somebody else.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.18,
+     0.17
+    ],
+    [
+     0.41,
+     0.19
+    ],
+    [
+     0.63,
+     0.19
+    ],
+    [
+     0.83,
+     0.22
+    ]
+   ],
+   "certa": 0,
+   "circ": [
+    [
+     0.155,
+     0.84,
+     0.12,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "A SPY",
+    0.395,
+    0.563,
+    1.7
+   ],
+   "selo": "23 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_hotel_keys",
+   "de": [
+    0.155,
+    0.84,
+    1.9
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "B was just swimming. C has the hotel towel. And D is wearing half a salad.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.18,
+     0.17
+    ],
+    [
+     0.41,
+     0.19
+    ],
+    [
+     0.63,
+     0.19
+    ],
+    [
+     0.83,
+     0.22
+    ]
+   ],
+   "certa": 0,
+   "erradas": [
+    [
+     1,
+     0.12
+    ],
+    [
+     2,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "23 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "crowd_of_spectators",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Everybody is watching the movie. Except one.",
+   "titulo": [
+    "ONE ISN'T",
+    "WATCHING"
+   ],
+   "timer": 11,
+   "fala2": "Faces, faces, faces.",
+   "selo": "24 OF 36"
+  },
+  {
+   "img": "crowd_of_spectators",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.17,
+    0.38,
+    2.2
+   ],
+   "fala": "Second row, on the left. He's looking the other way. So what's behind you?",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.17,
+     0.38,
+     0.08,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "TURN AROUND",
+    0.341,
+    0.53,
+    1.7
+   ],
+   "selo": "24 OF 36",
+   "resp": 0.6
+  },
+  {
+   "img": "four_marathon",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "They all finished the marathon. One of them had help. Who?",
+   "titulo": [
+    "WHO TOOK THE",
+    "TAXI?"
+   ],
+   "letras": [
+    [
+     0.09,
+     0.25
+    ],
+    [
+     0.36,
+     0.2
+    ],
+    [
+     0.74,
+     0.17
+    ],
+    [
+     0.87,
+     0.62
+    ]
+   ],
+   "timer": 10,
+   "fala2": "Look for a straight line.",
+   "selo": "25 OF 36",
+   "ty": 985
+  },
+  {
+   "img": "four_marathon",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.63,
+    0.42,
+    2.1
+   ],
+   "fala": "C. No sweat, no dust. But there's a line across his shirt. That's a seat belt.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.09,
+     0.25
+    ],
+    [
+     0.36,
+     0.2
+    ],
+    [
+     0.74,
+     0.17
+    ],
+    [
+     0.87,
+     0.62
+    ]
+   ],
+   "certa": 2,
+   "circ": [
+    [
+     0.63,
+     0.42,
+     0.1,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "TAXI!",
+    0.749,
+    0.577,
+    1.7
+   ],
+   "selo": "25 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_marathon",
+   "de": [
+    0.63,
+    0.42,
+    2.1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A is boiling. B lost a fight with the road. And D will get up tomorrow.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.09,
+     0.25
+    ],
+    [
+     0.36,
+     0.2
+    ],
+    [
+     0.74,
+     0.17
+    ],
+    [
+     0.87,
+     0.62
+    ]
+   ],
+   "certa": 2,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     1,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "25 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "pirate_cabin",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "The captain's cabin. Remember it like a treasure map.",
+   "titulo": [
+    "REMEMBER THIS",
+    "PICTURE"
+   ],
+   "timer": 9,
+   "selo": "26 OF 36"
+  },
+  {
+   "img": "pirate_cabin",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "A big wave.",
+   "escuro": 0.93,
+   "selo": "26 OF 36",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "pirate_cabin_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Four things changed. Find them.",
+   "titulo": [
+    "4 THINGS",
+    "CHANGED"
+   ],
+   "timer": 16,
+   "fala2": "Look out of the window.",
+   "pisca": 1,
+   "selo": "26 OF 36",
+   "conta": [
+    "FOUND",
+    "0 / 4"
+   ]
+  },
+  {
+   "img": "pirate_cabin",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.108,
+    0.75,
+    2
+   ],
+   "fala": "The chest is open. And it's empty.",
+   "cam": 0.8,
+   "troca": [
+    "pirate_cabin_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.108,
+     0.75,
+     0.12,
+     1.8
+    ]
+   ],
+   "selo": "26 OF 36",
+   "conta": [
+    "FOUND",
+    "1 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "pirate_cabin",
+   "de": [
+    0.108,
+    0.75,
+    2
+   ],
+   "ate": [
+    0.357,
+    0.55,
+    2
+   ],
+   "fala": "The candle went out.",
+   "cam": 0.8,
+   "troca": [
+    "pirate_cabin_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.357,
+     0.55,
+     0.05,
+     1.8
+    ]
+   ],
+   "selo": "26 OF 36",
+   "conta": [
+    "FOUND",
+    "2 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "pirate_cabin",
+   "de": [
+    0.357,
+    0.55,
+    2
+   ],
+   "ate": [
+    0.885,
+    0.29,
+    2
+   ],
+   "fala": "The parrot has an eye patch. He's one of them now.",
+   "cam": 0.8,
+   "troca": [
+    "pirate_cabin_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.885,
+     0.29,
+     0.05,
+     1.8
+    ]
+   ],
+   "selo": "26 OF 36",
+   "conta": [
+    "FOUND",
+    "3 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "pirate_cabin",
+   "de": [
+    0.885,
+    0.29,
+    2
+   ],
+   "ate": [
+    0.62,
+    0.3,
+    2
+   ],
+   "fala": "And that ship was very far away a moment ago. It isn't anymore.",
+   "cam": 0.8,
+   "troca": [
+    "pirate_cabin_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.62,
+     0.3,
+     0.09,
+     1.8
+    ]
+   ],
+   "selo": "26 OF 36",
+   "conta": [
+    "FOUND",
+    "4 / 4"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "four_gardeners",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Four people love cats. One of them really shouldn't be here. Who?",
+   "titulo": [
+    "WHO IS",
+    "ALLERGIC TO CATS?"
+   ],
+   "letras": [
+    [
+     0.06,
+     0.3
+    ],
+    [
+     0.28,
+     0.3
+    ],
+    [
+     0.55,
+     0.38
+    ],
+    [
+     0.76,
+     0.25
+    ]
+   ],
+   "timer": 10,
+   "fala2": "Count the tissues.",
+   "selo": "27 OF 36",
+   "ty": 985
+  },
+  {
+   "img": "four_gardeners",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.86,
+    0.36,
+    2
+   ],
+   "fala": "D. Red eyes, red nose, and a whole pocket full of tissues. But look at that smile. Worth it.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.06,
+     0.3
+    ],
+    [
+     0.28,
+     0.3
+    ],
+    [
+     0.55,
+     0.38
+    ],
+    [
+     0.76,
+     0.25
+    ]
+   ],
+   "certa": 3,
+   "circ": [
+    [
+     0.86,
+     0.36,
+     0.11,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "ACHOO",
+    0.6,
+    0.17,
+    1.7
+   ],
+   "selo": "27 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_gardeners",
+   "de": [
+    0.86,
+    0.36,
+    2
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A, B and C can stay all day.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.06,
+     0.3
+    ],
+    [
+     0.28,
+     0.3
+    ],
+    [
+     0.55,
+     0.38
+    ],
+    [
+     0.76,
+     0.25
+    ]
+   ],
+   "certa": 3,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     1,
+     0.4
+    ],
+    [
+     2,
+     0.68
+    ]
+   ],
+   "selo": "27 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "four_chess",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Level four. Impossible. Well, almost.",
+   "cartao": [
+    "LEVEL 4",
+    "IMPOSSIBLE"
+   ],
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ],
+   "trilha": 615,
+   "resp": 0.3
+  },
+  {
+   "img": "four_chess",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Four games. Only one player is about to win. Who?",
+   "titulo": [
+    "WHO WILL WIN THE",
+    "GAME?"
+   ],
+   "letras": [
+    [
+     0.13,
+     0.84
+    ],
+    [
+     0.38,
+     0.84
+    ],
+    [
+     0.62,
+     0.84
+    ],
+    [
+     0.86,
+     0.84
+    ]
+   ],
+   "timer": 11,
+   "fala2": "Don't look at the board. Look next to it.",
+   "selo": "28 OF 36"
+  },
+  {
+   "img": "four_chess",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.44,
+    0.362,
+    2
+   ],
+   "fala": "B. Look at the pile next to her. She's eaten everything on that board.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.13,
+     0.84
+    ],
+    [
+     0.38,
+     0.84
+    ],
+    [
+     0.62,
+     0.84
+    ],
+    [
+     0.86,
+     0.84
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.44,
+     0.362,
+     0.1,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "SHE WINS",
+    0.565,
+    0.527,
+    1.7
+   ],
+   "selo": "28 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_chess",
+   "de": [
+    0.44,
+    0.362,
+    2
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A fell asleep on move three. C is playing a different game. And D lost, and he took it badly.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.13,
+     0.84
+    ],
+    [
+     0.38,
+     0.84
+    ],
+    [
+     0.62,
+     0.84
+    ],
+    [
+     0.86,
+     0.84
+    ]
+   ],
+   "certa": 1,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     2,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "28 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "crowd_of_butterflies",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Butterflies. They're all the same. Almost.",
+   "titulo": [
+    "ONE IS",
+    "DIFFERENT"
+   ],
+   "timer": 12,
+   "fala2": "Count the dots.",
+   "selo": "29 OF 36"
+  },
+  {
+   "img": "crowd_of_butterflies",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.24,
+    0.67,
+    2.4
+   ],
+   "fala": "He has five dots. Everybody else has two. If you found that one, I'm a little bit scared of you.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.24,
+     0.67,
+     0.07,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "FIVE DOTS",
+    0.344,
+    0.808,
+    1.7
+   ],
+   "selo": "29 OF 36",
+   "resp": 0.6
+  },
+  {
+   "img": "four_clock_shop",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "I won't tell you what time it is. Look at the sky. Which of the four clocks is right?",
+   "titulo": [
+    "WHICH CLOCK IS",
+    "RIGHT?"
+   ],
+   "letras": [
+    [
+     0.14,
+     0.9
+    ],
+    [
+     0.38,
+     0.9
+    ],
+    [
+     0.62,
+     0.9
+    ],
+    [
+     0.86,
+     0.9
+    ]
+   ],
+   "timer": 11,
+   "fala2": "Both hands.",
+   "selo": "30 OF 36"
+  },
+  {
+   "img": "four_clock_shop",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.62,
+    0.63,
+    1.9
+   ],
+   "fala": "C. The moon is high, the street is empty, and both hands point straight up. Midnight.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.14,
+     0.9
+    ],
+    [
+     0.38,
+     0.9
+    ],
+    [
+     0.62,
+     0.9
+    ],
+    [
+     0.86,
+     0.9
+    ]
+   ],
+   "certa": 2,
+   "circ": [
+    [
+     0.62,
+     0.63,
+     0.14,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "MIDNIGHT",
+    0.752,
+    0.804,
+    1.7
+   ],
+   "selo": "30 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_clock_shop",
+   "de": [
+    0.62,
+    0.63,
+    1.9
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A says six. B says three. And D doesn't say anything anymore.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.14,
+     0.9
+    ],
+    [
+     0.38,
+     0.9
+    ],
+    [
+     0.62,
+     0.9
+    ],
+    [
+     0.86,
+     0.9
+    ]
+   ],
+   "certa": 2,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     1,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "30 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "museum_hall",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "A museum, after closing time. This one is really hard.",
+   "titulo": [
+    "REMEMBER THIS",
+    "PICTURE"
+   ],
+   "timer": 9,
+   "selo": "31 OF 36"
+  },
+  {
+   "img": "museum_hall",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "Something is moving in there.",
+   "escuro": 0.93,
+   "selo": "31 OF 36",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "museum_hall_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Five things changed. Find them.",
+   "titulo": [
+    "5 THINGS",
+    "CHANGED"
+   ],
+   "timer": 19,
+   "fala2": "Two of them are in the back. One is in a mouth.",
+   "pisca": 1,
+   "selo": "31 OF 36",
+   "conta": [
+    "FOUND",
+    "0 / 5"
+   ]
+  },
+  {
+   "img": "museum_hall",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.15,
+    0.62,
+    2
+   ],
+   "fala": "The knight has a sword. He didn't have a sword.",
+   "cam": 0.8,
+   "troca": [
+    "museum_hall_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.15,
+     0.62,
+     0.09,
+     1.8
+    ]
+   ],
+   "selo": "31 OF 36",
+   "conta": [
+    "FOUND",
+    "1 / 5"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "museum_hall",
+   "de": [
+    0.15,
+    0.62,
+    2
+   ],
+   "ate": [
+    0.25,
+    0.57,
+    2
+   ],
+   "fala": "The coffin is open. I wouldn't look inside.",
+   "cam": 0.8,
+   "troca": [
+    "museum_hall_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.25,
+     0.57,
+     0.1,
+     1.8
+    ]
+   ],
+   "selo": "31 OF 36",
+   "conta": [
+    "FOUND",
+    "2 / 5"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "museum_hall",
+   "de": [
+    0.25,
+    0.57,
+    2
+   ],
+   "ate": [
+    0.377,
+    0.42,
+    2
+   ],
+   "fala": "One of the paintings is upside down.",
+   "cam": 0.8,
+   "troca": [
+    "museum_hall_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.377,
+     0.42,
+     0.06,
+     1.8
+    ]
+   ],
+   "selo": "31 OF 36",
+   "conta": [
+    "FOUND",
+    "3 / 5"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "museum_hall",
+   "de": [
+    0.377,
+    0.42,
+    2
+   ],
+   "ate": [
+    0.43,
+    0.51,
+    2
+   ],
+   "fala": "There's a hole in the vase.",
+   "cam": 0.8,
+   "troca": [
+    "museum_hall_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.43,
+     0.51,
+     0.05,
+     1.8
+    ]
+   ],
+   "selo": "31 OF 36",
+   "conta": [
+    "FOUND",
+    "4 / 5"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "museum_hall",
+   "de": [
+    0.43,
+    0.51,
+    2
+   ],
+   "ate": [
+    0.785,
+    0.44,
+    2
+   ],
+   "fala": "And the dinosaur lost a few teeth. I'd like to know what he was eating.",
+   "cam": 0.8,
+   "troca": [
+    "museum_hall_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.785,
+     0.44,
+     0.05,
+     1.8
+    ]
+   ],
+   "selo": "31 OF 36",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "four_glass_doors",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Three of these buses stand still. Only one is driving. Which one?",
+   "titulo": [
+    "WHICH BUS IS",
+    "DRIVING?"
+   ],
+   "letras": [
+    [
+     0.13,
+     0.45
+    ],
+    [
+     0.37,
+     0.45
+    ],
+    [
+     0.62,
+     0.45
+    ],
+    [
+     0.85,
+     0.45
+    ]
+   ],
+   "timer": 11,
+   "fala2": "Look for what's broken.",
+   "selo": "32 OF 36"
+  },
+  {
+   "img": "four_glass_doors",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.13,
+    0.64,
+    2
+   ],
+   "fala": "A. The door is closed, and nothing is broken. The other three aren't going anywhere.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.13,
+     0.45
+    ],
+    [
+     0.37,
+     0.45
+    ],
+    [
+     0.62,
+     0.45
+    ],
+    [
+     0.85,
+     0.45
+    ]
+   ],
+   "certa": 0,
+   "circ": [
+    [
+     0.13,
+     0.64,
+     0.13,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "DRIVING",
+    0.375,
+    0.805,
+    1.7
+   ],
+   "selo": "32 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_glass_doors",
+   "de": [
+    0.13,
+    0.64,
+    2
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "B has a flat tire. C has its door open. And D is on fire, a little bit.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.13,
+     0.45
+    ],
+    [
+     0.37,
+     0.45
+    ],
+    [
+     0.62,
+     0.45
+    ],
+    [
+     0.85,
+     0.45
+    ]
+   ],
+   "certa": 0,
+   "erradas": [
+    [
+     1,
+     0.12
+    ],
+    [
+     2,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "32 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "crowd_of_faces",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Twenty-one portraits of the same man. In one of them, he knows something.",
+   "titulo": [
+    "ONE IS",
+    "SMILING"
+   ],
+   "timer": 12,
+   "fala2": "Only the mouth.",
+   "selo": "33 OF 36"
+  },
+  {
+   "img": "crowd_of_faces",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.905,
+    0.78,
+    2.4
+   ],
+   "fala": "Bottom row. That little smile.",
+   "cam": 0.85,
+   "circ": [
+    [
+     0.905,
+     0.78,
+     0.07,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "HE KNOWS",
+    0.688,
+    0.917,
+    1.7
+   ],
+   "selo": "33 OF 36",
+   "resp": 0.6
+  },
+  {
+   "img": "four_silhouettes",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Four shadows. One of them is holding a baby. Which one?",
+   "titulo": [
+    "WHO IS HOLDING A",
+    "BABY?"
+   ],
+   "letras": [
+    [
+     0.18,
+     0.3
+    ],
+    [
+     0.39,
+     0.3
+    ],
+    [
+     0.61,
+     0.3
+    ],
+    [
+     0.83,
+     0.3
+    ]
+   ],
+   "timer": 11,
+   "fala2": "Look at the edges.",
+   "selo": "34 OF 36"
+  },
+  {
+   "img": "four_silhouettes",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.785,
+    0.54,
+    2.3
+   ],
+   "fala": "D. There's a tiny hand, reaching up.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.18,
+     0.3
+    ],
+    [
+     0.39,
+     0.3
+    ],
+    [
+     0.61,
+     0.3
+    ],
+    [
+     0.83,
+     0.3
+    ]
+   ],
+   "certa": 3,
+   "circ": [
+    [
+     0.785,
+     0.54,
+     0.08,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "A BABY",
+    0.674,
+    0.683,
+    1.7
+   ],
+   "selo": "34 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_silhouettes",
+   "de": [
+    0.785,
+    0.54,
+    2.3
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A is holding a ball. B is holding bread. And C has a tail.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.18,
+     0.3
+    ],
+    [
+     0.39,
+     0.3
+    ],
+    [
+     0.61,
+     0.3
+    ],
+    [
+     0.83,
+     0.3
+    ]
+   ],
+   "certa": 3,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     1,
+     0.4
+    ],
+    [
+     2,
+     0.68
+    ]
+   ],
+   "selo": "34 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "supermarket_aisle",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "The supermarket. Hundreds of things. You have a few seconds.",
+   "titulo": [
+    "REMEMBER THIS",
+    "PICTURE"
+   ],
+   "timer": 9,
+   "selo": "35 OF 36"
+  },
+  {
+   "img": "supermarket_aisle",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "Attention, dear customers.",
+   "escuro": 0.93,
+   "selo": "35 OF 36",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "supermarket_aisle_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Five things changed. Find them.",
+   "titulo": [
+    "5 THINGS",
+    "CHANGED"
+   ],
+   "timer": 19,
+   "fala2": "One of them has a tail.",
+   "pisca": 1,
+   "selo": "35 OF 36",
+   "conta": [
+    "FOUND",
+    "0 / 5"
+   ]
+  },
+  {
+   "img": "supermarket_aisle",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.5,
+    0.13,
+    2
+   ],
+   "fala": "The lamp is off.",
+   "cam": 0.8,
+   "troca": [
+    "supermarket_aisle_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.5,
+     0.13,
+     0.08,
+     1.8
+    ]
+   ],
+   "selo": "35 OF 36",
+   "conta": [
+    "FOUND",
+    "1 / 5"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "supermarket_aisle",
+   "de": [
+    0.5,
+    0.13,
+    2
+   ],
+   "ate": [
+    0.527,
+    0.71,
+    2
+   ],
+   "fala": "The bananas are gone.",
+   "cam": 0.8,
+   "troca": [
+    "supermarket_aisle_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.527,
+     0.71,
+     0.07,
+     1.8
+    ]
+   ],
+   "selo": "35 OF 36",
+   "conta": [
+    "FOUND",
+    "2 / 5"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "supermarket_aisle",
+   "de": [
+    0.527,
+    0.71,
+    2
+   ],
+   "ate": [
+    0.325,
+    0.6,
+    2
+   ],
+   "fala": "Somebody took the orange from the very top.",
+   "cam": 0.8,
+   "troca": [
+    "supermarket_aisle_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.325,
+     0.6,
+     0.05,
+     1.8
+    ]
+   ],
+   "selo": "35 OF 36",
+   "conta": [
+    "FOUND",
+    "3 / 5"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "supermarket_aisle",
+   "de": [
+    0.325,
+    0.6,
+    2
+   ],
+   "ate": [
+    0.886,
+    0.53,
+    2
+   ],
+   "fala": "There's a mouse on the shelf.",
+   "cam": 0.8,
+   "troca": [
+    "supermarket_aisle_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.886,
+     0.53,
+     0.05,
+     1.8
+    ]
+   ],
+   "selo": "35 OF 36",
+   "conta": [
+    "FOUND",
+    "4 / 5"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "supermarket_aisle",
+   "de": [
+    0.886,
+    0.53,
+    2
+   ],
+   "ate": [
+    0.03,
+    0.9,
+    2
+   ],
+   "fala": "And down here, one of the boxes is upside down. If you got that one, you don't need me anymore.",
+   "cam": 0.8,
+   "troca": [
+    "supermarket_aisle_changed",
+    1.4
+   ],
+   "circ": [
+    [
+     0.03,
+     0.9,
+     0.07,
+     1.8
+    ]
+   ],
+   "selo": "35 OF 36",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.5,
+   "dur": 3.6
+  },
+  {
+   "img": "four_liars_last",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Last one. Who made all of these riddles?",
+   "titulo": [
+    "WHO MADE ALL OF THESE",
+    "RIDDLES?"
+   ],
+   "letras": [
+    [
+     0.15,
+     0.2
+    ],
+    [
+     0.41,
+     0.2
+    ],
+    [
+     0.65,
+     0.28
+    ],
+    [
+     0.87,
+     0.28
+    ]
+   ],
+   "timer": 11,
+   "fala2": "You've been listening to him the whole time.",
+   "selo": "36 OF 36"
+  },
+  {
+   "img": "four_liars_last",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.42,
+    0.82,
+    1.9
+   ],
+   "fala": "B. There's ink on his fingers. Hello. That's me.",
+   "cam": 0.85,
+   "letras": [
+    [
+     0.15,
+     0.2
+    ],
+    [
+     0.41,
+     0.2
+    ],
+    [
+     0.65,
+     0.28
+    ],
+    [
+     0.87,
+     0.28
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.42,
+     0.82,
+     0.14,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "THAT'S ME",
+    0.552,
+    0.563,
+    1.7
+   ],
+   "selo": "36 OF 36",
+   "resp": 0.4
+  },
+  {
+   "img": "four_liars_last",
+   "de": [
+    0.42,
+    0.82,
+    1.9
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1
+   ],
+   "fala": "A can't draw. C can't talk. And D is you.",
+   "cam": 1.0,
+   "letras": [
+    [
+     0.15,
+     0.2
+    ],
+    [
+     0.41,
+     0.2
+    ],
+    [
+     0.65,
+     0.28
+    ],
+    [
+     0.87,
+     0.28
+    ]
+   ],
+   "certa": 1,
+   "erradas": [
+    [
+     0,
+     0.12
+    ],
+    [
+     2,
+     0.4
+    ],
+    [
+     3,
+     0.68
+    ]
+   ],
+   "selo": "36 OF 36",
+   "resp": 0.5
+  },
+  {
+   "img": "four_liars_last",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "So, how many points did you get? Write your number in the comments, and the riddle where you got stuck. If you like games like this, subscribe. The next one is waiting right here.",
+   "fim": "HOW FAR DID YOU GET?",
+   "ranks": [
+    [
+     "0-9",
+     "SLEEPY"
+    ],
+    [
+     "10-20",
+     "AWAKE"
+    ],
+    [
+     "21-35",
+     "DETECTIVE"
+    ],
+    [
+     "36/36",
+     "LEGEND"
+    ]
+   ],
+   "dur": 21.5,
+   "selo": "",
+   "trilha": 2
+  }
+ ]
+}
