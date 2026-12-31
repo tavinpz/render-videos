@@ -1,0 +1,422 @@
+{
+ "intro0": {
+  "txt": "You have thirty choices to get home alive.",
+  "dur": 2.325
+ },
+ "q01": {
+  "txt": "You wake up in a strange castle. Four doors. Three of them are the end. Which one is safe?",
+  "dur": 5.83
+ },
+ "r01": {
+  "txt": "B. Look at those lions. They haven't eaten in ten years. They're bones.",
+  "dur": 4.512
+ },
+ "x01": {
+  "txt": "A is on fire. C has spikes, and they're moving. And D killed the plant. You breathe the same air.",
+  "dur": 6.6
+ },
+ "q02": {
+  "txt": "You're at a window, high above the ground. Four ropes. Which one will hold you?",
+  "dur": 4.8
+ },
+ "r02": {
+  "txt": "D. Thick, tied to iron, and even the bird trusts it. Go down slowly.",
+  "dur": 4.614
+ },
+ "x02": {
+  "txt": "A is burning. B is somebody's dinner. And C is made of paper. Pretty, but it's paper.",
+  "dur": 5.646
+ },
+ "q03": {
+  "txt": "Four guards at the gate. You can only walk past one of them. Which one?",
+  "dur": 4.585
+ },
+ "r03": {
+  "txt": "A. He's drooling, and there's a fly on his face. He's asleep on his feet. And remember that purple bandana.",
+  "dur": 7.101
+ },
+ "x03": {
+  "txt": "B has a dog, and the dog is wide awake. C is looking at you right now. And D has a bell. One ring, and everybody's here.",
+  "dur": 8.722
+ },
+ "q04": {
+  "txt": "There's a river in front of you, and four bridges. Which one gets you to the other side?",
+  "dur": 5.257
+ },
+ "r04": {
+  "txt": "C. That cow weighs more than half a ton, and she's having lunch up there. You'll be fine.",
+  "dur": 5.351
+ },
+ "x04": {
+  "txt": "A is already cracked. B is missing the middle, which is the important part. And D is made of ice, and it's a warm day.",
+  "dur": 7.763
+ },
+ "q05": {
+  "txt": "You've been walking for hours. Four springs, and you're very thirsty. Which one is safe?",
+  "dur": 5.458
+ },
+ "r05": {
+  "txt": "B. It's moving, there's a frog in it, and the deer brings her baby here. Drink.",
+  "dur": 4.903
+ },
+ "x05": {
+  "txt": "A is bubbling, and the fish is upside down. C comes out of a barrel. And D is the prettiest one. Nothing grows near it. Think about that.",
+  "dur": 9.18
+ },
+ "q06": {
+  "txt": "It's going to rain. Four caves. Three of them have somebody at home. Which one is empty?",
+  "dur": 5.446
+ },
+ "r06": {
+  "txt": "D. All the footprints go out, none go in. And the spider had time to finish her web.",
+  "dur": 5.416
+ },
+ "x06": {
+  "txt": "A has prints too, but they only go in. B is looking at you, about forty times. And C has a man with a gun, and no bell.",
+  "dur": 8.39
+ },
+ "q07": {
+  "txt": "You're hungry now. Four bushes. Only one of them won't kill you. Which one?",
+  "dur": 4.547
+ },
+ "r07": {
+  "txt": "A. The bear, the birds, everybody eats there, and half of them are already gone.",
+  "dur": 4.975
+ },
+ "x07": {
+  "txt": "B, C and D are still full. In a hungry forest, that's the worst sign there is. Even the fox said no.",
+  "dur": 7.26
+ },
+ "q08": {
+  "txt": "You reach a lake. Four boats. One of them will take you across. Which one?",
+  "dur": 4.63
+ },
+ "r08": {
+  "txt": "C. The ugliest one. But it's dry inside, and no cat ever slept in a wet boat.",
+  "dur": 5.365
+ },
+ "x08": {
+  "txt": "A is closed with chewing gum. B is full of stones. And D is beautiful, and it's made of cardboard.",
+  "dur": 6.924
+ },
+ "q09": {
+  "txt": "A crossroads, and four strangers. Only one of them will show you the right way. Who?",
+  "dur": 5.637
+ },
+ "r09": {
+  "txt": "D. Muddy boots, an old map, and he walks here every day. The sheep looks relaxed, too.",
+  "dur": 5.69
+ },
+ "x09": {
+  "txt": "A is hiding one hand, and he smiles too much. B is wearing your backpack. And C has a shovel, and four people who asked him the same question.",
+  "dur": 9.453
+ },
+ "q10": {
+  "txt": "A swamp. Four paths. Three of them will swallow you. Which one is solid?",
+  "dur": 4.381
+ },
+ "r10": {
+  "txt": "B. Grass, a rabbit, and a small tree. Trees need solid ground, and so do you.",
+  "dur": 5.521
+ },
+ "x10": {
+  "txt": "A has a hat on it. The question is, where's the man? C is still bubbling. And D looks good, but only for the first half.",
+  "dur": 7.827
+ },
+ "q11": {
+  "txt": "You found an old train station. Four trains. Which one will take you home?",
+  "dur": 4.879
+ },
+ "r11": {
+  "txt": "A. Shiny rails, because this one runs every day. And there's a real driver, waving at you.",
+  "dur": 5.993
+ },
+ "x11": {
+  "txt": "B has no driver. That's not modern, that's a ghost train. C has no rails left. And D has been waiting since before you were born.",
+  "dur": 9.547
+ },
+ "q12": {
+  "txt": "You get on the train. Four free seats, and four neighbors. Where do you sit?",
+  "dur": 4.359
+ },
+ "r12": {
+  "txt": "C. She has a cat, she has knitting, and she packed enough sandwiches for two.",
+  "dur": 4.652
+ },
+ "x12": {
+  "txt": "A lost something with claws, and it's still in this wagon. B is wearing handcuffs, and that's his face on the poster. And D should be in bed.",
+  "dur": 8.745
+ },
+ "q13": {
+  "txt": "The train stops, and everybody's gone. Four suitcases are left. One of them helps you. Which one?",
+  "dur": 6.794
+ },
+ "r13": {
+  "txt": "D. A flashlight, and a warm sweater. Exactly what you need for tonight.",
+  "dur": 4.695
+ },
+ "x13": {
+  "txt": "A is hissing. B is ticking. And C used to be cheese, a long time ago.",
+  "dur": 4.848
+ },
+ "q14": {
+  "txt": "It's dark. Four tunnels under the mountain. Only one of them has an exit. Which one?",
+  "dur": 5.387
+ },
+ "r14": {
+  "txt": "B. Look at the candle. The flame is bending. There's wind, and wind comes from outside.",
+  "dur": 5.565
+ },
+ "x14": {
+  "txt": "A has a light, but it's getting bigger. That's a train. C's flame doesn't move, so it's closed. And D goes down into the water.",
+  "dur": 8.768
+ },
+ "q15": {
+  "txt": "You're out, and it's winter up here. A frozen lake, four paths. Which ice will hold?",
+  "dur": 5.277
+ },
+ "r15": {
+  "txt": "A. Sled tracks, and a moose. If it can hold a moose, it can hold you.",
+  "dur": 4.24
+ },
+ "x15": {
+  "txt": "B has a hole, and an empty chair. C has ducks, and ducks don't swim on ice. And D is steaming. That's soup.",
+  "dur": 7.588
+ },
+ "q16": {
+  "txt": "It's snowing, and you see four houses. Knock on the wrong door, and you'll regret it. Which one?",
+  "dur": 5.836
+ },
+ "r16": {
+  "txt": "C. A lantern outside, and one more plate next to it. They always cook for one more.",
+  "dur": 5.459
+ },
+ "x16": {
+  "txt": "A is made of candy, and those tiny shoes belong to somebody. B has wolves at the table. And D has ten locks. He's not expecting friends.",
+  "dur": 10.109
+ },
+ "q17": {
+  "txt": "They give you a room with four beds. Something is wrong with three of them. Where do you sleep?",
+  "dur": 5.648
+ },
+ "r17": {
+  "txt": "B. Clean floor, teddy bear, and you can look right under it. Good night.",
+  "dur": 4.377
+ },
+ "x17": {
+  "txt": "A has a hand under it, and it isn't yours. C has nails in it. And D is taken. Somebody is already in there, and he's awake.",
+  "dur": 8.698
+ },
+ "q18": {
+  "txt": "Good morning. Four plates, and one of the guests doesn't want you to leave. What do you eat?",
+  "dur": 5.227
+ },
+ "r18": {
+  "txt": "D. Bread and cheese. She took the first bite herself, and she's still smiling.",
+  "dur": 4.828
+ },
+ "x18": {
+  "txt": "A put the fly to sleep. B is steaming in a very strange shape. And C has a little green bottle behind the salt. That isn't pepper.",
+  "dur": 9.029
+ },
+ "q19": {
+  "txt": "The old man has four horses. One of them will carry you home. Which one?",
+  "dur": 4.843
+ },
+ "r19": {
+  "txt": "A. It lowered its head, so a child could hug it. That's the one.",
+  "dur": 3.732
+ },
+ "x19": {
+  "txt": "B is kicking the fence, and you'd be next. C needs a rest, not a rider. And D is made of wood. You'll sit there for a while.",
+  "dur": 8.061
+ },
+ "q20": {
+  "txt": "Four signs, no words. Two of these paths meet again in the city. Which two?",
+  "dur": 5.229
+ },
+ "r20": {
+  "txt": "C and D. The same yellow stones, the same wheels. Two roads, one city.",
+  "dur": 5.281
+ },
+ "x20": {
+  "txt": "A goes to the volcano. And B goes to the wolf. He's very happy that you're thinking about it.",
+  "dur": 6.098
+ },
+ "q21": {
+  "txt": "Wolves. Now. Four trees, and three seconds. Which one saves you?",
+  "dur": 4.168
+ },
+ "r21": {
+  "txt": "B. Low branches, a thick trunk, and somebody even built a house up there. Go.",
+  "dur": 5.469
+ },
+ "x21": {
+  "txt": "A will bend right down to the wolves. C is full of bees. And D is full of leopard.",
+  "dur": 5.723
+ },
+ "d21": {
+  "txt": "Who else is up there?",
+  "dur": 1.214
+ },
+ "q22": {
+  "txt": "The wolves are gone. You need a fire, but one of these camps is a trap. Three of them, actually. Which one is good?",
+  "dur": 7.387
+ },
+ "r22": {
+  "txt": "D. Stones around the fire, a radio, and hot cocoa. Those two know what they're doing.",
+  "dur": 5.58
+ },
+ "x22": {
+  "txt": "A has a net under the leaves. B is next to a leaking barrel. And C is one sneeze away from a lot of snow.",
+  "dur": 7.199
+ },
+ "d22": {
+  "txt": "Look up, and look down.",
+  "dur": 1.448
+ },
+ "q23": {
+  "txt": "In the morning you find a road. Four cars. Only one is safe to get in. Which one?",
+  "dur": 5.505
+ },
+ "r23": {
+  "txt": "A. A baby seat, a dog, and one free seat. You get the window.",
+  "dur": 4.14
+ },
+ "x23": {
+  "txt": "B has a cage in the back. C's driver is sleeping, and he's still driving. And D lost a wheel, and I don't trust the driver either.",
+  "dur": 8.657
+ },
+ "d23": {
+  "txt": "Look at who is driving.",
+  "dur": 1.415
+ },
+ "q24": {
+  "txt": "You stop for gas, and you're hungry again. Four snacks. Three are a mistake. Which one do you take?",
+  "dur": 6.449
+ },
+ "r24": {
+  "txt": "C. The apple. Closed box, clean, and it doesn't have a roommate.",
+  "dur": 4.018
+ },
+ "x24": {
+  "txt": "A has fur on it. B is already being eaten, from the other side. And D is sushi, in the sun, at a gas station. No.",
+  "dur": 8.116
+ },
+ "d24": {
+  "txt": "Which one has no guests?",
+  "dur": 1.415
+ },
+ "q25": {
+  "txt": "You need to call home. Four phones, and somebody is listening. Which one is safe?",
+  "dur": 5.161
+ },
+ "r25": {
+  "txt": "B. One cable, straight into the ground, and nobody touched it for months.",
+  "dur": 4.386
+ },
+ "x25": {
+  "txt": "A's cable goes to a black car. C has a little red light. And D has a newspaper with two holes in it. He isn't reading.",
+  "dur": 8.303
+ },
+ "d25": {
+  "txt": "Follow the cable.",
+  "dur": 1.135
+ },
+ "q26": {
+  "txt": "Four policemen want to help you. Three of them aren't policemen. Who do you follow?",
+  "dur": 5.03
+ },
+ "r26": {
+  "txt": "D. She has a radio, a car, and a partner with four legs. That dog has a better badge than the other three.",
+  "dur": 7.437
+ },
+ "x26": {
+  "txt": "A made his badge out of paper. B's gun is full of water. And C has a suntan in the shape of a mask. That's a man who wears one all day.",
+  "dur": 9.935
+ },
+ "d26": {
+  "txt": "Check the dog.",
+  "dur": 1.021
+ },
+ "q27": {
+  "txt": "Almost home. Four streets, late at night. Which one do you take?",
+  "dur": 4.114
+ },
+ "r27": {
+  "txt": "A. Lights on, the bakery's open, and somebody's walking a dog. Take the long way. It's the short one.",
+  "dur": 6.685
+ },
+ "x27": {
+  "txt": "B has a hole where the street should be. C has three men behind the corner, and they aren't lost. And D has a piano, and it isn't staying up there.",
+  "dur": 9.136
+ },
+ "d27": {
+  "txt": "Look up, too.",
+  "dur": 0.993
+ },
+ "q28": {
+  "txt": "You're home. Your door has one lock, and your pocket has four keys. Which one fits?",
+  "dur": 5.307
+ },
+ "r28": {
+  "txt": "C. A star, with one little notch at the bottom. Click.",
+  "dur": 3.542
+ },
+ "x28": {
+  "txt": "A is round. D is a moon. And B is the right star, but it broke last winter. You really should throw that one away.",
+  "dur": 8.065
+ },
+ "d28": {
+  "txt": "Look at the lock first.",
+  "dur": 1.363
+ },
+ "q29": {
+  "txt": "You live alone. You turned everything off before you left. Which room is wrong?",
+  "dur": 4.85
+ },
+ "r29": {
+  "txt": "B. That coffee is still hot. Somebody made it. And it wasn't the cat.",
+  "dur": 4.187
+ },
+ "x29": {
+  "txt": "A is only the cat. C is only the plant. And D is the light in the aquarium. The fish don't like the dark, you know that.",
+  "dur": 8.244
+ },
+ "d29": {
+  "txt": "Something is still warm.",
+  "dur": 1.457
+ },
+ "q30": {
+  "txt": "Final case. Four people in your kitchen. One of them has followed you all the way from the castle. Who?",
+  "dur": 6.76
+ },
+ "r30": {
+  "txt": "D. The purple bandana, the drool. He's the guard from the castle. He walked the whole way behind you, and he was asleep.",
+  "dur": 8.007
+ },
+ "x30": {
+  "txt": "A came for the sink. B has a letter for you. And C heard you were back, and she made a cake. Give him a piece, too. It was a long walk.",
+  "dur": 8.523
+ },
+ "nv_HARD": {
+  "txt": "Still alive? Good. The next ten are harder.",
+  "dur": 2.944
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. You're close to home, and that's when people make mistakes.",
+  "dur": 4.506
+ },
+ "nv_FINAL": {
+  "txt": "Final case. You made it home. But you're not alone.",
+  "dur": 2.809
+ },
+ "fim0": {
+  "txt": "So, did you make it home?",
+  "dur": 1.439
+ },
+ "fim1": {
+  "txt": "Zero to eleven, rookie. Twelve to twenty-one, detective. Twenty-two to twenty-nine, inspector. And thirty out of thirty, you're a legend. Write your score in the comments, and the choice that got you. Subscribe, and come back alive tomorrow. The next one is waiting right here.",
+  "dur": 17.966
+ }
+}

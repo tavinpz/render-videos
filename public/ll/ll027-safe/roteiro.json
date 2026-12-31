@@ -1,0 +1,1511 @@
+{
+ "id": "ll027-safe",
+ "titulo": "Which One Is Safe?",
+ "intro": [
+  {
+   "txt": "You have thirty choices to get home alive.",
+   "tela": "30 CHOICES"
+  }
+ ],
+ "intro_sub": "ONE OF THEM IS SAFE",
+ "resp_extra": 0.3,
+ "corte_meio": true,
+ "casos": [
+  {
+   "n": 1,
+   "nivel": "EASY",
+   "q": "WHICH DOOR IS",
+   "kw": "SAFE?",
+   "resp": "B",
+   "fala_q": "You wake up in a strange castle. Four doors. Three of them are the end. Which one is safe?",
+   "cena": "FOUR CASTLE DOORS. A stone castle room with four big open doors side by side. 1st door: a room full of FIRE and flames. 2nd door: a room with two sleeping LIONS that are only SKELETONS covered in dust and spider webs, a small sunlight at the end. 3rd door: a room with moving metal SPIKES from floor and ceiling. 4th door: a room full of green gas with a dead plant.",
+   "pista": "The lions haven't eaten in years.",
+   "fala_r": "B. Look at those lions. They haven't eaten in ten years. They're bones.",
+   "fala_x": "A is on fire. C has spikes, and they're moving. And D killed the plant. You breathe the same air.",
+   "carimbo": "SAFE",
+   "pos": [
+    [
+     0.1453,
+     0.0871
+    ],
+    [
+     0.3852,
+     0.0871
+    ],
+    [
+     0.6541,
+     0.0871
+    ],
+    [
+     0.923,
+     0.0871
+    ]
+   ],
+   "img": 1,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.134,
+    "D": 0.526
+   },
+   "foco": [
+    0.3852,
+    0.6602
+   ],
+   "zoomf": 1.5,
+   "raio": 170,
+   "zoom": [
+    0.3852,
+    0.6602
+   ]
+  },
+  {
+   "n": 2,
+   "nivel": "EASY",
+   "q": "WHICH ROPE WILL",
+   "kw": "HOLD?",
+   "resp": "D",
+   "fala_q": "You're at a window, high above the ground. Four ropes. Which one will hold you?",
+   "cena": "FOUR ROPES. A high castle tower wall with four ropes hanging side by side from four windows, deep valley below. 1st rope: a rope burning at the top. 2nd rope: a rope being eaten by two rats. 3rd rope: a rope made of colorful party paper. 4th rope: a thick old rope with solid knots, tied to an iron ring, a calm bird sitting on it.",
+   "pista": "Tied to an iron ring.",
+   "fala_r": "D. Thick, tied to iron, and even the bird trusts it. Go down slowly.",
+   "fala_x": "A is burning. B is somebody's dinner. And C is made of paper. Pretty, but it's paper.",
+   "carimbo": "HOLDS",
+   "pos": [
+    [
+     0.2253,
+     0.045
+    ],
+    [
+     0.407,
+     0.045
+    ],
+    [
+     0.6032,
+     0.045
+    ],
+    [
+     0.7776,
+     0.045
+    ]
+   ],
+   "img": 2,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.155,
+    "C": 0.484
+   },
+   "foco": [
+    0.7776,
+    0.315
+   ],
+   "zoomf": 1.5,
+   "raio": 150,
+   "zoom": [
+    0.7776,
+    0.315
+   ]
+  },
+  {
+   "n": 3,
+   "nivel": "EASY",
+   "q": "WHICH GUARD WON'T STOP",
+   "kw": "YOU?",
+   "resp": "A",
+   "fala_q": "Four guards at the gate. You can only walk past one of them. Which one?",
+   "cena": "FOUR CASTLE GUARDS. A castle gate at night with torches. Four guards in armor side by side. 1st: a fat guard with a PINK NOSE, a purple BANDANA under his helmet, his eyes are painted on his closed EYELIDS, drool from his mouth, a fly resting on his face. 2nd: a guard with a big angry dog. 3rd: a guard with a spear looking right at the viewer. 4th: a guard with a bell in his hand.",
+   "pista": "There's a fly on his face.",
+   "fala_r": "A. He's drooling, and there's a fly on his face. He's asleep on his feet. And remember that purple bandana.",
+   "fala_x": "B has a dog, and the dog is wide awake. C is looking at you right now. And D has a bell. One ring, and everybody's here.",
+   "carimbo": "ASLEEP",
+   "pos": [
+    [
+     0.1381,
+     0.2321
+    ],
+    [
+     0.3852,
+     0.1976
+    ],
+    [
+     0.6577,
+     0.1976
+    ],
+    [
+     0.8721,
+     0.1976
+    ]
+   ],
+   "img": 3,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.323,
+    "D": 0.615
+   },
+   "foco": [
+    0.1381,
+    0.4531
+   ],
+   "zoomf": 1.5,
+   "raio": 150,
+   "zoom": [
+    0.1381,
+    0.4531
+   ],
+   "rosto": [
+    0.1381,
+    0.4393
+   ]
+  },
+  {
+   "n": 4,
+   "nivel": "EASY",
+   "q": "WHICH BRIDGE IS",
+   "kw": "SAFE?",
+   "resp": "C",
+   "fala_q": "There's a river in front of you, and four bridges. Which one gets you to the other side?",
+   "cena": "FOUR BRIDGES. A wide wild river with four bridges side by side crossing it. 1st bridge: made of glass with long cracks. 2nd bridge: wooden with many missing boards in the middle. 3rd bridge: an old mossy stone bridge, a heavy COW standing in the middle of it chewing grass. 4th bridge: made of ice, dripping under a hot sun.",
+   "pista": "There's a cow on it.",
+   "fala_r": "C. That cow weighs more than half a ton, and she's having lunch up there. You'll be fine.",
+   "fala_x": "A is already cracked. B is missing the middle, which is the important part. And D is made of ice, and it's a warm day.",
+   "carimbo": "SAFE",
+   "pos": [
+    [
+     0.2689,
+     0.1217
+    ],
+    [
+     0.436,
+     0.1286
+    ],
+    [
+     0.6068,
+     0.1355
+    ],
+    [
+     0.7703,
+     0.17
+    ]
+   ],
+   "img": 4,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.176,
+    "D": 0.668
+   },
+   "foco": [
+    0.6468,
+    0.4255
+   ],
+   "zoomf": 1.5,
+   "raio": 150,
+   "zoom": [
+    0.6468,
+    0.4255
+   ]
+  },
+  {
+   "n": 5,
+   "nivel": "EASY",
+   "q": "WHICH WATER CAN YOU",
+   "kw": "DRINK?",
+   "resp": "B",
+   "fala_q": "You've been walking for hours. Four springs, and you're very thirsty. Which one is safe?",
+   "cena": "FOUR SPRINGS. A dry forest. Four small ponds with water side by side. 1st pond: green bubbling water with a skull sign shaped stone and a dead fish. 2nd pond: clear moving water from a rock, a deer and her baby drinking, small green plants and a frog. 3rd pond: water with a rainbow oil film and a rusty barrel. 4th pond: a beautiful purple glowing water without a single plant around, dry bones of a bird.",
+   "pista": "The deer brings her baby here.",
+   "fala_r": "B. It's moving, there's a frog in it, and the deer brings her baby here. Drink.",
+   "fala_x": "A is bubbling, and the fish is upside down. C comes out of a barrel. And D is the prettiest one. Nothing grows near it. Think about that.",
+   "carimbo": "DRINK",
+   "pos": [
+    [
+     0.109,
+     0.2252
+    ],
+    [
+     0.3198,
+     0.2943
+    ],
+    [
+     0.6759,
+     0.315
+    ],
+    [
+     0.8721,
+     0.4117
+    ]
+   ],
+   "img": 5,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.311,
+    "D": 0.523
+   },
+   "foco": [
+    0.4433,
+    0.4669
+   ],
+   "zoomf": 1.5,
+   "raio": 170,
+   "zoom": [
+    0.4433,
+    0.4669
+   ]
+  },
+  {
+   "n": 6,
+   "nivel": "EASY",
+   "q": "WHICH CAVE IS",
+   "kw": "EMPTY?",
+   "resp": "D",
+   "fala_q": "It's going to rain. Four caves. Three of them have somebody at home. Which one is empty?",
+   "cena": "FOUR CAVES. A rocky mountain with four dark cave openings side by side, dark rain clouds. 1st cave: big bear paw prints going IN only, scratches on the rock. 2nd cave: many small eyes glowing in the dark. 3rd cave: smoke of a pipe, boots and a shotgun leaning outside. 4th cave: paw prints going OUT and away from the cave, dry leaves blown in, a spider web across half of the entrance.",
+   "pista": "All the footprints go out.",
+   "fala_r": "D. All the footprints go out, none go in. And the spider had time to finish her web.",
+   "fala_x": "A has prints too, but they only go in. B is looking at you, about forty times. And C has a man with a gun, and no bell.",
+   "carimbo": "EMPTY",
+   "pos": [
+    [
+     0.1962,
+     0.2252
+    ],
+    [
+     0.3852,
+     0.2252
+    ],
+    [
+     0.6177,
+     0.2114
+    ],
+    [
+     0.843,
+     0.2114
+    ]
+   ],
+   "img": 6,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.318,
+    "C": 0.687
+   },
+   "foco": [
+    0.7849,
+    0.9226
+   ],
+   "zoomf": 1.5,
+   "raio": 160,
+   "zoom": [
+    0.7849,
+    0.9226
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 7,
+   "nivel": "EASY",
+   "q": "WHICH BERRIES CAN YOU",
+   "kw": "EAT?",
+   "resp": "A",
+   "fala_q": "You're hungry now. Four bushes. Only one of them won't kill you. Which one?",
+   "cena": "FOUR BUSHES. A sunny forest. Four bushes with berries side by side. 1st bush: BLUE berries, a bear cub and birds eating from it, half of the berries are gone. 2nd bush: shining RED berries, full, a dead beetle below. 3rd bush: WHITE berries, full, a fox walks around it with a disgusted face. 4th bush: BLACK berries with yellow spikes, full, a skull of a mouse below.",
+   "pista": "Everybody eats there.",
+   "fala_r": "A. The bear, the birds, everybody eats there, and half of them are already gone.",
+   "fala_x": "B, C and D are still full. In a hungry forest, that's the worst sign there is. Even the fox said no.",
+   "carimbo": "EAT",
+   "pos": [
+    [
+     0.109,
+     0.2045
+    ],
+    [
+     0.3852,
+     0.2529
+    ],
+    [
+     0.6177,
+     0.2529
+    ],
+    [
+     0.9012,
+     0.2598
+    ]
+   ],
+   "img": 7,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.02,
+    "D": 0.08
+   },
+   "foco": [
+    0.2035,
+    0.6878
+   ],
+   "zoomf": 1.5,
+   "raio": 190,
+   "zoom": [
+    0.2035,
+    0.6878
+   ]
+  },
+  {
+   "n": 8,
+   "nivel": "EASY",
+   "q": "WHICH BOAT WILL NOT",
+   "kw": "SINK?",
+   "resp": "C",
+   "fala_q": "You reach a lake. Four boats. One of them will take you across. Which one?",
+   "cena": "FOUR BOATS. A calm lake beach. Four small boats side by side. 1st boat: a boat with a hole in the bottom closed with a chewing gum. 2nd boat: a boat full of heavy stones, water at the edge. 3rd boat: an ugly old patched boat with a DRY inside, a cat sleeping in it, two paddles. 4th boat: a beautiful golden boat made of paper cardboard, wet and soft at the bottom.",
+   "pista": "The ugly one is dry inside.",
+   "fala_r": "C. The ugliest one. But it's dry inside, and no cat ever slept in a wet boat.",
+   "fala_x": "A is closed with chewing gum. B is full of stones. And D is beautiful, and it's made of cardboard.",
+   "carimbo": "FLOATS",
+   "pos": [
+    [
+     0.2108,
+     0.2805
+    ],
+    [
+     0.407,
+     0.3357
+    ],
+    [
+     0.6105,
+     0.3081
+    ],
+    [
+     0.814,
+     0.2943
+    ]
+   ],
+   "img": 8,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.296,
+    "D": 0.551
+   },
+   "foco": [
+    0.6105,
+    0.5635
+   ],
+   "zoomf": 1.5,
+   "raio": 150,
+   "zoom": [
+    0.6105,
+    0.5635
+   ]
+  },
+  {
+   "n": 9,
+   "nivel": "EASY",
+   "q": "WHO CAN YOU",
+   "kw": "TRUST?",
+   "resp": "D",
+   "fala_q": "A crossroads, and four strangers. Only one of them will show you the right way. Who?",
+   "cena": "FOUR STRANGERS. A forest crossroads. Four strangers side by side. 1st: a smiling man with crossed FINGERS behind his back visible to the side. 2nd: a woman with your own stolen backpack on her shoulder and a mask in her hand. 3rd: a man with a shovel and four small wooden crosses behind him. 4th: an old shepherd with a sheep, muddy boots and a well used walking map, pointing the way with a stick.",
+   "pista": "Muddy boots, and an old map.",
+   "fala_r": "D. Muddy boots, an old map, and he walks here every day. The sheep looks relaxed, too.",
+   "fala_x": "A is hiding one hand, and he smiles too much. B is wearing your backpack. And C has a shovel, and four people who asked him the same question.",
+   "carimbo": "TRUST HIM",
+   "pos": [
+    [
+     0.1744,
+     0.1493
+    ],
+    [
+     0.3852,
+     0.1976
+    ],
+    [
+     0.6032,
+     0.1493
+    ],
+    [
+     0.8285,
+     0.2183
+    ]
+   ],
+   "img": 9,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.314,
+    "C": 0.539
+   },
+   "foco": [
+    0.8648,
+    0.5774
+   ],
+   "zoomf": 1.5,
+   "raio": 150,
+   "zoom": [
+    0.8648,
+    0.5774
+   ]
+  },
+  {
+   "n": 10,
+   "nivel": "EASY",
+   "q": "WHICH MUD CAN YOU",
+   "kw": "CROSS?",
+   "resp": "B",
+   "fala_q": "A swamp. Four paths. Three of them will swallow you. Which one is solid?",
+   "cena": "SWAMP PATHS. A foggy green swamp with four paths side by side going away from the viewer. 1st path: smooth brown mud with only a HAT lying on it. 2nd path: a path with tall GRASS and small trees growing on it and a rabbit. 3rd path: mud with bubbles and a hand shaped branch sticking out. 4th path: a wooden boardwalk sinking into the mud at half way with a lost boot.",
+   "pista": "There's a tree growing on it.",
+   "fala_r": "B. Grass, a rabbit, and a small tree. Trees need solid ground, and so do you.",
+   "fala_x": "A has a hat on it. The question is, where's the man? C is still bubbling. And D looks good, but only for the first half.",
+   "carimbo": "SOLID",
+   "pos": [
+    [
+     0.1453,
+     0.4255
+    ],
+    [
+     0.3852,
+     0.4255
+    ],
+    [
+     0.6032,
+     0.4531
+    ],
+    [
+     0.8212,
+     0.3426
+    ]
+   ],
+   "img": 10,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.432,
+    "D": 0.64
+   },
+   "foco": [
+    0.3706,
+    0.5774
+   ],
+   "zoomf": 1.5,
+   "raio": 150,
+   "zoom": [
+    0.3706,
+    0.5774
+   ]
+  },
+  {
+   "n": 11,
+   "nivel": "HARD",
+   "q": "WHICH TRAIN SHOULD YOU",
+   "kw": "TAKE?",
+   "resp": "A",
+   "fala_q": "You found an old train station. Four trains. Which one will take you home?",
+   "cena": "FOUR TRAINS. An old station with four trains seen from the front side by side on four tracks. 1st train: an old steam train with a friendly driver with a clean window, a grandma with luggage and a child getting in, the track is shiny. 2nd train: a train with nobody inside, red eyes like lamps, fog. 3rd train: a train whose track is broken right in front of it. 4th train: a train with trees growing out of the windows and rust.",
+   "pista": "The rails are shiny.",
+   "fala_r": "A. Shiny rails, because this one runs every day. And there's a real driver, waving at you.",
+   "fala_x": "B has no driver. That's not modern, that's a ghost train. C has no rails left. And D has been waiting since before you were born.",
+   "carimbo": "ALL ABOARD",
+   "pos": [
+    [
+     0.1744,
+     0.1493
+    ],
+    [
+     0.4142,
+     0.1976
+    ],
+    [
+     0.625,
+     0.1562
+    ],
+    [
+     0.8576,
+     0.1976
+    ]
+   ],
+   "img": 11,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.44,
+    "D": 0.633
+   },
+   "foco": [
+    0.1453,
+    0.8535
+   ],
+   "zoomf": 1.5,
+   "raio": 170,
+   "zoom": [
+    0.1453,
+    0.8535
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 12,
+   "nivel": "HARD",
+   "q": "WHICH SEAT IS",
+   "kw": "SAFE?",
+   "resp": "C",
+   "fala_q": "You get on the train. Four free seats, and four neighbors. Where do you sit?",
+   "cena": "FOUR SEATS. Inside an old train wagon. Four passengers side by side each with a free seat next to them. 1st: a man with a cage, the cage door is open and empty, scratches on his face. 2nd: a man with your WANTED poster like picture showing a face, handcuffs. 3rd: a grandma with a big picnic basket with sandwiches and a knitting bag, a cat. 4th: a man coughing green clouds with red dots on his face.",
+   "pista": "She brought sandwiches.",
+   "fala_r": "C. She has a cat, she has knitting, and she packed enough sandwiches for two.",
+   "fala_x": "A lost something with claws, and it's still in this wagon. B is wearing handcuffs, and that's his face on the poster. And D should be in bed.",
+   "carimbo": "SIT HERE",
+   "pos": [
+    [
+     0.109,
+     0.2114
+    ],
+    [
+     0.3706,
+     0.2045
+    ],
+    [
+     0.6468,
+     0.2321
+    ],
+    [
+     0.8794,
+     0.239
+    ]
+   ],
+   "img": 12,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.408,
+    "D": 0.855
+   },
+   "foco": [
+    0.5741,
+    0.8535
+   ],
+   "zoomf": 1.5,
+   "raio": 140,
+   "zoom": [
+    0.5741,
+    0.8535
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 13,
+   "nivel": "HARD",
+   "q": "WHICH SUITCASE SHOULD YOU",
+   "kw": "OPEN?",
+   "resp": "D",
+   "fala_q": "The train stops, and everybody's gone. Four suitcases are left. One of them helps you. Which one?",
+   "cena": "FOUR SUITCASES. An empty train wagon. Four suitcases side by side on the floor. 1st suitcase: it moves and hisses, a snake tail out of the side. 2nd suitcase: a clock and colored wires visible, ticking lines. 3rd suitcase: slime dripping out, flies above it. 4th suitcase: a simple brown suitcase with a flashlight and a warm sweater sleeve hanging out, stickers of mountains.",
+   "pista": "A flashlight and a sweater.",
+   "fala_r": "D. A flashlight, and a warm sweater. Exactly what you need for tonight.",
+   "fala_x": "A is hissing. B is ticking. And C used to be cheese, a long time ago.",
+   "carimbo": "OPEN",
+   "pos": [
+    [
+     0.1672,
+     0.4117
+    ],
+    [
+     0.3852,
+     0.384
+    ],
+    [
+     0.6177,
+     0.4462
+    ],
+    [
+     0.8212,
+     0.4117
+    ]
+   ],
+   "img": 13,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.193,
+    "C": 0.454
+   },
+   "foco": [
+    0.923,
+    0.6878
+   ],
+   "zoomf": 1.5,
+   "raio": 150,
+   "zoom": [
+    0.923,
+    0.6878
+   ]
+  },
+  {
+   "n": 14,
+   "nivel": "HARD",
+   "q": "WHICH TUNNEL LEADS",
+   "kw": "OUT?",
+   "resp": "B",
+   "fala_q": "It's dark. Four tunnels under the mountain. Only one of them has an exit. Which one?",
+   "cena": "FOUR TUNNELS. Inside a mountain, four round tunnel openings side by side. 1st tunnel: a train light coming closer with rails. 2nd tunnel: a candle standing at the entrance whose FLAME bends strongly to the side by wind, dry leaves blown in. 3rd tunnel: a candle whose flame stands straight, a pile of rocks inside. 4th tunnel: a dead lamp and hanging bats, water to the knee.",
+   "pista": "The flame is bending.",
+   "fala_r": "B. Look at the candle. The flame is bending. There's wind, and wind comes from outside.",
+   "fala_x": "A has a light, but it's getting bigger. That's a train. C's flame doesn't move, so it's closed. And D goes down into the water.",
+   "carimbo": "WAY OUT",
+   "pos": [
+    [
+     0.1308,
+     0.2805
+    ],
+    [
+     0.3852,
+     0.2805
+    ],
+    [
+     0.6395,
+     0.2805
+    ],
+    [
+     0.8794,
+     0.2805
+    ]
+   ],
+   "img": 14,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.431,
+    "D": 0.777
+   },
+   "foco": [
+    0.3198,
+    0.7845
+   ],
+   "zoomf": 1.5,
+   "raio": 130,
+   "zoom": [
+    0.3198,
+    0.7845
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 15,
+   "nivel": "HARD",
+   "q": "WHICH ICE WILL",
+   "kw": "HOLD?",
+   "resp": "A",
+   "fala_q": "You're out, and it's winter up here. A frozen lake, four paths. Which ice will hold?",
+   "cena": "FROZEN PATHS. A snowy mountain lake with four paths over the ice side by side. 1st path: thick clear blue ice with fresh SLED tracks and moose footprints across. 2nd path: ice with a round hole and a fishing chair floating. 3rd path: grey wet ice with ducks swimming in the middle. 4th path: ice with a warm steaming spring and thin cracks.",
+   "pista": "A moose already crossed.",
+   "fala_r": "A. Sled tracks, and a moose. If it can hold a moose, it can hold you.",
+   "fala_x": "B has a hole, and an empty chair. C has ducks, and ducks don't swim on ice. And D is steaming. That's soup.",
+   "carimbo": "HOLDS",
+   "pos": [
+    [
+     0.2398,
+     0.384
+    ],
+    [
+     0.4288,
+     0.3702
+    ],
+    [
+     0.5959,
+     0.3702
+    ],
+    [
+     0.8576,
+     0.4255
+    ]
+   ],
+   "img": 15,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.308,
+    "D": 0.738
+   },
+   "foco": [
+    0.1381,
+    0.7983
+   ],
+   "zoomf": 1.5,
+   "raio": 190,
+   "zoom": [
+    0.1381,
+    0.7983
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 16,
+   "nivel": "HARD",
+   "q": "WHICH HOUSE WILL LET YOU",
+   "kw": "IN?",
+   "resp": "C",
+   "fala_q": "It's snowing, and you see four houses. Knock on the wrong door, and you'll regret it. Which one?",
+   "cena": "FOUR SNOW HOUSES. A snowy village at night with four houses side by side. 1st house: candy walls and a huge oven glowing inside, tiny shoes at the door. 2nd house: a house with wolves sitting at the dinner table seen through the window. 3rd house: a warm window, an old couple drinking tea, an EXTRA plate and a lantern outside at the door. 4th house: a house with ten locks and a scarecrow with a gun.",
+   "pista": "A lantern, and one more plate.",
+   "fala_r": "C. A lantern outside, and one more plate next to it. They always cook for one more.",
+   "fala_x": "A is made of candy, and those tiny shoes belong to somebody. B has wolves at the table. And D has ten locks. He's not expecting friends.",
+   "carimbo": "KNOCK",
+   "pos": [
+    [
+     0.1599,
+     0.045
+    ],
+    [
+     0.3997,
+     0.045
+    ],
+    [
+     0.6468,
+     0.045
+    ],
+    [
+     0.8794,
+     0.045
+    ]
+   ],
+   "img": 16,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.439,
+    "D": 0.666
+   },
+   "foco": [
+    0.6395,
+    0.6188
+   ],
+   "zoomf": 1.5,
+   "raio": 130,
+   "zoom": [
+    0.6395,
+    0.6188
+   ]
+  },
+  {
+   "n": 17,
+   "nivel": "HARD",
+   "q": "WHICH BED IS",
+   "kw": "SAFE?",
+   "resp": "B",
+   "fala_q": "They give you a room with four beds. Something is wrong with three of them. Where do you sleep?",
+   "cena": "FOUR BEDS. A big old bedroom at night with four beds side by side. 1st bed: a hairy monster hand with claws comes out from under the bed. 2nd bed: a normal bed with a teddy bear, slippers on a clean floor, you can see that it's empty under it. 3rd bed: a bed with nails sticking up through the mattress. 4th bed: a bed whose blanket has the shape of somebody already lying in it, two yellow eyes.",
+   "pista": "You can see under it.",
+   "fala_r": "B. Clean floor, teddy bear, and you can look right under it. Good night.",
+   "fala_x": "A has a hand under it, and it isn't yours. C has nails in it. And D is taken. Somebody is already in there, and he's awake.",
+   "carimbo": "SLEEP WELL",
+   "pos": [
+    [
+     0.1672,
+     0.3288
+    ],
+    [
+     0.3997,
+     0.3288
+    ],
+    [
+     0.625,
+     0.3288
+    ],
+    [
+     0.8648,
+     0.3288
+    ]
+   ],
+   "img": 17,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.34,
+    "D": 0.527
+   },
+   "foco": [
+    0.3852,
+    0.9226
+   ],
+   "zoomf": 1.5,
+   "raio": 160,
+   "zoom": [
+    0.3852,
+    0.9226
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 18,
+   "nivel": "HARD",
+   "q": "WHICH BREAKFAST IS",
+   "kw": "SAFE?",
+   "resp": "D",
+   "fala_q": "Good morning. Four plates, and one of the guests doesn't want you to leave. What do you eat?",
+   "cena": "FOUR BREAKFASTS. A wooden breakfast table with four plates side by side. 1st plate: pancakes with a purple sauce and a sleeping fly next to it. 2nd plate: porridge with a tiny skull shaped steam. 3rd plate: eggs with an open small green bottle hidden behind the salt. 4th plate: simple bread and cheese with one bite missing, an old lady beside it eating the same bread and smiling.",
+   "pista": "She's eating the same bread.",
+   "fala_r": "D. Bread and cheese. She took the first bite herself, and she's still smiling.",
+   "fala_x": "A put the fly to sleep. B is steaming in a very strange shape. And C has a little green bottle behind the salt. That isn't pepper.",
+   "carimbo": "EAT",
+   "pos": [
+    [
+     0.1381,
+     0.5152
+    ],
+    [
+     0.3852,
+     0.1769
+    ],
+    [
+     0.6177,
+     0.4807
+    ],
+    [
+     0.8648,
+     0.045
+    ]
+   ],
+   "img": 18,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.175,
+    "C": 0.505
+   },
+   "foco": [
+    0.7885,
+    0.5497
+   ],
+   "zoomf": 1.5,
+   "raio": 130,
+   "zoom": [
+    0.7885,
+    0.5497
+   ]
+  },
+  {
+   "n": 19,
+   "nivel": "HARD",
+   "q": "WHICH HORSE WILL TAKE YOU",
+   "kw": "HOME?",
+   "resp": "A",
+   "fala_q": "The old man has four horses. One of them will carry you home. Which one?",
+   "cena": "FOUR HORSES. A farm with snow melting. Four horses side by side. 1st: a calm brown horse with a used saddle, bending its head to a child who hugs it. 2nd: a black horse with red eyes kicking a fence to pieces. 3rd: a white horse with a broken leg in a cast. 4th: a wooden rocking horse on wheels.",
+   "pista": "The child is hugging it.",
+   "fala_r": "A. It lowered its head, so a child could hug it. That's the one.",
+   "fala_x": "B is kicking the fence, and you'd be next. C needs a rest, not a rider. And D is made of wood. You'll sit there for a while.",
+   "carimbo": "GOOD BOY",
+   "pos": [
+    [
+     0.1672,
+     0.3219
+    ],
+    [
+     0.3561,
+     0.1907
+    ],
+    [
+     0.6032,
+     0.1976
+    ],
+    [
+     0.8067,
+     0.3495
+    ]
+   ],
+   "img": 19,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.337,
+    "D": 0.603
+   },
+   "foco": [
+    0.2544,
+    0.6326
+   ],
+   "zoomf": 1.5,
+   "raio": 160,
+   "zoom": [
+    0.2544,
+    0.6326
+   ]
+  },
+  {
+   "n": 20,
+   "nivel": "HARD",
+   "q": "WHICH TWO PATHS LEAD TO THE",
+   "kw": "CITY?",
+   "resp": "C",
+   "fala_q": "Four signs, no words. Two of these paths meet again in the city. Which two?",
+   "cena": "FOUR PATHS. A wide green landscape with four paths side by side, each starts with a small wooden gate, a city with towers far away. 1st path: goes to a volcano with smoke. 2nd path: goes into a dark forest with a wolf. 3rd path: a path paved with YELLOW stones, bread crumbs of a delivery cart, small car tracks. 4th path: a path paved with the same YELLOW stones and car tracks.",
+   "pista": "The same yellow stones.",
+   "fala_r": "C and D. The same yellow stones, the same wheels. Two roads, one city.",
+   "fala_x": "A goes to the volcano. And B goes to the wolf. He's very happy that you're thinking about it.",
+   "carimbo": "BOTH",
+   "pos": [
+    [
+     0.1308,
+     0.7223
+    ],
+    [
+     0.3779,
+     0.7223
+    ],
+    [
+     0.6395,
+     0.7223
+    ],
+    [
+     0.8648,
+     0.7223
+    ]
+   ],
+   "img": 20,
+   "resp2": "D",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.28
+   },
+   "foco": [
+    0.6759,
+    0.6326
+   ],
+   "zoomf": 1.5,
+   "raio": 170,
+   "zoom": [
+    0.77035,
+    0.5
+   ],
+   "foco2": [
+    0.8648,
+    0.6326
+   ]
+  },
+  {
+   "n": 21,
+   "nivel": "GENIUS",
+   "q": "WHICH TREE CAN YOU",
+   "kw": "CLIMB?",
+   "resp": "B",
+   "fala_q": "Wolves. Now. Four trees, and three seconds. Which one saves you?",
+   "cena": "FOUR TREES. A meadow with three cartoon wolves running from the far left. Four trees side by side. 1st tree: a thin young tree bending. 2nd tree: a strong oak tree with thick low branches and a tree house. 3rd tree: a tree with a big beehive with many bees. 4th tree: a tree with a leopard lying on the branch.",
+   "pista": "Low branches, strong trunk.",
+   "fala_r": "B. Low branches, a thick trunk, and somebody even built a house up there. Go.",
+   "fala_x": "A will bend right down to the wolves. C is full of bees. And D is full of leopard.",
+   "carimbo": "CLIMB",
+   "pos": [
+    [
+     0.1599,
+     0.1976
+    ],
+    [
+     0.407,
+     0.1286
+    ],
+    [
+     0.6686,
+     0.1424
+    ],
+    [
+     0.9084,
+     0.0941
+    ]
+   ],
+   "img": 21,
+   "dica": "Who else is up there?",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.453,
+    "D": 0.734
+   },
+   "foco": [
+    0.407,
+    0.4945
+   ],
+   "zoomf": 1.5,
+   "raio": 170,
+   "zoom": [
+    0.407,
+    0.4945
+   ]
+  },
+  {
+   "n": 22,
+   "nivel": "GENIUS",
+   "q": "WHICH FIRE KEEPS YOU",
+   "kw": "WARM?",
+   "resp": "D",
+   "fala_q": "The wolves are gone. You need a fire, but one of these camps is a trap. Three of them, actually. Which one is good?",
+   "cena": "FOUR CAMPFIRES. A forest at night with four campfires side by side. 1st fire: a net hidden under leaves around the fire with ropes to a tree. 2nd fire: a fire next to a fuel barrel that leaks. 3rd fire: a fire under a snow covered branch full of heavy snow about to fall. 4th fire: a fire in a ring of STONES, two ranger women with uniforms and a radio, cocoa cups.",
+   "pista": "There are stones around it.",
+   "fala_r": "D. Stones around the fire, a radio, and hot cocoa. Those two know what they're doing.",
+   "fala_x": "A has a net under the leaves. B is next to a leaking barrel. And C is one sneeze away from a lot of snow.",
+   "carimbo": "WARM",
+   "pos": [
+    [
+     0.1926,
+     0.4876
+    ],
+    [
+     0.436,
+     0.4738
+    ],
+    [
+     0.6177,
+     0.4669
+    ],
+    [
+     0.8358,
+     0.5635
+    ]
+   ],
+   "img": 22,
+   "dica": "Look up, and look down.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.276,
+    "C": 0.609
+   },
+   "foco": [
+    0.8358,
+    0.8535
+   ],
+   "zoomf": 1.5,
+   "raio": 190,
+   "zoom": [
+    0.8358,
+    0.8535
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 23,
+   "nivel": "GENIUS",
+   "q": "WHICH CAR WILL",
+   "kw": "STOP?",
+   "resp": "A",
+   "fala_q": "In the morning you find a road. Four cars. Only one is safe to get in. Which one?",
+   "cena": "FOUR CARS. A country road with four cars side by side seen from the front with the drivers visible. 1st car: a small red car with a family, a baby seat, a dog looking out, one free seat, the mother opens the door. 2nd car: a van with black windows and a cage inside. 3rd car: a car with a driver asleep on the wheel. 4th car: a car without a front wheel, smoke from the engine, a clown driver.",
+   "pista": "One free seat, and a dog.",
+   "fala_r": "A. A baby seat, a dog, and one free seat. You get the window.",
+   "fala_x": "B has a cage in the back. C's driver is sleeping, and he's still driving. And D lost a wheel, and I don't trust the driver either.",
+   "carimbo": "GET IN",
+   "pos": [
+    [
+     0.1817,
+     0.3771
+    ],
+    [
+     0.407,
+     0.3081
+    ],
+    [
+     0.6323,
+     0.384
+    ],
+    [
+     0.8358,
+     0.3909
+    ]
+   ],
+   "img": 23,
+   "dica": "Look at who is driving.",
+   "riscos": {
+    "B": 0.02,
+    "C": 0.19,
+    "D": 0.59
+   },
+   "foco": [
+    0.2616,
+    0.5497
+   ],
+   "zoomf": 1.5,
+   "raio": 150,
+   "zoom": [
+    0.2616,
+    0.5497
+   ]
+  },
+  {
+   "n": 24,
+   "nivel": "GENIUS",
+   "q": "WHICH GAS STATION SNACK IS",
+   "kw": "SAFE?",
+   "resp": "C",
+   "fala_q": "You stop for gas, and you're hungry again. Four snacks. Three are a mistake. Which one do you take?",
+   "cena": "GAS STATION SNACKS. A gas station shop counter with four snacks side by side. 1st: a sandwich with green fur mold and a price tag from long ago. 2nd: a hot dog with a rat eating the other end. 3rd: an apple in a closed clean box. 4th: a sushi plate lying in the hot sun with flies.",
+   "pista": "The closed one.",
+   "fala_r": "C. The apple. Closed box, clean, and it doesn't have a roommate.",
+   "fala_x": "A has fur on it. B is already being eaten, from the other side. And D is sushi, in the sun, at a gas station. No.",
+   "carimbo": "TAKE IT",
+   "pos": [
+    [
+     0.1817,
+     0.5428
+    ],
+    [
+     0.3852,
+     0.5566
+    ],
+    [
+     0.6323,
+     0.4669
+    ],
+    [
+     0.8648,
+     0.5083
+    ]
+   ],
+   "img": 24,
+   "dica": "Which one has no guests?",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.14,
+    "D": 0.592
+   },
+   "foco": [
+    0.6323,
+    0.6602
+   ],
+   "zoomf": 1.5,
+   "raio": 150,
+   "zoom": [
+    0.6323,
+    0.6602
+   ]
+  },
+  {
+   "n": 25,
+   "nivel": "GENIUS",
+   "q": "WHICH PHONE IS NOT",
+   "kw": "TAPPED?",
+   "resp": "B",
+   "fala_q": "You need to call home. Four phones, and somebody is listening. Which one is safe?",
+   "cena": "FOUR PHONES. A street with four old phone booths side by side. 1st booth: a cable goes from the phone to a man in a black car with headphones. 2nd booth: an old dusty phone with a normal cable going into the ground, a spider web, a small bird's nest on top. 3rd booth: a small microphone with a red light under the phone. 4th booth: a man in a coat reading a newspaper with eye holes right next to it.",
+   "pista": "One cable, and it goes into the ground.",
+   "fala_r": "B. One cable, straight into the ground, and nobody touched it for months.",
+   "fala_x": "A's cable goes to a black car. C has a little red light. And D has a newspaper with two holes in it. He isn't reading.",
+   "carimbo": "CALL HOME",
+   "pos": [
+    [
+     0.2762,
+     0.101
+    ],
+    [
+     0.4651,
+     0.101
+    ],
+    [
+     0.6686,
+     0.101
+    ],
+    [
+     0.843,
+     0.101
+    ]
+   ],
+   "img": 25,
+   "dica": "Follow the cable.",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.253,
+    "D": 0.507
+   },
+   "foco": [
+    0.5015,
+    0.6326
+   ],
+   "zoomf": 1.5,
+   "raio": 190,
+   "zoom": [
+    0.5015,
+    0.6326
+   ]
+  },
+  {
+   "n": 26,
+   "nivel": "GENIUS",
+   "q": "WHICH POLICEMAN IS",
+   "kw": "REAL?",
+   "resp": "D",
+   "fala_q": "Four policemen want to help you. Three of them aren't policemen. Who do you follow?",
+   "cena": "FOUR POLICEMEN. A city street. Four policemen side by side. 1st: a policeman with a paper badge and slippers. 2nd: a policeman with a toy water gun and a price tag on the hat. 3rd: a policeman with a black burglar mask shape tan around his eyes and a bag with jewelry. 4th: a calm policewoman with a radio, a police DOG sitting next to her, a police car with a coffee on the roof behind.",
+   "pista": "The dog works with her.",
+   "fala_r": "D. She has a radio, a car, and a partner with four legs. That dog has a better badge than the other three.",
+   "fala_x": "A made his badge out of paper. B's gun is full of water. And C has a suntan in the shape of a mask. That's a man who wears one all day.",
+   "carimbo": "FOLLOW HER",
+   "pos": [
+    [
+     0.1562,
+     0.0664
+    ],
+    [
+     0.3924,
+     0.0526
+    ],
+    [
+     0.6323,
+     0.0664
+    ],
+    [
+     0.8285,
+     0.101
+    ]
+   ],
+   "img": 26,
+   "dica": "Check the dog.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.22,
+    "C": 0.442
+   },
+   "foco": [
+    0.8939,
+    0.6188
+   ],
+   "zoomf": 1.5,
+   "raio": 150,
+   "zoom": [
+    0.8939,
+    0.6188
+   ],
+   "cdx": -190,
+   "cdy": 170
+  },
+  {
+   "n": 27,
+   "nivel": "GENIUS",
+   "q": "WHICH STREET IS",
+   "kw": "SAFE?",
+   "resp": "A",
+   "fala_q": "Almost home. Four streets, late at night. Which one do you take?",
+   "cena": "FOUR STREETS. A city at night with four streets side by side going away. 1st street: street lamps on, an open bakery with a baker, a woman walking a dog. 2nd street: an open manhole without a cover and a broken lamp. 3rd street: four men with masks hiding behind a corner with their shadows on the wall. 4th street: a piano hanging on a thin rope above the street.",
+   "pista": "The lights are on.",
+   "fala_r": "A. Lights on, the bakery's open, and somebody's walking a dog. Take the long way. It's the short one.",
+   "fala_x": "B has a hole where the street should be. C has three men behind the corner, and they aren't lost. And D has a piano, and it isn't staying up there.",
+   "carimbo": "WALK",
+   "pos": [
+    [
+     0.1817,
+     0.2667
+    ],
+    [
+     0.3779,
+     0.4255
+    ],
+    [
+     0.6177,
+     0.3771
+    ],
+    [
+     0.8939,
+     0.384
+    ]
+   ],
+   "img": 27,
+   "dica": "Look up, too.",
+   "riscos": {
+    "B": 0.02,
+    "C": 0.269,
+    "D": 0.684
+   },
+   "foco": [
+    0.1453,
+    0.5221
+   ],
+   "zoomf": 1.5,
+   "raio": 180,
+   "zoom": [
+    0.1453,
+    0.5221
+   ]
+  },
+  {
+   "n": 28,
+   "nivel": "GENIUS",
+   "q": "WHICH KEY OPENS YOUR",
+   "kw": "DOOR?",
+   "resp": "C",
+   "fala_q": "You're home. Your door has one lock, and your pocket has four keys. Which one fits?",
+   "cena": "FOUR KEYS. On the far left a wooden house door with a big lock that has a STAR shaped keyhole with a missing tooth at the bottom. Four big keys hang side by side. 1st key: a key with a round end. 2nd key: a key with a star shaped end that is BROKEN in the middle. 3rd key: a key with a STAR shaped end with one notch at the bottom. 4th key: a key with a moon shaped end.",
+   "pista": "A star with a notch.",
+   "fala_r": "C. A star, with one little notch at the bottom. Click.",
+   "fala_x": "A is round. D is a moon. And B is the right star, but it broke last winter. You really should throw that one away.",
+   "carimbo": "CLICK",
+   "pos": [
+    [
+     0.3924,
+     0.0871
+    ],
+    [
+     0.5523,
+     0.0871
+    ],
+    [
+     0.7158,
+     0.0871
+    ],
+    [
+     0.8794,
+     0.0871
+    ]
+   ],
+   "img": 28,
+   "dica": "Look at the lock first.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.244,
+    "D": 0.095
+   },
+   "foco": [
+    0.7158,
+    0.8535
+   ],
+   "zoomf": 1.5,
+   "raio": 130,
+   "zoom": [
+    0.7158,
+    0.8535
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 29,
+   "nivel": "GENIUS",
+   "q": "WHICH LIGHT WAS NOT",
+   "kw": "YOU?",
+   "resp": "B",
+   "fala_q": "You live alone. You turned everything off before you left. Which room is wrong?",
+   "cena": "FOUR WINDOWS. The front of a house at night with four windows side by side. 1st window: dark, with a cat sitting inside. 2nd window: the curtain is closed, warm light, a STEAMING cup on the window sill, a shadow of a sitting man with a round belly. 3rd window: dark, with a plant. 4th window: blue light from a night lamp of an aquarium with fish.",
+   "pista": "That coffee is still hot.",
+   "fala_r": "B. That coffee is still hot. Somebody made it. And it wasn't the cat.",
+   "fala_x": "A is only the cat. C is only the plant. And D is the light in the aquarium. The fish don't like the dark, you know that.",
+   "carimbo": "NOT YOU",
+   "pos": [
+    [
+     0.149,
+     0.2045
+    ],
+    [
+     0.3852,
+     0.2045
+    ],
+    [
+     0.6177,
+     0.2045
+    ],
+    [
+     0.8503,
+     0.2045
+    ]
+   ],
+   "img": 29,
+   "dica": "Something is still warm.",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.148,
+    "D": 0.357
+   },
+   "foco": [
+    0.436,
+    0.6878
+   ],
+   "zoomf": 1.5,
+   "raio": 130,
+   "zoom": [
+    0.436,
+    0.6878
+   ]
+  },
+  {
+   "n": 30,
+   "nivel": "FINAL",
+   "q": "WHO FOLLOWED YOU",
+   "kw": "HOME?",
+   "resp": "D",
+   "fala_q": "Final case. Four people in your kitchen. One of them has followed you all the way from the castle. Who?",
+   "cena": "KITCHEN VISITORS. A cozy home kitchen in the morning. Four people side by side. 1st: a plumber with a wrench. 2nd: a mail woman with a letter. 3rd: a neighbor with a cake. 4th: a fat friendly man in a delivery cap and jacket, a PINK NOSE, a purple BANDANA under the cap, castle armor boots, EYES painted on his closed eyelids, drool, holding a hot steaming cup.",
+   "pista": "The purple bandana from case 3.",
+   "fala_r": "D. The purple bandana, the drool. He's the guard from the castle. He walked the whole way behind you, and he was asleep.",
+   "fala_x": "A came for the sink. B has a letter for you. And C heard you were back, and she made a cake. Give him a piece, too. It was a long walk.",
+   "carimbo": "THE GUARD",
+   "pos": [
+    [
+     0.1672,
+     0.045
+    ],
+    [
+     0.3924,
+     0.0733
+    ],
+    [
+     0.6177,
+     0.1286
+    ],
+    [
+     0.8648,
+     0.0595
+    ]
+   ],
+   "img": 30,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.146,
+    "C": 0.353
+   },
+   "callback": 3,
+   "foco": [
+    0.8648,
+    0.2045
+   ],
+   "zoomf": 1.5,
+   "raio": 150,
+   "zoom": [
+    0.8648,
+    0.2045
+   ],
+   "rosto": [
+    0.8648,
+    0.2321
+   ]
+  }
+ ],
+ "intro_cenas": [
+  1,
+  4,
+  10,
+  17,
+  21,
+  28
+ ],
+ "trilha": {
+  "EASY": 2,
+  "HARD": 615,
+  "GENIUS": 188,
+  "FINAL": 188
+ },
+ "ranks": [
+  [
+   "0 - 11",
+   "ROOKIE"
+  ],
+  [
+   "12 - 21",
+   "DETECTIVE"
+  ],
+  [
+   "22 - 29",
+   "INSPECTOR"
+  ],
+  [
+   "30/30",
+   "LEGEND"
+  ]
+ ],
+ "fim": [
+  {
+   "txt": "So, did you make it home?",
+   "tela": "DID YOU MAKE IT HOME?"
+  },
+  {
+   "txt": "Zero to eleven, rookie. Twelve to twenty-one, detective. Twenty-two to twenty-nine, inspector. And thirty out of thirty, you're a legend. Write your score in the comments, and the choice that got you. Subscribe, and come back alive tomorrow. The next one is waiting right here."
+  }
+ ],
+ "niveis": {
+  "HARD": "Still alive? Good. The next ten are harder.",
+  "GENIUS": "Genius level. You're close to home, and that's when people make mistakes.",
+  "FINAL": "Final case. You made it home. But you're not alone."
+ }
+}

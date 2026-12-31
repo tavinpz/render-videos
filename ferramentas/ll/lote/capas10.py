@@ -3,7 +3,8 @@ B='/home/claude/render-videos/'
 C={
 "ll024-grandma":[(1,.02,.08,.96,"WHICH GRANDMA IS","DANGEROUS?","Which Grandma Is Dangerous?"),(19,.0,.1,1.0,"WHO WILL BE","LUNCH?","30 People in Danger. Only One Doesn't Know It"),(27,.02,.05,.96,"WHERE IS THE","KILLER?","You're Not Alone in This House. Which Door?")],
 "ll025-wife":[(1,.0,.06,.98,"WHICH ONE IS HIS","WIFE?","His Wife Came Back. Which One Is Real?"),(6,.03,.2,.95,"WHO IS HER","TWIN?","Separated at Birth. Can You Find Her Twin?"),(3,.0,.1,1.0,"WHO IS THE REAL","PRINCE?","Three of Them Are Lying About Who They Are")],
-"ll026-mermaid":[(1,.02,.04,.96,"ONLY ONE IS","REAL","Only One Mermaid Is Real"),(21,.03,.2,.95,"WHO IS THE","VAMPIRE?","One Guest at This Party Is a Real Vampire"),(6,.03,.2,.95,"WHICH ONE IS A","DRAGON?","One of These Eggs Is About to Hatch a Dragon")]}
+"ll026-mermaid":[(1,.02,.04,.96,"ONLY ONE IS","REAL","Only One Mermaid Is Real"),(21,.03,.2,.95,"WHO IS THE","VAMPIRE?","One Guest at This Party Is a Real Vampire"),(6,.03,.2,.95,"WHICH ONE IS A","DRAGON?","One of These Eggs Is About to Hatch a Dragon")],
+"ll027-safe":[(1,.0,.06,1.0,"WHICH ONE IS","SAFE?","Which One Is Safe?"),(5,.0,.1,1.0,"WHICH ONE CAN YOU","DRINK?","30 Choices to Get Home Alive"),(6,.0,.1,1.0,"WHICH CAVE IS","EMPTY?","Three of These Caves Have Someone Inside")]}
 S=sys.argv[1:] or list(C)
 for i in S:
     J=json.load(open(f'{B}ferramentas/ll/lote/ajuste_{i}.json')); o=[]
