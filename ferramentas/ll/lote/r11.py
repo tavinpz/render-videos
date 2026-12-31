@@ -90,7 +90,7 @@ LL025=[
 "A is a bed sheet with sneakers. B is hanging on a fishing line. And C is a thumb. Very scary, but it's a thumb.","REAL","Look at what they touch."),
 ("A","WHO IS THE REAL","DETECTIVE?","Four detectives at the crime scene. One of them is good. Who?",
 "FOUR DETECTIVES. A messy living room with a broken vase. Four detectives in long coats side by side. 1st: a small woman holding a single HAIR with tweezers, notebook full of drawings, covers over her shoes. 2nd: a man standing right on the footprints with muddy boots. 3rd: a man looking through the wrong end of a magnifying glass, pipe upside down with bubbles. 4th: a man handcuffed to himself.",
-"She's wearing covers on her shoes.","A. She found one hair, and she covered her shoes. The case is almost closed.",
+"One hair, and covers on her shoes.","A. She found one hair, and she covered her shoes. The case is almost closed.",
 "B is standing on the evidence. C is blowing bubbles. And D arrested himself. At least somebody got arrested.","THE BEST","Look at their feet."),
 ("C","WHO IS THE REAL","HEIR?","The will says, everything goes to the one who loved my parrot. Who is it?",
 "PARROT WILL. A lawyer's office. On the far left a colorful parrot on a stand looking happily to the third person. Four people side by side. 1st: a man in black with an onion in his hand, crying. 2nd: a woman with a cat in her bag. 3rd: a shy cleaning lady with SEEDS in her pocket, small peck marks on her fingers and one GREEN FEATHER in her hair. 4th: a man with ear plugs in his ears.",

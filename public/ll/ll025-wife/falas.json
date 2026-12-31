@@ -1,0 +1,422 @@
+{
+ "intro0": {
+  "txt": "Four women. The same dress. Only one is his wife.",
+  "dur": 3.519
+ },
+ "q01": {
+  "txt": "His wife was lost at sea for five years. Today, four women say they're her. Which one is real?",
+  "dur": 6.586
+ },
+ "r01": {
+  "txt": "B. The same little heart as in the wedding photo, and five years of sea in her hair. Welcome home.",
+  "dur": 6.26
+ },
+ "x01": {
+  "txt": "A drew hers with a lipstick, and it's already smudged. C has a star. And D bought that dress this morning. The price tag is still on it.",
+  "dur": 9.055
+ },
+ "q02": {
+  "txt": "Four people say this dog is theirs. The dog knows better. Who's telling the truth?",
+  "dur": 5.507
+ },
+ "r02": {
+  "txt": "D. Blue leash, blue collar, and those shoes have been chewed for years. That's love.",
+  "dur": 5.27
+ },
+ "x02": {
+  "txt": "A lives with a cat, and the cat isn't happy. B is allergic. And C's white suit never met a dog in its life.",
+  "dur": 7.339
+ },
+ "q03": {
+  "txt": "The kingdom lost its prince twenty years ago. Four men came to the castle. Who is the real one?",
+  "dur": 6.332
+ },
+ "r03": {
+  "txt": "A. One white eyebrow, one black. You can lose a crown, but you can't lose that. And remember the man with the purple feather.",
+  "dur": 8.009
+ },
+ "x03": {
+  "txt": "B made his crown out of paper. C has a very nice sword, and the wrong face. And D painted both of them. One too many.",
+  "dur": 8.406
+ },
+ "q04": {
+  "txt": "Four people say they cooked this dinner. Only one of them did. Who?",
+  "dur": 4.208
+ },
+ "r04": {
+  "txt": "C. Flour, tomato, and one burnt finger. Nobody gets that dirty from watching.",
+  "dur": 5.434
+ },
+ "x04": {
+  "txt": "A put on a clean apron two minutes ago. B has the delivery bag behind her back. And D is only the reason there's nothing left.",
+  "dur": 8.893
+ },
+ "q05": {
+  "txt": "One red sports car, and four people with a big smile. Whose car is it?",
+  "dur": 4.517
+ },
+ "r05": {
+  "txt": "B. The same cat on the keys, and the same cat on the car. She drives it to kindergarten. Very fast.",
+  "dur": 7.115
+ },
+ "x05": {
+  "txt": "A came by bus. C didn't bring a key, he brought a hook. And D only needs the car for the picture.",
+  "dur": 6.615
+ },
+ "q06": {
+  "txt": "Two sisters were separated as babies. One of these four is her twin. Which one?",
+  "dur": 5.519
+ },
+ "r06": {
+  "txt": "D. Forget the hair. One green eye, one brown eye, and the same little gap in the teeth.",
+  "dur": 5.819
+ },
+ "x06": {
+  "txt": "A has the hair, but two green eyes. B has two blue ones. And C has two brown ones. Hair is easy. Eyes aren't.",
+  "dur": 8.119
+ },
+ "q07": {
+  "txt": "Four people say they wrote this book. Three of them never even opened it. Who's the author?",
+  "dur": 5.481
+ },
+ "r07": {
+  "txt": "A. Ink on the fingers, a pencil in the hair, and she hasn't slept since chapter four.",
+  "dur": 5.297
+ },
+ "x07": {
+  "txt": "B is holding it like that because it's his first book. C is eating from it. And D's copy is still wrapped in plastic.",
+  "dur": 7.841
+ },
+ "q08": {
+  "txt": "It's the week after Christmas. Four Santas are having breakfast. One of them is real. Who?",
+  "dur": 5.677
+ },
+ "r08": {
+  "txt": "C. Real snow, real soot, and his ride is looking through the window.",
+  "dur": 4.684
+ },
+ "x08": {
+  "txt": "A has an elastic band on the beard. B is losing his belly. And D has to be back at the mall at nine.",
+  "dur": 7.192
+ },
+ "q09": {
+  "txt": "Four pilots at the airport. One of them can fly the plane. Who?",
+  "dur": 4.34
+ },
+ "r09": {
+  "txt": "B. That tan line comes from sunglasses, above the clouds, for twenty years.",
+  "dur": 5.34
+ },
+ "x09": {
+  "txt": "A has a plane, but it fits in his hand. C is already wearing the parachute, which isn't a good sign. And D has a ticket. Pilots don't need one.",
+  "dur": 9.674
+ },
+ "q10": {
+  "txt": "A rich grandpa is looking for his grandson. Four boys came to dinner. Which one is real?",
+  "dur": 6.17
+ },
+ "r10": {
+  "txt": "D. Look at his ears, and now look at grandpa. You can't buy those in a store.",
+  "dur": 4.961
+ },
+ "x10": {
+  "txt": "A tried, and there's a string holding them. B has very normal ears. And C won't take the hat off. We all know why.",
+  "dur": 7.885
+ },
+ "q11": {
+  "txt": "The camera missed the finish line. Four runners say they were first. Who really won?",
+  "dur": 4.877
+ },
+ "r11": {
+  "txt": "A. The ribbon is still on her shirt. Only one person gets to break it.",
+  "dur": 4.361
+ },
+ "x11": {
+  "txt": "B is wet, but it's water from a bottle. C came on a scooter. And D stopped for coffee.",
+  "dur": 5.869
+ },
+ "q12": {
+  "txt": "Four paintings of the same lady. Three are copies. Which one is four hundred years old?",
+  "dur": 5.784
+ },
+ "r12": {
+  "txt": "C. Four hundred years old, and you can see it. The paint has cracks, and even the spider is antique.",
+  "dur": 6.351
+ },
+ "x12": {
+  "txt": "A has a watch on her wrist. B is still wet. And D is listening to music. Not four hundred years ago.",
+  "dur": 7.261
+ },
+ "q13": {
+  "txt": "At the school reunion, one of these four was really in the class. Who?",
+  "dur": 4.386
+ },
+ "r13": {
+  "txt": "B. Same scar on the chin. And he brought the frog. Some people never change.",
+  "dur": 5.136
+ },
+ "x13": {
+  "txt": "A only came for the food. C is selling vacuum cleaners. And D was looking for a different party.",
+  "dur": 6.698
+ },
+ "q14": {
+  "txt": "The parents come home. Four babysitters say the evening was fine. Who was really there?",
+  "dur": 5.538
+ },
+ "r14": {
+  "txt": "D. Two little green hands on her shirt, and a train in her hair. She survived.",
+  "dur": 4.779
+ },
+ "x14": {
+  "txt": "A's hair is perfect, so she never met this child. B was at the movies. And C slept through the whole thing.",
+  "dur": 7.144
+ },
+ "q15": {
+  "txt": "A man lost his shadow. Four shadows want the job. Which one is his?",
+  "dur": 4.83
+ },
+ "r15": {
+  "txt": "A. The hat, the umbrella, and that one ridiculous shoe. They belong together.",
+  "dur": 4.529
+ },
+ "x15": {
+  "txt": "B brought a stick instead of an umbrella. C has the wrong hat. And D has a tail. I don't want to know whose shadow that is.",
+  "dur": 8.162
+ },
+ "q16": {
+  "txt": "Four men with a big fish. Only one of them caught it himself. Who?",
+  "dur": 4.276
+ },
+ "r16": {
+  "txt": "C. He's soaking wet, and the fish isn't finished with him yet.",
+  "dur": 3.477
+ },
+ "x16": {
+  "txt": "A caught his in a supermarket. B made his out of wood. And D's comes with lemon.",
+  "dur": 5.47
+ },
+ "q17": {
+  "txt": "Two of these men are brothers, and they haven't talked for years. Which two?",
+  "dur": 4.296
+ },
+ "r17": {
+  "txt": "B and D. Same anchor, and each of them has one half of the same horse. That's what the fight was about.",
+  "dur": 7.073
+ },
+ "x17": {
+  "txt": "A is a neighbor. And C came for the sausages. Neither of them has any idea how good that horse was.",
+  "dur": 7.121
+ },
+ "q18": {
+  "txt": "Four people say they grew this giant pumpkin. Who really did it?",
+  "dur": 4.1
+ },
+ "r18": {
+  "txt": "D. Earth under every nail, and she brought it a blanket. She talks to it, too.",
+  "dur": 4.607
+ },
+ "x18": {
+  "txt": "A painted something orange. B's nails have never touched the ground. And C bought his in a box.",
+  "dur": 6.638
+ },
+ "q19": {
+  "txt": "Somebody lost a ring in the bakery. Four people want it back. Whose is it?",
+  "dur": 4.7
+ },
+ "r19": {
+  "txt": "A. It only fits one finger in this room. And there's still flour on it.",
+  "dur": 4.328
+ },
+ "x19": {
+  "txt": "B could wear it as a bracelet. C has no finger left. And D only wants to know how much it's worth.",
+  "dur": 6.823
+ },
+ "q20": {
+  "txt": "A policeman rings at midnight. Four people open the door. Only one lives here. Who?",
+  "dur": 5.897
+ },
+ "r20": {
+  "txt": "C. Slippers, hair rollers, and the cat is saying good night to her.",
+  "dur": 4.139
+ },
+ "x20": {
+  "txt": "A needs a flashlight to find the light switch. B is moving out, with somebody else's things. And D knows where the fridge is, but that's all.",
+  "dur": 9.186
+ },
+ "q21": {
+  "txt": "Four people say they saw the accident. Only one of them was really there. Who?",
+  "dur": 5.102
+ },
+ "r21": {
+  "txt": "B. She's wet, and there's red paint on her coat, from the hydrant. She was standing right there.",
+  "dur": 6.061
+ },
+ "x21": {
+  "txt": "A is completely dry, and it's been raining all day. C is a lovely man, but he didn't see anything. And D saw it on the evening news.",
+  "dur": 9.139
+ },
+ "d21": {
+  "txt": "Look who got wet.",
+  "dur": 1.173
+ },
+ "q22": {
+  "txt": "Four photos of ghosts. Three of them are fake. Which one is real?",
+  "dur": 4.015
+ },
+ "r22": {
+  "txt": "D. Look at the boy's shoulder. The shirt is pressed down. Something is really touching him.",
+  "dur": 5.539
+ },
+ "x22": {
+  "txt": "A is a bed sheet with sneakers. B is hanging on a fishing line. And C is a thumb. Very scary, but it's a thumb.",
+  "dur": 7.69
+ },
+ "d22": {
+  "txt": "Look at what they touch.",
+  "dur": 1.365
+ },
+ "q23": {
+  "txt": "Four detectives at the crime scene. One of them is good. Who?",
+  "dur": 3.864
+ },
+ "r23": {
+  "txt": "A. She found one hair, and she covered her shoes. The case is almost closed.",
+  "dur": 4.889
+ },
+ "x23": {
+  "txt": "B is standing on the evidence. C is blowing bubbles. And D arrested himself. At least somebody got arrested.",
+  "dur": 7.669
+ },
+ "d23": {
+  "txt": "Look at their feet.",
+  "dur": 1.111
+ },
+ "q24": {
+  "txt": "The will says, everything goes to the one who loved my parrot. Who is it?",
+  "dur": 4.418
+ },
+ "r24": {
+  "txt": "C. Seeds in the pocket, a feather in the hair, and ten little bites on her fingers. She gets the house.",
+  "dur": 6.498
+ },
+ "x24": {
+  "txt": "A is crying, but it's the onion. B brought a cat, which says a lot. And D has worn ear plugs since the parrot learned to sing.",
+  "dur": 8.539
+ },
+ "d24": {
+  "txt": "Who has been bitten?",
+  "dur": 1.223
+ },
+ "q25": {
+  "txt": "Four magicians. Three do tricks. One of them can really do magic. Who?",
+  "dur": 4.844
+ },
+ "r25": {
+  "txt": "B. Look at his shadow. It's down there, and he isn't. I don't have an explanation.",
+  "dur": 5.028
+ },
+ "x25": {
+  "txt": "A keeps the cards in his sleeve. C keeps the rabbit in his jacket. And D is standing on a glass box. Nice try.",
+  "dur": 8.24
+ },
+ "d25": {
+  "txt": "Look down.",
+  "dur": 0.905
+ },
+ "q26": {
+  "txt": "The queen is hiding in her own kitchen, dressed as a cook. Who is she?",
+  "dur": 4.326
+ },
+ "r26": {
+  "txt": "D. That red line comes from a crown. And nobody else has ever held a potato like that.",
+  "dur": 6.027
+ },
+ "x26": {
+  "txt": "A is crying over a real onion. B is carrying the water. And C has been making bread since four in the morning.",
+  "dur": 7.429
+ },
+ "d26": {
+  "txt": "Who has never worked here?",
+  "dur": 1.361
+ },
+ "q27": {
+  "txt": "This man was a baby once. Which of these four photos is him?",
+  "dur": 4.065
+ },
+ "r27": {
+  "txt": "A. Same curl, same dimple, same little dot under the eye. He just got bigger.",
+  "dur": 5.318
+ },
+ "x27": {
+  "txt": "B has the dot on the chin. C has no dot at all. And D, well, D's dot just flew away.",
+  "dur": 6.535
+ },
+ "d27": {
+  "txt": "Compare the face, not the hair.",
+  "dur": 1.691
+ },
+ "q28": {
+  "txt": "Grandma asked, who broke my window? Four answers. Only one of them is true. Whose?",
+  "dur": 5.665
+ },
+ "r28": {
+  "txt": "C. The glass is outside. So the window was broken from the inside. By somebody with four legs.",
+  "dur": 6.989
+ },
+ "x28": {
+  "txt": "A has a ball, B has a slingshot, and D has a bat. But all three of them were out here. The glass would be in the living room.",
+  "dur": 8.196
+ },
+ "d28": {
+  "txt": "Where is the glass?",
+  "dur": 1.192
+ },
+ "q29": {
+  "txt": "He's rich, he's old, and four women want to marry him. Which one means it?",
+  "dur": 4.443
+ },
+ "r29": {
+  "txt": "B. He has the soup, and she has the spoon. She made the blanket, too. She doesn't even know he's rich.",
+  "dur": 6.497
+ },
+ "x29": {
+  "txt": "A is still counting. C is choosing new colors for his house. And D already has a husband. He's waiting in the car.",
+  "dur": 7.967
+ },
+ "d29": {
+  "txt": "Who did something for him?",
+  "dur": 1.476
+ },
+ "q30": {
+  "txt": "Final case. The real prince is home, and this is his family photo. Somebody here doesn't belong. Who?",
+  "dur": 7.052
+ },
+ "r30": {
+  "txt": "D. The purple feather, the gold tooth, and those sideburns. He lost in case three, so he came back in a dress.",
+  "dur": 7.614
+ },
+ "x30": {
+  "txt": "A, B and C all have it. One white eyebrow, one black. It runs in the family. His doesn't.",
+  "dur": 6.527
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. The liars start doing their homework.",
+  "dur": 3.597
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. Almost everything looks right from here.",
+  "dur": 3.411
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Somebody from the beginning is back.",
+  "dur": 3.202
+ },
+ "fim0": {
+  "txt": "So, how many did you believe?",
+  "dur": 1.744
+ },
+ "fim1": {
+  "txt": "Zero to eleven, rookie. Twelve to twenty-one, detective. Twenty-two to twenty-nine, inspector. And thirty out of thirty, you're a legend. Write your score in the comments, and the one who fooled you. If you like catching liars, subscribe. The next lineup is waiting right here.",
+  "dur": 18.09
+ }
+}

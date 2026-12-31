@@ -1,0 +1,1504 @@
+{
+ "id": "ll025-wife",
+ "titulo": "His Wife Came Back. Which One Is Real?",
+ "intro": [
+  {
+   "txt": "Four women. The same dress. Only one is his wife.",
+   "tela": "WHICH ONE IS REAL?"
+  }
+ ],
+ "intro_sub": "30 CASES. ONE TRUTH EACH",
+ "resp_extra": 0.3,
+ "corte_meio": true,
+ "casos": [
+  {
+   "n": 1,
+   "nivel": "EASY",
+   "q": "WHICH ONE IS HIS REAL",
+   "kw": "WIFE?",
+   "resp": "B",
+   "fala_q": "His wife was lost at sea for five years. Today, four women say they're her. Which one is real?",
+   "cena": "FOUR WIVES. A small harbor. On the far left a sailor husband holds an old framed wedding photo that shows a bride with a small HEART shaped birthmark on her left cheek. Four women side by side with the same long brown hair and the same blue dress. 1st: a woman with a heart DRAWN in lipstick on her cheek, smudged, a lipstick in her hand. 2nd: a tired tanned woman with bare feet, seaweed in her hair and a small brown HEART shaped birthmark on her left cheek. 3rd: a woman with a star shaped mark on her cheek. 4th: a woman with a clean cheek and a price tag on the dress.",
+   "pista": "The same little heart as in the photo.",
+   "fala_r": "B. The same little heart as in the wedding photo, and five years of sea in her hair. Welcome home.",
+   "fala_x": "A drew hers with a lipstick, and it's already smudged. C has a star. And D bought that dress this morning. The price tag is still on it.",
+   "carimbo": "REAL WIFE",
+   "pos": [
+    [
+     0.3634,
+     0.1424
+    ],
+    [
+     0.5305,
+     0.1217
+    ],
+    [
+     0.6759,
+     0.1424
+    ],
+    [
+     0.8212,
+     0.1424
+    ]
+   ],
+   "img": 1,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.394,
+    "D": 0.527
+   },
+   "foco": [
+    0.5342,
+    0.2943
+   ],
+   "zoomf": 1.6,
+   "raio": 170,
+   "zoom": [
+    0.5342,
+    0.2943
+   ],
+   "cdy": 260,
+   "cdx": 60
+  },
+  {
+   "n": 2,
+   "nivel": "EASY",
+   "q": "WHOSE DOG IS",
+   "kw": "THIS?",
+   "resp": "D",
+   "fala_q": "Four people say this dog is theirs. The dog knows better. Who's telling the truth?",
+   "cena": "WHOSE DOG. A park. On the far left a brown and white spotted dog with a blue collar and one ear chewed, looking at the last person, tail wagging. Four people side by side. 1st: a man with a cat scratch on his face. 2nd: a woman sneezing with a red nose. 3rd: a man in a perfectly clean white suit. 4th: a girl with chewed SHOES, a BLUE leash that matches the collar, dog hair on her sweater.",
+   "pista": "The leash matches the collar.",
+   "fala_r": "D. Blue leash, blue collar, and those shoes have been chewed for years. That's love.",
+   "fala_x": "A lives with a cat, and the cat isn't happy. B is allergic. And C's white suit never met a dog in its life.",
+   "carimbo": "HER DOG",
+   "pos": [
+    [
+     0.327,
+     0.0526
+    ],
+    [
+     0.5015,
+     0.101
+    ],
+    [
+     0.6686,
+     0.045
+    ],
+    [
+     0.8503,
+     0.1424
+    ]
+   ],
+   "img": 2,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.411,
+    "C": 0.588
+   },
+   "foco": [
+    0.8648,
+    0.7154
+   ],
+   "zoomf": 1.45,
+   "raio": 240,
+   "zoom": [
+    0.8648,
+    0.7154
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 3,
+   "nivel": "EASY",
+   "q": "WHO IS THE REAL",
+   "kw": "PRINCE?",
+   "resp": "A",
+   "fala_q": "The kingdom lost its prince twenty years ago. Four men came to the castle. Who is the real one?",
+   "cena": "LOST PRINCE. A castle throne room. On the far left an old queen holding a small painting of a baby prince with one WHITE EYEBROW and one BLACK eyebrow. Four men side by side. 1st: a poor farmer with a straw hat in his hand, one WHITE EYEBROW and one BLACK eyebrow. 2nd: a man with a paper crown. 3rd: a man with a silver sword, black BUSHY sideburns and a purple feather hat, two black eyebrows, a false smile with a gold tooth. 4th: a man with a shiny coat with two white painted eyebrows.",
+   "pista": "One white eyebrow, one black.",
+   "fala_r": "A. One white eyebrow, one black. You can lose a crown, but you can't lose that. And remember the man with the purple feather.",
+   "fala_x": "B made his crown out of paper. C has a very nice sword, and the wrong face. And D painted both of them. One too many.",
+   "carimbo": "PRINCE",
+   "pos": [
+    [
+     0.3343,
+     0.2459
+    ],
+    [
+     0.5305,
+     0.2045
+    ],
+    [
+     0.6977,
+     0.1976
+    ],
+    [
+     0.8794,
+     0.2114
+    ]
+   ],
+   "img": 3,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.255,
+    "D": 0.674
+   },
+   "foco": [
+    0.3343,
+    0.384
+   ],
+   "zoomf": 1.6,
+   "raio": 190,
+   "zoom": [
+    0.3343,
+    0.384
+   ],
+   "rosto": [
+    0.6977,
+    0.3702
+   ]
+  },
+  {
+   "n": 4,
+   "nivel": "EASY",
+   "q": "WHO REALLY COOKED",
+   "kw": "DINNER?",
+   "resp": "C",
+   "fala_q": "Four people say they cooked this dinner. Only one of them did. Who?",
+   "cena": "WHO COOKED. A dining room with a big table of food on the far left. Four people side by side. 1st: a man with a very clean apron with a folded crease, smiling. 2nd: a woman holding a food delivery bag behind her back. 3rd: a tired boy with flour on his face, a burnt finger in a plaster, tomato stains all over his shirt. 4th: a man already eating with a fork.",
+   "pista": "Tomato on the shirt, plaster on the finger.",
+   "fala_r": "C. Flour, tomato, and one burnt finger. Nobody gets that dirty from watching.",
+   "fala_x": "A put on a clean apron two minutes ago. B has the delivery bag behind her back. And D is only the reason there's nothing left.",
+   "carimbo": "THE COOK",
+   "pos": [
+    [
+     0.2471,
+     0.101
+    ],
+    [
+     0.4578,
+     0.2114
+    ],
+    [
+     0.6395,
+     0.2667
+    ],
+    [
+     0.843,
+     0.1424
+    ]
+   ],
+   "img": 4,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.307,
+    "D": 0.657
+   },
+   "foco": [
+    0.6395,
+    0.6602
+   ],
+   "zoomf": 1.4,
+   "raio": 250,
+   "zoom": [
+    0.6395,
+    0.6602
+   ]
+  },
+  {
+   "n": 5,
+   "nivel": "EASY",
+   "q": "WHO REALLY OWNS THE",
+   "kw": "CAR?",
+   "resp": "B",
+   "fala_q": "One red sports car, and four people with a big smile. Whose car is it?",
+   "cena": "RED CAR. A street with a shiny red sports car on the far left with a CHILD SEAT inside and a sticker of a CAT on the back. Four people side by side. 1st: a cool man in a leather jacket leaning, with a bus pass sticking out of his pocket. 2nd: a tired mother with a baby on her arm, a key ring with a CAT on it. 3rd: a rich looking man with sunglasses and a rope climbing hook. 4th: a teenager with a phone taking a selfie.",
+   "pista": "The cat on the keys, the cat on the car.",
+   "fala_r": "B. The same cat on the keys, and the same cat on the car. She drives it to kindergarten. Very fast.",
+   "fala_x": "A came by bus. C didn't bring a key, he brought a hook. And D only needs the car for the picture.",
+   "carimbo": "HER CAR",
+   "pos": [
+    [
+     0.3924,
+     0.1217
+    ],
+    [
+     0.5596,
+     0.1769
+    ],
+    [
+     0.7195,
+     0.1355
+    ],
+    [
+     0.8794,
+     0.2321
+    ]
+   ],
+   "img": 5,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.145,
+    "D": 0.609
+   },
+   "foco": [
+    0.6177,
+    0.7431
+   ],
+   "zoomf": 1.6,
+   "raio": 160,
+   "zoom": [
+    0.6177,
+    0.7431
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 6,
+   "nivel": "EASY",
+   "q": "WHICH ONE IS HER",
+   "kw": "TWIN?",
+   "resp": "D",
+   "fala_q": "Two sisters were separated as babies. One of these four is her twin. Which one?",
+   "cena": "LOST TWIN. A train station. On the far left a girl with short red hair, a gap between her front teeth and different colored eyes, one GREEN and one BROWN. Four girls side by side. 1st: a girl with long red hair and two green eyes. 2nd: a girl with short red hair and two blue eyes. 3rd: a girl with short red hair with sunglasses pushed up, two brown eyes. 4th: a girl with long BLACK dyed hair, a gap between her front teeth, one GREEN eye and one BROWN eye.",
+   "pista": "One green eye, one brown eye.",
+   "fala_r": "D. Forget the hair. One green eye, one brown eye, and the same little gap in the teeth.",
+   "fala_x": "A has the hair, but two green eyes. B has two blue ones. And C has two brown ones. Hair is easy. Eyes aren't.",
+   "carimbo": "TWIN",
+   "pos": [
+    [
+     0.3343,
+     0.3012
+    ],
+    [
+     0.516,
+     0.2943
+    ],
+    [
+     0.6977,
+     0.3081
+    ],
+    [
+     0.8576,
+     0.3219
+    ]
+   ],
+   "img": 6,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.32,
+    "C": 0.55
+   },
+   "foco": [
+    0.8576,
+    0.5014
+   ],
+   "zoomf": 1.55,
+   "raio": 190,
+   "zoom": [
+    0.8576,
+    0.5014
+   ]
+  },
+  {
+   "n": 7,
+   "nivel": "EASY",
+   "q": "WHO WROTE THE",
+   "kw": "BOOK?",
+   "resp": "A",
+   "fala_q": "Four people say they wrote this book. Three of them never even opened it. Who's the author?",
+   "cena": "WHO WROTE. A bookstore with a table and a big thick book on the far left. Four people side by side. 1st: a woman with INK on her fingers, a pencil in her messy hair, dark circles under her eyes, a thick pile of paper with coffee rings in her arms. 2nd: a man holding the book UPSIDE DOWN. 3rd: a man who uses the book as a plate for his sandwich. 4th: a woman with the book still in plastic wrap.",
+   "pista": "Ink on her fingers.",
+   "fala_r": "A. Ink on the fingers, a pencil in the hair, and she hasn't slept since chapter four.",
+   "fala_x": "B is holding it like that because it's his first book. C is eating from it. And D's copy is still wrapped in plastic.",
+   "carimbo": "AUTHOR",
+   "pos": [
+    [
+     0.2108,
+     0.17
+    ],
+    [
+     0.4142,
+     0.17
+    ],
+    [
+     0.6395,
+     0.1562
+    ],
+    [
+     0.8648,
+     0.2252
+    ]
+   ],
+   "img": 7,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.46,
+    "D": 0.674
+   },
+   "foco": [
+    0.1962,
+    0.6326
+   ],
+   "zoomf": 1.45,
+   "raio": 260,
+   "zoom": [
+    0.1962,
+    0.6326
+   ]
+  },
+  {
+   "n": 8,
+   "nivel": "EASY",
+   "q": "WHO IS THE REAL",
+   "kw": "SANTA?",
+   "resp": "C",
+   "fala_q": "It's the week after Christmas. Four Santas are having breakfast. One of them is real. Who?",
+   "cena": "SANTA BREAKFAST. A cozy diner. Four men in Santa suits sit side by side at a counter. 1st: a Santa with an elastic band on his beard. 2nd: a Santa with a flat pillow falling out of his coat. 3rd: a very tired Santa asleep in his pancakes with SOOT on his face and real snow on his shoulders, a REINDEER looking in through the window right behind him. 4th: a Santa with a security guard badge on his belt.",
+   "pista": "His ride is waiting outside.",
+   "fala_r": "C. Real snow, real soot, and his ride is looking through the window.",
+   "fala_x": "A has an elastic band on the beard. B is losing his belly. And D has to be back at the mall at nine.",
+   "carimbo": "REAL SANTA",
+   "pos": [
+    [
+     0.1526,
+     0.1976
+    ],
+    [
+     0.3706,
+     0.1976
+    ],
+    [
+     0.6177,
+     0.3012
+    ],
+    [
+     0.8648,
+     0.1907
+    ]
+   ],
+   "img": 8,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.35,
+    "D": 0.62
+   },
+   "foco": [
+    0.6977,
+    0.3702
+   ],
+   "zoomf": 1.4,
+   "raio": 280,
+   "zoom": [
+    0.6977,
+    0.3702
+   ]
+  },
+  {
+   "n": 9,
+   "nivel": "EASY",
+   "q": "WHO IS THE REAL",
+   "kw": "PILOT?",
+   "resp": "B",
+   "fala_q": "Four pilots at the airport. One of them can fly the plane. Who?",
+   "cena": "FOUR PILOTS. An airport gate with a plane outside. Four pilots in dark uniforms side by side. 1st: a man with a toy plane in his hand. 2nd: a calm woman with white SKIN MARKS around the eyes from sunglasses on a tanned face, a thick flight checklist and headphones around her neck. 3rd: a man with a swimming ring and a parachute already on. 4th: a man holding a boarding pass and a travel pillow.",
+   "pista": "The tan around her eyes.",
+   "fala_r": "B. That tan line comes from sunglasses, above the clouds, for twenty years.",
+   "fala_x": "A has a plane, but it fits in his hand. C is already wearing the parachute, which isn't a good sign. And D has a ticket. Pilots don't need one.",
+   "carimbo": "PILOT",
+   "pos": [
+    [
+     0.1962,
+     0.17
+    ],
+    [
+     0.3924,
+     0.1976
+    ],
+    [
+     0.6177,
+     0.17
+    ],
+    [
+     0.843,
+     0.1631
+    ]
+   ],
+   "img": 9,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.27,
+    "D": 0.724
+   },
+   "foco": [
+    0.3961,
+    0.3909
+   ],
+   "zoomf": 1.6,
+   "raio": 190,
+   "zoom": [
+    0.3961,
+    0.3909
+   ]
+  },
+  {
+   "n": 10,
+   "nivel": "EASY",
+   "q": "WHO IS THE REAL",
+   "kw": "GRANDSON?",
+   "resp": "D",
+   "fala_q": "A rich grandpa is looking for his grandson. Four boys came to dinner. Which one is real?",
+   "cena": "RICH GRANDPA. A rich dining room. On the far left an old rich man with very big EARS that stick out, eating soup with his LITTLE FINGER up. Four boys side by side at the table, each with a soup. 1st: a boy with big rubber ears held by a string. 2nd: a boy with small ears. 3rd: a boy with a hat over his ears and a phone. 4th: a boy in simple clothes with big EARS that stick out, eating soup with his LITTLE FINGER up.",
+   "pista": "Look at grandpa's ears.",
+   "fala_r": "D. Look at his ears, and now look at grandpa. You can't buy those in a store.",
+   "fala_x": "A tried, and there's a string holding them. B has very normal ears. And C won't take the hat off. We all know why.",
+   "carimbo": "GRANDSON",
+   "pos": [
+    [
+     0.3488,
+     0.3426
+    ],
+    [
+     0.5233,
+     0.3771
+    ],
+    [
+     0.6977,
+     0.3702
+    ],
+    [
+     0.8721,
+     0.3219
+    ]
+   ],
+   "img": 10,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.376,
+    "C": 0.622
+   },
+   "foco": [
+    0.8721,
+    0.5083
+   ],
+   "zoomf": 1.55,
+   "raio": 220,
+   "zoom": [
+    0.8721,
+    0.5083
+   ]
+  },
+  {
+   "n": 11,
+   "nivel": "HARD",
+   "q": "WHO REALLY WON THE",
+   "kw": "RACE?",
+   "resp": "A",
+   "fala_q": "The camera missed the finish line. Four runners say they were first. Who really won?",
+   "cena": "FINISH LINE. A stadium. On the far left a broken red finish RIBBON on the ground. Four runners side by side. 1st: a woman with a piece of the red RIBBON stuck across her chest, bent over and sweating. 2nd: a man with wet hair from a water bottle he pours over himself, dry shirt. 3rd: a man with a scooter behind his back. 4th: a woman with a coffee and no sweat.",
+   "pista": "The ribbon is still on her shirt.",
+   "fala_r": "A. The ribbon is still on her shirt. Only one person gets to break it.",
+   "fala_x": "B is wet, but it's water from a bottle. C came on a scooter. And D stopped for coffee.",
+   "carimbo": "WINNER",
+   "pos": [
+    [
+     0.1962,
+     0.2183
+    ],
+    [
+     0.4142,
+     0.101
+    ],
+    [
+     0.625,
+     0.0871
+    ],
+    [
+     0.8212,
+     0.1424
+    ]
+   ],
+   "img": 11,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.455,
+    "D": 0.746
+   },
+   "foco": [
+    0.218,
+    0.5014
+   ],
+   "zoomf": 1.5,
+   "raio": 200,
+   "zoom": [
+    0.218,
+    0.5014
+   ]
+  },
+  {
+   "n": 12,
+   "nivel": "HARD",
+   "q": "WHICH ONE IS THE REAL",
+   "kw": "PAINTING?",
+   "resp": "C",
+   "fala_q": "Four paintings of the same lady. Three are copies. Which one is four hundred years old?",
+   "cena": "FOUR PAINTINGS. A museum wall with four framed portraits side by side of the same original smiling lady in a green dress with a white dove. 1st painting: the lady wears a modern wrist WATCH. 2nd painting: the paint is WET and dripping, a brush lies below. 3rd painting: fine brown CRACKS all over the paint, a dusty old frame, a spider web in the corner. 4th painting: the lady has a small earphone in her ear.",
+   "pista": "Old paint has cracks.",
+   "fala_r": "C. Four hundred years old, and you can see it. The paint has cracks, and even the spider is antique.",
+   "fala_x": "A has a watch on her wrist. B is still wet. And D is listening to music. Not four hundred years ago.",
+   "carimbo": "ORIGINAL",
+   "pos": [
+    [
+     0.1381,
+     0.1769
+    ],
+    [
+     0.3779,
+     0.1769
+    ],
+    [
+     0.625,
+     0.1769
+    ],
+    [
+     0.8721,
+     0.1769
+    ]
+   ],
+   "img": 12,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.27,
+    "D": 0.47
+   },
+   "foco": [
+    0.625,
+    0.5221
+   ],
+   "zoomf": 1.4,
+   "raio": 280,
+   "zoom": [
+    0.625,
+    0.5221
+   ]
+  },
+  {
+   "n": 13,
+   "nivel": "HARD",
+   "q": "WHO IS THE REAL",
+   "kw": "SCHOOL FRIEND?",
+   "resp": "B",
+   "fala_q": "At the school reunion, one of these four was really in the class. Who?",
+   "cena": "CLASS REUNION. A school gym with balloons. On the far left a big old class photo with children, one boy in the photo has a SCAR on his chin and holds a green FROG. Four adults side by side. 1st: a man with a plate full of free food and a bag of more food. 2nd: a man in a suit with a SCAR on his chin and a green frog in his jacket pocket. 3rd: a woman with a vacuum cleaner she wants to sell. 4th: a man looking at a map.",
+   "pista": "He still has the frog.",
+   "fala_r": "B. Same scar on the chin. And he brought the frog. Some people never change.",
+   "fala_x": "A only came for the food. C is selling vacuum cleaners. And D was looking for a different party.",
+   "carimbo": "CLASSMATE",
+   "pos": [
+    [
+     0.4288,
+     0.1769
+    ],
+    [
+     0.5741,
+     0.1562
+    ],
+    [
+     0.7267,
+     0.2045
+    ],
+    [
+     0.8648,
+     0.1838
+    ]
+   ],
+   "img": 13,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.261,
+    "D": 0.615
+   },
+   "foco": [
+    0.5741,
+    0.3978
+   ],
+   "zoomf": 1.45,
+   "raio": 230,
+   "zoom": [
+    0.5741,
+    0.3978
+   ]
+  },
+  {
+   "n": 14,
+   "nivel": "HARD",
+   "q": "WHO IS THE REAL",
+   "kw": "BABYSITTER?",
+   "resp": "D",
+   "fala_q": "The parents come home. Four babysitters say the evening was fine. Who was really there?",
+   "cena": "BABYSITTER PROOF. A living room with toys everywhere and a happy toddler with green paint hands on the far left. Four babysitters side by side. 1st: a girl with perfect hair and a fresh drink. 2nd: a girl with cinema popcorn and 3D glasses. 3rd: a boy with headphones around his neck, a pillow mark on his face. 4th: a girl with small GREEN HAND PRINTS on her shirt, a toy train in her hair, one sock.",
+   "pista": "Little green hands.",
+   "fala_r": "D. Two little green hands on her shirt, and a train in her hair. She survived.",
+   "fala_x": "A's hair is perfect, so she never met this child. B was at the movies. And C slept through the whole thing.",
+   "carimbo": "SHE WAS THERE",
+   "pos": [
+    [
+     0.3198,
+     0.2045
+    ],
+    [
+     0.5015,
+     0.2045
+    ],
+    [
+     0.6977,
+     0.1631
+    ],
+    [
+     0.9012,
+     0.1976
+    ]
+   ],
+   "img": 14,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.457,
+    "C": 0.691
+   },
+   "foco": [
+    0.9012,
+    0.5774
+   ],
+   "zoomf": 1.45,
+   "raio": 240,
+   "zoom": [
+    0.9012,
+    0.5774
+   ],
+   "cdx": 20
+  },
+  {
+   "n": 15,
+   "nivel": "HARD",
+   "q": "WHICH ONE IS HIS REAL",
+   "kw": "SHADOW?",
+   "resp": "A",
+   "fala_q": "A man lost his shadow. Four shadows want the job. Which one is his?",
+   "cena": "FOUR SHADOWS. A bright desert street. On the far left a man with a tall top HAT, an umbrella under his arm and one shoe with a long pointed tip. Four large dark black shadow figures stand side by side against a white wall. 1st shadow: top HAT, umbrella under the arm, one long pointed shoe. 2nd shadow: top hat, a cane, round shoes. 3rd shadow: a flat cap and an umbrella. 4th shadow: top hat, umbrella and a TAIL.",
+   "pista": "Hat, umbrella and one long shoe.",
+   "fala_r": "A. The hat, the umbrella, and that one ridiculous shoe. They belong together.",
+   "fala_x": "B brought a stick instead of an umbrella. C has the wrong hat. And D has a tail. I don't want to know whose shadow that is.",
+   "carimbo": "HIS SHADOW",
+   "pos": [
+    [
+     0.3416,
+     0.1148
+    ],
+    [
+     0.516,
+     0.1148
+    ],
+    [
+     0.6759,
+     0.1631
+    ],
+    [
+     0.8721,
+     0.101
+    ]
+   ],
+   "img": 15,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.331,
+    "D": 0.535
+   },
+   "foco": [
+    0.3416,
+    0.6602
+   ],
+   "zoomf": 1.2,
+   "raio": 330,
+   "zoom": [
+    0.3416,
+    0.6602
+   ]
+  },
+  {
+   "n": 16,
+   "nivel": "HARD",
+   "q": "WHO IS THE REAL",
+   "kw": "FISHERMAN?",
+   "resp": "C",
+   "fala_q": "Four men with a big fish. Only one of them caught it himself. Who?",
+   "cena": "BIG FISH. A lake pier. Four men side by side, each proudly holding a big fish. 1st: a man whose fish has a supermarket PRICE sticker shape and is wrapped in plastic. 2nd: a man whose fish is made of wood with screws. 3rd: a soaking WET man with a hat full of hooks, a wet fish on a line that is still jumping. 4th: a man whose fish is on a plate with lemon.",
+   "pista": "The fish is still fighting.",
+   "fala_r": "C. He's soaking wet, and the fish isn't finished with him yet.",
+   "fala_x": "A caught his in a supermarket. B made his out of wood. And D's comes with lemon.",
+   "carimbo": "CAUGHT IT",
+   "pos": [
+    [
+     0.1599,
+     0.0664
+    ],
+    [
+     0.3961,
+     0.0664
+    ],
+    [
+     0.6105,
+     0.0526
+    ],
+    [
+     0.8576,
+     0.0664
+    ]
+   ],
+   "img": 16,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.378,
+    "D": 0.728
+   },
+   "foco": [
+    0.6904,
+    0.6188
+   ],
+   "zoomf": 1.4,
+   "raio": 240,
+   "zoom": [
+    0.6904,
+    0.6188
+   ]
+  },
+  {
+   "n": 17,
+   "nivel": "HARD",
+   "q": "WHICH TWO ARE REALLY",
+   "kw": "BROTHERS?",
+   "resp": "B",
+   "fala_q": "Two of these men are brothers, and they haven't talked for years. Which two?",
+   "cena": "ANGRY BROTHERS. A family party garden. Four men side by side with crossed arms. 1st: a man with a blond ponytail and brown shoes. 2nd: a bald man with a HALF of a wooden toy horse in his hand, front half, and a small ANCHOR tattoo on his arm. 3rd: a man with a big belly and a plate of sausages. 4th: a man with thick black hair with the other HALF of the same wooden toy horse, back half, and the same small ANCHOR tattoo on his arm.",
+   "pista": "Each of them has half a horse.",
+   "fala_r": "B and D. Same anchor, and each of them has one half of the same horse. That's what the fight was about.",
+   "fala_x": "A is a neighbor. And C came for the sausages. Neither of them has any idea how good that horse was.",
+   "carimbo": "BROTHERS",
+   "pos": [
+    [
+     0.1526,
+     0.1079
+    ],
+    [
+     0.3779,
+     0.1079
+    ],
+    [
+     0.6323,
+     0.1079
+    ],
+    [
+     0.8576,
+     0.0871
+    ]
+   ],
+   "img": 17,
+   "resp2": "D",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.202
+   },
+   "foco": [
+    0.3634,
+    0.5635
+   ],
+   "zoomf": 1.12,
+   "raio": 210,
+   "zoom": [
+    0.6032,
+    0.5
+   ],
+   "foco2": [
+    0.843,
+    0.6188
+   ]
+  },
+  {
+   "n": 18,
+   "nivel": "HARD",
+   "q": "WHO IS THE REAL",
+   "kw": "GARDENER?",
+   "resp": "D",
+   "fala_q": "Four people say they grew this giant pumpkin. Who really did it?",
+   "cena": "GIANT PUMPKIN. A farm fair. On the far left a giant orange pumpkin with a blue ribbon. Four people side by side. 1st: a man in a clean white shirt with an orange paint bucket. 2nd: a woman with long perfect red nails. 3rd: a man with a wheelbarrow and a store box of a pumpkin. 4th: an old woman with EARTH under her nails, a sunburnt neck, a watering can, a worm in her hair, a baby blanket for the pumpkin on her arm.",
+   "pista": "Earth under every nail.",
+   "fala_r": "D. Earth under every nail, and she brought it a blanket. She talks to it, too.",
+   "fala_x": "A painted something orange. B's nails have never touched the ground. And C bought his in a box.",
+   "carimbo": "SHE GREW IT",
+   "pos": [
+    [
+     0.298,
+     0.1493
+    ],
+    [
+     0.4651,
+     0.239
+    ],
+    [
+     0.6468,
+     0.1631
+    ],
+    [
+     0.8648,
+     0.2114
+    ]
+   ],
+   "img": 18,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.285,
+    "C": 0.758
+   },
+   "foco": [
+    0.8576,
+    0.6602
+   ],
+   "zoomf": 1.4,
+   "raio": 260,
+   "zoom": [
+    0.8576,
+    0.6602
+   ]
+  },
+  {
+   "n": 19,
+   "nivel": "HARD",
+   "q": "WHO IS THE REAL",
+   "kw": "OWNER OF THE RING?",
+   "resp": "A",
+   "fala_q": "Somebody lost a ring in the bakery. Four people want it back. Whose is it?",
+   "cena": "LOST RING. A bakery. On the far left the baker holds up a very BIG golden ring that he found in the dough. Four people side by side holding out their hands. 1st: a GIANT kind man with huge fingers, one finger with a pale white LINE and flour on it. 2nd: a tiny old lady with thin fingers. 3rd: a woman who already has rings on all ten fingers. 4th: a man with a shopping list and a magnifying glass on one eye.",
+   "pista": "It only fits one finger in this room.",
+   "fala_r": "A. It only fits one finger in this room. And there's still flour on it.",
+   "fala_x": "B could wear it as a bracelet. C has no finger left. And D only wants to know how much it's worth.",
+   "carimbo": "HIS RING",
+   "pos": [
+    [
+     0.3997,
+     0.1079
+    ],
+    [
+     0.5669,
+     0.4945
+    ],
+    [
+     0.7049,
+     0.315
+    ],
+    [
+     0.8721,
+     0.2943
+    ]
+   ],
+   "img": 19,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.306,
+    "D": 0.572
+   },
+   "foco": [
+    0.3779,
+    0.5774
+   ],
+   "zoomf": 1.45,
+   "raio": 240,
+   "zoom": [
+    0.3779,
+    0.5774
+   ]
+  },
+  {
+   "n": 20,
+   "nivel": "HARD",
+   "q": "WHO REALLY LIVES",
+   "kw": "HERE?",
+   "resp": "C",
+   "fala_q": "A policeman rings at midnight. Four people open the door. Only one lives here. Who?",
+   "cena": "MIDNIGHT DOOR. The entrance of a house at night, a policeman on the far left. Four people side by side in the doorway. 1st: a man in a coat with a flashlight. 2nd: a woman with a crowbar and a big sack. 3rd: a sleepy old woman in slippers and a robe with a cat rubbing on her leg, hair rollers. 4th: a man with a black mask pushed up on his head, eating from the fridge.",
+   "pista": "The cat knows her.",
+   "fala_r": "C. Slippers, hair rollers, and the cat is saying good night to her.",
+   "fala_x": "A needs a flashlight to find the light switch. B is moving out, with somebody else's things. And D knows where the fridge is, but that's all.",
+   "carimbo": "LIVES HERE",
+   "pos": [
+    [
+     0.3343,
+     0.1976
+    ],
+    [
+     0.4869,
+     0.239
+    ],
+    [
+     0.6759,
+     0.2252
+    ],
+    [
+     0.8358,
+     0.2045
+    ]
+   ],
+   "img": 20,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.323,
+    "D": 0.678
+   },
+   "foco": [
+    0.7267,
+    0.7983
+   ],
+   "zoomf": 1.4,
+   "raio": 240,
+   "zoom": [
+    0.7267,
+    0.7983
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 21,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE REAL",
+   "kw": "WITNESS?",
+   "resp": "B",
+   "fala_q": "Four people say they saw the accident. Only one of them was really there. Who?",
+   "cena": "WITNESS. A rainy street, a car with a broken front against a red water HYDRANT that sprays water, on the far left. Four people side by side. 1st: a man in completely dry clothes with a newspaper. 2nd: a WET woman with an umbrella turned inside out and RED paint splashes from the hydrant on her coat. 3rd: a man with dark glasses and a blind person's white cane. 4th: a dry woman with curlers looking out of a window frame she carries.",
+   "pista": "Red paint on her coat.",
+   "fala_r": "B. She's wet, and there's red paint on her coat, from the hydrant. She was standing right there.",
+   "fala_x": "A is completely dry, and it's been raining all day. C is a lovely man, but he didn't see anything. And D saw it on the evening news.",
+   "carimbo": "WITNESS",
+   "pos": [
+    [
+     0.3852,
+     0.2045
+    ],
+    [
+     0.5523,
+     0.1217
+    ],
+    [
+     0.7049,
+     0.2114
+    ],
+    [
+     0.8721,
+     0.1976
+    ]
+   ],
+   "img": 21,
+   "dica": "Look who got wet.",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.384,
+    "D": 0.77
+   },
+   "foco": [
+    0.5596,
+    0.6878
+   ],
+   "zoomf": 1.5,
+   "raio": 200,
+   "zoom": [
+    0.5596,
+    0.6878
+   ]
+  },
+  {
+   "n": 22,
+   "nivel": "GENIUS",
+   "q": "WHICH ONE IS THE REAL",
+   "kw": "GHOST PHOTO?",
+   "resp": "D",
+   "fala_q": "Four photos of ghosts. Three of them are fake. Which one is real?",
+   "cena": "GHOST PHOTOS. A wall with four large framed photos side by side. 1st photo: a ghost made of a bed sheet with SNEAKERS below. 2nd photo: a ghost hanging on a visible fishing LINE. 3rd photo: a ghost that is a thumb in front of the camera. 4th photo: a family portrait on a sofa, behind them a transparent pale old lady, her hand on a boy's shoulder and the boy's shirt is pressed down by the hand.",
+   "pista": "The shirt is pressed down.",
+   "fala_r": "D. Look at the boy's shoulder. The shirt is pressed down. Something is really touching him.",
+   "fala_x": "A is a bed sheet with sneakers. B is hanging on a fishing line. And C is a thumb. Very scary, but it's a thumb.",
+   "carimbo": "REAL",
+   "pos": [
+    [
+     0.1381,
+     0.2045
+    ],
+    [
+     0.3779,
+     0.2045
+    ],
+    [
+     0.625,
+     0.1631
+    ],
+    [
+     0.8721,
+     0.2045
+    ]
+   ],
+   "img": 22,
+   "dica": "Look at what they touch.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.278,
+    "C": 0.603
+   },
+   "foco": [
+    0.8721,
+    0.5635
+   ],
+   "zoomf": 1.55,
+   "raio": 190,
+   "zoom": [
+    0.8721,
+    0.5635
+   ]
+  },
+  {
+   "n": 23,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE REAL",
+   "kw": "DETECTIVE?",
+   "resp": "A",
+   "fala_q": "Four detectives at the crime scene. One of them is good. Who?",
+   "cena": "FOUR DETECTIVES. A messy living room with a broken vase. Four detectives in long coats side by side. 1st: a small woman holding a single HAIR with tweezers, notebook full of drawings, covers over her shoes. 2nd: a man standing right on the footprints with muddy boots. 3rd: a man looking through the wrong end of a magnifying glass, pipe upside down with bubbles. 4th: a man handcuffed to himself.",
+   "pista": "One hair, and covers on her shoes.",
+   "fala_r": "A. She found one hair, and she covered her shoes. The case is almost closed.",
+   "fala_x": "B is standing on the evidence. C is blowing bubbles. And D arrested himself. At least somebody got arrested.",
+   "carimbo": "THE BEST",
+   "pos": [
+    [
+     0.1381,
+     0.239
+    ],
+    [
+     0.3852,
+     0.0595
+    ],
+    [
+     0.6323,
+     0.1217
+    ],
+    [
+     0.8648,
+     0.1148
+    ]
+   ],
+   "img": 23,
+   "dica": "Look at their feet.",
+   "riscos": {
+    "B": 0.02,
+    "C": 0.277,
+    "D": 0.518
+   },
+   "foco": [
+    0.1962,
+    0.315
+   ],
+   "zoomf": 1.5,
+   "raio": 210,
+   "zoom": [
+    0.1962,
+    0.315
+   ]
+  },
+  {
+   "n": 24,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE REAL",
+   "kw": "HEIR?",
+   "resp": "C",
+   "fala_q": "The will says, everything goes to the one who loved my parrot. Who is it?",
+   "cena": "PARROT WILL. A lawyer's office. On the far left a colorful parrot on a stand looking happily to the third person. Four people side by side. 1st: a man in black with an onion in his hand, crying. 2nd: a woman with a cat in her bag. 3rd: a shy cleaning lady with SEEDS in her pocket, small peck marks on her fingers and one GREEN FEATHER in her hair. 4th: a man with ear plugs in his ears.",
+   "pista": "There's a green feather in her hair.",
+   "fala_r": "C. Seeds in the pocket, a feather in the hair, and ten little bites on her fingers. She gets the house.",
+   "fala_x": "A is crying, but it's the onion. B brought a cat, which says a lot. And D has worn ear plugs since the parrot learned to sing.",
+   "carimbo": "HEIR",
+   "pos": [
+    [
+     0.2762,
+     0.1355
+    ],
+    [
+     0.4651,
+     0.1838
+    ],
+    [
+     0.6468,
+     0.1907
+    ],
+    [
+     0.8576,
+     0.1631
+    ]
+   ],
+   "img": 24,
+   "dica": "Who has been bitten?",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.252,
+    "D": 0.561
+   },
+   "foco": [
+    0.6177,
+    0.384
+   ],
+   "zoomf": 1.5,
+   "raio": 230,
+   "zoom": [
+    0.6177,
+    0.384
+   ]
+  },
+  {
+   "n": 25,
+   "nivel": "GENIUS",
+   "q": "WHICH ONE IS THE REAL",
+   "kw": "MAGICIAN?",
+   "resp": "B",
+   "fala_q": "Four magicians. Three do tricks. One of them can really do magic. Who?",
+   "cena": "FOUR MAGICIANS. A theater stage with red curtains. Four magicians in top hats side by side. 1st: a magician with cards falling out of his sleeve. 2nd: a magician who floats above the ground, his SHADOW on the floor is separate from his feet, a real small cloud raining over his hand. 3rd: a magician with a rabbit whose ears stick out of his jacket. 4th: a magician floating but standing on a clearly visible glass box.",
+   "pista": "His feet don't touch the floor.",
+   "fala_r": "B. Look at his shadow. It's down there, and he isn't. I don't have an explanation.",
+   "fala_x": "A keeps the cards in his sleeve. C keeps the rabbit in his jacket. And D is standing on a glass box. Nice try.",
+   "carimbo": "REAL MAGIC",
+   "pos": [
+    [
+     0.1381,
+     0.1286
+    ],
+    [
+     0.3852,
+     0.0733
+    ],
+    [
+     0.6395,
+     0.101
+    ],
+    [
+     0.8648,
+     0.0457
+    ]
+   ],
+   "img": 25,
+   "dica": "Look down.",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.29,
+    "D": 0.635
+   },
+   "foco": [
+    0.3924,
+    0.8811
+   ],
+   "zoomf": 1.35,
+   "raio": 240,
+   "zoom": [
+    0.3924,
+    0.8811
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 26,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE REAL",
+   "kw": "QUEEN?",
+   "resp": "D",
+   "fala_q": "The queen is hiding in her own kitchen, dressed as a cook. Who is she?",
+   "cena": "HIDDEN QUEEN. A castle kitchen. Four women in simple cook dresses side by side. 1st: a woman cutting an onion with tears. 2nd: a strong woman carrying two buckets. 3rd: a woman with flour hands. 4th: a woman holding a potato with two fingers far away from her with a silk glove, a red LINE pressed on her forehead from a crown, sitting on three cushions.",
+   "pista": "The line on her forehead.",
+   "fala_r": "D. That red line comes from a crown. And nobody else has ever held a potato like that.",
+   "fala_x": "A is crying over a real onion. B is carrying the water. And C has been making bread since four in the morning.",
+   "carimbo": "THE QUEEN",
+   "pos": [
+    [
+     0.1526,
+     0.2114
+    ],
+    [
+     0.3924,
+     0.1562
+    ],
+    [
+     0.6395,
+     0.1838
+    ],
+    [
+     0.8794,
+     0.2529
+    ]
+   ],
+   "img": 26,
+   "dica": "Who has never worked here?",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.272,
+    "C": 0.535
+   },
+   "foco": [
+    0.8866,
+    0.3564
+   ],
+   "zoomf": 1.5,
+   "raio": 230,
+   "zoom": [
+    0.8866,
+    0.3564
+   ]
+  },
+  {
+   "n": 27,
+   "nivel": "GENIUS",
+   "q": "WHICH ONE IS THE REAL",
+   "kw": "BABY PHOTO?",
+   "resp": "A",
+   "fala_q": "This man was a baby once. Which of these four photos is him?",
+   "cena": "BABY PHOTOS. On the far left a big adult man with a curl of hair on his forehead, a small round MOLE under his right eye and only one DIMPLE. Four framed baby photos side by side. 1st photo: a baby with a hair curl, a small round MOLE under the right eye and one dimple. 2nd photo: a baby with a hair curl and a mole on the chin. 3rd photo: a baby with a hair curl and no mole, two dimples. 4th photo: a baby with a mole under the eye but it is a FLY sitting on the photo.",
+   "pista": "The mole under the right eye.",
+   "fala_r": "A. Same curl, same dimple, same little dot under the eye. He just got bigger.",
+   "fala_x": "B has the dot on the chin. C has no dot at all. And D, well, D's dot just flew away.",
+   "carimbo": "THAT'S HIM",
+   "pos": [
+    [
+     0.3198,
+     0.4255
+    ],
+    [
+     0.5087,
+     0.4255
+    ],
+    [
+     0.6977,
+     0.4255
+    ],
+    [
+     0.8866,
+     0.4255
+    ]
+   ],
+   "img": 27,
+   "dica": "Compare the face, not the hair.",
+   "riscos": {
+    "B": 0.02,
+    "C": 0.311,
+    "D": 0.609
+   },
+   "foco": [
+    0.3125,
+    0.6878
+   ],
+   "zoomf": 1.55,
+   "raio": 190,
+   "zoom": [
+    0.3125,
+    0.6878
+   ]
+  },
+  {
+   "n": 28,
+   "nivel": "GENIUS",
+   "q": "WHO TOLD THE",
+   "kw": "TRUTH?",
+   "resp": "C",
+   "fala_q": "Grandma asked, who broke my window? Four answers. Only one of them is true. Whose?",
+   "cena": "BROKEN WINDOW. A garden with a broken window on the far left, broken glass lies OUTSIDE on the grass. Four children side by side. 1st: a boy with a football. 2nd: a girl with a slingshot. 3rd: a boy pointing at a fat orange CAT that sits inside the window with a small bandage on its paw. 4th: a girl with a baseball bat.",
+   "pista": "The glass is on the outside.",
+   "fala_r": "C. The glass is outside. So the window was broken from the inside. By somebody with four legs.",
+   "fala_x": "A has a ball, B has a slingshot, and D has a bat. But all three of them were out here. The glass would be in the living room.",
+   "carimbo": "THE CAT DID IT",
+   "pos": [
+    [
+     0.3561,
+     0.2321
+    ],
+    [
+     0.5233,
+     0.239
+    ],
+    [
+     0.6977,
+     0.2529
+    ],
+    [
+     0.8648,
+     0.2598
+    ]
+   ],
+   "img": 28,
+   "dica": "Where is the glass?",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.102,
+    "D": 0.286
+   },
+   "foco": [
+    0.109,
+    0.4531
+   ],
+   "zoomf": 1.3,
+   "raio": 270,
+   "zoom": [
+    0.109,
+    0.4531
+   ]
+  },
+  {
+   "n": 29,
+   "nivel": "GENIUS",
+   "q": "WHO REALLY LOVES",
+   "kw": "HIM?",
+   "resp": "B",
+   "fala_q": "He's rich, he's old, and four women want to marry him. Which one means it?",
+   "cena": "RICH OLD MAN. A garden terrace. On the far left an old man in a wheelchair with a blanket and a warm cup of soup. Four women side by side with flowers. 1st: a woman whose eyes show golden coins, a calculator in her hand. 2nd: a simple woman with a soup SPOON in her hand, knitting needles and the same blanket wool in her bag. 3rd: a woman with a moving truck key and a paint color chart. 4th: a woman hiding a wedding ring behind her back.",
+   "pista": "The spoon belongs to his soup.",
+   "fala_r": "B. He has the soup, and she has the spoon. She made the blanket, too. She doesn't even know he's rich.",
+   "fala_x": "A is still counting. C is choosing new colors for his house. And D already has a husband. He's waiting in the car.",
+   "carimbo": "TRUE LOVE",
+   "pos": [
+    [
+     0.3198,
+     0.2045
+    ],
+    [
+     0.5015,
+     0.2252
+    ],
+    [
+     0.6977,
+     0.2114
+    ],
+    [
+     0.8794,
+     0.2183
+    ]
+   ],
+   "img": 29,
+   "dica": "Who did something for him?",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.174,
+    "D": 0.56
+   },
+   "foco": [
+    0.4433,
+    0.5221
+   ],
+   "zoomf": 1.5,
+   "raio": 230,
+   "zoom": [
+    0.4433,
+    0.5221
+   ]
+  },
+  {
+   "n": 30,
+   "nivel": "FINAL",
+   "q": "WHICH ONE IS THE",
+   "kw": "IMPOSTOR?",
+   "resp": "D",
+   "fala_q": "Final case. The real prince is home, and this is his family photo. Somebody here doesn't belong. Who?",
+   "cena": "ROYAL PORTRAIT. A castle garden with a banner. On the far left the young man with one WHITE EYEBROW and one BLACK eyebrow wearing a crown. Four people side by side in royal clothes, posing. 1st: an old queen with one white eyebrow and one black eyebrow. 2nd: a little princess with one white eyebrow and one black eyebrow. 3rd: an old king with one white eyebrow and one black eyebrow. 4th: a tall lady in a big gown with a veil and a PURPLE FEATHER hat, two black eyebrows, black BUSHY sideburns, a GOLD TOOTH, and the tip of a silver sword under the gown.",
+   "pista": "The purple feather from case 3.",
+   "fala_r": "D. The purple feather, the gold tooth, and those sideburns. He lost in case three, so he came back in a dress.",
+   "fala_x": "A, B and C all have it. One white eyebrow, one black. It runs in the family. His doesn't.",
+   "carimbo": "IMPOSTOR",
+   "pos": [
+    [
+     0.1526,
+     0.1493
+    ],
+    [
+     0.3852,
+     0.1631
+    ],
+    [
+     0.6105,
+     0.384
+    ],
+    [
+     0.8648,
+     0.0595
+    ]
+   ],
+   "img": 30,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.024,
+    "C": 0.091
+   },
+   "callback": 3,
+   "foco": [
+    0.8648,
+    0.2667
+   ],
+   "zoomf": 1.45,
+   "raio": 190,
+   "zoom": [
+    0.8648,
+    0.2667
+   ],
+   "rosto": [
+    0.8648,
+    0.2667
+   ]
+  }
+ ],
+ "intro_cenas": [
+  1,
+  22,
+  6,
+  12,
+  25,
+  15
+ ],
+ "trilha": {
+  "EASY": 2,
+  "HARD": 615,
+  "GENIUS": 188,
+  "FINAL": 188
+ },
+ "ranks": [
+  [
+   "0 - 11",
+   "ROOKIE"
+  ],
+  [
+   "12 - 21",
+   "DETECTIVE"
+  ],
+  [
+   "22 - 29",
+   "INSPECTOR"
+  ],
+  [
+   "30/30",
+   "LEGEND"
+  ]
+ ],
+ "fim": [
+  {
+   "txt": "So, how many did you believe?",
+   "tela": "HOW MANY DID YOU GET?"
+  },
+  {
+   "txt": "Zero to eleven, rookie. Twelve to twenty-one, detective. Twenty-two to twenty-nine, inspector. And thirty out of thirty, you're a legend. Write your score in the comments, and the one who fooled you. If you like catching liars, subscribe. The next lineup is waiting right here."
+  }
+ ],
+ "niveis": {
+  "HARD": "Hard cases now. The liars start doing their homework.",
+  "GENIUS": "Genius level. Almost everything looks right from here.",
+  "FINAL": "Final case. Somebody from the beginning is back."
+ }
+}
