@@ -1,0 +1,2 @@
+td/v26
+{"tipo": "custom", "speaker": "ryan", "instruct": "Narrador brasileiro de vídeo curto. Fala rápida, dinâmica e empolgada, bem natural, sem pausas longas."}
