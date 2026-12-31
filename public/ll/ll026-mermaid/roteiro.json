@@ -1,0 +1,1518 @@
+{
+ "id": "ll026-mermaid",
+ "titulo": "Only One Mermaid Is Real",
+ "intro": [
+  {
+   "txt": "Four mermaids. Only one of them is real.",
+   "tela": "ONLY ONE IS REAL"
+  }
+ ],
+ "intro_sub": "30 CASES. TRUST YOUR EYES",
+ "resp_extra": 0.3,
+ "corte_meio": true,
+ "casos": [
+  {
+   "n": 1,
+   "nivel": "EASY",
+   "q": "WHICH MERMAID IS",
+   "kw": "REAL?",
+   "resp": "C",
+   "fala_q": "Four mermaids on the rocks. Three of them are wearing a costume. Which one is real?",
+   "cena": "FOUR MERMAIDS. A rocky sea coast. Four original mermaids in long sleeved swim tops sit side by side on rocks. 1st: a mermaid with short black curly hair and glasses, a golden yellow tail that has a visible big metal ZIPPER on the side. 2nd: a mermaid with a grey ponytail, a purple tail and two human FEET in flip flops sticking out below. 3rd: a mermaid with long white hair with seaweed, a dark blue tail with real wet scales, clear GILLS on her neck and small fish swimming to her hand. 4th: a mermaid with a blond bob, a pink tail that is an inflatable toy with a big air valve.",
+   "pista": "There are gills on her neck.",
+   "fala_r": "C. Look at her neck. Those are gills. And the fish already know her.",
+   "fala_x": "A has a zipper on her tail. B forgot to hide her feet. And D is slowly losing air.",
+   "carimbo": "REAL MERMAID",
+   "pos": [
+    [
+     0.1381,
+     0.0941
+    ],
+    [
+     0.3779,
+     0.1079
+    ],
+    [
+     0.625,
+     0.0871
+    ],
+    [
+     0.8866,
+     0.101
+    ]
+   ],
+   "img": 1,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.331,
+    "D": 0.71
+   },
+   "foco": [
+    0.6177,
+    0.3012
+   ],
+   "zoomf": 1.5,
+   "raio": 230,
+   "zoom": [
+    0.6177,
+    0.3012
+   ]
+  },
+  {
+   "n": 2,
+   "nivel": "EASY",
+   "q": "WHICH UNICORN IS",
+   "kw": "REAL?",
+   "resp": "A",
+   "fala_q": "Four unicorns in the forest. Only one of them isn't a horse in a hat. Which one?",
+   "cena": "FOUR UNICORNS. A magic green forest. Four white horses with horns side by side. 1st: a horse with a shining horn, flowers growing where its hooves touch the ground, butterflies made of light. 2nd: a horse with an ICE CREAM CONE tied on its head with a string. 3rd: a horse with a traffic cone on its head. 4th: a two person horse costume with a human face looking out of the middle.",
+   "pista": "Flowers grow where it stands.",
+   "fala_r": "A. Flowers grow where it walks. No horse does that.",
+   "fala_x": "B's horn is an ice cream cone. C borrowed his from the road. And D has a man in the middle, asking for air.",
+   "carimbo": "REAL UNICORN",
+   "pos": [
+    [
+     0.189,
+     0.2045
+    ],
+    [
+     0.3779,
+     0.2321
+    ],
+    [
+     0.5741,
+     0.1493
+    ],
+    [
+     0.734,
+     0.2667
+    ]
+   ],
+   "img": 2,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.28,
+    "D": 0.597
+   },
+   "foco": [
+    0.189,
+    0.8535
+   ],
+   "zoomf": 1.4,
+   "raio": 300,
+   "zoom": [
+    0.189,
+    0.8535
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 3,
+   "nivel": "EASY",
+   "q": "WHO IS THE REAL",
+   "kw": "GIANT?",
+   "resp": "D",
+   "fala_q": "Four giants at the fair. Three of them are cheating. Who is really that tall?",
+   "cena": "FOUR GIANTS. A colorful funfair. Four extremely tall men in long coats side by side. 1st: a man with wooden STILTS visible under the coat. 2nd: a tall coat with three CHILDREN stacked, faces peeking between the buttons. 3rd: a man standing on a chair hidden behind a small curtain. 4th: a real giant with a very long ORANGE BEARD braided with bells, huge real boots, a bird NEST with birds on his shoulder, he bends down to not hit the lamp.",
+   "pista": "There's a bird nest on his shoulder.",
+   "fala_r": "D. The birds moved in, because nobody lives higher. Remember the bells in that beard.",
+   "fala_x": "A is standing on sticks. B is three kids in one coat. And C is on a chair, and the chair is about to break.",
+   "carimbo": "REAL GIANT",
+   "pos": [
+    [
+     0.1453,
+     0.045
+    ],
+    [
+     0.3852,
+     0.045
+    ],
+    [
+     0.5887,
+     0.045
+    ],
+    [
+     0.7994,
+     0.0941
+    ]
+   ],
+   "img": 3,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.224,
+    "C": 0.532
+   },
+   "foco": [
+    0.8866,
+    0.1769
+   ],
+   "zoomf": 1.6,
+   "raio": 170,
+   "zoom": [
+    0.8866,
+    0.1769
+   ],
+   "rosto": [
+    0.8067,
+    0.2874
+   ]
+  },
+  {
+   "n": 4,
+   "nivel": "EASY",
+   "q": "WHICH GOLD COIN IS",
+   "kw": "REAL?",
+   "resp": "B",
+   "fala_q": "Four gold coins from a treasure chest. Three are worthless. Which one is real?",
+   "cena": "FOUR COINS. A pirate table with a treasure chest behind. Four very large golden coins stand side by side on small stands, a different thing happens to each. 1st coin: the golden foil is peeled and brown CHOCOLATE is under it. 2nd coin: solid shiny gold with small TEETH marks from a bite, the scale under it goes down heavily. 3rd coin: floating in a glass of water. 4th coin: stuck to a big red MAGNET.",
+   "pista": "Heavy, with a bite mark.",
+   "fala_r": "B. Heavy, soft enough to bite, and it still shines. That's real gold.",
+   "fala_x": "A is chocolate. C is floating, and gold sinks. And D sticks to a magnet. Real gold never does.",
+   "carimbo": "REAL GOLD",
+   "pos": [
+    [
+     0.1235,
+     0.3288
+    ],
+    [
+     0.327,
+     0.3288
+    ],
+    [
+     0.6468,
+     0.2321
+    ],
+    [
+     0.8648,
+     0.3219
+    ]
+   ],
+   "img": 4,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.16,
+    "D": 0.533
+   },
+   "foco": [
+    0.3416,
+    0.605
+   ],
+   "zoomf": 1.45,
+   "raio": 240,
+   "zoom": [
+    0.3416,
+    0.605
+   ]
+  },
+  {
+   "n": 5,
+   "nivel": "EASY",
+   "q": "WHICH SNOWMAN IS",
+   "kw": "ALIVE?",
+   "resp": "C",
+   "fala_q": "Four snowmen in the garden. One of them is only pretending to be snow. Which one?",
+   "cena": "FOUR SNOWMEN. A winter garden at evening. Four snowmen side by side. 1st: a classic snowman with a broom. 2nd: a snowman melting beside a lamp. 3rd: a snowman with a red scarf whose carrot nose has a BITE, crumbs on his mouth, FOOTPRINTS in the snow lead behind him, one eye looking at the viewer. 4th: a snowman with a bird on the hat.",
+   "pista": "Those footprints are his.",
+   "fala_r": "C. He moved. Those are his footprints. And he got hungry, so he ate his own nose.",
+   "fala_x": "A hasn't moved all week. B is melting, and he can't do anything about it. And D has a bird on his hat, fast asleep.",
+   "carimbo": "ALIVE",
+   "pos": [
+    [
+     0.1381,
+     0.1976
+    ],
+    [
+     0.4142,
+     0.3012
+    ],
+    [
+     0.6686,
+     0.2736
+    ],
+    [
+     0.8939,
+     0.2045
+    ]
+   ],
+   "img": 5,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.207,
+    "D": 0.668
+   },
+   "foco": [
+    0.6759,
+    0.4738
+   ],
+   "zoomf": 1.6,
+   "raio": 160,
+   "zoom": [
+    0.6759,
+    0.4738
+   ]
+  },
+  {
+   "n": 6,
+   "nivel": "EASY",
+   "q": "WHICH EGG HAS A",
+   "kw": "DRAGON IN IT?",
+   "resp": "A",
+   "fala_q": "Four big eggs. One of them is about to change your life. Which one?",
+   "cena": "FOUR EGGS. A dark cave with straw. Four giant eggs side by side on straw nests. 1st egg: dark red with glowing cracks, SMOKE coming out, the straw below it is burnt black. 2nd egg: white with chicken feathers around. 3rd egg: blue with painted Easter stripes and a paint brush. 4th egg: grey stone with moss.",
+   "pista": "The straw is burnt.",
+   "fala_r": "A. Smoke through the cracks, and the straw under it is black. It's warm in there.",
+   "fala_x": "B belongs to a very big chicken. C is an Easter egg, and the brush is still wet. And D has been a rock since forever.",
+   "carimbo": "DRAGON",
+   "pos": [
+    [
+     0.1672,
+     0.3219
+    ],
+    [
+     0.3852,
+     0.3219
+    ],
+    [
+     0.625,
+     0.3219
+    ],
+    [
+     0.8503,
+     0.3219
+    ]
+   ],
+   "img": 6,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.272,
+    "D": 0.716
+   },
+   "foco": [
+    0.1672,
+    0.7431
+   ],
+   "zoomf": 1.4,
+   "raio": 260,
+   "zoom": [
+    0.1672,
+    0.7431
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 7,
+   "nivel": "EASY",
+   "q": "WHO IS A REAL",
+   "kw": "VIKING?",
+   "resp": "D",
+   "fala_q": "Four Vikings at the museum. Three of them work there. Who is a thousand years old?",
+   "cena": "FOUR VIKINGS. A museum hall with an open empty broken ICE BLOCK on the far left with water on the floor. Four Vikings with helmets side by side. 1st: a viking with modern sneakers. 2nd: a viking with a name badge and headphones. 3rd: a viking with a plastic toy sword with a price tag. 4th: a viking with blue cold skin, ICE in his beard, a puddle around his boots, scared looking at an electric lamp.",
+   "pista": "There's ice in his beard.",
+   "fala_r": "D. Ice in the beard, a puddle around the boots, and he's afraid of the lamp. He woke up ten minutes ago.",
+   "fala_x": "A is wearing sneakers. B has a badge and headphones. And C's sword is from the gift shop.",
+   "carimbo": "REAL VIKING",
+   "pos": [
+    [
+     0.3125,
+     0.1976
+    ],
+    [
+     0.4942,
+     0.2183
+    ],
+    [
+     0.6541,
+     0.239
+    ],
+    [
+     0.8648,
+     0.2321
+    ]
+   ],
+   "img": 7,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.248,
+    "C": 0.63
+   },
+   "foco": [
+    0.8576,
+    0.4255
+   ],
+   "zoomf": 1.5,
+   "raio": 200,
+   "zoom": [
+    0.8576,
+    0.4255
+   ]
+  },
+  {
+   "n": 8,
+   "nivel": "EASY",
+   "q": "WHICH SKELETON IS",
+   "kw": "REAL?",
+   "resp": "B",
+   "fala_q": "Four skeletons in a school lab. One of them wasn't bought in a store. Which one?",
+   "cena": "FOUR SKELETONS. A school science classroom. Four cartoon friendly skeletons stand side by side. 1st: a skeleton on a metal stand with screws. 2nd: a skeleton with no stand, wearing a teacher's tie, holding a cup of coffee, coffee puddle on the floor under his ribs. 3rd: a skeleton made of white plastic with a hollow arm open. 4th: a flat paper skeleton with string joints.",
+   "pista": "His coffee is on the floor.",
+   "fala_r": "B. No stand, his own tie, and his coffee ran right through him. He's been teaching here for a while.",
+   "fala_x": "A is held up by a metal pole. C is empty inside, it's plastic. And D is made of paper.",
+   "carimbo": "REAL ONE",
+   "pos": [
+    [
+     0.1599,
+     0.0664
+    ],
+    [
+     0.3779,
+     0.101
+    ],
+    [
+     0.625,
+     0.101
+    ],
+    [
+     0.8576,
+     0.1217
+    ]
+   ],
+   "img": 8,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.339,
+    "D": 0.769
+   },
+   "foco": [
+    0.4215,
+    0.8673
+   ],
+   "zoomf": 1.4,
+   "raio": 240,
+   "zoom": [
+    0.4215,
+    0.8673
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 9,
+   "nivel": "EASY",
+   "q": "WHICH FLOWER IS",
+   "kw": "REAL?",
+   "resp": "C",
+   "fala_q": "Four roses in a window. A bee can tell in one second. Can you?",
+   "cena": "FOUR ROSES. A sunny window with four big red roses in four vases side by side. 1st rose: made of folded paper with a visible fold and glue. 2nd rose: shiny plastic with a small mold line and dust on it. 3rd rose: a rose with THORNS, a brown edge on one petal, a small hole eaten by a caterpillar, one petal fallen on the table and a bee landing on it. 4th rose: made of glass with a light reflection and a crack.",
+   "pista": "One petal already fell.",
+   "fala_r": "C. The one with problems. A brown edge, a hole, and a fallen petal. Only real things get old.",
+   "fala_x": "A is folded paper. B is plastic, and it needs dusting. And D is made of glass. The bee already hit its head on it.",
+   "carimbo": "REAL ROSE",
+   "pos": [
+    [
+     0.1526,
+     0.1631
+    ],
+    [
+     0.3852,
+     0.1631
+    ],
+    [
+     0.625,
+     0.1631
+    ],
+    [
+     0.8648,
+     0.1631
+    ]
+   ],
+   "img": 9,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.157,
+    "D": 0.508
+   },
+   "foco": [
+    0.6323,
+    0.7431
+   ],
+   "zoomf": 1.3,
+   "raio": 330,
+   "zoom": [
+    0.6323,
+    0.7431
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 10,
+   "nivel": "EASY",
+   "q": "WHO IS A REAL",
+   "kw": "KNIGHT?",
+   "resp": "A",
+   "fala_q": "Four knights at the castle gate. One of them has really been in a battle. Who?",
+   "cena": "FOUR KNIGHTS. A castle gate. Four knights in armor side by side. 1st: a knight with scratched dented armor, an ARROW stuck in his shield, a tired smile, a missing tooth. 2nd: a knight in kitchen armor, a cooking pot on the head and pan lids. 3rd: a knight in shiny armor with a mirror, combing. 4th: a knight in an armor made of cardboard, wet and soft from rain.",
+   "pista": "There's an arrow in his shield.",
+   "fala_r": "A. Scratches, dents, and somebody else's arrow. He's been to work.",
+   "fala_x": "B is wearing his kitchen. C has never been closer to a war than that mirror. And D's armor doesn't like rain. It's cardboard.",
+   "carimbo": "REAL KNIGHT",
+   "pos": [
+    [
+     0.1381,
+     0.1286
+    ],
+    [
+     0.3779,
+     0.1286
+    ],
+    [
+     0.6323,
+     0.1217
+    ],
+    [
+     0.843,
+     0.1631
+    ]
+   ],
+   "img": 10,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.198,
+    "D": 0.638
+   },
+   "foco": [
+    0.2326,
+    0.4945
+   ],
+   "zoomf": 1.6,
+   "raio": 170,
+   "zoom": [
+    0.2326,
+    0.4945
+   ]
+  },
+  {
+   "n": 11,
+   "nivel": "HARD",
+   "q": "WHICH PEARL IS",
+   "kw": "REAL?",
+   "resp": "D",
+   "fala_q": "Four shells, four pearls. Only one came from the sea. Which one?",
+   "cena": "FOUR SHELLS. An underwater sand floor. Four big open shells side by side, each with a white round thing inside. 1st shell: a white golf BALL with dimples. 2nd shell: an EYE of a fish that looks out. 3rd shell: a white candy with a wrapper. 4th shell: a slightly uneven shining PEARL with rainbow light, a small crab guarding it.",
+   "pista": "A crab is guarding it.",
+   "fala_r": "D. A soft rainbow on it, not perfectly round, and it comes with security.",
+   "fala_x": "A is a golf ball, somebody missed badly. B is looking at you. And C is a mint.",
+   "carimbo": "REAL PEARL",
+   "pos": [
+    [
+     0.1526,
+     0.3771
+    ],
+    [
+     0.3779,
+     0.3771
+    ],
+    [
+     0.625,
+     0.3771
+    ],
+    [
+     0.8576,
+     0.3771
+    ]
+   ],
+   "img": 11,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.516,
+    "C": 0.836
+   },
+   "foco": [
+    0.8576,
+    0.6602
+   ],
+   "zoomf": 1.55,
+   "raio": 220,
+   "zoom": [
+    0.8576,
+    0.6602
+   ]
+  },
+  {
+   "n": 12,
+   "nivel": "HARD",
+   "q": "WHICH WITCH IS",
+   "kw": "REAL?",
+   "resp": "B",
+   "fala_q": "Halloween is over, and four witches are still here. One of them isn't going home. Who?",
+   "cena": "FOUR WITCHES. An autumn street in the evening. Four witches side by side. 1st: a witch with a green face paint running down from sweat. 2nd: a witch with a broom that FLOATS by itself next to her, a black cat READING a book, her shadow is a raven. 3rd: a witch with a rubber nose hanging on a string. 4th: a witch with a shopping bag and a vacuum cleaner instead of a broom.",
+   "pista": "The broom is floating.",
+   "fala_r": "B. The broom is waiting in the air, and the cat is reading. I'd say good evening, and keep walking.",
+   "fala_x": "A is losing her green. C is losing her nose. And D came on a vacuum cleaner. It's modern, but it doesn't fly.",
+   "carimbo": "REAL WITCH",
+   "pos": [
+    [
+     0.1526,
+     0.1424
+    ],
+    [
+     0.3706,
+     0.1355
+    ],
+    [
+     0.6468,
+     0.1355
+    ],
+    [
+     0.8794,
+     0.1355
+    ]
+   ],
+   "img": 12,
+   "riscos": {
+    "A": 0.02,
+    "C": 0.201,
+    "D": 0.44
+   },
+   "foco": [
+    0.5087,
+    0.4945
+   ],
+   "zoomf": 1.45,
+   "raio": 250,
+   "zoom": [
+    0.5087,
+    0.4945
+   ]
+  },
+  {
+   "n": 13,
+   "nivel": "HARD",
+   "q": "WHICH ONE IS NOT A",
+   "kw": "STATUE?",
+   "resp": "C",
+   "fala_q": "Four statues in the park. The pigeons noticed something. Which one is alive?",
+   "cena": "FOUR STATUES. A park with four grey stone statues on stone blocks side by side. 1st: a statue of a general with three pigeons on the head. 2nd: a statue of a dancing lady with moss on the arm. 3rd: a statue of a thinking man, grey paint, one BLINKING blue human eye, a drop of SWEAT, a modern sock, the pigeons fly away from him scared. 4th: a statue of a boy with a crack and a small plant growing out.",
+   "pista": "Statues don't sweat.",
+   "fala_r": "C. One blue eye, one drop of sweat, and one very modern sock. The pigeons knew first.",
+   "fala_x": "A has three pigeons on his head, and they trust him. B is growing moss. And D has a plant in him. They've been here for years.",
+   "carimbo": "ALIVE",
+   "pos": [
+    [
+     0.1308,
+     0.0526
+    ],
+    [
+     0.3779,
+     0.0802
+    ],
+    [
+     0.6395,
+     0.1631
+    ],
+    [
+     0.8866,
+     0.1976
+    ]
+   ],
+   "img": 13,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.411,
+    "D": 0.593
+   },
+   "foco": [
+    0.6395,
+    0.3012
+   ],
+   "zoomf": 1.6,
+   "raio": 170,
+   "zoom": [
+    0.6395,
+    0.3012
+   ]
+  },
+  {
+   "n": 14,
+   "nivel": "HARD",
+   "q": "WHICH TREASURE MAP IS",
+   "kw": "REAL?",
+   "resp": "A",
+   "fala_q": "Four maps to the same treasure. Only one will take you there. Which one?",
+   "cena": "FOUR MAPS. A wooden ship table. Four big treasure maps lie side by side facing the viewer. 1st map: old yellow leather with burnt edges, water stains, a drawn skull island and a real small wax seal, a dried sea star. 2nd map: drawn on the back of a pizza box with a cheese stain. 3rd map: a child's crayon drawing with a happy sun. 4th map: a city subway map with colored lines.",
+   "pista": "Salt water stains and a wax seal.",
+   "fala_r": "A. Burnt edges, salt water, and an old wax seal. That one has been on a ship.",
+   "fala_x": "B is a pizza box. C was made in kindergarten, and it's beautiful. And D is the subway. It will take you there, but only to the airport.",
+   "carimbo": "REAL MAP",
+   "pos": [
+    [
+     0.1744,
+     0.1355
+    ],
+    [
+     0.4215,
+     0.1217
+    ],
+    [
+     0.6395,
+     0.2321
+    ],
+    [
+     0.8358,
+     0.101
+    ]
+   ],
+   "img": 14,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.123,
+    "D": 0.509
+   },
+   "foco": [
+    0.1744,
+    0.7431
+   ],
+   "zoomf": 1.45,
+   "raio": 260,
+   "zoom": [
+    0.1744,
+    0.7431
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 15,
+   "nivel": "HARD",
+   "q": "WHO IS A REAL",
+   "kw": "TIME TRAVELER?",
+   "resp": "D",
+   "fala_q": "Four men say they're from the future. One of them is right. Who?",
+   "cena": "TIME TRAVELERS. A city street in the evening. Four men in silver suits side by side. 1st: a man in a suit made of kitchen foil. 2nd: a man with a toaster on his arm. 3rd: a man with a colander on his head with wires. 4th: a man in a silver jacket whose shoes FLOAT a little above the ground, holding a very OLD wrinkled photo of the same street scene with himself in it, a small glowing blue portal closing behind him.",
+   "pista": "His shoes don't touch the ground.",
+   "fala_r": "D. His shoes aren't touching the ground. And he's holding an old photo of this exact moment.",
+   "fala_x": "A is wrapped in kitchen foil. B is wearing a toaster. And C has a pasta strainer on his head. Dinner is ready, gentlemen.",
+   "carimbo": "FROM 2126",
+   "pos": [
+    [
+     0.1599,
+     0.0733
+    ],
+    [
+     0.407,
+     0.0871
+    ],
+    [
+     0.6105,
+     0.0526
+    ],
+    [
+     0.8358,
+     0.0457
+    ]
+   ],
+   "img": 15,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.238,
+    "C": 0.469
+   },
+   "foco": [
+    0.843,
+    0.8673
+   ],
+   "zoomf": 1.45,
+   "raio": 220,
+   "zoom": [
+    0.843,
+    0.8673
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 16,
+   "nivel": "HARD",
+   "q": "WHICH TWO ARE",
+   "kw": "ROBOTS?",
+   "resp": "B",
+   "fala_q": "Four waiters in a restaurant. Two of them never take a break. Which two?",
+   "cena": "ROBOT WAITERS. An elegant restaurant. Four waiters in black vests side by side with trays. 1st: a waiter with a tired face yawning. 2nd: a waiter with a perfect smile, a small CHARGING cable from his heel, a thin LINE around his neck and a green light behind the ear. 3rd: a waiter with a perfect smile, a small CHARGING cable from his heel, a thin LINE around his neck and a green light behind the ear. 4th: a waiter with a wet shirt from a spilled soup.",
+   "pista": "The same smile, the same green light.",
+   "fala_r": "B and C. The same smile, the same line on the neck, and they're both plugged in.",
+   "fala_x": "A is yawning, and robots don't yawn. D dropped the soup, and he's very sorry about it. Only humans are sorry.",
+   "carimbo": "ROBOTS",
+   "pos": [
+    [
+     0.1599,
+     0.1148
+    ],
+    [
+     0.3924,
+     0.1217
+    ],
+    [
+     0.625,
+     0.1217
+    ],
+    [
+     0.8576,
+     0.1286
+    ]
+   ],
+   "img": 16,
+   "resp2": "C",
+   "riscos": {
+    "A": 0.02,
+    "D": 0.329
+   },
+   "foco": [
+    0.3961,
+    0.2874
+   ],
+   "zoomf": 1.15,
+   "raio": 170,
+   "zoom": [
+    0.5123500000000001,
+    0.5
+   ],
+   "foco2": [
+    0.6286,
+    0.2874
+   ]
+  },
+  {
+   "n": 17,
+   "nivel": "HARD",
+   "q": "WHICH FOSSIL IS",
+   "kw": "REAL?",
+   "resp": "C",
+   "fala_q": "Four dinosaur bones. Three of them are from a very different place. Which one is real?",
+   "cena": "FOUR FOSSILS. A desert dig site. Four big pieces of rock side by side, each with a bone shape in it. 1st: a chicken leg bone with some meat glued in a rock. 2nd: a rubber dog bone toy with a squeaker in a rock. 3rd: a big dinosaur skull with teeth half inside a hard stone, small tools and brushes around, layers of rock. 4th: a dinosaur made of clay with finger prints, still wet.",
+   "pista": "It's part of the stone.",
+   "fala_r": "C. You can't pull it out. It's part of the stone. It's been there for seventy million years.",
+   "fala_x": "A was somebody's lunch on Tuesday. B squeaks. And D still has fingerprints on it, and it's wet.",
+   "carimbo": "REAL FOSSIL",
+   "pos": [
+    [
+     0.1526,
+     0.3495
+    ],
+    [
+     0.3924,
+     0.3357
+    ],
+    [
+     0.6395,
+     0.3357
+    ],
+    [
+     0.8576,
+     0.3564
+    ]
+   ],
+   "img": 17,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.358,
+    "D": 0.516
+   },
+   "foco": [
+    0.6323,
+    0.6602
+   ],
+   "zoomf": 1.4,
+   "raio": 270,
+   "zoom": [
+    0.6323,
+    0.6602
+   ]
+  },
+  {
+   "n": 18,
+   "nivel": "HARD",
+   "q": "WHO IS A REAL",
+   "kw": "CLOWN?",
+   "resp": "A",
+   "fala_q": "The circus is in town. Four clowns want to go in. Only one works here. Who?",
+   "cena": "FOUR CLOWNS. In front of a red circus tent. Four clowns side by side. 1st: a clown with a very small bicycle, a flower on his jacket spraying water, an ELEPHANT behind him giving him his hat with the trunk. 2nd: a clown with police handcuffs hidden and a black mask under the red nose. 3rd: a businessman with a red nose and a briefcase. 4th: a clown with make up upside down looking in a manual book.",
+   "pista": "The elephant knows him.",
+   "fala_r": "A. The elephant is giving him his hat. You can't fake a friend like that.",
+   "fala_x": "B has a mask under the nose, and I'd check his pockets. C is late for a meeting. And D is still reading how it works.",
+   "carimbo": "REAL CLOWN",
+   "pos": [
+    [
+     0.1453,
+     0.239
+    ],
+    [
+     0.407,
+     0.2045
+    ],
+    [
+     0.6177,
+     0.1217
+    ],
+    [
+     0.8648,
+     0.239
+    ]
+   ],
+   "img": 18,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.469,
+    "D": 0.716
+   },
+   "foco": [
+    0.1672,
+    0.2183
+   ],
+   "zoomf": 1.45,
+   "raio": 240,
+   "zoom": [
+    0.1672,
+    0.2183
+   ]
+  },
+  {
+   "n": 19,
+   "nivel": "HARD",
+   "q": "WHICH HOUSE IS MADE OF",
+   "kw": "CANDY?",
+   "resp": "D",
+   "fala_q": "Four houses in the woods. Two hungry kids are looking for one of them. Which one?",
+   "cena": "CANDY HOUSE. A dark forest. Four small houses side by side. 1st house: a house with painted candy stripes, wet paint sign without text and a paint bucket. 2nd house: a brick house. 3rd house: a wooden house with a big cake shaped balloon. 4th house: a house with a slightly MELTED roof corner dripping, ANTS in a long line on the wall, a BITE missing from the door frame, bees around the chimney.",
+   "pista": "The ants found it first.",
+   "fala_r": "D. The roof is melting, the ants are in line, and somebody already ate the door.",
+   "fala_x": "A is only painted. B is brick, and it hurts your teeth. And C has a cake on it, but the cake is a balloon.",
+   "carimbo": "CANDY",
+   "pos": [
+    [
+     0.1672,
+     0.4117
+    ],
+    [
+     0.3924,
+     0.4186
+    ],
+    [
+     0.6177,
+     0.4324
+    ],
+    [
+     0.843,
+     0.3978
+    ]
+   ],
+   "img": 19,
+   "riscos": {
+    "A": 0.02,
+    "B": 0.169,
+    "C": 0.556
+   },
+   "foco": [
+    0.8358,
+    0.6188
+   ],
+   "zoomf": 1.45,
+   "raio": 270,
+   "zoom": [
+    0.8358,
+    0.6188
+   ]
+  },
+  {
+   "n": 20,
+   "nivel": "HARD",
+   "q": "WHICH ONE IS A REAL",
+   "kw": "PHOTO OF THE MONSTER?",
+   "resp": "B",
+   "fala_q": "Four photos of the lake monster. One of them is real. Which one?",
+   "cena": "LAKE MONSTER PHOTOS. A wooden cabin wall. Four large photos in frames side by side. 1st photo: a lake with a rubber duck close to the camera. 2nd photo: a lake with a long dark neck far away, a small fishing BOAT in front tipping in a real wave, the fisherman shouting, wet lens drops. 3rd photo: a lake with a sock puppet on a hand and an arm visible. 4th photo: a lake with a floating tree trunk with leaves.",
+   "pista": "The boat is tipping over.",
+   "fala_r": "B. Look at the boat. Something big just moved the water. And the man in it isn't acting.",
+   "fala_x": "A is a rubber duck. C is a sock, and you can see the arm. And D is a tree. It even has leaves.",
+   "carimbo": "REAL",
+   "pos": [
+    [
+     0.1381,
+     0.2114
+    ],
+    [
+     0.3779,
+     0.2114
+    ],
+    [
+     0.625,
+     0.2114
+    ],
+    [
+     0.8648,
+     0.2114
+    ]
+   ],
+   "img": 20,
+   "dica": "Look at the water.",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.203,
+    "D": 0.65
+   },
+   "foco": [
+    0.3852,
+    0.5635
+   ],
+   "zoomf": 1.55,
+   "raio": 210,
+   "zoom": [
+    0.3852,
+    0.5635
+   ]
+  },
+  {
+   "n": 21,
+   "nivel": "GENIUS",
+   "q": "WHO IS THE REAL",
+   "kw": "VAMPIRE?",
+   "resp": "C",
+   "fala_q": "It's a costume party, and it's almost sunrise. One of these four should leave. Who?",
+   "cena": "VAMPIRE PARTY. A party room, the first light of the morning sun comes through the window from the left. Four people in black capes side by side. 1st: a man with plastic teeth in his hand. 2nd: a man eating GARLIC bread. 3rd: a pale man with a cape whose hand in the sunlight is SMOKING, a big mirror behind them shows the three others but NOT him. 4th: a woman with ketchup on her chin and fries.",
+   "pista": "He's not in the mirror.",
+   "fala_r": "C. The sun touched his hand, and it's smoking. Now count the people in the mirror.",
+   "fala_x": "A took his teeth out to eat. B is having garlic bread. And D's blood goes very well with fries.",
+   "carimbo": "VAMPIRE",
+   "pos": [
+    [
+     0.1744,
+     0.3426
+    ],
+    [
+     0.3997,
+     0.3495
+    ],
+    [
+     0.6468,
+     0.3426
+    ],
+    [
+     0.8648,
+     0.3978
+    ]
+   ],
+   "img": 21,
+   "dica": "Check the mirror.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.295,
+    "D": 0.611
+   },
+   "foco": [
+    0.7049,
+    0.7431
+   ],
+   "zoomf": 1.4,
+   "raio": 230,
+   "zoom": [
+    0.7049,
+    0.7431
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 22,
+   "nivel": "GENIUS",
+   "q": "WHICH CRYSTAL BALL",
+   "kw": "WORKS?",
+   "resp": "A",
+   "fala_q": "Four fortune tellers. One of them really sees the future. Who?",
+   "cena": "FORTUNE TELLERS. A dark tent with four small round tables side by side, a fortune teller with a crystal ball at each. 1st: an old woman already holding an open UMBRELLA over her table, water starts to drip from the tent roof exactly there, her ball shows a small rain cloud. 2nd: a woman whose ball is a snow globe. 3rd: a man whose ball is a fish bowl with a goldfish. 4th: a man whose ball is a bowling ball with finger holes.",
+   "pista": "She opened the umbrella first.",
+   "fala_r": "A. She opened the umbrella before it started to drip. That's all the proof I need.",
+   "fala_x": "B is looking into a snow globe. C has a goldfish, and it already forgot the question. And D is ready for bowling.",
+   "carimbo": "SHE KNOWS",
+   "pos": [
+    [
+     0.1453,
+     0.2667
+    ],
+    [
+     0.3997,
+     0.2667
+    ],
+    [
+     0.6323,
+     0.3495
+    ],
+    [
+     0.8576,
+     0.3288
+    ]
+   ],
+   "img": 22,
+   "dica": "Who was ready?",
+   "riscos": {
+    "B": 0.02,
+    "C": 0.273,
+    "D": 0.786
+   },
+   "foco": [
+    0.1817,
+    0.384
+   ],
+   "zoomf": 1.4,
+   "raio": 270,
+   "zoom": [
+    0.1817,
+    0.384
+   ]
+  },
+  {
+   "n": 23,
+   "nivel": "GENIUS",
+   "q": "WHICH ONE IS THE REAL",
+   "kw": "MOON ROCK?",
+   "resp": "D",
+   "fala_q": "Four grey rocks. Only one of them came from the moon. Which one?",
+   "cena": "MOON ROCKS. A space museum with four glass boxes side by side, each with a grey rock on a cushion. 1st rock: a grey rock with a small green plant and a SNAIL on it. 2nd rock: a grey CHEESE with holes and a mouse. 3rd rock: a grey rock with a beach shell stuck in it. 4th rock: a grey dusty rock with tiny craters, it FLOATS a little above its cushion, an astronaut glove holds the box.",
+   "pista": "Nothing ever lived on it.",
+   "fala_r": "D. No plants, no snails, no shells. Nothing ever lived there. And it doesn't like our cushions.",
+   "fala_x": "A has a snail on it. B is cheese, and the mouse agrees. And C has a shell. There's no beach on the moon.",
+   "carimbo": "MOON ROCK",
+   "pos": [
+    [
+     0.1672,
+     0.1631
+    ],
+    [
+     0.3924,
+     0.1493
+    ],
+    [
+     0.625,
+     0.17
+    ],
+    [
+     0.843,
+     0.1424
+    ]
+   ],
+   "img": 23,
+   "dica": "Think about what lives there.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.192,
+    "C": 0.567
+   },
+   "foco": [
+    0.8503,
+    0.6602
+   ],
+   "zoomf": 1.5,
+   "raio": 200,
+   "zoom": [
+    0.8503,
+    0.6602
+   ]
+  },
+  {
+   "n": 24,
+   "nivel": "GENIUS",
+   "q": "WHO IS A REAL",
+   "kw": "MUMMY?",
+   "resp": "B",
+   "fala_q": "Four mummies in the museum at night. One of them really got up. Who?",
+   "cena": "FOUR MUMMIES. A dark Egyptian museum hall. Four mummies wrapped in bandages stand side by side. 1st: a mummy wrapped in clean white TOILET PAPER with a roll hanging. 2nd: a mummy in old brown bandages with SAND falling out, golden beetles walking around the feet, behind it an open golden coffin with the same shape. 3rd: a mummy with modern hospital bandages, a cast on the leg and a crutch. 4th: a mummy with a zipper on the back and pajamas below.",
+   "pista": "Sand is falling out.",
+   "fala_r": "B. Three thousand years of sand, falling out with every step. And his bed is open.",
+   "fala_x": "A is toilet paper. C broke a leg skiing. And D has a zipper. He's only here for the photos.",
+   "carimbo": "REAL MUMMY",
+   "pos": [
+    [
+     0.1381,
+     0.101
+    ],
+    [
+     0.3852,
+     0.101
+    ],
+    [
+     0.625,
+     0.0941
+    ],
+    [
+     0.8503,
+     0.101
+    ]
+   ],
+   "img": 24,
+   "dica": "Look at the floor.",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.199,
+    "D": 0.485
+   },
+   "foco": [
+    0.3924,
+    0.8811
+   ],
+   "zoomf": 1.35,
+   "raio": 260,
+   "zoom": [
+    0.3924,
+    0.8811
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 25,
+   "nivel": "GENIUS",
+   "q": "WHICH LAMP HAS THE",
+   "kw": "GENIE?",
+   "resp": "C",
+   "fala_q": "Four old lamps at a market. You get three wishes from one of them. Which one?",
+   "cena": "FOUR LAMPS. An oriental market table with four golden oil lamps side by side. 1st lamp: a lamp with an electric cable and a plug. 2nd lamp: a lamp used as a tea pot, tea dripping. 3rd lamp: a dusty lamp with ONE clean rubbed spot, thin blue smoke comes out, a tiny pillow and a tiny newspaper lie at the spout. 4th lamp: a lamp with a bird sitting inside a nest.",
+   "pista": "Somebody small lives in there.",
+   "fala_r": "C. A tiny pillow, a tiny newspaper, and blue smoke. He's home. Knock politely.",
+   "fala_x": "A has a plug. B is full of tea. And D is taken. There's a bird living in it, and she doesn't do wishes.",
+   "carimbo": "THREE WISHES",
+   "pos": [
+    [
+     0.1453,
+     0.46
+    ],
+    [
+     0.3706,
+     0.46
+    ],
+    [
+     0.6105,
+     0.46
+    ],
+    [
+     0.8648,
+     0.4393
+    ]
+   ],
+   "img": 25,
+   "dica": "Look for something tiny.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.126,
+    "D": 0.34
+   },
+   "foco": [
+    0.7195,
+    0.7154
+   ],
+   "zoomf": 1.5,
+   "raio": 230,
+   "zoom": [
+    0.7195,
+    0.7154
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 26,
+   "nivel": "GENIUS",
+   "q": "WHO CAN REALLY",
+   "kw": "FLY?",
+   "resp": "A",
+   "fala_q": "Four superheroes on the roof. Three of them should not jump. Who can fly?",
+   "cena": "FOUR HEROES. A rooftop above the city by day. Four original superheroes with capes side by side. 1st: a small shy girl with a yellow cape made from a curtain, her shoes are a little above the roof, a surprised BIRD flying at the same height looking into her face. 2nd: a bald man with a big moustache in an orange and green suit with long trousers, hanging on a visible rope and crane hook. 3rd: a man with a cardboard rocket on his back. 4th: a man with an umbrella and a pillow tied to his belly.",
+   "pista": "Look at the space under her shoes.",
+   "fala_r": "A. The smallest one, with a cape made from a curtain. There's nothing under her shoes but air.",
+   "fala_x": "B is hanging on a crane. C has a rocket made of cardboard. And D tied a pillow to his belly. He already knows how this ends.",
+   "carimbo": "SHE FLIES",
+   "pos": [
+    [
+     0.1599,
+     0.3012
+    ],
+    [
+     0.3706,
+     0.2252
+    ],
+    [
+     0.6323,
+     0.2183
+    ],
+    [
+     0.8285,
+     0.2529
+    ]
+   ],
+   "img": 26,
+   "dica": "Check the shoes.",
+   "riscos": {
+    "B": 0.02,
+    "C": 0.192,
+    "D": 0.498
+   },
+   "foco": [
+    0.1744,
+    0.7983
+   ],
+   "zoomf": 1.4,
+   "raio": 250,
+   "zoom": [
+    0.1744,
+    0.7983
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 27,
+   "nivel": "GENIUS",
+   "q": "WHICH REFLECTION IS",
+   "kw": "REAL?",
+   "resp": "D",
+   "fala_q": "One woman, four mirrors. Three of them are lying. Which one tells the truth?",
+   "cena": "FOUR MIRRORS. On the far left a woman with a RED hat, she raises one arm with a green apple, a necklace with a star. Four tall mirrors side by side, each showing her reflection. 1st mirror: the reflection wears a BLUE hat. 2nd mirror: the reflection has the apple BITTEN. 3rd mirror: the reflection SMILES and waves with both arms, no necklace. 4th mirror: the reflection is exactly the same, red hat, star necklace, one arm up with the full green apple.",
+   "pista": "Nothing is missing.",
+   "fala_r": "D. Red hat, star, one arm, one whole apple. Everything is there. That's just a mirror.",
+   "fala_x": "A changed the hat. B couldn't wait, and took a bite. And C is waving at you. Please don't wave back.",
+   "carimbo": "TRUTH",
+   "pos": [
+    [
+     0.3125,
+     0.0941
+    ],
+    [
+     0.4942,
+     0.0941
+    ],
+    [
+     0.6759,
+     0.0941
+    ],
+    [
+     0.8648,
+     0.0941
+    ]
+   ],
+   "img": 27,
+   "dica": "Check the apple first.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.18,
+    "C": 0.56
+   },
+   "foco": [
+    0.8721,
+    0.5221
+   ],
+   "zoomf": 1.4,
+   "raio": 260,
+   "zoom": [
+    0.8721,
+    0.5221
+   ]
+  },
+  {
+   "n": 28,
+   "nivel": "GENIUS",
+   "q": "WHICH DOLL IS",
+   "kw": "ALIVE?",
+   "resp": "B",
+   "fala_q": "Four dolls on a shelf. In the morning, one of them had moved. Which one?",
+   "cena": "FOUR DOLLS. A dark child's room at night with a shelf. Four old porcelain dolls sit side by side. 1st doll: dust on the shoulders, a spider web between hand and shelf. 2nd doll: a doll with clean dress, small MUD on the shoes, a little KEY in the hand, the dust on the shelf shows a line where she walked, she looks at the viewer. 3rd doll: a doll with a broken arm on the shelf. 4th doll: a doll with buttons for eyes and dust.",
+   "pista": "There's a path in the dust.",
+   "fala_r": "B. There's a path in the dust, and mud on her shoes. She went outside, and she has your key.",
+   "fala_x": "A has a spider web on her hand. C can't climb with one arm. And D is covered in dust from top to bottom.",
+   "carimbo": "SHE MOVED",
+   "pos": [
+    [
+     0.1817,
+     0.1562
+    ],
+    [
+     0.4215,
+     0.1769
+    ],
+    [
+     0.6541,
+     0.1769
+    ],
+    [
+     0.8648,
+     0.1907
+    ]
+   ],
+   "img": 28,
+   "dica": "Follow the dust.",
+   "riscos": {
+    "A": 0.02,
+    "C": 0.298,
+    "D": 0.605
+   },
+   "foco": [
+    0.3052,
+    0.7983
+   ],
+   "zoomf": 1.4,
+   "raio": 280,
+   "zoom": [
+    0.3052,
+    0.7983
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 29,
+   "nivel": "GENIUS",
+   "q": "WHICH DOOR IS",
+   "kw": "REAL?",
+   "resp": "C",
+   "fala_q": "You're in a painted room. Three doors are only paint. Which one opens?",
+   "cena": "PAINTED DOORS. An empty room without any people, one long wall and four CLOSED identical brown doors side by side. 1st door: a door painted on the wall, the paint of the handle is DRIPPING. 2nd door: a painted door, a poster with a peeled CORNER showing bricks. 3rd door: a door with a thin line of LIGHT below, the handle throws a SHADOW, a small draft moves a feather in front of it. 4th door: a painted door, a painter's ladder in front and a cat drawn halfway.",
+   "pista": "There's light under the door.",
+   "fala_r": "C. There's light under it, and the feather is moving. Air means outside.",
+   "fala_x": "A has a handle that's dripping. B is peeling off at the corner. And D isn't even finished.",
+   "carimbo": "OPENS",
+   "pos": [
+    [
+     0.1235,
+     0.1493
+    ],
+    [
+     0.3634,
+     0.1493
+    ],
+    [
+     0.625,
+     0.1424
+    ],
+    [
+     0.8648,
+     0.1493
+    ]
+   ],
+   "img": 29,
+   "dica": "Look at the floor.",
+   "riscos": {
+    "A": 0.02,
+    "B": 0.346,
+    "D": 0.746
+   },
+   "foco": [
+    0.6395,
+    0.8535
+   ],
+   "zoomf": 1.35,
+   "raio": 280,
+   "zoom": [
+    0.6395,
+    0.8535
+   ],
+   "leg_topo": true,
+   "cdy": -230
+  },
+  {
+   "n": 30,
+   "nivel": "FINAL",
+   "q": "WHO IS THE LAST",
+   "kw": "GIANT?",
+   "resp": "A",
+   "fala_q": "Final case. The giant from the fair is hiding in a normal town, and he's sitting down. Which one is he?",
+   "cena": "HIDDEN GIANT. A small town cafe terrace. Four people sit side by side at small tables. 1st: a man in a normal suit with a newspaper, his long ORANGE BEARD with small BELLS is tucked into his jacket, his KNEES are higher than the table, the coffee cup looks tiny like a thimble in his hand, a bird sits on his shoulder, two huge boots under the table. 2nd: a tall basketball player with a ball. 3rd: a man on a very high bar stool. 4th: a woman with a very high hairstyle.",
+   "pista": "The bells in the beard, from case 3.",
+   "fala_r": "A. The same orange beard, the same little bells. And that isn't a tiny cup. That's a normal cup, in a very big hand.",
+   "fala_x": "B is tall, but he fits in the chair. C is only sitting high. And D is mostly hair.",
+   "carimbo": "THE GIANT",
+   "pos": [
+    [
+     0.1744,
+     0.1079
+    ],
+    [
+     0.436,
+     0.1769
+    ],
+    [
+     0.625,
+     0.1631
+    ],
+    [
+     0.8285,
+     0.1424
+    ]
+   ],
+   "img": 30,
+   "riscos": {
+    "B": 0.02,
+    "C": 0.441,
+    "D": 0.783
+   },
+   "callback": 3,
+   "foco": [
+    0.1744,
+    0.3288
+   ],
+   "zoomf": 1.5,
+   "raio": 220,
+   "zoom": [
+    0.1744,
+    0.3288
+   ],
+   "rosto": [
+    0.1744,
+    0.2874
+   ]
+  }
+ ],
+ "intro_cenas": [
+  1,
+  6,
+  26,
+  21,
+  2,
+  24
+ ],
+ "trilha": {
+  "EASY": 2,
+  "HARD": 615,
+  "GENIUS": 188,
+  "FINAL": 188
+ },
+ "ranks": [
+  [
+   "0 - 11",
+   "ROOKIE"
+  ],
+  [
+   "12 - 21",
+   "DETECTIVE"
+  ],
+  [
+   "22 - 29",
+   "INSPECTOR"
+  ],
+  [
+   "30/30",
+   "LEGEND"
+  ]
+ ],
+ "fim": [
+  {
+   "txt": "So, how many fakes did you catch?",
+   "tela": "HOW MANY DID YOU CATCH?"
+  },
+  {
+   "txt": "Zero to eleven, rookie. Twelve to twenty-one, detective. Twenty-two to twenty-nine, inspector. And thirty out of thirty, you're a legend. Write your score in the comments, and the fake that got you. Subscribe if you want harder ones. The next lineup is waiting right here."
+  }
+ ],
+ "niveis": {
+  "HARD": "Hard cases now. The fakes are getting better.",
+  "GENIUS": "Genius level. From here, look at everything twice.",
+  "FINAL": "Final case. Somebody big is hiding in a small town."
+ }
+}

@@ -1,0 +1,426 @@
+{
+ "intro0": {
+  "txt": "Four mermaids. Only one of them is real.",
+  "dur": 2.769
+ },
+ "q01": {
+  "txt": "Four mermaids on the rocks. Three of them are wearing a costume. Which one is real?",
+  "dur": 5.345
+ },
+ "r01": {
+  "txt": "C. Look at her neck. Those are gills. And the fish already know her.",
+  "dur": 4.114
+ },
+ "x01": {
+  "txt": "A has a zipper on her tail. B forgot to hide her feet. And D is slowly losing air.",
+  "dur": 5.654
+ },
+ "q02": {
+  "txt": "Four unicorns in the forest. Only one of them isn't a horse in a hat. Which one?",
+  "dur": 5.542
+ },
+ "r02": {
+  "txt": "A. Flowers grow where it walks. No horse does that.",
+  "dur": 3.324
+ },
+ "x02": {
+  "txt": "B's horn is an ice cream cone. C borrowed his from the road. And D has a man in the middle, asking for air.",
+  "dur": 7.662
+ },
+ "q03": {
+  "txt": "Four giants at the fair. Three of them are cheating. Who is really that tall?",
+  "dur": 4.677
+ },
+ "r03": {
+  "txt": "D. The birds moved in, because nobody lives higher. Remember the bells in that beard.",
+  "dur": 5.727
+ },
+ "x03": {
+  "txt": "A is standing on sticks. B is three kids in one coat. And C is on a chair, and the chair is about to break.",
+  "dur": 7.358
+ },
+ "q04": {
+  "txt": "Four gold coins from a treasure chest. Three are worthless. Which one is real?",
+  "dur": 5.114
+ },
+ "r04": {
+  "txt": "B. Heavy, soft enough to bite, and it still shines. That's real gold.",
+  "dur": 4.583
+ },
+ "x04": {
+  "txt": "A is chocolate. C is floating, and gold sinks. And D sticks to a magnet. Real gold never does.",
+  "dur": 6.888
+ },
+ "q05": {
+  "txt": "Four snowmen in the garden. One of them is only pretending to be snow. Which one?",
+  "dur": 5.654
+ },
+ "r05": {
+  "txt": "C. He moved. Those are his footprints. And he got hungry, so he ate his own nose.",
+  "dur": 5.61
+ },
+ "x05": {
+  "txt": "A hasn't moved all week. B is melting, and he can't do anything about it. And D has a bird on his hat, fast asleep.",
+  "dur": 8.069
+ },
+ "q06": {
+  "txt": "Four big eggs. One of them is about to change your life. Which one?",
+  "dur": 4.452
+ },
+ "r06": {
+  "txt": "A. Smoke through the cracks, and the straw under it is black. It's warm in there.",
+  "dur": 4.62
+ },
+ "x06": {
+  "txt": "B belongs to a very big chicken. C is an Easter egg, and the brush is still wet. And D has been a rock since forever.",
+  "dur": 8.403
+ },
+ "q07": {
+  "txt": "Four Vikings at the museum. Three of them work there. Who is a thousand years old?",
+  "dur": 5.217
+ },
+ "r07": {
+  "txt": "D. Ice in the beard, a puddle around the boots, and he's afraid of the lamp. He woke up ten minutes ago.",
+  "dur": 6.662
+ },
+ "x07": {
+  "txt": "A is wearing sneakers. B has a badge and headphones. And C's sword is from the gift shop.",
+  "dur": 6.166
+ },
+ "q08": {
+  "txt": "Four skeletons in a school lab. One of them wasn't bought in a store. Which one?",
+  "dur": 5.139
+ },
+ "r08": {
+  "txt": "B. No stand, his own tie, and his coffee ran right through him. He's been teaching here for a while.",
+  "dur": 6.614
+ },
+ "x08": {
+  "txt": "A is held up by a metal pole. C is empty inside, it's plastic. And D is made of paper.",
+  "dur": 6.546
+ },
+ "q09": {
+  "txt": "Four roses in a window. A bee can tell in one second. Can you?",
+  "dur": 4.505
+ },
+ "r09": {
+  "txt": "C. The one with problems. A brown edge, a hole, and a fallen petal. Only real things get old.",
+  "dur": 6.892
+ },
+ "x09": {
+  "txt": "A is folded paper. B is plastic, and it needs dusting. And D is made of glass. The bee already hit its head on it.",
+  "dur": 8.107
+ },
+ "q10": {
+  "txt": "Four knights at the castle gate. One of them has really been in a battle. Who?",
+  "dur": 4.831
+ },
+ "r10": {
+  "txt": "A. Scratches, dents, and somebody else's arrow. He's been to work.",
+  "dur": 4.384
+ },
+ "x10": {
+  "txt": "B is wearing his kitchen. C has never been closer to a war than that mirror. And D's armor doesn't like rain. It's cardboard.",
+  "dur": 8.599
+ },
+ "q11": {
+  "txt": "Four shells, four pearls. Only one came from the sea. Which one?",
+  "dur": 4.399
+ },
+ "r11": {
+  "txt": "D. A soft rainbow on it, not perfectly round, and it comes with security.",
+  "dur": 5.319
+ },
+ "x11": {
+  "txt": "A is a golf ball, somebody missed badly. B is looking at you. And C is a mint.",
+  "dur": 5.548
+ },
+ "q12": {
+  "txt": "Halloween is over, and four witches are still here. One of them isn't going home. Who?",
+  "dur": 5.465
+ },
+ "r12": {
+  "txt": "B. The broom is waiting in the air, and the cat is reading. I'd say good evening, and keep walking.",
+  "dur": 6.329
+ },
+ "x12": {
+  "txt": "A is losing her green. C is losing her nose. And D came on a vacuum cleaner. It's modern, but it doesn't fly.",
+  "dur": 7.939
+ },
+ "q13": {
+  "txt": "Four statues in the park. The pigeons noticed something. Which one is alive?",
+  "dur": 5.026
+ },
+ "r13": {
+  "txt": "C. One blue eye, one drop of sweat, and one very modern sock. The pigeons knew first.",
+  "dur": 6.402
+ },
+ "x13": {
+  "txt": "A has three pigeons on his head, and they trust him. B is growing moss. And D has a plant in him. They've been here for years.",
+  "dur": 8.546
+ },
+ "q14": {
+  "txt": "Four maps to the same treasure. Only one will take you there. Which one?",
+  "dur": 4.57
+ },
+ "r14": {
+  "txt": "A. Burnt edges, salt water, and an old wax seal. That one has been on a ship.",
+  "dur": 5.166
+ },
+ "x14": {
+  "txt": "B is a pizza box. C was made in kindergarten, and it's beautiful. And D is the subway. It will take you there, but only to the airport.",
+  "dur": 9.532
+ },
+ "q15": {
+  "txt": "Four men say they're from the future. One of them is right. Who?",
+  "dur": 3.987
+ },
+ "r15": {
+  "txt": "D. His shoes aren't touching the ground. And he's holding an old photo of this exact moment.",
+  "dur": 6.451
+ },
+ "x15": {
+  "txt": "A is wrapped in kitchen foil. B is wearing a toaster. And C has a pasta strainer on his head. Dinner is ready, gentlemen.",
+  "dur": 8.642
+ },
+ "q16": {
+  "txt": "Four waiters in a restaurant. Two of them never take a break. Which two?",
+  "dur": 4.324
+ },
+ "r16": {
+  "txt": "B and C. The same smile, the same line on the neck, and they're both plugged in.",
+  "dur": 5.129
+ },
+ "x16": {
+  "txt": "A is yawning, and robots don't yawn. D dropped the soup, and he's very sorry about it. Only humans are sorry.",
+  "dur": 7.636
+ },
+ "q17": {
+  "txt": "Four dinosaur bones. Three of them are from a very different place. Which one is real?",
+  "dur": 5.728
+ },
+ "r17": {
+  "txt": "C. You can't pull it out. It's part of the stone. It's been there for seventy million years.",
+  "dur": 5.787
+ },
+ "x17": {
+  "txt": "A was somebody's lunch on Tuesday. B squeaks. And D still has fingerprints on it, and it's wet.",
+  "dur": 6.365
+ },
+ "q18": {
+  "txt": "The circus is in town. Four clowns want to go in. Only one works here. Who?",
+  "dur": 5.266
+ },
+ "r18": {
+  "txt": "A. The elephant is giving him his hat. You can't fake a friend like that.",
+  "dur": 4.211
+ },
+ "x18": {
+  "txt": "B has a mask under the nose, and I'd check his pockets. C is late for a meeting. And D is still reading how it works.",
+  "dur": 8.084
+ },
+ "q19": {
+  "txt": "Four houses in the woods. Two hungry kids are looking for one of them. Which one?",
+  "dur": 5.306
+ },
+ "r19": {
+  "txt": "D. The roof is melting, the ants are in line, and somebody already ate the door.",
+  "dur": 5.362
+ },
+ "x19": {
+  "txt": "A is only painted. B is brick, and it hurts your teeth. And C has a cake on it, but the cake is a balloon.",
+  "dur": 6.982
+ },
+ "q20": {
+  "txt": "Four photos of the lake monster. One of them is real. Which one?",
+  "dur": 4.267
+ },
+ "r20": {
+  "txt": "B. Look at the boat. Something big just moved the water. And the man in it isn't acting.",
+  "dur": 5.705
+ },
+ "x20": {
+  "txt": "A is a rubber duck. C is a sock, and you can see the arm. And D is a tree. It even has leaves.",
+  "dur": 6.775
+ },
+ "d20": {
+  "txt": "Look at the water.",
+  "dur": 1.082
+ },
+ "q21": {
+  "txt": "It's a costume party, and it's almost sunrise. One of these four should leave. Who?",
+  "dur": 5.297
+ },
+ "r21": {
+  "txt": "C. The sun touched his hand, and it's smoking. Now count the people in the mirror.",
+  "dur": 4.931
+ },
+ "x21": {
+  "txt": "A took his teeth out to eat. B is having garlic bread. And D's blood goes very well with fries.",
+  "dur": 6.87
+ },
+ "d21": {
+  "txt": "Check the mirror.",
+  "dur": 0.978
+ },
+ "q22": {
+  "txt": "Four fortune tellers. One of them really sees the future. Who?",
+  "dur": 4.026
+ },
+ "r22": {
+  "txt": "A. She opened the umbrella before it started to drip. That's all the proof I need.",
+  "dur": 5.198
+ },
+ "x22": {
+  "txt": "B is looking into a snow globe. C has a goldfish, and it already forgot the question. And D is ready for bowling.",
+  "dur": 8.196
+ },
+ "d22": {
+  "txt": "Who was ready?",
+  "dur": 0.977
+ },
+ "q23": {
+  "txt": "Four grey rocks. Only one of them came from the moon. Which one?",
+  "dur": 4.266
+ },
+ "r23": {
+  "txt": "D. No plants, no snails, no shells. Nothing ever lived there. And it doesn't like our cushions.",
+  "dur": 6.579
+ },
+ "x23": {
+  "txt": "A has a snail on it. B is cheese, and the mouse agrees. And C has a shell. There's no beach on the moon.",
+  "dur": 7.266
+ },
+ "d23": {
+  "txt": "Think about what lives there.",
+  "dur": 1.576
+ },
+ "q24": {
+  "txt": "Four mummies in the museum at night. One of them really got up. Who?",
+  "dur": 4.462
+ },
+ "r24": {
+  "txt": "B. Three thousand years of sand, falling out with every step. And his bed is open.",
+  "dur": 5.549
+ },
+ "x24": {
+  "txt": "A is toilet paper. C broke a leg skiing. And D has a zipper. He's only here for the photos.",
+  "dur": 6.644
+ },
+ "d24": {
+  "txt": "Look at the floor.",
+  "dur": 1.101
+ },
+ "q25": {
+  "txt": "Four old lamps at a market. You get three wishes from one of them. Which one?",
+  "dur": 5.016
+ },
+ "r25": {
+  "txt": "C. A tiny pillow, a tiny newspaper, and blue smoke. He's home. Knock politely.",
+  "dur": 5.781
+ },
+ "x25": {
+  "txt": "A has a plug. B is full of tea. And D is taken. There's a bird living in it, and she doesn't do wishes.",
+  "dur": 7.123
+ },
+ "d25": {
+  "txt": "Look for something tiny.",
+  "dur": 1.466
+ },
+ "q26": {
+  "txt": "Four superheroes on the roof. Three of them should not jump. Who can fly?",
+  "dur": 4.951
+ },
+ "r26": {
+  "txt": "A. The smallest one, with a cape made from a curtain. There's nothing under her shoes but air.",
+  "dur": 5.617
+ },
+ "x26": {
+  "txt": "B is hanging on a crane. C has a rocket made of cardboard. And D tied a pillow to his belly. He already knows how this ends.",
+  "dur": 8.96
+ },
+ "d26": {
+  "txt": "Check the shoes.",
+  "dur": 1.085
+ },
+ "q27": {
+  "txt": "One woman, four mirrors. Three of them are lying. Which one tells the truth?",
+  "dur": 4.42
+ },
+ "r27": {
+  "txt": "D. Red hat, star, one arm, one whole apple. Everything is there. That's just a mirror.",
+  "dur": 5.744
+ },
+ "x27": {
+  "txt": "A changed the hat. B couldn't wait, and took a bite. And C is waving at you. Please don't wave back.",
+  "dur": 6.752
+ },
+ "d27": {
+  "txt": "Check the apple first.",
+  "dur": 1.372
+ },
+ "q28": {
+  "txt": "Four dolls on a shelf. In the morning, one of them had moved. Which one?",
+  "dur": 4.641
+ },
+ "r28": {
+  "txt": "B. There's a path in the dust, and mud on her shoes. She went outside, and she has your key.",
+  "dur": 5.765
+ },
+ "x28": {
+  "txt": "A has a spider web on her hand. C can't climb with one arm. And D is covered in dust from top to bottom.",
+  "dur": 7.549
+ },
+ "d28": {
+  "txt": "Follow the dust.",
+  "dur": 1.081
+ },
+ "q29": {
+  "txt": "You're in a painted room. Three doors are only paint. Which one opens?",
+  "dur": 4.474
+ },
+ "r29": {
+  "txt": "C. There's light under it, and the feather is moving. Air means outside.",
+  "dur": 4.46
+ },
+ "x29": {
+  "txt": "A has a handle that's dripping. B is peeling off at the corner. And D isn't even finished.",
+  "dur": 6.012
+ },
+ "d29": {
+  "txt": "Look at the floor.",
+  "dur": 1.101
+ },
+ "q30": {
+  "txt": "Final case. The giant from the fair is hiding in a normal town, and he's sitting down. Which one is he?",
+  "dur": 6.74
+ },
+ "r30": {
+  "txt": "A. The same orange beard, the same little bells. And that isn't a tiny cup. That's a normal cup, in a very big hand.",
+  "dur": 7.948
+ },
+ "x30": {
+  "txt": "B is tall, but he fits in the chair. C is only sitting high. And D is mostly hair.",
+  "dur": 6.036
+ },
+ "nv_HARD": {
+  "txt": "Hard cases now. The fakes are getting better.",
+  "dur": 2.975
+ },
+ "nv_GENIUS": {
+  "txt": "Genius level. From here, look at everything twice.",
+  "dur": 3.389
+ },
+ "nv_FINAL": {
+  "txt": "Final case. Somebody big is hiding in a small town.",
+  "dur": 3.696
+ },
+ "fim0": {
+  "txt": "So, how many fakes did you catch?",
+  "dur": 1.875
+ },
+ "fim1": {
+  "txt": "Zero to eleven, rookie. Twelve to twenty-one, detective. Twenty-two to twenty-nine, inspector. And thirty out of thirty, you're a legend. Write your score in the comments, and the fake that got you. Subscribe if you want harder ones. The next lineup is waiting right here.",
+  "dur": 17.942
+ }
+}
