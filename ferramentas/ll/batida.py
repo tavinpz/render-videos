@@ -106,7 +106,7 @@ def quadro(t):
     if L:
         dv=b["tq"]-b["t0"]
         for i,(x,y) in enumerate(L):
-            X_,Y=P(x,y); ok=b.get("certa")==i; r=36; sw=rest is not None and int((T-rest)*2)%len(L)==i
+            X_,Y=P(x,y); ok=b.get("certa")==i; r=36; sw=(b.get('quem')==i) or (rest is not None and int((T-rest)*2)%len(L)==i)
             dr.ellipse([X_-r,Y-r,X_+r,Y+r],fill=(60,190,80) if ok else YEL if sw else (255,255,255),outline=(0,0,0),width=5); txt_c(dr,(X_,Y+2),"ABCDEF"[i],F(ANTON,44),(255,255,255) if ok else (0,0,0),stroke=3 if ok else 0)
             e=next((e for e in b.get("erradas",[]) if e[0]==i),None)
             if e and lt>.15+e[1]*dv:

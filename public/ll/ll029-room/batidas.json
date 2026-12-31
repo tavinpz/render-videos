@@ -1,0 +1,3434 @@
+{
+ "trilha": 615,
+ "batidas": [
+  {
+   "img": "living",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.12
+   ],
+   "fala": "You live alone. It's late, and you've just come home. And something in your house keeps changing.",
+   "sfx": [
+    [
+     1490,
+     -17,
+     0,
+     1.2
+    ]
+   ]
+  },
+  {
+   "img": "living_changed",
+   "de": [
+    0.3,
+    0.55,
+    1.5
+   ],
+   "ate": [
+    0.7,
+    0.5,
+    1.5
+   ],
+   "fala": "Eleven rooms. In every room, you get a few seconds to remember everything. Then the light goes out. And then you tell me what's different.",
+   "titulo": [
+    "11 ROOMS.",
+    "SOMEBODY IS HERE"
+   ]
+  },
+  {
+   "img": "living",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Room one.",
+   "cartao": [
+    "ROOM 1",
+    "THE LIVING ROOM"
+   ],
+   "dur": 1.9,
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ]
+  },
+  {
+   "img": "living",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "This is your living room. Look at it very carefully.",
+   "titulo": [
+    "REMEMBER THIS",
+    "ROOM"
+   ],
+   "timer": 10,
+   "selo": "ROOM 1 OF 11"
+  },
+  {
+   "img": "living",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "You went to make some tea. Two minutes.",
+   "escuro": 0.93,
+   "selo": "ROOM 1 OF 11",
+   "sfx": [
+    [
+     2908,
+     -14,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "living_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "You're back. Four things have changed. Find them.",
+   "titulo": [
+    "4 THINGS",
+    "CHANGED"
+   ],
+   "timer": 22,
+   "fala2": "One of them is looking back at you.",
+   "pisca": 1,
+   "selo": "ROOM 1 OF 11",
+   "conta": [
+    "FOUND",
+    "0 / 4"
+   ]
+  },
+  {
+   "img": "living",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.37,
+    0.585,
+    2.0
+   ],
+   "fala": "One. There were three pillows. Now there's one.",
+   "cam": 0.8,
+   "troca": [
+    "living_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.37,
+     0.585,
+     0.085,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 1 OF 11",
+   "conta": [
+    "FOUND",
+    "1 / 4"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "living",
+   "de": [
+    0.37,
+    0.585,
+    2.0
+   ],
+   "ate": [
+    0.51,
+    0.29,
+    2.0
+   ],
+   "fala": "Two. The ship is crooked. Somebody walked along that wall in the dark.",
+   "cam": 0.8,
+   "troca": [
+    "living_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.51,
+     0.29,
+     0.09,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 1 OF 11",
+   "conta": [
+    "FOUND",
+    "2 / 4"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "living",
+   "de": [
+    0.51,
+    0.29,
+    2.0
+   ],
+   "ate": [
+    0.645,
+    0.42,
+    2.0
+   ],
+   "fala": "Three. The door is open. You closed it. You always close it.",
+   "cam": 0.8,
+   "troca": [
+    "living_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.645,
+     0.42,
+     0.1,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 1 OF 11",
+   "conta": [
+    "FOUND",
+    "3 / 4"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "living",
+   "de": [
+    0.645,
+    0.42,
+    2.0
+   ],
+   "ate": [
+    0.11,
+    0.79,
+    2.0
+   ],
+   "fala": "Four. Look at the curtain. The curtain is wearing boots.",
+   "cam": 0.8,
+   "troca": [
+    "living_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.11,
+     0.79,
+     0.075,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 1 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 4"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "living_changed",
+   "de": [
+    0.11,
+    0.79,
+    2.0
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "fala": "Don't run. Don't scream. Walk to the kitchen, slowly, and take your phone.",
+   "cam": 1.1,
+   "selo": "ROOM 1 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 4"
+   ],
+   "resp": 0.5
+  },
+  {
+   "img": "kitchen",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Room two.",
+   "cartao": [
+    "ROOM 2",
+    "THE KITCHEN"
+   ],
+   "dur": 1.9,
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ]
+  },
+  {
+   "img": "kitchen",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Everything looks normal in here. Remember it.",
+   "titulo": [
+    "REMEMBER THIS",
+    "ROOM"
+   ],
+   "timer": 10,
+   "selo": "ROOM 2 OF 11"
+  },
+  {
+   "img": "kitchen",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "And there goes the light again.",
+   "escuro": 0.93,
+   "selo": "ROOM 2 OF 11",
+   "sfx": [
+    [
+     2908,
+     -14,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "kitchen_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "That was quick. Four things. What did he do in here?",
+   "titulo": [
+    "4 THINGS",
+    "CHANGED"
+   ],
+   "timer": 22,
+   "fala2": "One of them is outside.",
+   "pisca": 1,
+   "selo": "ROOM 2 OF 11",
+   "conta": [
+    "FOUND",
+    "0 / 4"
+   ]
+  },
+  {
+   "img": "kitchen",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.714,
+    0.655,
+    2.0
+   ],
+   "fala": "One. Somebody took a bite of your apple. At least he's not on a diet.",
+   "cam": 0.8,
+   "troca": [
+    "kitchen_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.714,
+     0.655,
+     0.05,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 2 OF 11",
+   "conta": [
+    "FOUND",
+    "1 / 4"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "kitchen",
+   "de": [
+    0.714,
+    0.655,
+    2.0
+   ],
+   "ate": [
+    0.637,
+    0.43,
+    2.0
+   ],
+   "fala": "Two. There's a cat in the window. That's not your cat.",
+   "cam": 0.8,
+   "troca": [
+    "kitchen_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.637,
+     0.43,
+     0.055,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 2 OF 11",
+   "conta": [
+    "FOUND",
+    "2 / 4"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "kitchen",
+   "de": [
+    0.637,
+    0.43,
+    2.0
+   ],
+   "ate": [
+    0.86,
+    0.42,
+    2.0
+   ],
+   "fala": "Three. The back door is wide open.",
+   "cam": 0.8,
+   "troca": [
+    "kitchen_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.86,
+     0.42,
+     0.11,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 2 OF 11",
+   "conta": [
+    "FOUND",
+    "3 / 4"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "kitchen",
+   "de": [
+    0.86,
+    0.42,
+    2.0
+   ],
+   "ate": [
+    0.227,
+    0.42,
+    2.0
+   ],
+   "fala": "Four. And there were five knives in that block. Count them again.",
+   "cam": 0.8,
+   "troca": [
+    "kitchen_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.227,
+     0.42,
+     0.05,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 2 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 4"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "kitchen_changed",
+   "de": [
+    0.227,
+    0.42,
+    2.0
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "fala": "He has a knife. And your pillows. That's a very strange burglar.",
+   "cam": 1.1,
+   "selo": "ROOM 2 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 4"
+   ],
+   "resp": 0.5
+  },
+  {
+   "img": "hallway",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Room three.",
+   "cartao": [
+    "ROOM 3",
+    "THE HALLWAY"
+   ],
+   "dur": 1.9,
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ]
+  },
+  {
+   "img": "hallway",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "You go to the front door. Three coats, one phone, two umbrellas. Keep that in your head.",
+   "titulo": [
+    "REMEMBER THIS",
+    "ROOM"
+   ],
+   "timer": 10,
+   "selo": "ROOM 3 OF 11"
+  },
+  {
+   "img": "hallway",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "Dark again. You hear footsteps.",
+   "escuro": 0.93,
+   "selo": "ROOM 3 OF 11",
+   "sfx": [
+    [
+     2908,
+     -14,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "hallway_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "The light's back. Four things.",
+   "titulo": [
+    "4 THINGS",
+    "CHANGED"
+   ],
+   "timer": 22,
+   "fala2": "Count the coats.",
+   "pisca": 1,
+   "selo": "ROOM 3 OF 11",
+   "conta": [
+    "FOUND",
+    "0 / 4"
+   ]
+  },
+  {
+   "img": "hallway",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.15,
+    0.42,
+    2.0
+   ],
+   "fala": "One. A yellow raincoat. You don't have a yellow raincoat.",
+   "cam": 0.8,
+   "troca": [
+    "hallway_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.15,
+     0.42,
+     0.09,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 3 OF 11",
+   "conta": [
+    "FOUND",
+    "1 / 4"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "hallway",
+   "de": [
+    0.15,
+    0.42,
+    2.0
+   ],
+   "ate": [
+    0.4,
+    0.62,
+    2.0
+   ],
+   "fala": "Two. The phone is off the hook. Somebody just made a call from your house.",
+   "cam": 0.8,
+   "troca": [
+    "hallway_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.4,
+     0.62,
+     0.07,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 3 OF 11",
+   "conta": [
+    "FOUND",
+    "2 / 4"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "hallway",
+   "de": [
+    0.4,
+    0.62,
+    2.0
+   ],
+   "ate": [
+    0.5,
+    0.6,
+    2.0
+   ],
+   "fala": "Three. One umbrella is gone.",
+   "cam": 0.8,
+   "troca": [
+    "hallway_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.5,
+     0.6,
+     0.05,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 3 OF 11",
+   "conta": [
+    "FOUND",
+    "3 / 4"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "hallway",
+   "de": [
+    0.5,
+    0.6,
+    2.0
+   ],
+   "ate": [
+    0.27,
+    0.95,
+    2.0
+   ],
+   "fala": "Four. And the rug is folded. Somebody nearly fell.",
+   "cam": 0.8,
+   "troca": [
+    "hallway_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.27,
+     0.95,
+     0.08,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 3 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 4"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "hallway_changed",
+   "de": [
+    0.27,
+    0.95,
+    2.0
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "fala": "His coat is hanging here. So he isn't planning to leave.",
+   "cam": 1.1,
+   "selo": "ROOM 3 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 4"
+   ],
+   "resp": 0.5
+  },
+  {
+   "img": "bathroom",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Room four.",
+   "cartao": [
+    "ROOM 4",
+    "THE BATHROOM"
+   ],
+   "dur": 1.9,
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ],
+   "trilha": 615
+  },
+  {
+   "img": "bathroom",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "You lock yourself in the bathroom. Good idea. Take a good look.",
+   "titulo": [
+    "REMEMBER THIS",
+    "ROOM"
+   ],
+   "timer": 11,
+   "selo": "ROOM 4 OF 11"
+  },
+  {
+   "img": "bathroom",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "No. Not in here, too.",
+   "escuro": 0.93,
+   "selo": "ROOM 4 OF 11",
+   "sfx": [
+    [
+     2908,
+     -14,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "bathroom_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Five things this time. And you never opened the door.",
+   "titulo": [
+    "5 THINGS",
+    "CHANGED"
+   ],
+   "timer": 24,
+   "fala2": "Look at the small things. And at the mirror.",
+   "pisca": 1,
+   "selo": "ROOM 4 OF 11",
+   "conta": [
+    "FOUND",
+    "0 / 5"
+   ]
+  },
+  {
+   "img": "bathroom",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.635,
+    0.43,
+    2.0
+   ],
+   "fala": "One. There's a second toothbrush. He's moving in.",
+   "cam": 0.8,
+   "troca": [
+    "bathroom_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.635,
+     0.43,
+     0.05,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 4 OF 11",
+   "conta": [
+    "FOUND",
+    "1 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "bathroom",
+   "de": [
+    0.635,
+    0.43,
+    2.0
+   ],
+   "ate": [
+    0.7,
+    0.25,
+    2.0
+   ],
+   "fala": "Two. There's a face on the mirror. It's smiling. That doesn't help.",
+   "cam": 0.8,
+   "troca": [
+    "bathroom_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.7,
+     0.25,
+     0.11,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 4 OF 11",
+   "conta": [
+    "FOUND",
+    "2 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "bathroom",
+   "de": [
+    0.7,
+    0.25,
+    2.0
+   ],
+   "ate": [
+    0.11,
+    0.76,
+    2.0
+   ],
+   "fala": "Three. Your rubber duck is gone. Who steals a duck?",
+   "cam": 0.8,
+   "troca": [
+    "bathroom_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.11,
+     0.76,
+     0.07,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 4 OF 11",
+   "conta": [
+    "FOUND",
+    "3 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "bathroom",
+   "de": [
+    0.11,
+    0.76,
+    2.0
+   ],
+   "ate": [
+    0.2,
+    0.35,
+    2.0
+   ],
+   "fala": "Four. The curtain moved.",
+   "cam": 0.8,
+   "troca": [
+    "bathroom_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.2,
+     0.35,
+     0.1,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 4 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "bathroom",
+   "de": [
+    0.2,
+    0.35,
+    2.0
+   ],
+   "ate": [
+    0.82,
+    0.88,
+    2.0
+   ],
+   "fala": "Five. And the towel is on the floor.",
+   "cam": 0.8,
+   "troca": [
+    "bathroom_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.82,
+     0.88,
+     0.08,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 4 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "bathroom_changed",
+   "de": [
+    0.82,
+    0.88,
+    2.0
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "fala": "A knife, two pillows, and a duck. Think about that for a second.",
+   "cam": 1.1,
+   "selo": "ROOM 4 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.5
+  },
+  {
+   "img": "bedroom",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Room five.",
+   "cartao": [
+    "ROOM 5",
+    "THE BEDROOM"
+   ],
+   "dur": 1.9,
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ]
+  },
+  {
+   "img": "bedroom",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Upstairs, to the bedroom. This is where people hide things. Look twice.",
+   "titulo": [
+    "REMEMBER THIS",
+    "ROOM"
+   ],
+   "timer": 11,
+   "selo": "ROOM 5 OF 11"
+  },
+  {
+   "img": "bedroom",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "He knows where the switch is.",
+   "escuro": 0.93,
+   "selo": "ROOM 5 OF 11",
+   "sfx": [
+    [
+     2908,
+     -14,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "bedroom_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Five changes. And I wouldn't look under the bed.",
+   "titulo": [
+    "5 THINGS",
+    "CHANGED"
+   ],
+   "timer": 24,
+   "fala2": "Start with the wardrobe.",
+   "pisca": 1,
+   "selo": "ROOM 5 OF 11",
+   "conta": [
+    "FOUND",
+    "0 / 5"
+   ]
+  },
+  {
+   "img": "bedroom",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.225,
+    0.45,
+    2.0
+   ],
+   "fala": "One. The wardrobe is open. Just a little. Just enough.",
+   "cam": 0.8,
+   "troca": [
+    "bedroom_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.225,
+     0.45,
+     0.1,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 5 OF 11",
+   "conta": [
+    "FOUND",
+    "1 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "bedroom",
+   "de": [
+    0.225,
+    0.45,
+    2.0
+   ],
+   "ate": [
+    0.8,
+    0.58,
+    2.0
+   ],
+   "fala": "Two. The teddy bear is gone. That's personal.",
+   "cam": 0.8,
+   "troca": [
+    "bedroom_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.8,
+     0.58,
+     0.075,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 5 OF 11",
+   "conta": [
+    "FOUND",
+    "2 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "bedroom",
+   "de": [
+    0.8,
+    0.58,
+    2.0
+   ],
+   "ate": [
+    0.64,
+    0.53,
+    2.0
+   ],
+   "fala": "Three. The lamp is off.",
+   "cam": 0.8,
+   "troca": [
+    "bedroom_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.64,
+     0.53,
+     0.07,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 5 OF 11",
+   "conta": [
+    "FOUND",
+    "3 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "bedroom",
+   "de": [
+    0.64,
+    0.53,
+    2.0
+   ],
+   "ate": [
+    0.775,
+    0.31,
+    2.0
+   ],
+   "fala": "Four. One picture is missing. It was the one with the boat.",
+   "cam": 0.8,
+   "troca": [
+    "bedroom_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.775,
+     0.31,
+     0.07,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 5 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "bedroom",
+   "de": [
+    0.775,
+    0.31,
+    2.0
+   ],
+   "ate": [
+    0.7,
+    0.9,
+    2.0
+   ],
+   "fala": "Five. And you only have one slipper now.",
+   "cam": 0.8,
+   "troca": [
+    "bedroom_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.7,
+     0.9,
+     0.06,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 5 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "bedroom_changed",
+   "de": [
+    0.7,
+    0.9,
+    2.0
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "fala": "So he's walking around your house, with a teddy bear, and one slipper.",
+   "cam": 1.1,
+   "selo": "ROOM 5 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.5
+  },
+  {
+   "img": "memo1",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Quick memory check. Three of these things are gone. One of them is still in its place. Which one?",
+   "titulo": [
+    "WHICH ONE DID HE NOT",
+    "TAKE?"
+   ],
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "timer": 12,
+   "fala2": "It makes a noise in the morning.",
+   "selo": "MEMORY CHECK",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ]
+  },
+  {
+   "img": "memo1",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.38226744186046513,
+    0.53,
+    1.7
+   ],
+   "fala": "B. The alarm clock is still next to your bed. He doesn't need it. He's awake.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "certa": 1,
+   "circ": [
+    [
+     0.38226744186046513,
+     0.53,
+     0.115,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "STILL THERE",
+    0.5822674418604652,
+    0.74,
+    1.7
+   ],
+   "selo": "MEMORY CHECK",
+   "resp": 0.9
+  },
+  {
+   "img": "study",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Room six.",
+   "cartao": [
+    "ROOM 6",
+    "THE STUDY"
+   ],
+   "dur": 1.9,
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ]
+  },
+  {
+   "img": "study",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "The study. A lot of books, a lot of details. This one is harder.",
+   "titulo": [
+    "REMEMBER THIS",
+    "ROOM"
+   ],
+   "timer": 12,
+   "selo": "ROOM 6 OF 11"
+  },
+  {
+   "img": "study",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "Three. Two. One.",
+   "escuro": 0.93,
+   "selo": "ROOM 6 OF 11",
+   "sfx": [
+    [
+     2908,
+     -14,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "study_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Five things have changed. Take your time.",
+   "titulo": [
+    "5 THINGS",
+    "CHANGED"
+   ],
+   "timer": 28,
+   "fala2": "Look at the desk. Then look at the floor.",
+   "pisca": 1,
+   "selo": "ROOM 6 OF 11",
+   "conta": [
+    "FOUND",
+    "0 / 5"
+   ]
+  },
+  {
+   "img": "study",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.485,
+    0.44,
+    2.0
+   ],
+   "fala": "One. The candle is gone. It was right here.",
+   "cam": 0.8,
+   "troca": [
+    "study_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.485,
+     0.44,
+     0.055,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 6 OF 11",
+   "conta": [
+    "FOUND",
+    "1 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "study",
+   "de": [
+    0.485,
+    0.44,
+    2.0
+   ],
+   "ate": [
+    0.48,
+    0.53,
+    2.0
+   ],
+   "fala": "Two. And now there are scissors on the desk. And tape.",
+   "cam": 0.8,
+   "troca": [
+    "study_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.48,
+     0.53,
+     0.05,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 6 OF 11",
+   "conta": [
+    "FOUND",
+    "2 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "study",
+   "de": [
+    0.48,
+    0.53,
+    2.0
+   ],
+   "ate": [
+    0.225,
+    0.08,
+    2.0
+   ],
+   "fala": "Three. One book is missing, on the top shelf.",
+   "cam": 0.8,
+   "troca": [
+    "study_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.225,
+     0.08,
+     0.05,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 6 OF 11",
+   "conta": [
+    "FOUND",
+    "3 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "study",
+   "de": [
+    0.225,
+    0.08,
+    2.0
+   ],
+   "ate": [
+    0.22,
+    0.34,
+    2.0
+   ],
+   "fala": "Four. The hourglass is upside down. Somebody is counting the time.",
+   "cam": 0.8,
+   "troca": [
+    "study_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.22,
+     0.34,
+     0.045,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 6 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "study",
+   "de": [
+    0.22,
+    0.34,
+    2.0
+   ],
+   "ate": [
+    0.71,
+    0.87,
+    2.0
+   ],
+   "fala": "Five. And there are little pieces of colored paper on the floor.",
+   "cam": 0.8,
+   "troca": [
+    "study_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.71,
+     0.87,
+     0.08,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 6 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "study_changed",
+   "de": [
+    0.71,
+    0.87,
+    2.0
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "fala": "Scissors, tape, and colored paper. Do you know what he's doing? I have an idea.",
+   "cam": 1.1,
+   "selo": "ROOM 6 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.5
+  },
+  {
+   "img": "dining_room",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Room seven.",
+   "cartao": [
+    "ROOM 7",
+    "THE DINING ROOM"
+   ],
+   "dur": 1.9,
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ],
+   "trilha": 188
+  },
+  {
+   "img": "dining_room",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "The dining room. Count everything you can count.",
+   "titulo": [
+    "REMEMBER THIS",
+    "ROOM"
+   ],
+   "timer": 12,
+   "selo": "ROOM 7 OF 11"
+  },
+  {
+   "img": "dining_room",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "He's getting faster.",
+   "escuro": 0.93,
+   "selo": "ROOM 7 OF 11",
+   "sfx": [
+    [
+     2908,
+     -14,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "dining_room_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Five things. One of them is only a few minutes old.",
+   "titulo": [
+    "5 THINGS",
+    "CHANGED"
+   ],
+   "timer": 28,
+   "fala2": "How many chairs did you count?",
+   "pisca": 1,
+   "selo": "ROOM 7 OF 11",
+   "conta": [
+    "FOUND",
+    "0 / 5"
+   ]
+  },
+  {
+   "img": "dining_room",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.5,
+    0.75,
+    2.0
+   ],
+   "fala": "One. One chair is gone. The one in the middle.",
+   "cam": 0.8,
+   "troca": [
+    "dining_room_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.5,
+     0.75,
+     0.1,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 7 OF 11",
+   "conta": [
+    "FOUND",
+    "1 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "dining_room",
+   "de": [
+    0.5,
+    0.75,
+    2.0
+   ],
+   "ate": [
+    0.5,
+    0.46,
+    2.0
+   ],
+   "fala": "Two. Your red flowers are yellow now. They're fresh.",
+   "cam": 0.8,
+   "troca": [
+    "dining_room_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.5,
+     0.46,
+     0.06,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 7 OF 11",
+   "conta": [
+    "FOUND",
+    "2 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "dining_room",
+   "de": [
+    0.5,
+    0.46,
+    2.0
+   ],
+   "ate": [
+    0.28,
+    0.31,
+    2.0
+   ],
+   "fala": "Three. The clock is wrong. Or you were in the dark for a very long time.",
+   "cam": 0.8,
+   "troca": [
+    "dining_room_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.28,
+     0.31,
+     0.06,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 7 OF 11",
+   "conta": [
+    "FOUND",
+    "3 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "dining_room",
+   "de": [
+    0.28,
+    0.31,
+    2.0
+   ],
+   "ate": [
+    0.92,
+    0.58,
+    2.0
+   ],
+   "fala": "Four. The radio is gone.",
+   "cam": 0.8,
+   "troca": [
+    "dining_room_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.92,
+     0.58,
+     0.07,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 7 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "dining_room",
+   "de": [
+    0.92,
+    0.58,
+    2.0
+   ],
+   "ate": [
+    0.03,
+    0.57,
+    2.0
+   ],
+   "fala": "Five. And half of your plates are missing. How many people is he expecting?",
+   "cam": 0.8,
+   "troca": [
+    "dining_room_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.03,
+     0.57,
+     0.07,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 7 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "dining_room_changed",
+   "de": [
+    0.03,
+    0.57,
+    2.0
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "fala": "A chair, plates, and music. That's not a burglar. That's a guest list.",
+   "cam": 1.1,
+   "selo": "ROOM 7 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.5
+  },
+  {
+   "img": "laundry_room",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Room eight.",
+   "cartao": [
+    "ROOM 8",
+    "THE LAUNDRY ROOM"
+   ],
+   "dur": 1.9,
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ]
+  },
+  {
+   "img": "laundry_room",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Next to the laundry room. Socks, boxes, bottles. Remember all of it.",
+   "titulo": [
+    "REMEMBER THIS",
+    "ROOM"
+   ],
+   "timer": 12,
+   "selo": "ROOM 8 OF 11"
+  },
+  {
+   "img": "laundry_room",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "Click.",
+   "escuro": 0.93,
+   "selo": "ROOM 8 OF 11",
+   "sfx": [
+    [
+     2908,
+     -14,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "laundry_room_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Five changes. One of them is flying.",
+   "titulo": [
+    "5 THINGS",
+    "CHANGED"
+   ],
+   "timer": 28,
+   "fala2": "Look behind the shelf.",
+   "pisca": 1,
+   "selo": "ROOM 8 OF 11",
+   "conta": [
+    "FOUND",
+    "0 / 5"
+   ]
+  },
+  {
+   "img": "laundry_room",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.1,
+    0.5,
+    2.0
+   ],
+   "fala": "One. The ladder is gone.",
+   "cam": 0.8,
+   "troca": [
+    "laundry_room_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.1,
+     0.5,
+     0.1,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 8 OF 11",
+   "conta": [
+    "FOUND",
+    "1 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "laundry_room",
+   "de": [
+    0.1,
+    0.5,
+    2.0
+   ],
+   "ate": [
+    0.76,
+    0.3,
+    2.0
+   ],
+   "fala": "Two. One sock is missing. The green one. This one could be the washing machine, to be fair.",
+   "cam": 0.8,
+   "troca": [
+    "laundry_room_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.76,
+     0.3,
+     0.06,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 8 OF 11",
+   "conta": [
+    "FOUND",
+    "2 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "laundry_room",
+   "de": [
+    0.76,
+    0.3,
+    2.0
+   ],
+   "ate": [
+    0.29,
+    0.2,
+    2.0
+   ],
+   "fala": "Three. Somebody opened a box.",
+   "cam": 0.8,
+   "troca": [
+    "laundry_room_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.29,
+     0.2,
+     0.08,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 8 OF 11",
+   "conta": [
+    "FOUND",
+    "3 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "laundry_room",
+   "de": [
+    0.29,
+    0.2,
+    2.0
+   ],
+   "ate": [
+    0.4,
+    0.94,
+    2.0
+   ],
+   "fala": "Four. There are shoe prints, all over the floor.",
+   "cam": 0.8,
+   "troca": [
+    "laundry_room_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.4,
+     0.94,
+     0.09,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 8 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "laundry_room",
+   "de": [
+    0.4,
+    0.94,
+    2.0
+   ],
+   "ate": [
+    0.375,
+    0.42,
+    2.0
+   ],
+   "fala": "Five. And there's a red balloon behind the shelf. Now, that's interesting.",
+   "cam": 0.8,
+   "troca": [
+    "laundry_room_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.375,
+     0.42,
+     0.05,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 8 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "laundry_room_changed",
+   "de": [
+    0.375,
+    0.42,
+    2.0
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "fala": "A balloon. I think I know what day it is. Do you?",
+   "cam": 1.1,
+   "selo": "ROOM 8 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.5
+  },
+  {
+   "img": "garage",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Room nine.",
+   "cartao": [
+    "ROOM 9",
+    "THE GARAGE"
+   ],
+   "dur": 1.9,
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ],
+   "trilha": 615
+  },
+  {
+   "img": "garage",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "The garage. This is the hardest room so far. Every tool counts.",
+   "titulo": [
+    "REMEMBER THIS",
+    "ROOM"
+   ],
+   "timer": 13,
+   "selo": "ROOM 9 OF 11"
+  },
+  {
+   "img": "garage",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "Somebody's giggling. In the dark.",
+   "escuro": 0.93,
+   "selo": "ROOM 9 OF 11",
+   "sfx": [
+    [
+     2908,
+     -14,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "garage_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Five things. Good luck with this one.",
+   "titulo": [
+    "5 THINGS",
+    "CHANGED"
+   ],
+   "timer": 30,
+   "fala2": "One is on the wall, one is on the car.",
+   "pisca": 1,
+   "selo": "ROOM 9 OF 11",
+   "conta": [
+    "FOUND",
+    "0 / 5"
+   ]
+  },
+  {
+   "img": "garage",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.14,
+    0.7,
+    2.0
+   ],
+   "fala": "One. The bicycle is gone. That's the big one.",
+   "cam": 0.8,
+   "troca": [
+    "garage_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.14,
+     0.7,
+     0.09,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 9 OF 11",
+   "conta": [
+    "FOUND",
+    "1 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "garage",
+   "de": [
+    0.14,
+    0.7,
+    2.0
+   ],
+   "ate": [
+    0.48,
+    0.34,
+    2.0
+   ],
+   "fala": "Two. The hammer is missing.",
+   "cam": 0.8,
+   "troca": [
+    "garage_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.48,
+     0.34,
+     0.045,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 9 OF 11",
+   "conta": [
+    "FOUND",
+    "2 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "garage",
+   "de": [
+    0.48,
+    0.34,
+    2.0
+   ],
+   "ate": [
+    0.3,
+    0.33,
+    2.0
+   ],
+   "fala": "Three. One can of paint is open. Yellow.",
+   "cam": 0.8,
+   "troca": [
+    "garage_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.3,
+     0.33,
+     0.05,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 9 OF 11",
+   "conta": [
+    "FOUND",
+    "3 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "garage",
+   "de": [
+    0.3,
+    0.33,
+    2.0
+   ],
+   "ate": [
+    0.64,
+    0.55,
+    2.0
+   ],
+   "fala": "Four. There's a red ribbon on your car.",
+   "cam": 0.8,
+   "troca": [
+    "garage_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.64,
+     0.55,
+     0.045,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 9 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "garage",
+   "de": [
+    0.64,
+    0.55,
+    2.0
+   ],
+   "ate": [
+    0.87,
+    0.67,
+    2.0
+   ],
+   "fala": "Five. And one tire is gone. There were more of them, I promise.",
+   "cam": 0.8,
+   "troca": [
+    "garage_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.87,
+     0.67,
+     0.08,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 9 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "garage_changed",
+   "de": [
+    0.87,
+    0.67,
+    2.0
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "fala": "Ribbons, balloons, yellow paint. He isn't hiding anymore. He's decorating.",
+   "cam": 1.1,
+   "selo": "ROOM 9 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.5
+  },
+  {
+   "img": "night_garden",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Room ten.",
+   "cartao": [
+    "ROOM 10",
+    "THE GARDEN"
+   ],
+   "dur": 1.9,
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ]
+  },
+  {
+   "img": "night_garden",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Out into the garden. Fresh air. One last look, and then we end this.",
+   "titulo": [
+    "REMEMBER THIS",
+    "ROOM"
+   ],
+   "timer": 13,
+   "selo": "ROOM 10 OF 11"
+  },
+  {
+   "img": "night_garden",
+   "de": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.04
+   ],
+   "fala": "Even the moon went out.",
+   "escuro": 0.93,
+   "selo": "ROOM 10 OF 11",
+   "sfx": [
+    [
+     2908,
+     -14,
+     0,
+     1.6
+    ]
+   ],
+   "resp": 0.3
+  },
+  {
+   "img": "night_garden_changed",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Five things. The last one is very small.",
+   "titulo": [
+    "5 THINGS",
+    "CHANGED"
+   ],
+   "timer": 30,
+   "fala2": "Ask the frog.",
+   "pisca": 1,
+   "selo": "ROOM 10 OF 11",
+   "conta": [
+    "FOUND",
+    "0 / 5"
+   ]
+  },
+  {
+   "img": "night_garden",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.15,
+    0.49,
+    2.0
+   ],
+   "fala": "One. There's a light in the shed.",
+   "cam": 0.8,
+   "troca": [
+    "night_garden_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.15,
+     0.49,
+     0.08,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 10 OF 11",
+   "conta": [
+    "FOUND",
+    "1 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "night_garden",
+   "de": [
+    0.15,
+    0.49,
+    2.0
+   ],
+   "ate": [
+    0.48,
+    0.55,
+    2.0
+   ],
+   "fala": "Two. The gate is open. A lot of people came through there.",
+   "cam": 0.8,
+   "troca": [
+    "night_garden_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.48,
+     0.55,
+     0.08,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 10 OF 11",
+   "conta": [
+    "FOUND",
+    "2 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "night_garden",
+   "de": [
+    0.48,
+    0.55,
+    2.0
+   ],
+   "ate": [
+    0.61,
+    0.6,
+    2.0
+   ],
+   "fala": "Three. Your garden gnome is gone.",
+   "cam": 0.8,
+   "troca": [
+    "night_garden_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.61,
+     0.6,
+     0.06,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 10 OF 11",
+   "conta": [
+    "FOUND",
+    "3 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "night_garden",
+   "de": [
+    0.61,
+    0.6,
+    2.0
+   ],
+   "ate": [
+    0.86,
+    0.72,
+    2.0
+   ],
+   "fala": "Four. There's a present on the bench.",
+   "cam": 0.8,
+   "troca": [
+    "night_garden_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.86,
+     0.72,
+     0.06,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 10 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "night_garden",
+   "de": [
+    0.86,
+    0.72,
+    2.0
+   ],
+   "ate": [
+    0.29,
+    0.84,
+    2.0
+   ],
+   "fala": "Five. And the frog is wearing a party hat.",
+   "cam": 0.8,
+   "troca": [
+    "night_garden_changed",
+    1.5
+   ],
+   "circ": [
+    [
+     0.29,
+     0.84,
+     0.045,
+     1.9
+    ]
+   ],
+   "selo": "ROOM 10 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.6,
+   "dur": 4.0
+  },
+  {
+   "img": "night_garden_changed",
+   "de": [
+    0.29,
+    0.84,
+    2.0
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.0
+   ],
+   "fala": "Pillows, a knife, a duck, a teddy bear, a chair, a radio. There's one room left. And everything is down there.",
+   "cam": 1.1,
+   "selo": "ROOM 10 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 5"
+   ],
+   "resp": 0.5
+  },
+  {
+   "img": "memo2",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Last memory check. Which one of these is still where it belongs?",
+   "titulo": [
+    "WHICH ONE DID HE NOT",
+    "TAKE?"
+   ],
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "timer": 12,
+   "fala2": "Think about the study.",
+   "selo": "MEMORY CHECK",
+   "sfx": [
+    [
+     2908,
+     -15,
+     0.1,
+     1.6
+    ]
+   ]
+  },
+  {
+   "img": "memo2",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.6177325581395349,
+    0.53,
+    1.7
+   ],
+   "fala": "C. The typewriter is still on the desk. The radio, the gnome, and the bicycle are gone.",
+   "cam": 0.9,
+   "letras": [
+    [
+     0.14680232558139536,
+     0.27
+    ],
+    [
+     0.38226744186046513,
+     0.27
+    ],
+    [
+     0.6177325581395349,
+     0.27
+    ],
+    [
+     0.8531976744186046,
+     0.27
+    ]
+   ],
+   "certa": 2,
+   "circ": [
+    [
+     0.6177325581395349,
+     0.53,
+     0.115,
+     0.9
+    ]
+   ],
+   "carimbo": [
+    "STILL THERE",
+    0.41773255813953486,
+    0.74,
+    1.7
+   ],
+   "selo": "MEMORY CHECK",
+   "resp": 0.9
+  },
+  {
+   "img": "dark_basement",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "Room eleven.",
+   "cartao": [
+    "ROOM 11",
+    "THE BASEMENT"
+   ],
+   "dur": 1.9,
+   "selo": "",
+   "sfx": [
+    [
+     2908,
+     -13,
+     0.1,
+     1.8
+    ]
+   ],
+   "trilha": 188
+  },
+  {
+   "img": "dark_basement",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.45,
+    1.25
+   ],
+   "fala": "You go down the stairs. It's dark. Somebody is breathing. No. A lot of people are breathing.",
+   "selo": "ROOM 11 OF 11",
+   "resp": 0.8
+  },
+  {
+   "img": "dark_basement",
+   "de": [
+    0.5,
+    0.45,
+    1.25
+   ],
+   "ate": [
+    0.57,
+    0.42,
+    2.4
+   ],
+   "fala": "Find the light switch.",
+   "cam": 2.0,
+   "selo": "ROOM 11 OF 11",
+   "resp": 0.9,
+   "sfx": [
+    [
+     790,
+     -15,
+     0
+    ]
+   ]
+  },
+  {
+   "img": "surprise_party",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.1
+   ],
+   "fala": "Surprise! It's your birthday. And you forgot it. Again.",
+   "pisca": 1,
+   "selo": "",
+   "resp": 0.6,
+   "trilha": 2,
+   "sfx": [
+    [
+     2870,
+     -9,
+     0,
+     1.7
+    ]
+   ]
+  },
+  {
+   "img": "surprise_party",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "And everything he took is in this picture. The pillows, the knife, the duck, the teddy bear, the radio, the gnome, and the bicycle. Find all seven.",
+   "titulo": [
+    "FIND ALL",
+    "7 THINGS"
+   ],
+   "timer": 26,
+   "fala2": "One of them is swimming.",
+   "selo": "ROOM 11 OF 11",
+   "conta": [
+    "FOUND",
+    "0 / 7"
+   ],
+   "ty": 92
+  },
+  {
+   "img": "surprise_party",
+   "de": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "ate": [
+    0.275,
+    0.52,
+    2.0
+   ],
+   "fala": "The pillows are on the bench. Somebody's grandma has a bad back.",
+   "cam": 0.8,
+   "circ": [
+    [
+     0.275,
+     0.52,
+     0.07,
+     0.9
+    ]
+   ],
+   "selo": "ROOM 11 OF 11",
+   "conta": [
+    "FOUND",
+    "1 / 7"
+   ],
+   "resp": 0.35
+  },
+  {
+   "img": "surprise_party",
+   "de": [
+    0.275,
+    0.52,
+    2.0
+   ],
+   "ate": [
+    0.205,
+    0.57,
+    2.0
+   ],
+   "fala": "The teddy bear got a seat, too.",
+   "cam": 0.8,
+   "circ": [
+    [
+     0.205,
+     0.57,
+     0.045,
+     0.9
+    ]
+   ],
+   "selo": "ROOM 11 OF 11",
+   "conta": [
+    "FOUND",
+    "2 / 7"
+   ],
+   "resp": 0.35
+  },
+  {
+   "img": "surprise_party",
+   "de": [
+    0.205,
+    0.57,
+    2.0
+   ],
+   "ate": [
+    0.13,
+    0.28,
+    2.0
+   ],
+   "fala": "The radio, on the shelf.",
+   "cam": 0.8,
+   "circ": [
+    [
+     0.13,
+     0.28,
+     0.07,
+     0.9
+    ]
+   ],
+   "selo": "ROOM 11 OF 11",
+   "conta": [
+    "FOUND",
+    "3 / 7"
+   ],
+   "resp": 0.35
+  },
+  {
+   "img": "surprise_party",
+   "de": [
+    0.13,
+    0.28,
+    2.0
+   ],
+   "ate": [
+    0.3,
+    0.8,
+    2.0
+   ],
+   "fala": "The knife. For the cake, of course.",
+   "cam": 0.8,
+   "circ": [
+    [
+     0.3,
+     0.8,
+     0.07,
+     0.9
+    ]
+   ],
+   "selo": "ROOM 11 OF 11",
+   "conta": [
+    "FOUND",
+    "4 / 7"
+   ],
+   "resp": 0.35
+  },
+  {
+   "img": "surprise_party",
+   "de": [
+    0.3,
+    0.8,
+    2.0
+   ],
+   "ate": [
+    0.565,
+    0.6,
+    2.0
+   ],
+   "fala": "The duck is in the punch. Don't drink the punch.",
+   "cam": 0.8,
+   "circ": [
+    [
+     0.565,
+     0.6,
+     0.05,
+     0.9
+    ]
+   ],
+   "selo": "ROOM 11 OF 11",
+   "conta": [
+    "FOUND",
+    "5 / 7"
+   ],
+   "resp": 0.35
+  },
+  {
+   "img": "surprise_party",
+   "de": [
+    0.565,
+    0.6,
+    2.0
+   ],
+   "ate": [
+    0.55,
+    0.83,
+    2.0
+   ],
+   "fala": "The gnome is next to the cake. He was invited.",
+   "cam": 0.8,
+   "circ": [
+    [
+     0.55,
+     0.83,
+     0.06,
+     0.9
+    ]
+   ],
+   "selo": "ROOM 11 OF 11",
+   "conta": [
+    "FOUND",
+    "6 / 7"
+   ],
+   "resp": 0.35
+  },
+  {
+   "img": "surprise_party",
+   "de": [
+    0.55,
+    0.83,
+    2.0
+   ],
+   "ate": [
+    0.1,
+    0.65,
+    2.0
+   ],
+   "fala": "And your bicycle, with a red bow. He stole your bike, and he's giving it back as a present.",
+   "cam": 0.8,
+   "circ": [
+    [
+     0.1,
+     0.65,
+     0.09,
+     0.9
+    ]
+   ],
+   "selo": "ROOM 11 OF 11",
+   "conta": [
+    "FOUND",
+    "7 / 7"
+   ],
+   "resp": 0.35
+  },
+  {
+   "img": "surprise_party",
+   "de": [
+    0.1,
+    0.65,
+    2.0
+   ],
+   "ate": [
+    0.84,
+    0.72,
+    1.7
+   ],
+   "fala": "And the man with the boots? That's your neighbor. He's been hiding behind that curtain for three hours. Say thank you.",
+   "cam": 1.1,
+   "circ": [
+    [
+     0.865,
+     0.87,
+     0.07,
+     1.6
+    ]
+   ],
+   "carimbo": [
+    "THE BOOTS",
+    0.7,
+    0.7,
+    2.4
+   ],
+   "selo": "ROOM 11 OF 11",
+   "conta": [
+    "FOUND",
+    "7 / 7"
+   ],
+   "resp": 0.9
+  },
+  {
+   "img": "surprise_party",
+   "de": [
+    0.5,
+    0.5,
+    1
+   ],
+   "ate": [
+    0.5,
+    0.5,
+    1.05
+   ],
+   "fala": "So, how many changes did you find? Write your number in the comments, and the room that got you. If you like games like this, subscribe. The next one is waiting right here.",
+   "fim": "HOW MANY DID YOU FIND?",
+   "ranks": [
+    [
+     "0-15",
+     "SLEEPY"
+    ],
+    [
+     "16-34",
+     "AWAKE"
+    ],
+    [
+     "35-55",
+     "DETECTIVE"
+    ],
+    [
+     "56/56",
+     "LEGEND"
+    ]
+   ],
+   "dur": 21.5,
+   "selo": ""
+  }
+ ]
+}
