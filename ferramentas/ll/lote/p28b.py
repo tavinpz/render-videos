@@ -1,0 +1,8 @@
+from pb import pedido
+R="four main things side by side in one row, evenly spaced, big in the frame, free background above them,"
+pedido('ll028_3',[
+("FOUR DOGS",f"Hotel entrance hall at night with rain outside the window, {R} 1st: a tiny dry chihuahua in a pink sweater. 2nd: a big wet fluffy BROWN dog with MUDDY paws and a water puddle below. 3rd: a clean dry dalmatian sleeping on a cushion. 4th: a white poodle wearing four small red rain boots."),
+("FOUR PHOTOS",f"A red wall in a photo darkroom, {R} four big photographs hang on a string with clips. 1st: the old hotel on a sunny day. 2nd: a bright dinner table with all lamps on. 3rd: a very DARK corridor with a black shadow of a man with a hat. 4th: a sunny beach with an umbrella."),
+("FOUR NECKLACES",f"A dark blue velvet table, {R} four necklaces on black neck stands. 1st: a gold chain with a red HEART stone. 2nd: a white pearl necklace. 3rd: a gold chain with ONE big red SIX-SIDED ruby drop. 4th: a gold chain with a GREEN stone."),
+("FOUR BOXES",f"An old wooden workshop table at night with a lantern, {R} 1st: a big clean golden treasure chest. 2nd: a small red velvet box with wet BROWN EARTH on it and a BLUE rose petal. 3rd: a shiny clean metal suitcase. 4th: a tin can of fish."),
+("FOUR WATER GLASSES",f"A magician table with red curtains, {R} four big glasses of water each with a red necklace inside. 1st: the red color runs out into the water like paint. 2nd: the necklace FLOATS on the water surface like plastic. 3rd: the water is perfectly CLEAR and the red stones lie heavy on the bottom and sparkle strongly. 4th: the red stones are candy, half melted, and ants climb on the glass.")])
